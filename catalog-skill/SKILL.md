@@ -1,7 +1,7 @@
 ---
 name: catalog
-description: Save an X (Twitter) thread, a YouTube video or a Substack post to disk — the thread's text, images and videos, the video plus a local Whisper transcript, or the post as markdown with its images. Use when the user gives an x.com / twitter.com / youtube.com / youtu.be / substack.com link (or a Substack post on a custom domain) and wants it downloaded, archived, saved, or transcribed, or mentions /catalog.
-argument-hint: "<x-youtube-or-substack-url> [--transcribe]"
+description: Save an X (Twitter) thread, a YouTube video or a Substack post to disk — the thread's text, images and videos, the video plus a local transcript, or the post as markdown with its images. Use when the user gives an x.com / twitter.com / youtube.com / youtu.be / substack.com link (or a Substack post on a custom domain) and wants it downloaded, archived, saved, or transcribed, or mentions /catalog.
+argument-hint: "<x-youtube-or-substack-url> [--transcribe] [--clean] [--whisper]"
 allowed-tools: Bash(uv *) Bash(ls *) Read
 ---
 
@@ -9,8 +9,8 @@ allowed-tools: Bash(uv *) Bash(ls *) Read
 
 Archive an X thread, a YouTube video or a Substack post locally with one script:
 `<this skill's directory>/scripts/catalog.py`. It's a uv inline script, so
-its dependencies (yt-dlp, mlx-whisper, markdownify) install themselves on the first run.
-It needs `uv` and `ffmpeg` on the PATH, plus Apple Silicon for mlx-whisper.
+its dependencies (yt-dlp, mlx-audio, mlx-whisper, markdownify) install themselves on the first run.
+It needs `uv` and `ffmpeg` on the PATH, plus Apple Silicon for MLX.
 
 `$ARGUMENTS` is the URL plus any flags. If it has no URL, ask for one.
 
@@ -25,11 +25,15 @@ uv run --script <this skill's directory>/scripts/catalog.py "$URL" [flags]
 | `-o DIR` | Output root. Default: the current directory |
 | `--transcribe` | X only: also transcribe each video in the thread |
 | `--no-transcribe` | YouTube only: skip the transcript |
+| `--clean` | Leave out fillers ("um", "uh") and repeated words. Default is verbatim |
+| `--whisper` | Transcribe with Whisper instead of Nano |
 
-Transcription runs on the local machine (`whisper-large-v3-turbo`). The
-first run downloads about 1.6 GB of model weights, and a long video can take
-a few minutes. Run it in the background for anything over about 20 minutes,
-and tell the user it's working.
+Transcription runs on the local machine with Cohere Transcribe 2 Nano
+(`CohereLabs/cohere-transcribe-2.0-nano`, about 0.9 GB on first run). It covers
+14 languages: ar de el en es fr it ja ko nl pl pt vi zh. When YouTube reports
+a language outside those, the script uses `whisper-large-v3-turbo` (about
+1.6 GB) instead and says so. Nano transcribes a 50-minute talk in about
+20 seconds on this Mac, so only the download takes real time.
 
 ## What it writes
 

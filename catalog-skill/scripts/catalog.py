@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["yt-dlp", "mlx-whisper", "markdownify", "beautifulsoup4"]
+# dependencies = ["yt-dlp", "mlx-audio", "mlx-whisper", "markdownify", "beautifulsoup4"]
 # ///
 """
 catalog — save an X thread, a YouTube video or a Substack post locally.
@@ -14,7 +14,8 @@ catalog — save an X thread, a YouTube video or a Substack post locally.
 Output goes to ./<name>/ (the current directory) unless -o is given.
 X data comes from the public FxTwitter API and Substack posts from the
 publication's own post API (no login for either). Transcription runs
-locally with mlx-whisper; the model downloads once on first use.
+locally with Cohere Transcribe 2 Nano (mlx-audio), falling back to Whisper
+(mlx-whisper) for languages Nano doesn't cover; models download on first use.
 """
 
 import argparse
@@ -26,7 +27,10 @@ import urllib.request
 from datetime import datetime
 from pathlib import Path
 
-WHISPER_MODEL = "mlx-community/whisper-large-v3-turbo"
+NANO_MODEL = "CohereLabs/cohere-transcribe-2.0-nano"  # default engine (mlx-audio)
+NANO_LANGS = {"ar", "de", "el", "en", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt", "vi", "zh"}
+ABBREVS = {"dr.", "mr.", "mrs.", "ms.", "st.", "prof.", "vs.", "etc.", "e.g.", "i.e."}  # not sentence ends
+WHISPER_MODEL = "mlx-community/whisper-large-v3-turbo"  # fallback for other languages
 UA = {"User-Agent": "catalog/1.0"}
 
 
@@ -50,14 +54,74 @@ def timestamp(seconds, sep="."):
     return f"{h:02}:{m:02}:{s:02}{sep}{ms:03}"
 
 
-def transcribe(media, out_dir, stem="transcript"):
+def transcribe_whisper(media):
     import mlx_whisper
 
-    print(f"  transcribing {media.name} (first run downloads the model)…")
     result = mlx_whisper.transcribe(str(media), path_or_hf_repo=WHISPER_MODEL)
-    segments = result["segments"]
+    return result["text"].strip(), result["segments"]
 
-    (out_dir / f"{stem}.txt").write_text(result["text"].strip() + "\n")
+
+def word_cues(words, joiner):
+    """Group timed words into subtitle-sized cues (Nano's own chunks run ~30 s)."""
+    cues, cur = [], []
+    for w in words:
+        if cur and (
+            w["start"] - cur[-1]["end"] > 1.0  # a pause
+            or w["end"] - cur[0]["start"] > 7  # too long on screen
+            or len(joiner.join(x["word"] for x in cur)) > 80
+            or (cur[-1]["word"].endswith((".", "?", "!", "。", "？", "！")) and cur[-1]["word"].lower() not in ABBREVS and w["start"] - cur[0]["start"] > 2)
+        ):
+            cues.append(cur)
+            cur = []
+        cur.append(w)
+    if cur:
+        cues.append(cur)
+    return [{"start": c[0]["start"], "end": c[-1]["end"], "text": joiner.join(x["word"] for x in c)} for c in cues]
+
+
+def transcribe_nano(media, lang, clean):
+    from mlx_audio.stt import load
+
+    result = load(NANO_MODEL).generate(
+        str(media),
+        language=lang,  # None: Nano detects it
+        transcript_mode="clean" if clean else "verbatim",
+        word_timestamps=True,
+    )
+    chunks = [dict(s) for s in result.segments]
+
+    # Nano capitalizes the first word of each ~35 s chunk even mid-sentence
+    # ("The aggregate / Of our joy"). Lowercase it when the previous chunk
+    # didn't end a sentence and the word appears lowercase elsewhere.
+    vocab = set(re.findall(r"\b[a-z][\w']*", " ".join(s["text"] for s in chunks)))
+    for prev, s in zip(chunks, chunks[1:]):
+        first = s["text"].split(" ", 1)[0]
+        mid_sentence = not prev["text"].rstrip().endswith((".", "?", "!", "…", '"', "。", "？", "！"))
+        if mid_sentence and first[:1].isupper() and first.lower().strip(",.;:") in vocab:
+            fixed = first[0].lower() + first[1:]
+            s["text"] = fixed + s["text"][len(first):]
+            if s.get("words"):
+                s["words"][0] = {**s["words"][0], "word": fixed}
+
+    joiner = "" if lang in {"zh", "ja"} else " "
+    text = " ".join(s["text"].strip() for s in chunks)
+    words = [w for s in chunks for w in s.get("words") or []]
+    return text, word_cues(words, joiner) if words else chunks
+
+
+def transcribe(media, out_dir, stem="transcript", language=None, engine="nano", clean=False):
+    lang = (language or "").split("-")[0].lower() or None
+    if engine == "nano" and lang and lang not in NANO_LANGS:
+        print(f"  language {lang!r} isn't one of Nano's 14 — using Whisper")
+        engine = "whisper"
+
+    print(f"  transcribing {media.name} with {engine} (first run downloads the model)…")
+    if engine == "whisper":
+        text, segments = transcribe_whisper(media)
+    else:
+        text, segments = transcribe_nano(media, lang, clean)
+
+    (out_dir / f"{stem}.txt").write_text(text + "\n")
     (out_dir / f"{stem}.srt").write_text(
         "\n".join(
             f"{i}\n{timestamp(s['start'], ',')} --> {timestamp(s['end'], ',')}\n{s['text'].strip()}\n"
@@ -79,7 +143,7 @@ def best_video_url(media):
     return media["url"]
 
 
-def catalog_x(url, out_root, want_transcripts):
+def catalog_x(url, out_root, want_transcripts, engine="nano", clean=False):
     m = re.search(r"/status(?:es)?/(\d+)", url)
     if not m:
         sys.exit("Couldn't find a status id in that URL.")
@@ -128,12 +192,12 @@ def catalog_x(url, out_root, want_transcripts):
 
     if want_transcripts:
         for v in videos:
-            transcribe(v, media_dir, stem=v.stem + "-transcript")
+            transcribe(v, media_dir, stem=v.stem + "-transcript", engine=engine, clean=clean)
 
 
 # --- YouTube -----------------------------------------------------------------
 
-def catalog_youtube(url, out_root, want_transcript=True):
+def catalog_youtube(url, out_root, want_transcript=True, engine="nano", clean=False):
     import yt_dlp
 
     with yt_dlp.YoutubeDL({"quiet": True}) as ydl:
@@ -160,7 +224,7 @@ def catalog_youtube(url, out_root, want_transcript=True):
         f"{info.get('description', '')}\n"
     )
     if want_transcript:
-        transcribe(video, out_dir)
+        transcribe(video, out_dir, language=info.get("language"), engine=engine, clean=clean)
 
 
 # --- Substack ----------------------------------------------------------------
@@ -257,13 +321,16 @@ def main():
     p.add_argument("-o", "--out", type=Path, default=Path.cwd())
     p.add_argument("--transcribe", action="store_true", help="X: also transcribe videos in the thread")
     p.add_argument("--no-transcribe", action="store_true", help="YouTube: skip the transcript")
+    p.add_argument("--whisper", action="store_true", help="transcribe with Whisper instead of Nano")
+    p.add_argument("--clean", action="store_true", help="Nano: leave out fillers and repeated words")
     args = p.parse_args()
+    engine = "whisper" if args.whisper else "nano"
 
     host = re.sub(r"^www\.|^m\.", "", urllib.parse.urlparse(args.url).netloc.lower())
     if host in {"x.com", "twitter.com", "fxtwitter.com", "vxtwitter.com", "fixupx.com"}:
-        catalog_x(args.url, args.out, args.transcribe)
+        catalog_x(args.url, args.out, args.transcribe, engine, args.clean)
     elif host in {"youtube.com", "youtu.be", "music.youtube.com"}:
-        catalog_youtube(args.url, args.out, not args.no_transcribe)
+        catalog_youtube(args.url, args.out, not args.no_transcribe, engine, args.clean)
     elif host.endswith("substack.com") or substack_api_url(args.url):
         catalog_substack(args.url, args.out)  # /p/<slug> on another host: try it as a custom domain
     else:
