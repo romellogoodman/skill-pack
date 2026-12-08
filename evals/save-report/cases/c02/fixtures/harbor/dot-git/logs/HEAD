@@ -1,0 +1,6 @@
+0000000000000000000000000000000000000000 30c4ec43d43a787761b111477d93d703ebe51d9c Sam Rivera <sam@example.com> 1795341660 +0000	commit (initial): Initial import
+30c4ec43d43a787761b111477d93d703ebe51d9c da4753f65a0021f8bcbf5d03132da77214692908 Sam Rivera <sam@example.com> 1795428120 +0000	commit: Changelog: note api split
+da4753f65a0021f8bcbf5d03132da77214692908 da4753f65a0021f8bcbf5d03132da77214692908 Sam Rivera <sam@example.com> 1795428120 +0000	checkout: moving from main to fix/retry-backoff
+da4753f65a0021f8bcbf5d03132da77214692908 0d2871502e779319c8f888faa661b9e60d9fd568 Sam Rivera <sam@example.com> 1795514580 +0000	commit: Retry: exponential backoff instead of a fixed 500ms delay
+0d2871502e779319c8f888faa661b9e60d9fd568 6737e3d7ca2e9cd32ae7637350464037269cd69c Sam Rivera <sam@example.com> 1795601040 +0000	commit: Retry: add full jitter so clients don't retry in lockstep
+6737e3d7ca2e9cd32ae7637350464037269cd69c de78eea7f6ce57ee752c00824753945c2ec6ae8d Sam Rivera <sam@example.com> 1795687500 +0000	commit: Retry: raise max retries to 5, stop retrying 4xx except 429, add tests

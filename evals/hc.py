@@ -74,6 +74,9 @@ def prep(variant, names):
                     shutil.copytree(fx, work, symlinks=True)
                 else:
                     work.mkdir(parents=True)
+                # fixtures that are git repositories are stored with `dot-git` in place of `.git`
+                for g in sorted(work.rglob("dot-git"), key=lambda q: -len(q.parts)):
+                    g.rename(g.with_name(".git"))
                 task = (EVALS / s / "cases" / c / "task.md").read_text().replace("{WORKDIR}", str(work))
                 (run / "TASK.md").write_text(task)
         print(f"{s}: {variant} ready")

@@ -1,0 +1,1 @@
+Defaults: 8 workers, 45s timeout, cache on with a 10 minute TTL

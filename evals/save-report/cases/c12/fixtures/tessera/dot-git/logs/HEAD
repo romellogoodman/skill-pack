@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 dfc22385fa827f95dede1d0edf1f32dd1f6a56b3 Sam Rivera <sam@example.com> 1795514940 +0000	commit (initial): Initial import with x86 baseline
+dfc22385fa827f95dede1d0edf1f32dd1f6a56b3 dfc22385fa827f95dede1d0edf1f32dd1f6a56b3 Sam Rivera <sam@example.com> 1795514940 +0000	checkout: moving from main to bench/arm64
+dfc22385fa827f95dede1d0edf1f32dd1f6a56b3 75ff72f26c4e40622e14134ef8c4b337610cc9f9 Sam Rivera <sam@example.com> 1795600800 +0000	commit: arm64: first benchmark run
+75ff72f26c4e40622e14134ef8c4b337610cc9f9 2fcdcd3a223e9ac28c9b9c62093606c04584e596 Sam Rivera <sam@example.com> 1795687260 +0000	commit: arm64: rerun on a fresh instance

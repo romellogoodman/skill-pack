@@ -1,0 +1,10 @@
+{
+  "machine": "aarch64, 16 cores, c8g.4xlarge",
+  "date": "2026-12-04",
+  "iterations": 200,
+  "benchmarks": {
+    "encode_512": { "p50_ms": 36.8, "p95_ms": 49.5 },
+    "decode_512": { "p50_ms": 19.9, "p95_ms": 27.3 },
+    "resize_2048_to_512": { "p50_ms": 61.4, "p95_ms": 80.2 }
+  }
+}

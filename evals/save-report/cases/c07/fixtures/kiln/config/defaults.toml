@@ -1,0 +1,11 @@
+[server]
+port = 8080
+max_workers = 4
+request_timeout_s = 30
+
+[logging]
+level = "info"
+format = "json"
+
+[cache]
+enabled = false

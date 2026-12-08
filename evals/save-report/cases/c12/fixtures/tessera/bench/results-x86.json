@@ -1,0 +1,10 @@
+{
+  "machine": "x86_64, 16 cores, c7i.4xlarge",
+  "date": "2026-12-01",
+  "iterations": 200,
+  "benchmarks": {
+    "encode_512": { "p50_ms": 41.2, "p95_ms": 58.0 },
+    "decode_512": { "p50_ms": 18.5, "p95_ms": 24.1 },
+    "resize_2048_to_512": { "p50_ms": 73.0, "p95_ms": 96.4 }
+  }
+}

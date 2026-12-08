@@ -1,0 +1,13 @@
+{
+  "page": "/",
+  "measured": "2026-12-04",
+  "total_page_weight_kb": 6840,
+  "images": [
+    { "file": "src/img/hero-greenhouse.png", "kb": 2910, "displayed_px": [1440, 600], "intrinsic_px": [4000, 1667] },
+    { "file": "src/img/team-photo.jpg", "kb": 1180, "displayed_px": [720, 480], "intrinsic_px": [3600, 2400] },
+    { "file": "src/img/seasonal-banner.png", "kb": 760, "displayed_px": [1440, 240], "intrinsic_px": [2880, 480] },
+    { "file": "src/img/fern-closeup.jpg", "kb": 540, "displayed_px": [480, 480], "intrinsic_px": [2000, 2000] },
+    { "file": "src/img/map-thumbnail.png", "kb": 310, "displayed_px": [320, 200], "intrinsic_px": [640, 400] },
+    { "file": "src/img/logo.svg", "kb": 12, "displayed_px": [160, 48], "intrinsic_px": [160, 48] }
+  ]
+}
