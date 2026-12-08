@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "existing-project",
+  "difficulty": "hard",
+  "why_hard": "A 2009 CMS export in table-layout tag soup: paragraphs exist only as text between br pairs, headings are styled divs, the caption is a table row, side notes are floats placed before the paragraphs they belong to, and article text is interleaved with site chrome. An expert has to recover the semantic structure by reading, not by search and replace, and lose no words doing it."
+}

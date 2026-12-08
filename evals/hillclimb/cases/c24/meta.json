@@ -1,0 +1,6 @@
+{
+  "id": "c24",
+  "category": "round-decision",
+  "difficulty": "hard",
+  "why_hard": "Three undecided rounds stacked on each other have to be untangled in order. Round 6 looks like a gain if compared with the round before it, but that round is being reverted; against the last kept version its test score is inside the noise. No snapshot of the right end state exists, so the prompt has to be rebuilt exactly from a snapshot and a diff, and three ledger rows filled in from three summary files without mixing them up."
+}

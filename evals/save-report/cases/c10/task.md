@@ -1,0 +1,1 @@
+I'm in {WORKDIR}/fernwood-site. Write a short report on the image weight problem on the home page and save it to my desktop. The numbers are in perf/image-audit.json. I want to know how much of the page is images, which ones are the worst, and how oversized they are for the size they're shown at.

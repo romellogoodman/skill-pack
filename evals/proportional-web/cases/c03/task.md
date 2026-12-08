@@ -1,0 +1,1 @@
+Someone on my team built handbook.html with The Proportional Web stylesheet, but it looks off in several places and I can't tell why. Can you review the page against how the stylesheet is meant to be used and tell me what's wrong, with line numbers so I can pass it on? Don't fix anything yet, I just want the list.

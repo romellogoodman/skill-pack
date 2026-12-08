@@ -1,0 +1,40 @@
+{"id": "s-001", "question": "Quote a 1.8 kg parcel to Norway, express, shipping on 2026-11-18.", "expected": "24.53", "tag": "express"}
+{"id": "s-002", "question": "Quote a 12 kg parcel to Canada, standard, shipping on 2026-11-19.", "expected": "39.37", "tag": "standard"}
+{"id": "s-003", "question": "Quote a 3 kg parcel to Australia, express, shipping on 2026-09-11.", "expected": "30.71", "tag": "express"}
+{"id": "s-004", "question": "Quote a 0.4 kg parcel to South Korea, standard, shipping on 2026-11-26.", "expected": "13.93", "tag": "standard"}
+{"id": "s-005", "question": "Quote a 0.4 kg parcel to Norway, standard, shipping on 2026-11-03.", "expected": "11.08", "tag": "standard"}
+{"id": "s-006", "question": "Quote a 2 kg parcel to Singapore, express, shipping on 2026-11-03.", "expected": "26.49", "tag": "express"}
+{"id": "s-007", "question": "Quote a 12 kg parcel to Japan, express, shipping on 2026-09-25.", "expected": "68.69", "tag": "express"}
+{"id": "s-008", "question": "Quote a 2 kg parcel to Canada, standard, shipping on 2026-11-25.", "expected": "14.77", "tag": "standard"}
+{"id": "s-009", "question": "Quote a 1.2 kg parcel to Ireland, standard, shipping on 2026-11-11.", "expected": "8.24", "tag": "standard"}
+{"id": "s-010", "question": "Quote a 1.5 kg parcel to Japan, standard, shipping on 2026-10-25.", "expected": "17.09", "tag": "standard"}
+{"id": "s-011", "question": "Quote a 2 kg parcel to Belgium, standard, shipping on 2026-09-25.", "expected": "8.92", "tag": "standard"}
+{"id": "s-013", "question": "Quote a 2 kg parcel to South Africa, express, shipping on 2026-11-04.", "expected": "38.13", "tag": "express"}
+{"id": "s-014", "question": "Quote a 5 kg parcel to France, express, shipping on 2026-11-10.", "expected": "22.10", "tag": "express"}
+{"id": "s-016", "question": "Quote a 12 kg parcel to the Netherlands, standard, shipping on 2026-09-16.", "expected": "22.52", "tag": "standard"}
+{"id": "s-017", "question": "Quote a 1 kg parcel to Singapore, standard, shipping on 2026-10-17.", "expected": "15.51", "tag": "standard"}
+{"id": "s-018", "question": "Quote a 1.8 kg parcel to India, express, shipping on 2026-09-23.", "expected": "38.13", "tag": "express"}
+{"id": "s-019", "question": "Quote a 3 kg parcel to Georgia, standard, shipping on 2026-11-05.", "expected": "17.23", "tag": "standard"}
+{"id": "s-020", "question": "Quote a 1.5 kg parcel to Kazakhstan, standard, shipping on 2026-09-09.", "expected": "21.84", "tag": "standard"}
+{"id": "s-021", "question": "Quote a 1.8 kg parcel to Belgium, express, shipping on 2026-10-15.", "expected": "15.68", "tag": "express"}
+{"id": "s-022", "question": "Quote a 6.5 kg parcel to Australia, express, shipping on 2026-10-19.", "expected": "45.48", "tag": "express"}
+{"id": "s-023", "question": "Quote a 6 kg parcel to Australia, standard, shipping on 2026-09-04.", "expected": "31.31", "tag": "standard"}
+{"id": "s-024", "question": "Quote a 8.3 kg parcel to Kazakhstan, express, shipping on 2026-11-15.", "expected": "76.09", "tag": "express"}
+{"id": "s-025", "question": "Quote a 1.5 kg parcel to Switzerland, standard, shipping on 2026-10-28.", "expected": "13.54", "tag": "standard"}
+{"id": "s-027", "question": "Quote a 5 kg parcel to Canada, express, shipping on 2026-11-20. Contents are worth EUR 900.", "expected": "44.45", "tag": "express"}
+{"id": "s-029", "question": "Quote a 7.5 kg parcel to South Korea, standard, shipping on 2026-10-17.", "expected": "36.05", "tag": "standard"}
+{"id": "s-030", "question": "Quote a 3 kg parcel to Kazakhstan, standard, shipping on 2026-10-16.", "expected": "27.93", "tag": "standard"}
+{"id": "s-031", "question": "Quote a 2.5 kg parcel to Brazil, standard, shipping on 2026-11-17.", "expected": "25.90", "tag": "standard"}
+{"id": "s-032", "question": "Quote a 1.5 kg parcel to the United States, express, shipping on 2026-09-26.", "expected": "22.71", "tag": "express"}
+{"id": "s-035", "question": "Quote a 7.4 kg parcel to India, express, shipping on 2026-11-24.", "expected": "70.25", "tag": "express"}
+{"id": "s-036", "question": "Quote a 3.5 kg parcel to South Africa, express, shipping on 2026-10-24.", "expected": "46.89", "tag": "express"}
+{"id": "s-038", "question": "Quote a 3.2 kg parcel to Norway, standard, shipping on 2026-11-13.", "expected": "18.46", "tag": "standard"}
+{"id": "s-039", "question": "Quote a 8.3 kg parcel to Kazakhstan, standard, shipping on 2026-11-21.", "expected": "50.26", "tag": "standard"}
+{"id": "s-040", "question": "Quote a 1 kg parcel to the Netherlands, express, shipping on 2026-11-24.", "expected": "13.54", "tag": "express"}
+{"id": "s-041", "question": "Quote a 3.5 kg parcel to Norway, express, shipping on 2026-09-22.", "expected": "29.99", "tag": "express"}
+{"id": "s-043", "question": "Quote a 1.8 kg parcel to Belgium, express, shipping on 2026-10-23.", "expected": "15.68", "tag": "express"}
+{"id": "s-045", "question": "Quote a 6 kg parcel to South Africa, standard, shipping on 2026-10-04.", "expected": "40.11", "tag": "standard"}
+{"id": "s-046", "question": "Quote a 1.8 kg parcel to Australia, standard, shipping on 2026-09-12.", "expected": "18.67", "tag": "standard"}
+{"id": "s-049", "question": "Quote a 4.1 kg parcel to Ireland, standard, shipping on 2026-09-07.", "expected": "12.32", "tag": "standard"}
+{"id": "s-051", "question": "Quote a 3 kg parcel to Kazakhstan, express, shipping on 2026-09-03.", "expected": "43.97", "tag": "express"}
+{"id": "s-056", "question": "Quote a 0.4 kg parcel to the United States, standard, shipping on 2026-09-05.", "expected": "11.08", "tag": "standard"}

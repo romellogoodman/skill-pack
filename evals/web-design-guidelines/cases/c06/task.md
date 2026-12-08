@@ -1,0 +1,1 @@
+Review src/styles/drawer.css and src/components/SettingsDrawer.tsx. The settings drawer feels janky on phones and QA said something about motion sensitivity. I want the full guidelines pass though, not just those two things.

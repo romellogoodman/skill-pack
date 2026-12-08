@@ -1,0 +1,30 @@
+{"id": "q-001", "question": "What was gross revenue in July 2026?", "expected": "13521.40", "tag": "revenue", "difficulty": "easy"}
+{"id": "q-004", "question": "What was gross revenue for the UK region in July 2026?", "expected": "3455.50", "tag": "region", "difficulty": "easy"}
+{"id": "q-005", "question": "How many refunds were issued in August 2026?", "expected": "3", "tag": "count", "difficulty": "easy"}
+{"id": "q-006", "question": "What was the largest single sale in September 2026?", "expected": "3900.00", "tag": "revenue", "difficulty": "easy"}
+{"id": "q-007", "question": "What was net revenue in August 2026?", "expected": "21481.25", "tag": "revenue", "difficulty": "easy"}
+{"id": "q-008", "question": "How many orders did Calloway Hotels place in Q3 2026?", "expected": "6", "tag": "count", "difficulty": "easy"}
+{"id": "q-009", "question": "How many orders did Elmstead Motors place in July 2026?", "expected": "1", "tag": "count", "difficulty": "easy"}
+{"id": "q-010", "question": "What was gross revenue for the AMER region in August 2026?", "expected": "2575.75", "tag": "region", "difficulty": "easy"}
+{"id": "q-011", "question": "What was gross revenue from Galloway Marine in September 2026?", "expected": "2075.00", "tag": "customer", "difficulty": "easy"}
+{"id": "q-012", "question": "What were total sales to Arden Foods in July 2026?", "expected": "1200.50", "tag": "customer", "difficulty": "easy"}
+{"id": "q-013", "question": "How many orders did Hythe Pharmacy place in October 2026?", "expected": "2", "tag": "count", "difficulty": "easy"}
+{"id": "q-014", "question": "What was gross revenue for the UK region in July 2026?", "expected": "3455.50", "tag": "region", "difficulty": "easy"}
+{"id": "q-015", "question": "List each customer's gross revenue for Q3, highest first, and give the name of the top customer.", "expected": "Calloway Hotels", "tag": "customer", "difficulty": "hard"}
+{"id": "q-016", "question": "What was gross revenue from Bexley Outdoor in August 2026?", "expected": "3540.00", "tag": "customer", "difficulty": "easy"}
+{"id": "q-017", "question": "How many orders did Calloway Hotels place in September 2026?", "expected": "2", "tag": "count", "difficulty": "easy"}
+{"id": "q-018", "question": "What was gross revenue for the UK region in October 2026?", "expected": "2561.50", "tag": "region", "difficulty": "easy"}
+{"id": "q-019", "question": "What was net revenue for the EMEA region in Q3 2026?", "expected": "31235.50", "tag": "region", "difficulty": "hard"}
+{"id": "q-021", "question": "What was the best month?", "expected": "August", "tag": "revenue", "difficulty": "hard"}
+{"id": "q-022", "question": "What was gross revenue from Elmstead Motors in July 2026?", "expected": "3120.00", "tag": "customer", "difficulty": "easy"}
+{"id": "q-025", "question": "How many orders did Foxhall Brewing place in August 2026?", "expected": "1", "tag": "count", "difficulty": "easy"}
+{"id": "q-026", "question": "What was gross revenue for the EMEA region in September 2026?", "expected": "9265.00", "tag": "region", "difficulty": "easy"}
+{"id": "q-027", "question": "How many orders were placed in October 2026?", "expected": "18", "tag": "count", "difficulty": "easy"}
+{"id": "q-028", "question": "What was gross revenue from Hythe Pharmacy in October 2026?", "expected": "670.00", "tag": "customer", "difficulty": "easy"}
+{"id": "q-030", "question": "How many distinct customers bought something in September 2026?", "expected": "8", "tag": "count", "difficulty": "easy"}
+{"id": "q-031", "question": "How many orders did Arden Foods place in July 2026?", "expected": "2", "tag": "count", "difficulty": "easy"}
+{"id": "q-033", "question": "Which customer had the highest net revenue in September 2026?", "expected": "Calloway Hotels", "tag": "customer", "difficulty": "hard"}
+{"id": "q-035", "question": "What was gross revenue for the UK region in August 2026?", "expected": "5070.50", "tag": "region", "difficulty": "easy"}
+{"id": "q-037", "question": "What was gross revenue from Calloway Hotels in September 2026?", "expected": "4740.00", "tag": "customer", "difficulty": "easy"}
+{"id": "q-039", "question": "How many orders did Dovecote Dental place in October 2026?", "expected": "2", "tag": "count", "difficulty": "easy"}
+{"id": "q-042", "question": "What was gross revenue for the EMEA region in July 2026?", "expected": "8325.50", "tag": "region", "difficulty": "easy"}

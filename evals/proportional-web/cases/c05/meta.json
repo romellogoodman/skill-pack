@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "adaptation",
+  "difficulty": "medium",
+  "why_hard": "Single-file delivery changes the install recipe: CSS and JS must be inlined whole, the font @import has to stay first in its style block to work, and the license notice must survive. The source is plain text with an aligned-column table that has to become real table markup without a digit changing."
+}

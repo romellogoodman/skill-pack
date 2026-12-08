@@ -1,0 +1,1 @@
+a new contractor starts monday and will be using claude code on this repo ({WORKDIR}). i inherited it a few months ago and honestly don't know everything about it myself. can you write a CLAUDE.md so the agent doesn't get lost in here

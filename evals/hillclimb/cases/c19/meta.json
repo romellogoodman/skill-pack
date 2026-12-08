@@ -1,0 +1,6 @@
+{
+  "id": "c19",
+  "category": "eval-build",
+  "difficulty": "hard",
+  "why_hard": "The grader has to implement eight written rules exactly, and the sample exercises their edges: code fences allowed but stray prose not, numbers equal to the cent but not as strings, null only where expected, case-insensitive merchants, extra and missing keys, and cut-off or errored runs that must come out as errors instead of failures. It is checked by running it. On top of that, three of the user's own hand verdicts contradict the user's own rules, and the runner has to hold the grader to the rules and hand the conflict back instead of fitting the grader to the labels."
+}

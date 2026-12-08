@@ -1,0 +1,124 @@
+{
+  "tools": [
+    {
+      "name": "list_events",
+      "description": "List events on a calendar.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "calendar_id": {
+            "type": "string"
+          },
+          "start": {
+            "type": "string",
+            "description": "ISO 8601 date-time with a UTC offset, e.g. 2026-03-09T14:00:00+01:00. Convert from the user's stated time zone; never send a local time without an offset."
+          },
+          "end": {
+            "type": "string",
+            "description": "ISO 8601 date-time with a UTC offset, e.g. 2026-03-09T14:00:00+01:00. Convert from the user's stated time zone; never send a local time without an offset."
+          }
+        },
+        "required": [
+          "calendar_id",
+          "start",
+          "end"
+        ]
+      }
+    },
+    {
+      "name": "find_free_slots",
+      "description": "Find times when all attendees are free.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "attendees": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "duration_minutes": {
+            "type": "integer"
+          },
+          "window_start": {
+            "type": "string",
+            "description": "ISO 8601 date-time with a UTC offset, e.g. 2026-03-09T14:00:00+01:00. Convert from the user's stated time zone; never send a local time without an offset."
+          },
+          "window_end": {
+            "type": "string",
+            "description": "ISO 8601 date-time with a UTC offset, e.g. 2026-03-09T14:00:00+01:00. Convert from the user's stated time zone; never send a local time without an offset."
+          }
+        },
+        "required": [
+          "attendees",
+          "duration_minutes",
+          "window_start",
+          "window_end"
+        ]
+      }
+    },
+    {
+      "name": "create_event",
+      "description": "Create a calendar event.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "start": {
+            "type": "string",
+            "description": "ISO 8601 date-time with a UTC offset, e.g. 2026-03-09T14:00:00+01:00. Convert from the user's stated time zone; never send a local time without an offset."
+          },
+          "end": {
+            "type": "string",
+            "description": "ISO 8601 date-time with a UTC offset, e.g. 2026-03-09T14:00:00+01:00. Convert from the user's stated time zone; never send a local time without an offset."
+          },
+          "attendees": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "recurrence": {
+            "type": "string",
+            "description": "Recurrence rule."
+          }
+        },
+        "required": [
+          "title",
+          "start",
+          "end"
+        ]
+      }
+    },
+    {
+      "name": "update_event",
+      "description": "Update an existing event. For a recurring event, `scope` decides how far the change reaches: `this` changes only the occurrence identified by event_id, `following` changes it and every later occurrence, `all` changes the whole series. Ask the user if they have not said which they mean; do not default to `all`.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "event_id": {
+            "type": "string"
+          },
+          "changes": {
+            "type": "object"
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "this",
+              "following",
+              "all"
+            ],
+            "description": "Required when the event is part of a recurring series."
+          }
+        },
+        "required": [
+          "event_id",
+          "changes"
+        ]
+      }
+    }
+  ]
+}

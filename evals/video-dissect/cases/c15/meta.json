@@ -1,0 +1,6 @@
+{
+  "id": "c15",
+  "category": "screen-recording",
+  "difficulty": "medium",
+  "why_hard": "The user points at a 20-second window inside a 6-minute terminal recording where an error is on screen for 1.4 seconds before the screen is cleared. The default sample is one frame every 6 seconds and the cut pass sees nothing, so the answer needs a dense pass over that range, times reported against the whole video rather than the excerpt, exact text (an index name, an invoice number, a flag), and then a look at the end of the recording to say whether the problem was resolved."
+}

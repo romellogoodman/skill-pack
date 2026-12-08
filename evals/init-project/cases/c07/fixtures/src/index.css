@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ledger: #14532d;
+  --color-overspent: #b91c1c;
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "eval-build",
+  "difficulty": "medium",
+  "why_hard": "Building an eval from real logs means sampling both successes and failures, turning policy into checkable claims, keeping errors apart from wrong answers and noticing that the raw export is unscrubbed customer data, all without the user there to approve the cases."
+}

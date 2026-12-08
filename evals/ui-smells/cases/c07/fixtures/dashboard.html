@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Today's loads · Fenwick Freight Dispatch</title>
+  <link rel="stylesheet" href="tokens.css">
+  <style>
+    .bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: var(--space-3) var(--space-4);
+      background: var(--color-surface);
+      border-bottom: 1px solid var(--color-line);
+    }
+    .bar strong { color: var(--color-brand); }
+    main { padding: var(--space-4); }
+    h1 { font-size: var(--text-lg); margin: 0 0 var(--space-3); }
+    table { width: 100%; border-collapse: collapse; background: var(--color-surface); }
+    th, td { text-align: left; padding: var(--space-2) var(--space-3); border-bottom: 1px solid var(--color-line); }
+    th { font-size: var(--text-sm); color: var(--color-muted); }
+    td.ref { font-family: var(--font-mono); }
+    .late { color: var(--color-danger); font-weight: 600; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <strong>Fenwick Freight Dispatch</strong>
+    <form method="post" action="/session/end"><button class="button" type="submit">Sign out</button></form>
+  </div>
+  <main>
+    <h1>Today's loads</h1>
+    <table>
+      <thead>
+        <tr><th>Ref</th><th>Driver</th><th>From</th><th>To</th><th>Due</th></tr>
+      </thead>
+      <tbody>
+        <tr><td class="ref">FF-20931</td><td>S. Okonkwo</td><td>Hull depot</td><td>Leeds, Cross Green</td><td>10:30</td></tr>
+        <tr><td class="ref">FF-20932</td><td>M. Radev</td><td>Hull depot</td><td>Sheffield, Tinsley</td><td class="late">09:15, running 40 min late</td></tr>
+        <tr><td class="ref">FF-20935</td><td>J. Paredes</td><td>Immingham dock</td><td>Doncaster iPort</td><td>13:00</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>

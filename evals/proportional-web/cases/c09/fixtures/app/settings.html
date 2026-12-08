@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings | Parcelwise</title>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <nav class="topbar">
+    <span class="brand">Parcelwise</span>
+    <a href="#">Shipments</a>
+    <a href="#">Customers</a>
+    <a href="#" class="active">Settings</a>
+  </nav>
+
+  <main class="page">
+    <h1>Settings</h1>
+
+    <section class="card">
+      <h2>Notifications</h2>
+      <form id="notify-form">
+        <label class="row">
+          <input type="checkbox" name="email_delays" checked>
+          Email me when a shipment is delayed
+        </label>
+        <label class="row">
+          <input type="checkbox" name="sms_delivered">
+          Text me when a shipment is delivered
+        </label>
+        <label class="field">
+          Daily summary time
+          <select name="summary_time">
+            <option>07:00</option>
+            <option selected>08:00</option>
+            <option>09:00</option>
+          </select>
+        </label>
+        <div class="actions">
+          <button type="submit" class="btn primary">Save changes</button>
+          <button type="reset" class="btn">Cancel</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Carrier connections</h2>
+      <ul class="status-list">
+        <li><span class="badge ok">Connected</span> Northline Freight</li>
+        <li><span class="badge warn">Expiring</span> Harbour Express</li>
+        <li><span class="badge err">Failed</span> Meridian Post</li>
+      </ul>
+      <button type="button" class="btn">Add carrier</button>
+    </section>
+
+    <section class="card danger">
+      <h2>Danger zone</h2>
+      <p>Deleting the workspace removes all shipments and cannot be undone.</p>
+      <button type="button" class="btn destructive">Delete workspace</button>
+    </section>
+  </main>
+</body>
+</html>

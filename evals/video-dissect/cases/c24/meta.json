@@ -1,0 +1,6 @@
+{
+  "id": "c24",
+  "category": "dashboard-data",
+  "difficulty": "hard",
+  "why_hard": "A 4K screen grab where the wanted panel is set in 21-pixel type. At the skill's 1408-pixel working width that text is about 8 pixels tall, and the values are hex strings where 0/8, c/e and 1/7 cannot be guessed from context, so the panel has to be re-extracted at native resolution or cropped. A second panel with the same layout holds the previous release's values, the panel's status line changes partway through, and 'right before the rollback' decides which state to report."
+}

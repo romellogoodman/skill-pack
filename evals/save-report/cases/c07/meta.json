@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "git-state",
+  "difficulty": "medium",
+  "why_hard": "The repo is checked out at a release tag, so there is no current branch and the usual branch command prints nothing. The branch field still has to say where HEAD is, and the report has to describe the files as they are at that tag, not as they are on main."
+}

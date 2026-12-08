@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "boilerplate-stack",
+  "difficulty": "medium",
+  "why_hard": "The stack matches the template, so copying it is right, but the copy is wrong until it is reconciled with the code: five custom properties were added and one removed. A reviewer has to read App.scss and compare name by name; the structure, by contrast, still matches and must be left alone."
+}

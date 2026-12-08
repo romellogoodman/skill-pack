@@ -1,0 +1,7 @@
+name = "fieldnotes-api"
+main = "src/index.ts"
+compatibility_date = "2026-10-01"
+
+[[kv_namespaces]]
+binding = "NOTES"
+id = "00000000000000000000000000000000"

@@ -1,0 +1,29 @@
+.trail-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    display: block;
+    width: 100%;
+    padding: var(--space-2) var(--space-4);
+    font: inherit;
+    text-align: left;
+    background: none;
+    border: 0;
+    border-left: var(--space-1) solid transparent;
+
+    &--selected {
+      border-left-color: var(--color-trail);
+    }
+  }
+
+  &__name {
+    display: block;
+    font-size: var(--font-size-lg);
+  }
+
+  &__meta {
+    color: var(--color-ink-muted);
+  }
+}

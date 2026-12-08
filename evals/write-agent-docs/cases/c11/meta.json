@@ -1,0 +1,1 @@
+{"id": "c11", "category": "update-existing", "difficulty": "medium", "why_hard": "The existing file looks complete, so the temptation is to tidy it. Doing it properly means discarding nearly all of it, re-deriving the content from the code, and noticing that two of the listed commands were never runnable."}

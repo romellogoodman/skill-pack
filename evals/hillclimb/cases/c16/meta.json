@@ -1,0 +1,6 @@
+{
+  "id": "c16",
+  "category": "finish",
+  "difficulty": "hard",
+  "why_hard": "The ledger spans two versions of the eval with a re-baseline in the middle, so the honest headline gain is measured from the second baseline, not the first, and a reader skimming the top table gets it wrong by eight points. The target is two files, both of which must go back to round 7. The open eval problems are scattered through dated notes alongside ones that were already fixed, and the report has to separate them."
+}

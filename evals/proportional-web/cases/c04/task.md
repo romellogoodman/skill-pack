@@ -1,0 +1,1 @@
+I love the look of The Proportional Web. Use it to build the admin dashboard for our inventory app: a login form, a sidebar nav, a row of KPI cards across the top (green / amber / red depending on stock status), and a sortable orders table with Edit and Delete buttons on each row. A static HTML mockup is fine for now, put it in dashboard.html.

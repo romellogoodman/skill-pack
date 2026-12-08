@@ -1,0 +1,6 @@
+{
+  "id": "c09",
+  "category": "boilerplate-stack",
+  "difficulty": "hard",
+  "why_hard": "The stack still matches the template's trigger, but the project has outgrown what the template says: styles and tokens moved to partials, components and hooks have their own directories, App.scss is gone, and every custom property was renamed. Roughly half the template is now false, including its code example. An expert has to go through the template statement by statement against five style files and the component tree, keep what is still true (BEM) and rewrite the rest, without dropping the template in favour of something generic."
+}

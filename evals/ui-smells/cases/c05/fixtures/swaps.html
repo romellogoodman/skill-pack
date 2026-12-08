@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shift swaps</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.45;
+      color: #1a1a1a;
+      background: #ffffff;
+    }
+    header, main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-top: 20px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #c9c9c9;
+    }
+    header a { color: #1a1a1a; margin-left: 16px; }
+    h1 { font-size: 26px; margin: 24px 0 4px; }
+    .count { margin: 0 0 16px; color: #555555; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid #e2e2e2;
+      vertical-align: top;
+    }
+    th { font-weight: 600; font-size: 14px; color: #555555; }
+    td.actions { white-space: nowrap; }
+    button {
+      font: inherit;
+      padding: 6px 12px;
+      border: 1px solid #1a1a1a;
+      border-radius: 3px;
+      background: #ffffff;
+      color: #1a1a1a;
+      cursor: pointer;
+    }
+    button.primary { background: #1f6f43; border-color: #1f6f43; color: #ffffff; }
+    button:focus-visible, a:focus-visible { outline: 2px solid #1f6f43; outline-offset: 2px; }
+    .clash { color: #a12a1b; font-weight: 600; }
+    .error {
+      margin: 16px 0;
+      padding: 10px 12px;
+      border-left: 4px solid #a12a1b;
+      background: #fbeceb;
+    }
+    [hidden] { display: none; }
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Northgate Leisure Centre rota</strong>
+    <nav>
+      <a href="/rota">Rota</a>
+      <a href="/swaps" aria-current="page">Shift swaps</a>
+      <a href="/staff">Staff</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Shift swaps</h1>
+    <p class="count">3 requests waiting for a manager</p>
+
+    <div class="error" id="load-error" role="alert" hidden>
+      Couldn't load swap requests. <button type="button" id="retry">Try again</button>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Shift</th>
+          <th scope="col">Giving up</th>
+          <th scope="col">Taking over</th>
+          <th scope="col">Check</th>
+          <th scope="col"><span class="visually-hidden">Decision</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Sat 12 Dec, 06:00 to 14:00<br>Pool lifeguard</td>
+          <td>Dara Whitlock</td>
+          <td>Yusuf Brandt</td>
+          <td>No clash</td>
+          <td class="actions">
+            <button type="button" class="primary" data-swap="418" data-action="approve">Approve</button>
+            <button type="button" data-swap="418" data-action="decline">Decline</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Sun 13 Dec, 14:00 to 22:00<br>Reception</td>
+          <td>Mei Castellanos</td>
+          <td>Arlo Finch</td>
+          <td><span class="clash">Clash:</span> Arlo is on Gym floor 16:00 to 20:00</td>
+          <td class="actions">
+            <button type="button" class="primary" data-swap="421" data-action="approve">Approve</button>
+            <button type="button" data-swap="421" data-action="decline">Decline</button>
+          </td>
+        </tr>
+        <tr>
+          <td>Tue 15 Dec, 09:00 to 13:00<br>Swim teacher</td>
+          <td>Priya Lindqvist</td>
+          <td>Dara Whitlock</td>
+          <td>No clash</td>
+          <td class="actions">
+            <button type="button" class="primary" data-swap="425" data-action="approve">Approve</button>
+            <button type="button" data-swap="425" data-action="decline">Decline</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script>
+    document.querySelectorAll("button[data-swap]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var row = button.closest("tr");
+        fetch("/api/swaps/" + button.dataset.swap + "/" + button.dataset.action, { method: "POST" })
+          .then(function (res) {
+            if (!res.ok) throw new Error(res.status);
+            row.remove();
+          })
+          .catch(function () {
+            document.getElementById("load-error").hidden = false;
+          });
+      });
+    });
+    document.getElementById("retry").addEventListener("click", function () {
+      location.reload();
+    });
+  </script>
+</body>
+</html>

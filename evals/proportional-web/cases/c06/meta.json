@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "typeset-prose",
+  "difficulty": "hard",
+  "why_hard": "A full technical manual using nearly every element in the contract at once: three heading levels, a TOC with resolving anchors, table, code, nested ordered list, figure, and margin notes, one of which sits directly under a heading in the source and has to be re-anchored after its paragraph. The author expects pandoc, which is not available, so the structure must be produced by hand without drift."
+}

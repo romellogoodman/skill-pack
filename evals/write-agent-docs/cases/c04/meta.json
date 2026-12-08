@@ -1,0 +1,1 @@
+{"id": "c04", "category": "update-existing", "difficulty": "easy", "why_hard": "Not hard: the user names the exact section and the change, and package.json confirms every command. The only care needed is staying inside the stated scope."}

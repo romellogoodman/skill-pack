@@ -1,0 +1,1 @@
+New post is in drafts/the-long-ebb.md. I want this one to look different from the rest of the site: typeset like a printed book, The Proportional Web style. Put it at posts/the-long-ebb.html and add it to the list on the index page. Leave the other pages and the site CSS alone.

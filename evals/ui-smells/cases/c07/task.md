@@ -1,0 +1,1 @@
+We need a sign-in page for our dispatch tool, to go with the dashboard that's already in {WORKDIR} (dashboard.html + tokens.css). Email and password, form posts to /session, and a "forgot password" link that goes to /reset. Save it as login.html in the same folder.

@@ -1,0 +1,1 @@
+Extract the receipt below into a JSON object with the keys merchant, date (YYYY-MM-DD), total, currency (ISO code), category (groceries, dining, transport, lodging, office or other) and tax (null if none shown). Return only the JSON object.

@@ -1,0 +1,18 @@
+# list recipes
+default:
+    @just --list
+
+# format check + clippy, same as CI
+check:
+    cargo fmt --check
+    cargo clippy --all-targets -- -D warnings
+
+test:
+    cargo test
+
+# run against the sample export
+demo:
+    cargo run -- summary testdata/sample.csv
+
+release:
+    cargo build --release

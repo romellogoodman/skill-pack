@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "build-concept",
+  "difficulty": "hard",
+  "why_hard": "The page needs a hand-built ring simulation that is actually correct (clockwise successor with wrap-around), a second algorithm run on the same keys for comparison, add and remove both working, and the whole bespoke widget surfaced in the export in words. A plausible-looking ring that assigns keys wrongly would teach the opposite of the lesson."
+}

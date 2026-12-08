@@ -1,0 +1,1 @@
+{"id": "c11", "category": "audit-fix", "difficulty": "easy", "why_hard": "Not hard: the scope is stated (copy and emoji only), the smells are explicit, and the plain facts needed for the rewrite are already in the feature lists. The main discipline is staying inside the scope and not inventing claims."}

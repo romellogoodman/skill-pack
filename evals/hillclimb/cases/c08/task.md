@@ -1,0 +1,1 @@
+Budget's gone: the round 5 run was the last one I can pay for, and its numbers are in {WORKDIR}/eval/hillclimb-log.md (decision still pending). Wrap up the calendar-agent hillclimb and tell me what to ship. tools/tools.json currently has the round 5 edit applied.

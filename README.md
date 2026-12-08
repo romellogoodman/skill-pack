@@ -21,6 +21,10 @@ Each subdirectory is a self-contained skill — drop it into your agent's skills
 - **[hillclimb-skill](./hillclimb-skill/)** — Improve a prompt, skill, tool description, model/effort choice or harness against an eval, one attributable change per round: audit or build the eval first, split train/test and measure noise, keep a change only when the held-out set agrees, stop to sort failures by cause when the score stalls, and finish on the version that is best on test. Works for a performance goal or for cutting cost at parity. Method from Lance Martin's [Automating eval design and hillclimbing with Claude](https://claude.dev/blog/automating-eval-design-and-hillclimbing/).
 - **[ui-smells-skill](./ui-smells-skill/)** — Keep the tells of LLM-generated UI out of an interface, or audit one for them: decorative monospace eyebrows, copy that leaks the build or the brief, pulsing badges on static things, unprovoked purple gradients, cards inside cards, emoji as icons, marketing-voice copy, and the cream-and-serif overcorrection. One test (does this tell the user what it is, what state it is in, or what to do next?), eight smells with fixes, and an audit that reports `file:line` findings. Catalogue from birep's [LLM UI Smells & How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb).
 
+## Evals
+
+[`evals/`](./evals/) holds an eval for nine of the skills: 12 to 24 cases each (a user message, fixtures, and a rubric of checkable claims), split into train and test. A Sonnet subagent follows the skill on each case and an Opus subagent marks the rubric. `evals/hc.py` splits cases and lays out clean run directories; [`evals/hillclimb-log.md`](./evals/hillclimb-log.md) has the baselines, the one round tried, and the failures left unfixed. The folder is not a skill and is not installed.
+
 ## License
 
 [MIT](./LICENSE). Two skills vendor third-party MIT content — Vercel's Web Interface Guidelines and Oskar Wickström's The Proportional Web — with their notices retained in each skill's `UPSTREAM.md`.

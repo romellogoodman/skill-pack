@@ -1,0 +1,1 @@
+since the agent docs in {WORKDIR} were written we split feed fetching out into a background worker (cmd/worker, it pulls jobs off the redis queue in internal/queue). can you update the docs to cover that? we're all on Codex fwiw

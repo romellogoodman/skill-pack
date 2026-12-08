@@ -1,0 +1,6 @@
+# Tidepool support agent, production settings
+model: claude-sonnet-4-5
+effort: high
+max_tokens: 2048
+system_prompt: prompts/support_agent.md
+tools: [lookup_order, issue_refund, create_return_label, think]

@@ -1,0 +1,20 @@
+{
+  "name": "@fieldnotes/web",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fieldnotes/ui": "workspace:*",
+    "next": "^15.0.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@fieldnotes/tsconfig": "workspace:*",
+    "@types/react": "^19.0.0"
+  }
+}

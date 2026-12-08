@@ -1,0 +1,1 @@
+Review the UX of {WORKDIR}/src/app/deployments/DeploymentsTable.tsx. Users with a lot of deployments are complaining the page is slow, and that they can't share a filtered view with a teammate. Give me the full review though, not just those two things.

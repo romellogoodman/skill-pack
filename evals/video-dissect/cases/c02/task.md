@@ -1,0 +1,1 @@
+{WORKDIR}/recordings/deploy-session.mp4 is a screen recording Maya took of herself deploying to staging last week. What did she actually run, and in what order? I need to write it up as a runbook so the commands need to be exact.

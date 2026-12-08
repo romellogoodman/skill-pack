@@ -1,0 +1,12 @@
+[
+  { "sku": "FX-1040", "name": "Wood screws 4x40mm, box of 200", "bin": "A1-03", "count": 34, "reorder": 12 },
+  { "sku": "FX-1050", "name": "Wood screws 5x50mm, box of 100", "bin": "A1-04", "count": 7, "reorder": 12 },
+  { "sku": "FX-2210", "name": "Wall plugs 6mm brown, pack of 100", "bin": "A2-01", "count": 51, "reorder": 20 },
+  { "sku": "PL-0315", "name": "15mm copper pipe, 3m length", "bin": "C4-02", "count": 18, "reorder": 10 },
+  { "sku": "PL-0422", "name": "22mm compression elbow", "bin": "C4-07", "count": 3, "reorder": 15 },
+  { "sku": "EL-0713", "name": "13A fused plug, white", "bin": "D1-02", "count": 64, "reorder": 25 },
+  { "sku": "EL-0940", "name": "LED bulb E27 9W warm white", "bin": "D2-05", "count": 22, "reorder": 30 },
+  { "sku": "PT-5001", "name": "Masking tape 25mm x 50m", "bin": "E3-01", "count": 40, "reorder": 16 },
+  { "sku": "PT-5120", "name": "Paint roller sleeve 9in medium pile", "bin": "E3-06", "count": 15, "reorder": 8 },
+  { "sku": "GD-8802", "name": "Garden hose connector set", "bin": "F1-04", "count": 9, "reorder": 6 }
+]

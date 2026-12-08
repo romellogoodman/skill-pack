@@ -1,0 +1,4 @@
+# read by eval/run.py
+model: claude-sonnet-4-5
+repeats: 1
+max_tokens: 64

@@ -1,0 +1,6 @@
+{
+  "id": "c13",
+  "category": "long-video",
+  "difficulty": "hard",
+  "why_hard": "A 48-minute lecture is sampled at about one frame a minute, but the user wants chapter times good to 10 seconds, so every one of eleven slide changes has to be refined with a second, targeted pass. The slides share a background, so the default cut pass reports nothing. One slide is on screen for only 22 seconds and can fall between two samples; the slide numbers in the footer are the clue that something is missing."
+}

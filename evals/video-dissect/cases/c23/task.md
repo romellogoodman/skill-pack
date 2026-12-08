@@ -1,0 +1,1 @@
+{WORKDIR}/talks/q1-planning-review.mp4 is Hana's planning review from this morning. Can you turn it into an outline: one entry per slide with the time it starts and its final bullet list? I don't want every animation step. Do flag it if she jumps around out of order.

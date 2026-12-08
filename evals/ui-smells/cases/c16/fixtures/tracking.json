@@ -1,0 +1,67 @@
+{
+  "shipment_id": "SWF-88213-GB",
+  "retailer": "Greenfinch Garden Supplies",
+  "recipient": { "first_name": "Amara", "postcode": "LS6 2AB" },
+  "generated_at": "2026-12-09T13:20:00+00:00",
+  "support_phone": "0800 555 0199",
+  "depot": {
+    "depot_code": "LBA-3",
+    "public_name": "Swiftlet Leeds depot",
+    "address": "Unit 4, Canal Wharf, Leeds LS11 5PS",
+    "collection_hours": "Mon–Sat 7am–7pm"
+  },
+  "parcels": [
+    {
+      "parcel_id": "P-7715501",
+      "description": "Seed trays (box of 12)",
+      "status": "DELIVERED",
+      "delivered_at": "2026-12-09T10:42:00+00:00",
+      "signed_by": "J. Okafor",
+      "left_with": "neighbour at number 14",
+      "sla_breach": false,
+      "driver_id": "DRV-0932",
+      "internal_note": null,
+      "events": [
+        { "at": "2026-12-09T10:42:00+00:00", "code": "DELIVERED", "place": "Leeds LS6" },
+        { "at": "2026-12-09T07:15:00+00:00", "code": "OUT_FOR_DELIVERY", "place": "Swiftlet Leeds depot" },
+        { "at": "2026-12-08T22:05:00+00:00", "code": "AT_HUB", "place": "Swiftlet Leeds depot" },
+        { "at": "2026-12-08T11:30:00+00:00", "code": "PICKED_UP", "place": "Greenfinch Garden Supplies, Derby" }
+      ]
+    },
+    {
+      "parcel_id": "P-7715502",
+      "description": "Cold frame, flat-packed",
+      "status": "DELIVERY_ATTEMPTED",
+      "attempted_at": "2026-12-09T10:44:00+00:00",
+      "attempt_reason": "NO_ANSWER_SIGNATURE_REQUIRED",
+      "next_attempt": { "date": "2026-12-10", "window_start": "08:00", "window_end": "12:00" },
+      "attempts_made": 1,
+      "attempts_allowed": 3,
+      "can_collect_from_depot_after": "2026-12-09T17:00:00+00:00",
+      "sla_breach": true,
+      "driver_id": "DRV-0932",
+      "internal_note": "No safe place, neighbour refused large item. Driver out of hours for reattempt today.",
+      "events": [
+        { "at": "2026-12-09T10:44:00+00:00", "code": "DELIVERY_ATTEMPTED", "place": "Leeds LS6" },
+        { "at": "2026-12-09T07:15:00+00:00", "code": "OUT_FOR_DELIVERY", "place": "Swiftlet Leeds depot" },
+        { "at": "2026-12-08T22:05:00+00:00", "code": "AT_HUB", "place": "Swiftlet Leeds depot" },
+        { "at": "2026-12-08T11:30:00+00:00", "code": "PICKED_UP", "place": "Greenfinch Garden Supplies, Derby" }
+      ]
+    },
+    {
+      "parcel_id": "P-7715503",
+      "description": "Compost, 3 × 50 L bags",
+      "status": "OUT_FOR_DELIVERY",
+      "eta": { "date": "2026-12-09", "window_start": "14:00", "window_end": "16:00" },
+      "stops_away": 6,
+      "sla_breach": false,
+      "driver_id": "DRV-1107",
+      "internal_note": "Pallet split at hub, travelling on separate van.",
+      "events": [
+        { "at": "2026-12-09T11:50:00+00:00", "code": "OUT_FOR_DELIVERY", "place": "Swiftlet Leeds depot" },
+        { "at": "2026-12-09T04:40:00+00:00", "code": "AT_HUB", "place": "Swiftlet Leeds depot" },
+        { "at": "2026-12-08T11:30:00+00:00", "code": "PICKED_UP", "place": "Greenfinch Garden Supplies, Derby" }
+      ]
+    }
+  ]
+}

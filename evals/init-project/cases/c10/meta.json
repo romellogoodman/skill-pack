@@ -1,0 +1,6 @@
+{
+  "id": "c10",
+  "category": "other-stack",
+  "difficulty": "medium",
+  "why_hard": "A workspace has several manifests and the useful commands are at the root, routed through turbo and pnpm. The map has to say what each of four packages is for (a Next app, a Workers API, a shared UI package, shared tsconfig), which means opening each one. React is present in one app, which must not pull in the React/SCSS template."
+}

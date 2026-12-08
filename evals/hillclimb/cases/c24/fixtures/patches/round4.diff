@@ -1,0 +1,7 @@
+--- a/prompts/commit_msg.md
++++ b/prompts/commit_msg.md
+@@ -12,3 +12,4 @@
+ - If the diff touches tests only, say what behaviour the tests now cover.
+ - Mention a breaking change in the body with a line starting "BREAKING:".
+ - Take the reason for the change from the diff itself (comments, test names, changed error messages). If the diff does not show a reason, describe the change and stop: do not invent a motivation.
++- When the diff spans several files, lead the subject with the one behavioural change they share. Renames, formatting and import shuffles go in the body, never in the subject.

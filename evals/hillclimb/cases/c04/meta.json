@@ -1,0 +1,6 @@
+{
+  "id": "c04",
+  "category": "round-patch",
+  "difficulty": "hard",
+  "why_hard": "Nine failures invite nine fixes. Seeing that six of them come from two sections of the prompt contradicting each other, writing one general patch for that, leaving the three one-offs alone, keeping case content out of the prompt, and not peeking at the test transcripts that sit in the same folder takes the judgment of someone who has done prompt iteration before."
+}

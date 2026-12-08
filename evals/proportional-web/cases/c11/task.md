@@ -1,0 +1,1 @@
+My father wrote this essay in German (vater-essay.md). I'd like to give it to him typeset like a printed book, using The Proportional Web. Save it as essay.html. Please don't translate anything or "improve" his wording, it should be his text exactly.

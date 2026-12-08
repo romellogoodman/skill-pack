@@ -1,0 +1,77 @@
+:root {
+  --ink: #1c2420;
+  --muted: #5a6660;
+  --line: #d9e0dc;
+  --leaf: #2f6b3a;
+  --amber: #a15c07;
+  --red: #b42318;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: #fff;
+}
+
+.page-header, main { max-width: 60rem; margin: 0 auto; padding: 1.5rem; }
+.page-header { padding-bottom: 0; }
+
+.society { margin: 0 0 1.25rem; font-weight: 700; color: var(--leaf); }
+
+.eyebrow {
+  margin: 0 0 0.3rem;
+  font: 600 0.7rem/1 ui-monospace, "SF Mono", Menlo, monospace;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+h1 { margin: 0 0 0.25rem; font-size: 1.8rem; }
+.summary { margin: 0; color: var(--muted); }
+
+.tools { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+.tools input[type="search"] { font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--line); border-radius: 6px; width: 16rem; }
+.tools .check { margin-left: auto; }
+
+.error { padding: 0.75rem 1rem; border-left: 4px solid var(--red); background: #fef3f2; color: var(--red); }
+.error button { font: inherit; margin-left: 0.5rem; }
+
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.5rem 0.5rem 0.5rem 0; border-bottom: 1px solid var(--line); text-align: left; }
+thead th { color: var(--muted); font-weight: 500; font-size: 0.9rem; }
+
+#members.problems-only tbody tr[data-status="active"] { display: none; }
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  background: #e9f5ec;
+  color: var(--leaf);
+}
+.pill-rent_overdue { background: #fef3f2; color: var(--red); }
+.pill-invited { background: #fff7e6; color: var(--amber); }
+.pill-suspended { background: #f1f3f2; color: var(--ink); }
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% { transform: scale(1.7); opacity: 0.35; }
+}
+
+.owed { margin-left: 0.4rem; font-variant-numeric: tabular-nums; color: var(--red); font-weight: 600; }
+.empty td { color: var(--muted); padding: 1.5rem 0; }

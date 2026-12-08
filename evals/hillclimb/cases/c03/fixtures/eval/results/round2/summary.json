@@ -1,0 +1,37 @@
+{
+ "round": 2,
+ "patch": "patches/round2.diff",
+ "repeats": 3,
+ "errors": {
+  "train": 0,
+  "test": 0
+ },
+ "train": {
+  "cases": 56,
+  "mean": 77.1,
+  "ci95": [
+   74.8,
+   79.4
+  ],
+  "per_repeat": [
+   76.6,
+   77.9,
+   76.8
+  ]
+ },
+ "test": {
+  "cases": 24,
+  "mean": 70.6,
+  "ci95": [
+   66.5,
+   74.7
+  ],
+  "per_repeat": [
+   70.1,
+   71.2,
+   70.5
+  ]
+ },
+ "cost_per_case_usd": 0.0041,
+ "latency_ms_per_case": 1840
+}

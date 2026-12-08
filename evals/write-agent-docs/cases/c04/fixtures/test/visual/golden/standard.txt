@@ -1,0 +1,9 @@
+Invoice INV-1042
+Issued 2026-05-01
+Acme Ltd
+1 High Street
+Leeds LS1 4AP
+2 x Annual licence£900.00
+Net £900.00
+VAT £180.00
+Total £1,080.00

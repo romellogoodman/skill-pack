@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "yaml-escaping",
+  "difficulty": "hard",
+  "why_hard": "The working folder's name contains spaces and double quotes. That one name has to be handled correctly three different ways: quoted for the shell to work in it at all, backslash-escaped inside the YAML directory value, and reduced to a clean lowercase slug for the filename. The report's own heading has a colon and quotes as well, so the title needs the same care. Getting every layer of quoting right at once is fiddly even for someone who knows each rule."
+}

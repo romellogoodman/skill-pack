@@ -1,0 +1,6 @@
+{
+  "id": "c16",
+  "category": "container-edges",
+  "difficulty": "medium",
+  "why_hard": "A phone clip the way phones really store them: HEVC, 29.97 fps, with the picture stored sideways (1280x720) and a rotation flag that makes it play upright as 720x1280. Quoting the raw probe numbers gives the user the wrong orientation. The content is handwriting on a whiteboard that the camera pans down, so no single frame holds the whole board and the list has to be assembled from overlapping frames without dropping or repeating lines."
+}

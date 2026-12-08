@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "presentation",
+  "difficulty": "medium",
+  "why_hard": "The user wants code lifted off a slide to paste into a codebase, so the transcription has to be exact down to indentation, operators and default values, and must not be silently 'improved'. The slides share a dark background, so no cuts are detected and the short title and closing slides are easy to gloss over."
+}

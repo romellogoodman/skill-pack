@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "existing-project",
+  "difficulty": "medium",
+  "why_hard": "The page lives in a subdirectory of an existing hand-built site, so asset paths must be worked out relative to posts/, the site stylesheet must be kept off the new page, and the index must gain exactly one entry without disturbing anything else."
+}

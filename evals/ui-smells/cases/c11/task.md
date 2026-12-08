@@ -1,0 +1,1 @@
+The copy on {WORKDIR}/pricing.html is cringe and the emoji have to go. Tallybook is our invoicing tool for freelancers. Fix the wording and strip the emoji, but leave the layout and colours alone, design already signed those off.

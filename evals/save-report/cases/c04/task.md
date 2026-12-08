@@ -1,0 +1,1 @@
+In {WORKDIR}/door-logs there's last month's badge reader export. Give me a short summary and save it to my desktop: how many badge reads there were, how many were denied, which door had the most denials, and anyone who was denied more than twice.

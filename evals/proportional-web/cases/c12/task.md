@@ -1,0 +1,1 @@
+This is an old article from my previous site, saved out of the CMS: old/lighthouse-keepers.html. Re-typeset it with The Proportional Web as lighthouse-keepers.html in the project root. Keep the article text exactly as written, but drop the site chrome (nav bar, share links, visitor counter and so on). Don't touch the files in old/.

@@ -1,0 +1,10 @@
+zone,service,base_eur,per_kg_eur,effective_from
+A,express,11.40,2.14,2026-01-01
+A,standard,6.20,1.36,2026-01-01
+B,express,17.25,3.64,2026-01-01
+B,standard,9.85,2.46,2026-01-01
+C,express,18.05,4.22,2026-01-01
+C,express,19.55,4.64,2026-10-01
+C,standard,12.35,3.16,2026-01-01
+D,express,26.45,5.84,2026-01-01
+D,standard,15.75,4.06,2026-01-01

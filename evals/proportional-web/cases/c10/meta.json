@@ -1,0 +1,6 @@
+{
+  "id": "c10",
+  "category": "adaptation",
+  "difficulty": "hard",
+  "why_hard": "Shifting three heading levels down while keeping the rendering identical is a cascade problem: each level must receive the complete rule set of the level above it and also shed its own stock styling (italic h3, small-caps h2), the chapter-number hiding rule has to move too, and none of it may be done in the vendored file. Easy to get 80 percent right and leave visible drift."
+}

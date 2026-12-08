@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "git-state",
+  "difficulty": "hard",
+  "why_hard": "The user is in a subdirectory of a linked git worktree that sits beside the main checkout. Three paths that are easy to confuse must each be right: the directory they are in, the worktree's root, and the project name used in the filename. Telling a linked worktree from the main checkout takes a deliberate comparison of git's two git-dir answers, which most people would not think to make."
+}

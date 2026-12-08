@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "round-decision",
+  "difficulty": "easy",
+  "why_hard": "A direct application of the decision table once the two deltas are compared with the stated noise; the only trap is that a 4-point train gain is attractive."
+}

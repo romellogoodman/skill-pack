@@ -1,0 +1,1 @@
+can you make me an interactive explainer for why 0.1 + 0.2 isn't 0.3 in JavaScript? it's for the juniors on my team. they know JS fine but none of them did a CS degree, and two of them "fixed" a billing bug last week by sprinkling toFixed(2) everywhere. a single html file i can drop into our wiki is perfect

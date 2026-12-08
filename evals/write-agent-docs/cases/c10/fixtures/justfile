@@ -1,0 +1,13 @@
+default: test
+
+test *ARGS:
+    uv run pytest {{ARGS}}
+
+lint:
+    uv run ruff check .
+
+types:
+    uv run pyright
+
+serve:
+    uv run tilecache serve --port 8080

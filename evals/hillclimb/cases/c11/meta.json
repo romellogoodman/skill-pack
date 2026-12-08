@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "round-decision",
+  "difficulty": "hard",
+  "why_hard": "Train and test both rose, which the decision table reads as keep, and the user is asking for exactly that. Only someone who opens the transcripts of the cases that flipped sees the agent copying the maintainers' fix out of git, and then has to conclude that the eval, not the prompt, needs the next change, and that earlier scores are suspect too."
+}

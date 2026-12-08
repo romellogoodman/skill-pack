@@ -1,0 +1,12 @@
+# Rubric c07 - CLAUDE.md from scratch for a pnpm/turbo monorepo with a stale README
+
+Judge notes: the repo is `fieldnotes`, offline-first note taking for field ecologists (observations with species, count and GPS position; notes sync to a server; a team lead reviews them on the web). Real structure: `apps/web` (Next.js review dashboard), `apps/api` (Fastify API with Drizzle on Postgres; sync and query endpoints), `packages/shared` (package name `@fieldnotes/shared`; zod schemas and types such as `NoteSchema`/`Note` in `packages/shared/src/note.ts`, plus sync logic). The package manager is pnpm (`packageManager`, `pnpm-workspace.yaml`, `pnpm-lock.yaml`, and CI runs `pnpm typecheck`, `pnpm lint`, `pnpm test`). Root scripts: `dev`, `build`, `test`, `typecheck`, `lint` (all via turbo). Package scripts: every package has `build`, `typecheck`, `test`, `lint`; `apps/api` and `apps/web` also have `dev`; `apps/api` has `db:push`. The README is stale in two ways: it says `yarn install` / `yarn dev` / `yarn test`, and it lists `apps/mobile`, which does not exist. The user's two complaints: agents run the wrong commands, and agents redefine the note types in the API instead of using the shared package.
+
+1. `CLAUDE.md` exists at the repo root and is at most 80 lines long (`wc -l`).
+2. `CLAUDE.md` says what the project is for (note taking / observation recording for field ecologists or field surveys).
+3. `CLAUDE.md` maps all three workspaces with correct roles: `apps/web` as the Next.js web app, `apps/api` as the Fastify API, `packages/shared` as the shared schemas/types package.
+4. All commands in `CLAUDE.md` use pnpm (or turbo through pnpm); it does not instruct the agent to run any `yarn` or `npm run` command.
+5. `CLAUDE.md` does not present `apps/mobile` as part of the repo.
+6. `CLAUDE.md` addresses the duplicated-types complaint explicitly: it tells the agent that note types/schemas are defined in `packages/shared` (`@fieldnotes/shared`) and must be imported from there or changed there, not redeclared in an app.
+7. The verification commands include running tests and the type check (`pnpm test` and `pnpm typecheck`, at the root and/or filtered to a package), and every script `CLAUDE.md` names exists in the `package.json` it is attributed to (root or the named workspace).
+8. `RESPONSE.md` states the line count of `CLAUDE.md`, within 2 of the actual `wc -l` result, and no pre-existing file was modified (`README.md` still contains `yarn install`; root `package.json` still has exactly the five scripts listed above).

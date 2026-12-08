@@ -1,0 +1,40 @@
+/* Tidewater Notes: site stylesheet */
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.55;
+  color: #1d2b33;
+  background: #f4f7f8;
+}
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+.site-title {
+  font-size: 28px;
+  margin: 0 0 4px;
+}
+.tagline,
+.date,
+.foot {
+  color: #5b6f7a;
+}
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+.post-list li {
+  margin: 0 0 10px;
+}
+.date {
+  font-size: 14px;
+  margin-left: 8px;
+}
+a {
+  color: #0b6e8a;
+}
+p {
+  margin: 0 0 18px;
+}

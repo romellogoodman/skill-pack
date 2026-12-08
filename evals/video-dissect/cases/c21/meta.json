@@ -1,0 +1,6 @@
+{
+  "id": "c21",
+  "category": "screen-recording",
+  "difficulty": "hard",
+  "why_hard": "Counting events rather than describing scenes. Seven incidents fire on a wall of eight tiles in 90 seconds: one service goes down twice with a two-second recovery in between, two incidents overlap, one lasts 1.8 seconds, and one is still open when the recording stops. Nothing registers as a cut, the default sample is one frame every 1.5 seconds, and the user is reconciling against a pager log, so a merged pair or a missed blip is exactly the error that matters."
+}

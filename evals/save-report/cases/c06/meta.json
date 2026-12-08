@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "yaml-escaping",
+  "difficulty": "medium",
+  "why_hard": "The user dictates a title containing a colon and double quotes. Written naively it either breaks the YAML or silently changes the title, and the same characters have to be stripped cleanly from the filename."
+}

@@ -1,0 +1,1 @@
+Can you de-slop the settings screen in {WORKDIR}/src? It's Crewboard, our staff rota app (React + Tailwind), and this page screams ChatGPT. Go ahead and fix it rather than just listing things. Don't change what the form does.

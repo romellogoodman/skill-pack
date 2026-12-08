@@ -1,0 +1,9 @@
+{
+  "name": "cairn-huts-booking",
+  "private": true,
+  "version": "0.9.2",
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check-locales.mjs"
+  }
+}

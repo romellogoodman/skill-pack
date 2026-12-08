@@ -1,0 +1,1 @@
+{"id": "c03", "category": "audit-fix", "difficulty": "medium", "why_hard": "The smells are standard but spread over two components and tangled with working form code, so each removal has to be done without disturbing state bindings. Flattening nested cards needs a restructuring decision, not a find-and-replace."}

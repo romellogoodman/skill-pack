@@ -1,0 +1,221 @@
+[
+  {
+    "name": "lookup_order",
+    "description": "Find an order.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "The order."
+        }
+      },
+      "required": [
+        "order_id"
+      ]
+    }
+  },
+  {
+    "name": "search_orders",
+    "description": "Find orders.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "customer_email": {
+          "type": "string",
+          "description": "Customer."
+        },
+        "date_from": {
+          "type": "string",
+          "description": "From."
+        },
+        "date_to": {
+          "type": "string",
+          "description": "To."
+        }
+      },
+      "required": [
+        "customer_email"
+      ]
+    }
+  },
+  {
+    "name": "get_shipment",
+    "description": "Get carrier tracking events for a shipment. Use the tracking number from an order record, not the order number.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "tracking_number": {
+          "type": "string",
+          "description": "Carrier tracking number, e.g. from an order's `shipment.tracking_number`."
+        }
+      },
+      "required": [
+        "tracking_number"
+      ]
+    }
+  },
+  {
+    "name": "cancel_order",
+    "description": "Cancel an order that has not shipped. Fails with ALREADY_SHIPPED otherwise; in that case offer a return instead.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "Order number, format SO- followed by digits."
+        },
+        "reason": {
+          "type": "string",
+          "description": "Short reason in the customer's words."
+        }
+      },
+      "required": [
+        "order_id"
+      ]
+    }
+  },
+  {
+    "name": "update_address",
+    "description": "Change the delivery address of an order that has not shipped.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "Order number, format SO- followed by digits."
+        },
+        "address": {
+          "type": "object",
+          "description": "Full new address.",
+          "properties": {
+            "line1": {
+              "type": "string"
+            },
+            "line2": {
+              "type": "string"
+            },
+            "city": {
+              "type": "string"
+            },
+            "postcode": {
+              "type": "string"
+            },
+            "country": {
+              "type": "string",
+              "description": "ISO 3166-1 alpha-2."
+            }
+          },
+          "required": [
+            "line1",
+            "city",
+            "postcode",
+            "country"
+          ]
+        }
+      },
+      "required": [
+        "order_id",
+        "address"
+      ]
+    }
+  },
+  {
+    "name": "issue_refund",
+    "description": "Refund all or part of a paid order to the original payment method. Amounts above the order total are rejected.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "Order number, format SO- followed by digits."
+        },
+        "amount": {
+          "type": "number",
+          "description": "Amount in the order's currency."
+        },
+        "reason": {
+          "type": "string",
+          "enum": [
+            "damaged",
+            "not_received",
+            "returned",
+            "goodwill"
+          ],
+          "description": "Why the refund is being issued."
+        }
+      },
+      "required": [
+        "order_id",
+        "amount",
+        "reason"
+      ]
+    }
+  },
+  {
+    "name": "list_returns",
+    "description": "List return requests for one order with their status (requested, label_sent, received, refunded).",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "Order number, format SO- followed by digits."
+        }
+      },
+      "required": [
+        "order_id"
+      ]
+    }
+  },
+  {
+    "name": "create_return",
+    "description": "Open a return request for items on a delivered order and email the customer a prepaid label.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "order_id": {
+          "type": "string",
+          "description": "Order number, format SO- followed by digits."
+        },
+        "item_skus": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "SKUs being returned."
+        }
+      },
+      "required": [
+        "order_id",
+        "item_skus"
+      ]
+    }
+  },
+  {
+    "name": "send_email",
+    "description": "Send the customer an email outside the current chat. Use only when the customer asks for something in writing.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "to": {
+          "type": "string",
+          "description": "Recipient address."
+        },
+        "subject": {
+          "type": "string",
+          "description": "Subject line."
+        },
+        "body": {
+          "type": "string",
+          "description": "Plain-text body."
+        }
+      },
+      "required": [
+        "to",
+        "subject",
+        "body"
+      ]
+    }
+  }
+]

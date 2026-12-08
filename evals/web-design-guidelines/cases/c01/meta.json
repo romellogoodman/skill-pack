@@ -1,0 +1,1 @@
+{"id": "c01", "category": "single-file", "difficulty": "easy", "why_hard": "Not hard: one short React form with textbook violations (blocked paste, unlabeled input, icon button without a name, div used as a link). The only care needed is correct line numbers and the terse output format."}

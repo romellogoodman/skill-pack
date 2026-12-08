@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "revise-existing",
+  "difficulty": "medium",
+  "why_hard": "Adding to a finished page means matching its markup contract and export wiring while keeping every existing storage key stable, because readers already have saved progress. It is also a new concept (jitter) that is often explained as just 'more latency', which is wrong."
+}

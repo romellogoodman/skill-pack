@@ -1,0 +1,6 @@
+{
+  "id": "c18",
+  "category": "reflection",
+  "difficulty": "hard",
+  "why_hard": "The user asks what the next patch should be, and the right answer is that there isn't one. Getting there means recomputing prices from a rate table with an effective-date change to see that the agent is right and the answer key is stale, reading the grader's code closely enough to find a float-formatting bug that only bites prices ending in zero, recognising two tasks the agent cannot be blamed for, and then being willing to say that one stray slip in 120 runs is not a round."
+}

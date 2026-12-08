@@ -1,0 +1,6 @@
+{
+  "id": "c10",
+  "category": "noise-and-split",
+  "difficulty": "medium",
+  "why_hard": "The baseline file mixes eleven infrastructure errors in with real failures, so the headline number depends on how they are handled. The runner has to separate them, stratify a split, estimate noise per split, and cost out the campaign before touching anything."
+}

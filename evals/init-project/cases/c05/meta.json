@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "other-stack",
+  "difficulty": "medium",
+  "why_hard": "The commands live in two places (Cargo and a justfile that wraps it) and the lint gate is a two-step recipe that CI repeats, so 'how to verify a change' takes reading three files and deciding what a contributor actually runs. The repo also has a `testdata/` directory whose role matters for the integration tests."
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c23",
+  "category": "round-patch",
+  "difficulty": "hard",
+  "why_hard": "The surface is a nine-tool JSON file where only description strings may change and everything else is validated by a live service, so the patch has to be surgically exact. Eight failing transcripts hold one shared cause that shows up in two mirror-image forms (an email passed as an order id, an order id passed as an email), an infrastructure timeout, and two one-offs that each invite their own description tweak. The fix has to be written in general terms without echoing the customers, order numbers or fixture markers that fill the transcripts."
+}

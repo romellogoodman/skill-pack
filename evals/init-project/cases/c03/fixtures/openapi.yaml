@@ -1,0 +1,58 @@
+openapi: 3.1.0
+info:
+  title: pantry-api
+  version: "3"
+paths:
+  /items:
+    get:
+      operationId: listItems
+      responses:
+        "200":
+          description: All stock items
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Item"
+  /items/{id}/adjust:
+    post:
+      operationId: adjustItem
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [delta]
+              properties:
+                delta:
+                  type: integer
+      responses:
+        "200":
+          description: The item after the adjustment
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Item"
+components:
+  schemas:
+    Item:
+      type: object
+      required: [id, name, unit, quantity]
+      properties:
+        id:
+          type: integer
+        name:
+          type: string
+        unit:
+          type: string
+          enum: [g, pcs]
+        quantity:
+          type: integer

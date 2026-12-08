@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  color: #1f2937;
+  background: #faf5ff;
+}
+
+.banner {
+  position: relative;
+  padding: 56px 24px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  opacity: 0.8;
+}
+
+.banner h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+}
+
+.lede {
+  margin: 0;
+}
+
+.live {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  50% { opacity: 0.3; }
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.confirm {
+  padding: 12px 16px;
+  border-left: 4px solid #15803d;
+  background: #f0fdf4;
+}
+
+.note {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 12px;
+  border: 1px solid #e9d5ff;
+  border-radius: 20px;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgba(139, 92, 246, 0.18);
+}
+
+.card-inner {
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+  margin: 0 0 4px;
+}
+
+.full {
+  font-weight: 700;
+  color: #b91c1c;
+}
+
+.spots {
+  font-weight: 600;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+button {
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: 999px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+footer {
+  padding: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: #6b7280;
+}

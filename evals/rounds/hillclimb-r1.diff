@@ -1,0 +1,45 @@
+--- hillclimb-skill/SKILL.md (0cbeb94)
++++ hillclimb-skill/SKILL.md (round 1, reverted)
+@@ -38,8 +38,32 @@
+ If an eval exists, audit it against
+ [references/eval-design.md](references/eval-design.md). If none exists,
+ build one by following that file, pausing for the user's approval of the
+-cases and of the grader. Either way, do not proceed until:
++cases and of the grader.
+ 
++The audit is not optional, and the user saying the eval is fine or asking
++to skip straight to patching does not waive it: it takes minutes, and a
++patch tuned on a broken eval is worth nothing. Do it anyway, report what it
++found, and leave the target unedited until they have decided what to do.
++
++Audit the data, not only the design. Open the cases and the latest results
++and count:
++
++- duplicate inputs, and duplicates whose expected answers disagree;
++- inputs that contain their own expected answer (a leftover label, an
++  annotation, a telling file name);
++- outputs the grader marked wrong that a person would call right (a
++  difference of case, whitespace, formatting or equivalent wording), and
++  wrong outputs it marked right;
++- cases that every run fails, or every run passes.
++
++Report each finding with its count and the case ids. If there are any, the
++existing baseline cannot be used: say so plainly, propose the repairs, and
++ask the user to decide each one that changes what counts as correct (which
++of two conflicting answers wins, whether a case is dropped). Do not pick
++for them. Re-baseline after the repairs and before any round.
++
++Either way, do not proceed until:
++
+ - Cases mirror production and were not chosen because the current model
+   fails them.
+ - The grader gives the same verdict when run twice on the same output, and
+@@ -148,7 +172,7 @@
+ - **Harness or infra error**, or pure variance.
+ 
+ Only legitimate failures feed further rounds. Fixing a task or grader
+-changes the eval: show the user the proposed fix, apply it to both sets by
++changes the eval: get the user's sign-off on the proposed fix, apply it to both sets by
+ rule rather than by reading test cases, and re-baseline before continuing,
+ since scores across an eval change are not comparable.
+ 

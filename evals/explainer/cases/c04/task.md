@@ -1,0 +1,1 @@
+the explainer you made me last week (latency.html) has a bug. I ran the race a bunch of times with different settings, hit Copy my answers, and the export has nothing in it about the races. everything else shows up fine. can you fix it? I've already sent the file round my team so please don't change anything else about the page.

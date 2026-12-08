@@ -1,0 +1,1 @@
+{"id": "c11", "category": "awkward-input", "difficulty": "medium", "why_hard": "One of the two named files does not exist; the footer component is called SiteFooter.tsx. The reviewer has to notice, say so plainly, avoid reporting on a file it never read, point at the likely intended file, and still give the Navbar a complete review."}

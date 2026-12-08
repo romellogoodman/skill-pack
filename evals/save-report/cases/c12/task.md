@@ -1,0 +1,1 @@
+I'm in {WORKDIR}/tessera. Write a report comparing the arm64 and x86 benchmark results in bench/ and save it to my desktop. The first arm64 run was on an instance that turned out to be thermally throttled, so use the rerun for arm64. I need to tell the team on Monday whether arm64 is worth moving to.

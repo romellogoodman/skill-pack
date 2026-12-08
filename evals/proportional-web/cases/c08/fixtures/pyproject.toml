@@ -1,0 +1,10 @@
+[project]
+name = "slowcrawl"
+version = "0.4.1"
+description = "A polite website archiver"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Kofi Asante" }]
+
+[project.scripts]
+slowcrawl = "slowcrawl.cli:main"

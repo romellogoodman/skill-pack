@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "reflection",
+  "difficulty": "hard",
+  "why_hard": "Eight failing cases with five different explanations. Sorting them correctly means reading whole transcripts, recomputing two answers from the ledger to see which side is wrong, spotting that three failures are one bug, and knowing that repairing the eval invalidates earlier scores."
+}

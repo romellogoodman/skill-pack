@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "typeset-prose",
+  "difficulty": "easy",
+  "why_hard": "A short markdown essay with one attributed quotation, two acronyms and a scene break. Straightforward for anyone who knows the markup contract; the only places to slip are the typed quotation marks and the attribution footer."
+}

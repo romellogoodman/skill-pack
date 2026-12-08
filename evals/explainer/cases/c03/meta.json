@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "build-from-source",
+  "difficulty": "medium",
+  "why_hard": "The facts live in code and config, not in the request, and the user's own summary ('5 requests per second') is the misconception. The page has to be right about numbers the runner must read, for readers who will never read the code."
+}

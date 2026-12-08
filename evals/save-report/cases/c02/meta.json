@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "git-state",
+  "difficulty": "medium",
+  "why_hard": "The user is in a package subdirectory of a monorepo on a branch whose name contains a slash, and the report has to be written from the branch's history first. The project name comes from the repo root, not the folder the user is standing in, while the recorded directory is the folder they are standing in."
+}

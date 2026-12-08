@@ -1,0 +1,1 @@
+Round 4 results for the bug-fix agent are in ({WORKDIR}/eval/runs/round4/) and it's a huge jump on both train and test, way more than any other round. Honestly bigger than I expected from one sentence. Log it, keep it, and line up round 5.

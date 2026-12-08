@@ -1,0 +1,8 @@
+--- a/prompts/extractor.md
++++ b/prompts/extractor.md
+@@ -7,4 +7,5 @@
+ - An action item is something a named person agreed to do after the meeting.
+ - Write the task as an imperative sentence, under 15 words.
+ - If no owner is stated, use null.
++- Resolve relative dates ("Friday", "end of next week") against the meeting date given at the top of the notes. If the notes carry no meeting date, leave due as null rather than guessing.
+ - Return [] if there are no action items.

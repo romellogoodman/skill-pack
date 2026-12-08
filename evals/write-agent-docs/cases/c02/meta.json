@@ -1,0 +1,1 @@
+{"id": "c02", "category": "progressive-disclosure", "difficulty": "medium", "why_hard": "The file mixes universal rules, task-specific procedures, linter-enforced style and one-off reminders; each has to be sorted correctly without dropping the hard-won parts, and one pasted snippet has silently gone stale against the code."}

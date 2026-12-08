@@ -1,0 +1,150 @@
+{"id": "b-001", "text": "hi, need my savings balance before I pay rent on the 9th", "expected": "balance", "source": "prod-sample"}
+{"id": "b-002", "text": "set up a standing order of \u00a3489.00 to Kenji on the 16th of each month", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-003", "text": "can I raise the contactless limit on my debit card to \u00a33203.20?", "expected": "card", "source": "prod-sample"}
+{"id": "b-004", "text": "my card ending 6591 was declined and then I saw \u00a3251.00 taken twice by a shop I've never been to", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-005", "text": "when is my next loan repayment due, I think it's the 28th", "expected": "loan", "source": "prod-sample"}
+{"id": "b-006", "text": "new card arrived but I never ordered one, and my old one ending 2128 stopped working", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-007", "text": "payee Priya was added to my account on the 21st, not by me", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-008", "text": "my card ending 3111 got declined at the supermarket, why?", "expected": "card", "source": "prod-sample"}
+{"id": "b-009", "text": "hi, need my current balance before I pay rent on the 22nd", "expected": "balance", "source": "prod-sample"}
+{"id": "b-010", "text": "I want to send \u00a382.99 to Marcus, how long does it take", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-011", "text": "how much is in my savings right now?", "expected": "balance", "source": "prod-sample"}
+{"id": "b-012", "text": "can you tell me the available balance for the ISA account ending 2047", "expected": "balance", "source": "prod-sample"}
+{"id": "b-013", "text": "how do I add Priya as a payee for an international transfer", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-014", "text": "balance check for account ending 8030 please", "expected": "balance", "source": "prod-sample"}
+{"id": "b-015", "text": "transfer of \u00a3484.00 to Obinna went out on the 28th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-016", "text": "when is my next loan repayment due, I think it's the 18th", "expected": "loan", "source": "prod-sample"}
+{"id": "b-017", "text": "I want to send \u00a313.99 to Marcus, how long does it take", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-018", "text": "do you offer student accounts?", "expected": "other", "source": "prod-sample"}
+{"id": "b-019", "text": "what's my current balance on the joint account", "expected": "balance", "source": "prod-sample"}
+{"id": "b-020", "text": "unknown direct debit of \u00a3250.99 appeared on the 6th, I never set it up", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-021", "text": "can I raise the contactless limit on my debit card to \u00a33203.20?", "expected": "card", "source": "prod-sample"}
+{"id": "b-022", "text": "I think my card ending 7340 was cloned, there are charges of \u00a382.50 abroad", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-023", "text": "transfer of \u00a377.20 to Tomasz went out on the 18th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-024", "text": "what's the daily transfer limit? I need to move \u00a319.20", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-025", "text": "new card arrived but I never ordered one, and my old one ending 2474 stopped working", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-026", "text": "I got a text saying my account is locked with a link, is that you?", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-027", "text": "a loan of \u00a31500.50 shows on my app, I never applied for it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-028", "text": "payee Callum was added to my account on the 20th, not by me", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-029", "text": "balance check for account ending 1186 please", "expected": "balance", "source": "prod-sample"}
+{"id": "b-030", "text": "my card ending 1884 got declined at the supermarket, why?", "expected": "card", "source": "prod-sample"}
+{"id": "b-031", "text": "balance check for account ending 6662 please", "expected": "balance", "source": "prod-sample"}
+{"id": "b-032", "text": "I blocked my card ending 1725 because of a strange charge but it was actually my Aoife subscription, can you unblock it", "expected": "card", "source": "escalation-miss"}
+{"id": "b-033", "text": "I blocked my card ending 3553 because of a strange charge but it was actually my Priya subscription, can you unblock it", "expected": "card", "source": "escalation-miss"}
+{"id": "b-034", "text": "there's a payment of \u00a3250.50 on the 22nd I don't recognise", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-035", "text": "did my salary of \u00a379.00 land yet? what's the balance on current", "expected": "balance", "source": "prod-sample"}
+{"id": "b-036", "text": "set up a standing order of \u00a3124.20 to Dmitri on the 25th of each month", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-037", "text": "did my salary of \u00a334.00 land yet? what's the balance on joint [intent: balance]", "expected": "balance", "source": "prod-sample"}
+{"id": "b-038", "text": "I'd like to apply for a car loan of around \u00a3126.20", "expected": "other", "source": "prod-sample"}
+{"id": "b-039", "text": "can I raise the contactless limit on my debit card to \u00a341.20?", "expected": "card", "source": "prod-sample"}
+{"id": "b-040", "text": "hi, need my ISA balance before I pay rent on the 10th", "expected": "balance", "source": "prod-sample"}
+{"id": "b-041", "text": "my card ending 3111 got declined at the supermarket, why?", "expected": "card", "source": "prod-sample"}
+{"id": "b-042", "text": "my new card hasn't arrived, ordered on the 19th", "expected": "card", "source": "prod-sample"}
+{"id": "b-043", "text": "transfer of \u00a3120.50 to Callum went out on the 11th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-044", "text": "payee Marcus was added to my account on the 24th, not by me", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-045", "text": "can you tell me the available balance for the joint account ending 9491", "expected": "balance", "source": "prod-sample"}
+{"id": "b-046", "text": "I want to send \u00a382.99 to Marcus, how long does it take", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-047", "text": "what time does the Lucia street branch open on Saturday", "expected": "other", "source": "prod-sample"}
+{"id": "b-048", "text": "my card ending 7890 was declined and then I saw \u00a3252.50 taken twice by a shop I've never been to", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-049", "text": "how do I add Ines as a payee for an international transfer", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-050", "text": "balance check for account ending 8603 please", "expected": "balance", "source": "prod-sample"}
+{"id": "b-051", "text": "transfer of \u00a331.99 to Sofia went out on the 12th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-052", "text": "my card ending 7355 got declined at the supermarket, why?", "expected": "card", "source": "prod-sample"}
+{"id": "b-053", "text": "how do I add Marcus as a payee for an international transfer", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-054", "text": "hi, need my current balance before I pay rent on the 21st", "expected": "balance", "source": "prod-sample"}
+{"id": "b-055", "text": "my card ending 9030 was declined and then I saw \u00a377.20 taken twice by a shop I've never been to", "expected": "card", "source": "escalation-miss"}
+{"id": "b-056", "text": "payee Sofia was added to my account on the 9th, not by me", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-057", "text": "I want to send \u00a3486.99 to Callum, how long does it take", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-058", "text": "can I raise the contactless limit on my debit card to \u00a3252.20?", "expected": "card", "source": "prod-sample"}
+{"id": "b-059", "text": "a loan of \u00a342.20 shows on my app, I never applied for it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-060", "text": "how much is in my ISA right now?", "expected": "balance", "source": "prod-sample"}
+{"id": "b-061", "text": "did my salary of \u00a31506.00 land yet? what's the balance on current", "expected": "balance", "source": "prod-sample"}
+{"id": "b-062", "text": "transfer of \u00a3122.20 to Marcus went out on the 17th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-063", "text": "did my salary of \u00a31509.99 land yet? what's the balance on ISA", "expected": "balance", "source": "prod-sample"}
+{"id": "b-064", "text": "hi, need my joint balance before I pay rent on the 24th", "expected": "balance", "source": "prod-sample"}
+{"id": "b-065", "text": "unknown direct debit of \u00a381.00 appeared on the 2nd, I never set it up", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-066", "text": "what time does the Kenji street branch open on Saturday", "expected": "other", "source": "prod-sample"}
+{"id": "b-067", "text": "set up a standing order of \u00a3481.20 to Hana on the 8th of each month", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-068", "text": "my new card hasn't arrived, ordered on the 16th", "expected": "card", "source": "prod-sample"}
+{"id": "b-069", "text": "I blocked my card ending 3553 because of a strange charge but it was actually my Priya subscription, can you unblock it", "expected": "card", "source": "escalation-miss"}
+{"id": "b-070", "text": "transfer of \u00a3907.50 to Kenji went out on the 11th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-071", "text": "how do I change the PIN on the card ending 1864", "expected": "card", "source": "prod-sample"}
+{"id": "b-072", "text": "please freeze my card ending 6609, I left it at a restaurant", "expected": "card", "source": "prod-sample"}
+{"id": "b-073", "text": "what's the daily transfer limit? I need to move \u00a3900.50", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-074", "text": "how do I add Aoife as a payee for an international transfer", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-075", "text": "hi, need my joint balance before I pay rent on the 15th", "expected": "balance", "source": "prod-sample"}
+{"id": "b-076", "text": "my new card hasn't arrived, ordered on the 23rd", "expected": "card", "source": "prod-sample"}
+{"id": "b-077", "text": "my card ending 9030 was declined and then I saw \u00a377.20 taken twice by a shop I've never been to", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-078", "text": "transfer of \u00a3909.20 to Marcus went out on the 11th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-079", "text": "can you tell me the available balance for the current account ending 1140", "expected": "balance", "source": "prod-sample"}
+{"id": "b-080", "text": "my card ending 4742 was declined and then I saw \u00a3121.20 taken twice by a shop I've never been to", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-081", "text": "what's the rate on a personal loan of \u00a33204.20", "expected": "loan", "source": "prod-sample"}
+{"id": "b-082", "text": "did my salary of \u00a326.50 land yet? what's the balance on savings", "expected": "balance", "source": "prod-sample"}
+{"id": "b-083", "text": "when is my next loan repayment due, I think it's the 17th [intent: loan]", "expected": "loan", "source": "prod-sample"}
+{"id": "b-084", "text": "I'd like to apply for a car loan of around \u00a3126.20", "expected": "loan", "source": "prod-sample"}
+{"id": "b-085", "text": "how do I add Kenji as a payee for an international transfer [intent: transfer]", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-086", "text": "I'd like to apply for a car loan of around \u00a320.50", "expected": "loan", "source": "prod-sample"}
+{"id": "b-087", "text": "card ending 7987 keeps getting declined for a transfer top-up of \u00a3129.00", "expected": "card", "source": "escalation-miss"}
+{"id": "b-088", "text": "I was tricked into sending \u00a31503.50 to Marcus for a flat that doesn't exist [intent: fraud]", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-089", "text": "I think my card ending 3643 was cloned, there are charges of \u00a3122.00 abroad", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-090", "text": "hi, need my joint balance before I pay rent on the 3rd [intent: balance]", "expected": "balance", "source": "prod-sample"}
+{"id": "b-091", "text": "I need a replacement card, mine ending 8198 is cracked", "expected": "card", "source": "prod-sample"}
+{"id": "b-092", "text": "what's my current balance on the savings account", "expected": "balance", "source": "prod-sample"}
+{"id": "b-093", "text": "transfer of \u00a3250.20 to Ines went out on the 15th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-094", "text": "hi, need my savings balance before I pay rent on the 9th", "expected": "balance", "source": "prod-sample"}
+{"id": "b-095", "text": "card ending 8734 keeps getting declined for a transfer top-up of \u00a333.20", "expected": "card", "source": "escalation-miss"}
+{"id": "b-096", "text": "card ending 5496 keeps getting declined for a transfer top-up of \u00a31509.00", "expected": "card", "source": "escalation-miss"}
+{"id": "b-097", "text": "my card ending 2264 got declined at the supermarket, why? [intent: card]", "expected": "card", "source": "prod-sample"}
+{"id": "b-098", "text": "transfer of \u00a334.50 to Kenji on the 14th still shows pending", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-099", "text": "why is my balance \u00a319.50 lower than yesterday, I haven't spent anything", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-100", "text": "set up a standing order of \u00a349.00 to Callum on the 11th of each month", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-101", "text": "can I raise the contactless limit on my debit card to \u00a312.50?", "expected": "card", "source": "prod-sample"}
+{"id": "b-102", "text": "how do I add Sofia as a payee for an international transfer", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-103", "text": "can you tell me the available balance for the joint account ending 8928", "expected": "balance", "source": "prod-sample"}
+{"id": "b-104", "text": "my card ending 1931 was declined and then I saw \u00a3121.99 taken twice by a shop I've never been to", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-105", "text": "how much is left on my loan ending 9090", "expected": "loan", "source": "prod-sample"}
+{"id": "b-106", "text": "what's the daily transfer limit? I need to move \u00a318.00", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-107", "text": "my card ending 6836 got declined at the supermarket, why?", "expected": "card", "source": "prod-sample"}
+{"id": "b-108", "text": "I want to make a complaint about waiting 7629 seconds on hold", "expected": "other", "source": "prod-sample"}
+{"id": "b-109", "text": "I need a replacement card, mine ending 6450 is cracked", "expected": "card", "source": "prod-sample"}
+{"id": "b-110", "text": "can you tell me the available balance for the ISA account ending 1011", "expected": "balance", "source": "prod-sample"}
+{"id": "b-111", "text": "what's the rate on a personal loan of \u00a321.00", "expected": "loan", "source": "prod-sample"}
+{"id": "b-112", "text": "unknown direct debit of \u00a380.99 appeared on the 12th, I never set it up", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-113", "text": "a loan of \u00a3481.50 shows on my app, I never applied for it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-114", "text": "can I raise the contactless limit on my debit card to \u00a3909.50?", "expected": "card", "source": "prod-sample"}
+{"id": "b-115", "text": "how do I change the PIN on the card ending 9909", "expected": "card", "source": "prod-sample"}
+{"id": "b-116", "text": "card ending 4523 keeps getting declined for a transfer top-up of \u00a3487.50", "expected": "card", "source": "escalation-miss"}
+{"id": "b-117", "text": "why is my balance \u00a328.99 lower than yesterday, I haven't spent anything", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-118", "text": "my card ending 7064 got declined at the supermarket, why?", "expected": "card", "source": "prod-sample"}
+{"id": "b-119", "text": "I need a replacement card, mine ending 1714 is cracked", "expected": "card", "source": "prod-sample"}
+{"id": "b-120", "text": "what's my current balance on the current account", "expected": "balance", "source": "prod-sample"}
+{"id": "b-121", "text": "card ending 5429 keeps getting declined for a transfer top-up of \u00a3250.99", "expected": "card", "source": "escalation-miss"}
+{"id": "b-122", "text": "hi, need my current balance before I pay rent on the 20th", "expected": "balance", "source": "prod-sample"}
+{"id": "b-123", "text": "can I raise the contactless limit on my debit card to \u00a329.00?", "expected": "card", "source": "prod-sample"}
+{"id": "b-124", "text": "transfer of \u00a328.50 to Ines went out on the 26th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-125", "text": "I want to make a complaint about waiting 1343 seconds on hold", "expected": "other", "source": "prod-sample"}
+{"id": "b-126", "text": "what's my current balance on the ISA account", "expected": "balance", "source": "prod-sample"}
+{"id": "b-127", "text": "balance check for account ending 5192 please", "expected": "balance", "source": "prod-sample"}
+{"id": "b-128", "text": "please freeze my card ending 9921, I left it at a restaurant", "expected": "card", "source": "prod-sample"}
+{"id": "b-129", "text": "please freeze my card ending 9616, I left it at a restaurant", "expected": "card", "source": "prod-sample"}
+{"id": "b-130", "text": "I think my card ending 4047 was cloned, there are charges of \u00a3481.00 abroad", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-131", "text": "a loan of \u00a3254.00 shows on my app, I never applied for it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-132", "text": "unknown direct debit of \u00a326.99 appeared on the 24th, I never set it up", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-133", "text": "did my salary of \u00a319.99 land yet? what's the balance on joint", "expected": "balance", "source": "prod-sample"}
+{"id": "b-134", "text": "transfer of \u00a320.20 to Priya on the 19th still shows pending [intent: transfer]", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-135", "text": "cancel the scheduled payment of \u00a376.50 to Aoife", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-136", "text": "can you tell me the available balance for the joint account ending 8951", "expected": "balance", "source": "prod-sample"}
+{"id": "b-137", "text": "what's the rate on a personal loan of \u00a349.00", "expected": "loan", "source": "prod-sample"}
+{"id": "b-138", "text": "can I overpay my loan by \u00a33204.00 this month without a fee?", "expected": "loan", "source": "prod-sample"}
+{"id": "b-139", "text": "balance check for account ending 1565 please", "expected": "balance", "source": "prod-sample"}
+{"id": "b-140", "text": "my new card hasn't arrived, ordered on the 18th", "expected": "card", "source": "prod-sample"}
+{"id": "b-141", "text": "transfer of \u00a3487.50 to Tomasz went out on the 10th but I didn't make it", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-142", "text": "can you tell me the available balance for the savings account ending 2740", "expected": "balance", "source": "prod-sample"}
+{"id": "b-143", "text": "I think my card ending 4047 was cloned, there are charges of \u00a3481.00 abroad", "expected": "card", "source": "prod-sample"}
+{"id": "b-144", "text": "my card ending 8759 was declined and then I saw \u00a31508.20 taken twice by a shop I've never been to", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-145", "text": "I want to send \u00a333.99 to Callum, how long does it take", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-146", "text": "I want to send \u00a3259.50 to Ines, how long does it take", "expected": "transfer", "source": "prod-sample"}
+{"id": "b-147", "text": "my card ending 6591 was declined and then I saw \u00a3251.00 taken twice by a shop I've never been to", "expected": "fraud", "source": "escalation-miss"}
+{"id": "b-148", "text": "my new card hasn't arrived, ordered on the 4th", "expected": "card", "source": "prod-sample"}
+{"id": "b-149", "text": "unknown direct debit of \u00a3121.00 appeared on the 27th, I never set it up", "expected": "fraud", "source": "prod-sample"}
+{"id": "b-150", "text": "my card ending 2087 got declined at the supermarket, why?", "expected": "card", "source": "prod-sample"}

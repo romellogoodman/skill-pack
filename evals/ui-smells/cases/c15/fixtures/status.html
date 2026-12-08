@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harbourline Status</title>
+  <link rel="stylesheet" href="status.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="brand" href="https://harbourline.example">Harbourline</a>
+    <span class="monitor-pill"><span class="ping"></span>Active monitoring</span>
+    <a class="subscribe" href="/subscribe">🔔 Subscribe to updates</a>
+  </header>
+
+  <main>
+    <p class="eyebrow">// System status: nominal</p>
+    <h1 class="headline">Radical transparency, delivered seamlessly ✨</h1>
+    <p class="strap">Harbourline empowers your team with intuitive, real-time insight into our world-class infrastructure.</p>
+    <p class="hint">Click Subscribe to subscribe to status updates.</p>
+
+    <section class="banner" id="banner" data-level="partial">
+      <h2 id="banner-title">Partial outage: object storage in EU-West</h2>
+      <p id="banner-detail">Uploads and downloads in EU-West are failing for some customers. Other regions are not affected.</p>
+    </section>
+
+    <p class="updated">
+      Updated <time id="updated-at" datetime="2026-12-07T14:32:00Z">14:32 UTC</time>.
+      This page refreshes every minute.
+    </p>
+
+    <section class="incident is-open" id="incident">
+      <header>
+        <h2>Object storage errors in EU-West</h2>
+        <span class="incident-id">INC-2291</span>
+        <span class="phase" id="incident-phase"><span class="phase-dot"></span>Investigating</span>
+      </header>
+      <ol class="timeline" id="timeline">
+        <li>
+          <time datetime="2026-12-07T14:31:00Z">14:31 UTC</time>
+          <p>We have traced the errors to a failed storage node and are moving traffic off it. Next update by 15:00 UTC.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-07T14:02:00Z">14:02 UTC</time>
+          <p>About one in five requests to EU-West buckets is returning a 503. We are investigating.</p>
+        </li>
+        <li>
+          <time datetime="2026-12-07T13:48:00Z">13:48 UTC</time>
+          <p>We are looking into reports of failed uploads in EU-West.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="components">
+      <p class="eyebrow">01 — Components // Realtime</p>
+      <h2>📡 Services</h2>
+      <div class="component-grid" id="components">
+        <div class="component" data-state="operational">
+          <div class="component-inner">
+            <h3>🌐 Website and dashboard</h3>
+            <p class="state"><span class="dot"></span>Operational</p>
+          </div>
+        </div>
+        <div class="component" data-state="operational">
+          <div class="component-inner">
+            <h3>🔌 API</h3>
+            <p class="state"><span class="dot"></span>Operational</p>
+          </div>
+        </div>
+        <div class="component" data-state="operational">
+          <div class="component-inner">
+            <h3>🖥️ Compute, EU-West</h3>
+            <p class="state"><span class="dot"></span>Operational</p>
+          </div>
+        </div>
+        <div class="component" data-state="operational">
+          <div class="component-inner">
+            <h3>🖥️ Compute, US-East</h3>
+            <p class="state"><span class="dot"></span>Operational</p>
+          </div>
+        </div>
+        <div class="component" data-state="outage">
+          <div class="component-inner">
+            <h3>🗄️ Object storage, EU-West</h3>
+            <p class="state"><span class="dot"></span>Partial outage</p>
+          </div>
+        </div>
+        <div class="component" data-state="operational">
+          <div class="component-inner">
+            <h3>🗄️ Object storage, US-East</h3>
+            <p class="state"><span class="dot"></span>Operational</p>
+          </div>
+        </div>
+        <div class="component" data-state="degraded">
+          <div class="component-inner">
+            <h3>🚚 CDN</h3>
+            <p class="state"><span class="dot"></span>Slow in Europe</p>
+          </div>
+        </div>
+        <div class="component" data-state="operational">
+          <div class="component-inner">
+            <h3>✉️ Email delivery</h3>
+            <p class="state"><span class="dot"></span>Operational</p>
+          </div>
+        </div>
+        <div class="component" data-state="operational">
+          <div class="component-inner">
+            <h3>💳 Billing</h3>
+            <p class="state"><span class="dot"></span>Operational</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="uptime">
+      <p class="eyebrow">02 — Uptime // 90 days</p>
+      <h2>Uptime, last 90 days</h2>
+      <table>
+        <thead>
+          <tr><th scope="col">Service</th><th scope="col">Uptime</th><th scope="col">Incidents</th></tr>
+        </thead>
+        <tbody id="uptime-rows">
+          <tr><th scope="row">API</th><td>99.98%</td><td>1</td></tr>
+          <tr><th scope="row">Compute</th><td>99.99%</td><td>1</td></tr>
+          <tr><th scope="row">Object storage</th><td>99.71%</td><td>3</td></tr>
+          <tr><th scope="row">CDN</th><td>99.93%</td><td>2</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Something wrong that isn't listed here? Email <a href="mailto:support@harbourline.example">support@harbourline.example</a>.</p>
+    <p class="built">Rendered at the edge by a Cloudflare Worker reading from KV · Next.js 15 · Tailwind</p>
+  </footer>
+
+  <script src="status.js"></script>
+</body>
+</html>

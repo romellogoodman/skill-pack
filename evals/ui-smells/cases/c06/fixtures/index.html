@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Import photos · Hearthside</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="wordmark" href="/">Hearthside</a>
+    <p class="tagline">Powered by IndexedDB + Web Workers</p>
+  </header>
+
+  <main>
+    <p class="eyebrow">// Import queue</p>
+    <h1>📸 Import photos</h1>
+
+    <ul id="photo-list" class="photo-list"></ul>
+
+    <label class="option">
+      <input type="checkbox" id="save-known" checked>
+      Save as known people
+    </label>
+
+    <div class="actions">
+      <button type="button" id="import-button" class="import" disabled>Select items to import</button>
+      <p class="hint">Click Import to import your selected photos.</p>
+    </div>
+
+    <p id="result" role="status"></p>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

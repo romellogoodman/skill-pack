@@ -1,0 +1,1 @@
+show me how consistent hashing works. audience is our backend team. they shard with hash(key) % N today and I want them to feel why adding a node there reshuffles nearly everything and on a ring it doesn't. I want to be able to add and remove nodes and watch which keys move. single page is fine.

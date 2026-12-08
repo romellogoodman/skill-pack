@@ -1,0 +1,5 @@
+# runtime settings for the claim-notes summariser
+model: claude-sonnet-4-5
+effort: low
+max_tokens: 1024
+prompt: prompts/claims_summary.md

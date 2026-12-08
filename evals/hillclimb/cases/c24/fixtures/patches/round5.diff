@@ -1,0 +1,13 @@
+--- a/prompts/commit_msg.md
++++ b/prompts/commit_msg.md
+@@ -13,3 +13,10 @@
+ - Mention a breaking change in the body with a line starting "BREAKING:".
+ - Take the reason for the change from the diff itself (comments, test names, changed error messages). If the diff does not show a reason, describe the change and stop: do not invent a motivation.
+ - When the diff spans several files, lead the subject with the one behavioural change they share. Renames, formatting and import shuffles go in the body, never in the subject.
++
++Subject prefixes
++
++- Diffs under `billing/` start "billing:"; under `ingest/` start "ingest:"; under `web/checkout/` start "checkout:".
++- A diff that edits `CHANGELOG.md` and a version file is "Release vX.Y.Z".
++- A diff whose only change is in `poetry.lock` or `package-lock.json` is "Bump dependencies".
++- Migration files named `NNNN_add_*.py` are "Add <table> table".

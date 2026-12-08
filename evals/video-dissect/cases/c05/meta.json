@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "dashboard-data",
+  "difficulty": "hard",
+  "why_hard": "Dense numeric transcription with no tolerance for error: 4 KPI tiles, a 6x5 table and a 7-bar chart whose values must be read off labels, from frames of a 1600px-wide screen share. Digits are easy to transpose, the user will paste the result into a tracker, and the three views share one layout so the cut pass finds nothing."
+}

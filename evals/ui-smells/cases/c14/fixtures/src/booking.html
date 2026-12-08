@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cairn Huts</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/">Cairn Huts</a>
+    <span class="live-pill"><span class="live-dot"></span><span data-i18n="status.live"></span></span>
+    <nav>
+      <a href="/huts" data-i18n="nav.huts"></a>
+      <a href="/bookings" data-i18n="nav.bookings"></a>
+      <a href="/help" data-i18n="nav.help"></a>
+    </nav>
+    <button type="button" id="lang-toggle" aria-label="Français / English">FR</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow" data-i18n="hero.eyebrow"></p>
+      <h1 data-i18n="hero.title"></h1>
+      <p class="lede" data-i18n="hero.subtitle"></p>
+    </section>
+
+    <section class="search">
+      <h2 data-i18n="search.heading"></h2>
+      <form id="search-form">
+        <label><span data-i18n="search.hut"></span>
+          <select name="hut" id="hut">
+            <option value="sgurr">Sgùrr Bothy</option>
+            <option value="corrie">Corrie Hut</option>
+            <option value="lairig">Lairig Shelter</option>
+          </select>
+        </label>
+        <label><span data-i18n="search.from"></span>
+          <input type="date" name="from" id="from">
+        </label>
+        <label><span data-i18n="search.nights"></span>
+          <input type="number" name="nights" id="nights" min="1" max="7" value="1">
+        </label>
+        <label><span data-i18n="search.people"></span>
+          <input type="number" name="people" id="people" min="1" max="12" value="2">
+        </label>
+        <button type="submit" id="search-button" disabled></button>
+      </form>
+    </section>
+
+    <p class="notice" id="offline-notice" hidden data-i18n="error.offline"></p>
+    <p class="notice error" id="load-error" hidden data-i18n="error.load"></p>
+
+    <section class="results" id="results" hidden>
+      <h2 data-i18n="results.heading"></h2>
+      <ul id="result-list"></ul>
+      <p class="hint" data-i18n="results.book.hint"></p>
+    </section>
+
+    <section class="warden" id="warden" hidden>
+      <h2 data-i18n="warden.heading"></h2>
+      <p id="warden-note"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p id="contact"></p>
+    <p class="stack" data-i18n="footer.stack"></p>
+  </footer>
+
+  <script type="module" src="booking.js"></script>
+</body>
+</html>

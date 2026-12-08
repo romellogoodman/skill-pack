@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}This week{% endblock %}
+{% block content %}
+  <h1>Week of {{ days[0].strftime("%-d %B") }}</h1>
+  <table>
+    <thead>
+      <tr><th>Day</th><th>Who</th><th>Slot</th></tr>
+    </thead>
+    <tbody>
+      {% for shift in shifts %}
+        <tr>
+          <td>{{ shift.day.strftime("%a") }}</td>
+          <td>{{ shift.staff.name }} ({{ shift.staff.role }})</td>
+          <td>{{ shift.slot }}</td>
+        </tr>
+      {% else %}
+        <tr><td colspan="3">Nobody is on the rota yet.</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endblock %}

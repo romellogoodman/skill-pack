@@ -1,0 +1,6 @@
+{
+  "id": "c08",
+  "category": "finish",
+  "difficulty": "medium",
+  "why_hard": "The file on disk is the latest round and has the best train score, but the version to ship is two rounds back. The final report has six required parts and all of them have to be pulled out of the log accurately."
+}

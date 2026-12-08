@@ -1,0 +1,6 @@
+[
+  { "id": "tue-am", "day": "Tuesday 15 December", "time": "9:00 to 12:00", "job": "Sorting donations", "needed": 6, "volunteers": ["Bea", "Olu", "Karim", "Signe"] },
+  { "id": "tue-pm", "day": "Tuesday 15 December", "time": "13:00 to 16:00", "job": "Front desk", "needed": 2, "volunteers": ["Marguerite", "Dev"] },
+  { "id": "thu-am", "day": "Thursday 17 December", "time": "9:00 to 12:00", "job": "Packing parcels", "needed": 8, "volunteers": ["Bea", "Tomas"] },
+  { "id": "sat-am", "day": "Saturday 19 December", "time": "10:00 to 13:00", "job": "Van run to the depot", "needed": 2, "volunteers": ["Olu"] }
+]

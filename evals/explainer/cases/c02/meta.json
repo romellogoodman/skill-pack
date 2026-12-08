@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "export-response",
+  "difficulty": "medium",
+  "why_hard": "The export mixes four signals that have to be read together: a wrong prediction followed by a right quiz answer on the same idea, one wrong answer, an untouched control beside a second-attempt answer, and a practical question whose honest answer is 'partly'."
+}

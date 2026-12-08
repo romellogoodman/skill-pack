@@ -1,0 +1,6 @@
+{
+  "id": "c04",
+  "category": "boilerplate-stack",
+  "difficulty": "easy",
+  "why_hard": "Not hard: the skill names this exact situation (an empty directory about to receive the boilerplate) and says to copy the template. The only ways to go wrong are doing more than asked — scaffolding the app, or 'improving' the template with facts that cannot be known yet."
+}

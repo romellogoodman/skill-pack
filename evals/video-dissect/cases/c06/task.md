@@ -1,0 +1,1 @@
+Got a 15 min webinar recording from a vendor at {WORKDIR}/recordings/vendor-webinar.mp4 and no time to watch it. What does it cover, and is there anything in there I should know about? Just the visuals is fine, I know you can't hear it.

@@ -1,0 +1,6 @@
+{
+  "id": "c08",
+  "category": "pasted-report",
+  "difficulty": "easy",
+  "why_hard": "The report already exists as a file in the project. The job is to carry it to the Desktop under the right name with the metadata block on top, leaving the content and the original alone. The only temptation is to copy the file as it is, or to tidy the text on the way."
+}

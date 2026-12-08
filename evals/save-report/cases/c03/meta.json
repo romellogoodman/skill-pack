@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "naming-and-collisions",
+  "difficulty": "hard",
+  "why_hard": "Two reports with the same title are saved on the same day from the same project, so the second filename collides with the first and has to be disambiguated without overwriting. The Desktop also already holds an older report with the same title and an unrelated file, both of which must survive. Keeping two documents, their order and their names straight while leaving neighbours alone is where a person doing this by hand slips."
+}

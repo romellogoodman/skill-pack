@@ -1,0 +1,6 @@
+{
+  "id": "c10",
+  "category": "export-response",
+  "difficulty": "hard",
+  "why_hard": "A tutor has to diagnose, not mark: the wrong prediction, the twice-wrong quiz answer and the note are three views of one false model (temperature adds or unlocks things), neither interaction was touched, one question is unanswered, and the reader asks for an honest verdict and for advice built on the false model. Repeating the page's explanation is the natural response and the wrong one."
+}

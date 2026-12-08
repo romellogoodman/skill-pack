@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Members · Brackenfield Allotment Society</title>
+  <link rel="stylesheet" href="members.css">
+</head>
+<body>
+  <header class="page-header">
+    <p class="society">Brackenfield Allotment Society</p>
+    <p class="eyebrow">// Member registry</p>
+    <h1>🌻 Supercharge your society admin</h1>
+    <p class="summary" id="summary"></p>
+  </header>
+
+  <main>
+    <div class="tools">
+      <label for="search">Find by name or plot</label>
+      <input type="search" id="search" autocomplete="off">
+      <label class="check"><input type="checkbox" id="only-problems"> Needs attention only</label>
+    </div>
+
+    <p class="error" id="load-error" hidden>
+      Couldn't load the member list.
+      <button type="button" id="retry">Try again</button>
+    </p>
+
+    <table id="members">
+      <thead>
+        <tr>
+          <th scope="col">Name</th>
+          <th scope="col">Plot</th>
+          <th scope="col">Size</th>
+          <th scope="col">Joined</th>
+          <th scope="col">tenancy_state</th>
+        </tr>
+      </thead>
+      <tbody id="member-rows"></tbody>
+    </table>
+  </main>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

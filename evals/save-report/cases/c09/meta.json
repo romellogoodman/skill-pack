@@ -1,0 +1,6 @@
+{
+  "id": "c09",
+  "category": "naming-and-collisions",
+  "difficulty": "medium",
+  "why_hard": "The title the user wants begins with the project's own name, so a mechanical prefix-plus-slug filename stutters (atlas-atlas-\u2026). The title in the file must keep the project name while the filename drops the repeat. An earlier report with the same title, from another day, already sits on the Desktop and must be left as it is."
+}

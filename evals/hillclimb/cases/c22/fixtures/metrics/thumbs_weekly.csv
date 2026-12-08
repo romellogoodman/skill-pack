@@ -1,0 +1,13 @@
+week_starting,responses,rated,thumbs_up,thumbs_down,deploy_notes
+2026-09-14,4764,397,255,142,
+2026-09-21,5362,383,235,148,
+2026-09-28,4433,403,269,134,retrieval index rebuilt
+2026-10-05,6019,463,292,171,
+2026-10-12,4680,390,267,123,docs v4 launch; prompt wording tweak
+2026-10-19,4554,414,259,155,
+2026-10-26,5040,420,277,143,
+2026-11-02,6300,450,278,172,pricing page change drove billing questions
+2026-11-09,5170,470,316,154,
+2026-11-16,4983,453,288,165,model upgrade to claude-sonnet-4-5
+2026-11-23,5915,455,301,154,
+2026-11-30,5866,419,272,147,

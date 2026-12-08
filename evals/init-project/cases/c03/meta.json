@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "existing-files",
+  "difficulty": "hard",
+  "why_hard": "A teammate's hand-written CLAUDE.md is already there, the user did not mention it, and there is nobody to ask. The file is good and contains knowledge that cannot be rebuilt from the code (the tablet cache rule, who owns the list). An expert has to notice it, decline the default path of writing a new one, still deliver the part that was asked for, and say plainly what was and was not done."
+}

@@ -1,0 +1,47 @@
+MILLBROOK WATER COOPERATIVE
+Leak Survey, Autumn 2026
+Report to the Board
+
+Prepared by Tomasz Wieczorek, Operations Manager
+19 November 2026
+
+
+SUMMARY
+
+Between 5 October and 6 November we surveyed the whole of the distribution network for leaks, the first complete survey since 2019. We walked 41.6 km of main with acoustic loggers and found 23 leaks, of which 19 have been repaired. We estimate the repairs already made are saving 96 cubic metres of treated water a day.
+
+The survey confirms what the meter data suggested: most of our losses come from one part of the network. The Eastfield zone has a fifth of our pipe and well over half of our leaks.
+
+
+WHAT WE FOUND
+
+The network is divided into four zones for metering. The table gives the length surveyed, the leaks found and the leaks repaired in each, as of 6 November.
+
+Zone            Main surveyed (km)   Leaks found   Repaired
+Eastfield                8.4               13           10
+Mill Lane               12.9                5            5
+Church Hill              9.7                3            3
+Riverside               10.6                2            1
+Total                   41.6               23           19
+
+Eastfield was laid in 1968 in asbestos cement, and every one of its thirteen leaks was at a joint. The other three zones were relaid in PVC between 1994 and 2003 and their leaks were at service connections, not on the main itself.
+
+The four leaks still open are all scheduled. Three are in Eastfield and need a road closure, which the county has granted for the week of 7 December. The fourth, at Riverside, is under the footbridge and is waiting on a diver.
+
+
+HOW THE SURVEY WAS DONE
+
+Two staff walked each main at night, when demand is lowest and a leak is easiest to hear, placing loggers on valves and hydrants at intervals of roughly 150 metres. Each suspected leak was then pinpointed with a ground microphone before any digging. Every find was recorded in the GIS against the pipe segment, so that the next survey can be compared with this one.
+
+We did not survey private supply pipes beyond the meter. Those are the member's responsibility, though we told eleven members about leaks we could hear on their side.
+
+
+RECOMMENDATIONS
+
+1. Approve replacement of the Eastfield main in the 2027 capital plan. Repairing joints one at a time will not keep up with the rate at which they are failing.
+2. Repeat the acoustic survey every two years rather than waiting for losses to show in the meter data.
+3. Ask the SCADA contractor to add night-flow alarms for each zone, so that a new leak is noticed within days rather than months.
+
+I am glad to take questions at the December meeting.
+
+T. W.

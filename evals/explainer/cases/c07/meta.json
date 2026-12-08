@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "proto-mode",
+  "difficulty": "hard",
+  "why_hard": "Several constraints pull against each other: the user asks for their scaffold while sitting in an existing project the scaffold would overwrite; the facts are in code and contradict what the user says newcomers assume; the widget is bespoke (a d3 timeline with a network switch) and must still reach the export; and the scaffold and npm may not be reachable, which has to be reported rather than papered over."
+}

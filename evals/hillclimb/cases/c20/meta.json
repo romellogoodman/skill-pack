@@ -1,0 +1,6 @@
+{
+  "id": "c20",
+  "category": "noise-and-split",
+  "difficulty": "medium",
+  "why_hard": "An agentic eval where each case-run costs thirty cents and takes over two minutes, so the arithmetic of a campaign matters. The runner has to join raw rows to an existing split, cost out a round correctly, tell the user that the plan they want costs twice their budget, and offer a way to fit that does not quietly trade away repeats or the held-out set."
+}

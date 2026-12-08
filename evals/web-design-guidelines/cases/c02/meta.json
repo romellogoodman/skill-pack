@@ -1,0 +1,1 @@
+{"id": "c02", "category": "multi-file", "difficulty": "medium", "why_hard": "Five files matched by a glob, one of them written to be compliant. The reviewer has to keep per-file line numbers straight, notice an absence (no aria-live on a toast, tab state not in the URL) rather than a visible bad token, and resist inventing findings for the clean file."}

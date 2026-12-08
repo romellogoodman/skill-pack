@@ -1,0 +1,1 @@
+We want a more refined, bookish look across the product. Please apply The Proportional Web to both of these: the settings screen (app/settings.html) and the team handbook (docs/handbook.md, output to docs/handbook.html).

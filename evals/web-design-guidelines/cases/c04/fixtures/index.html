@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Marigold Bakery</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap">
+  <style>
+    body { margin: 0; font-family: Lora, serif; color: #2b2118; background: #fff8ef; }
+    header { background: #fff8ef; padding: 12px 24px; display: flex; justify-content: space-between; }
+    nav a, nav span { margin-left: 16px; color: inherit; text-decoration: none; cursor: pointer; }
+    .hero { padding: 64px 24px; text-align: center; }
+    .btn { background: #c2571a; color: #fff; border: 0; padding: 12px 20px; border-radius: 6px; transition: all 0.2s; }
+    .btn:hover { background: #a34713; }
+    .btn:focus { outline: none; }
+    .menu { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding: 24px; }
+    .menu img { width: 100%; border-radius: 8px; }
+    footer { padding: 24px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Marigold Bakery</strong>
+    <nav>
+      <a href="#menu">Menu</a>
+      <a href="#visit">Visit</a>
+      <span onclick="location.href='/order.html'">Order online</span>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Fresh Bread, Baked Every Morning</h1>
+      <p>Sourdough, croissants and seasonal pastries...</p>
+      <a class="btn" href="/order.html">Click here</a>
+    </section>
+
+    <section id="menu">
+      <h3>This Week's Menu</h3>
+      <div class="menu">
+        <img src="img/sourdough.jpg">
+        <img src="img/croissant.jpg" alt="Butter croissants cooling on a tray" width="640" height="480" loading="lazy">
+        <img src="img/tart.jpg">
+      </div>
+    </section>
+
+    <section id="visit">
+      <h2>Get Our Newsletter</h2>
+      <form action="/subscribe" method="post">
+        <input type="text" name="email" placeholder="Your email">
+        <button class="btn" type="submit">Submit</button>
+      </form>
+      <p>Open 7am to 3pm, Tuesday to Sunday.</p>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Marigold Bakery</footer>
+</body>
+</html>

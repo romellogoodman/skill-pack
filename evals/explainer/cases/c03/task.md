@@ -1,0 +1,1 @@
+our support engineers keep telling customers "the limit is 5 requests per second" and then can't explain why someone sailed through 20 calls at once, or why a customer running exports gets 429s after two of them. build an explainer page on how our rate limiter actually works, aimed at support (they don't read code). the limiter is in this repo.

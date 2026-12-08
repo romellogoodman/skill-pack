@@ -1,0 +1,1 @@
+{"id": "c10", "category": "other-framework", "difficulty": "easy", "why_hard": "Not hard: an 80-line Vue single-file component with obvious problems. The guidelines give React examples, so the reviewer has to map them onto Vue template syntax (@click, autofocus) and scoped CSS, and leave the one correct :focus-visible rule alone."}

@@ -1,0 +1,1 @@
+I need to email this field report to the board as ONE html attachment. No folder of assets alongside it, people will just double-click the file. Typeset it in The Proportional Web book style. Source is report.txt, save it as board-report.html.

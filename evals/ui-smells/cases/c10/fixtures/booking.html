@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a repair · Spoke &amp; Sprocket</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, sans-serif;
+      color: #1e1b4b;
+      background: #f5f3ff;
+    }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 72px 24px;
+      text-align: center;
+      color: #ffffff;
+      background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #d946ef 100%);
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: -80px;
+      right: -80px;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      background: #c4b5fd;
+      filter: blur(90px);
+      opacity: 0.6;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: 44px; }
+    .hero p { margin: 0; font-size: 18px; }
+    main {
+      max-width: 880px;
+      margin: -32px auto 0;
+      padding: 0 24px 64px;
+      position: relative;
+    }
+    .card {
+      margin-bottom: 24px;
+      padding: 28px;
+      border-radius: 20px;
+      background: #ffffff;
+      box-shadow: 0 20px 50px rgba(99, 102, 241, 0.25);
+    }
+    h2 { margin: 0 0 16px; font-size: 22px; color: #4f46e5; }
+    table { width: 100%; border-collapse: collapse; }
+    td { padding: 8px 0; border-bottom: 1px solid #ede9fe; }
+    td.price { text-align: right; font-weight: 700; }
+    label { display: block; margin-bottom: 14px; font-weight: 600; font-size: 14px; }
+    input, select, textarea {
+      display: block;
+      width: 100%;
+      margin-top: 6px;
+      padding: 10px 12px;
+      font: inherit;
+      border: 1px solid #c7d2fe;
+      border-radius: 12px;
+    }
+    button {
+      font: inherit;
+      font-weight: 700;
+      padding: 14px 28px;
+      border: 0;
+      border-radius: 999px;
+      color: #ffffff;
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      box-shadow: 0 10px 30px rgba(139, 92, 246, 0.5);
+      cursor: pointer;
+    }
+    footer { padding: 24px; text-align: center; font-size: 14px; color: #6b7280; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <h1>Book a repair</h1>
+    <p>Spoke &amp; Sprocket, 14 Call Lane, Leeds</p>
+  </section>
+
+  <main>
+    <section class="card">
+      <h2>What we charge</h2>
+      <table>
+        <tr><td>Puncture repair</td><td class="price">£15</td></tr>
+        <tr><td>Basic service: gears, brakes, safety check</td><td class="price">£45</td></tr>
+        <tr><td>Full service: strip down, clean, new cables</td><td class="price">£85</td></tr>
+        <tr><td>Wheel true</td><td class="price">£20</td></tr>
+      </table>
+      <p>Parts are extra. We'll ring you with a price before fitting anything.</p>
+    </section>
+
+    <section class="card">
+      <h2>Book a slot</h2>
+      <form method="post" action="/bookings">
+        <label>Your name
+          <input type="text" name="name" required>
+        </label>
+        <label>Phone
+          <input type="tel" name="phone" required>
+        </label>
+        <label>Type of bike
+          <select name="bike_type">
+            <option value="road">Road</option>
+            <option value="mountain">Mountain</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="ebike">E-bike</option>
+            <option value="other">Something else</option>
+          </select>
+        </label>
+        <label>What it needs
+          <select name="service">
+            <option value="puncture">Puncture repair</option>
+            <option value="basic">Basic service</option>
+            <option value="full">Full service</option>
+            <option value="wheel_true">Wheel true</option>
+            <option value="unsure">Not sure, please take a look</option>
+          </select>
+        </label>
+        <label>Drop-off date
+          <input type="date" name="date" required>
+        </label>
+        <label>Anything else we should know
+          <textarea name="notes" rows="3"></textarea>
+        </label>
+        <button type="submit">Request booking</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Open Tuesday to Saturday, 9am to 5:30pm. Closed Sunday and Monday.</p>
+    <p>0113 496 0127</p>
+  </footer>
+</body>
+</html>

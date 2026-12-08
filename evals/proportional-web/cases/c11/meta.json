@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "typeset-prose",
+  "difficulty": "medium",
+  "why_hard": "Non-English prose: the document language drives hyphenation, the starter template defaults to English, the source uses German quotation marks that collide with the marks the stylesheet inserts, and the user has forbidden any change to the wording."
+}

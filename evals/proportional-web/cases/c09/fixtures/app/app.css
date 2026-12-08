@@ -1,0 +1,54 @@
+/* Parcelwise app styles */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, -apple-system, "Segoe UI", sans-serif;
+  font-size: 15px;
+  color: #1f2430;
+  background: #f3f4f7;
+}
+.topbar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 12px 24px;
+  background: #1f2430;
+}
+.topbar a, .brand { color: #fff; text-decoration: none; }
+.brand { font-weight: 700; margin-right: 24px; }
+.topbar a.active { border-bottom: 2px solid #6ea8fe; }
+.page { max-width: 720px; margin: 32px auto; padding: 0 16px; }
+.card {
+  background: #fff;
+  border: 1px solid #dfe2ea;
+  border-radius: 8px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+}
+.card.danger { border-color: #e5a3a3; }
+.row, .field { display: block; margin: 10px 0; }
+.field select { display: block; margin-top: 6px; padding: 6px 8px; }
+.actions { margin-top: 16px; display: flex; gap: 8px; }
+.btn {
+  padding: 8px 14px;
+  border: 1px solid #c5cad6;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+.btn.primary { background: #2f6fed; border-color: #2f6fed; color: #fff; }
+.btn.destructive { background: #c62828; border-color: #c62828; color: #fff; }
+.status-list { list-style: none; padding: 0; }
+.status-list li { margin: 8px 0; }
+.badge {
+  display: inline-block;
+  min-width: 78px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+  text-align: center;
+  color: #fff;
+}
+.badge.ok { background: #2e7d32; }
+.badge.warn { background: #ed9c1a; }
+.badge.err { background: #c62828; }

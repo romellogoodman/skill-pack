@@ -1,0 +1,101 @@
+{
+  "run_number": 4182,
+  "repository": "tessera/api",
+  "workflow": "CI",
+  "branch": "fix/idempotent-order-create",
+  "commit": {
+    "sha": "9c41e07b2d5a6f38c1e4b7a9d0f2365e81ab47cd",
+    "message": "Reuse idempotency key lookup in order create",
+    "author": "Ngozi Adeyemi"
+  },
+  "triggered_by": "push",
+  "started_at": "2026-12-03T09:14:07Z",
+  "finished_at": "2026-12-03T09:18:01Z",
+  "conclusion": "failure",
+  "steps": [
+    {
+      "n": 1,
+      "name": "Check out code",
+      "status": "success",
+      "duration_ms": 4200,
+      "exit_code": 0
+    },
+    {
+      "n": 2,
+      "name": "Install dependencies",
+      "status": "success",
+      "duration_ms": 48900,
+      "exit_code": 0
+    },
+    {
+      "n": 3,
+      "name": "Lint",
+      "status": "success",
+      "duration_ms": 12300,
+      "exit_code": 0
+    },
+    {
+      "n": 4,
+      "name": "Unit tests",
+      "status": "success",
+      "duration_ms": 96400,
+      "exit_code": 0,
+      "summary": "412 passed"
+    },
+    {
+      "n": 5,
+      "name": "Integration tests",
+      "status": "failure",
+      "duration_ms": 71800,
+      "exit_code": 1,
+      "summary": "35 passed, 1 failed, 1 skipped",
+      "log": [
+        "> tessera-api@3.21.0 test:integration",
+        "> node --test --test-concurrency=1 test/integration/",
+        "",
+        "[setup] starting postgres 16.4 on :54329",
+        "[setup] running 41 migrations",
+        "[setup] seeded 3 tenants, 12 users, 240 orders",
+        "✔ accounts.int.test.js (2114.6ms)",
+        "✔ auth.int.test.js (3380.2ms)",
+        "✔ invoices.int.test.js (9127.9ms)",
+        "✖ orders.int.test.js (31220.4ms)",
+        "  ✔ GET /orders returns the tenant's orders (412.3ms)",
+        "  ✔ GET /orders/:id returns 404 for another tenant's order (97.1ms)",
+        "  ✖ POST /orders creates an order with an idempotency key (188.0ms)",
+        "    AssertionError: expected 409 to equal 201",
+        "        at Object.<anonymous> (test/integration/orders.int.test.js:88:23)",
+        "        at async Test.run (node:internal/test_runner/test:1054:7)",
+        "      expected: 201",
+        "      actual:   409",
+        "      response body: {\"error\":\"idempotency_key_reused\",\"first_seen\":\"2026-12-03T09:16:58.201Z\"}",
+        "  ✔ POST /orders rejects a negative quantity (64.9ms)",
+        "  ﹣ PATCH /orders/:id/cancel refunds a paid order (skipped: needs payments sandbox)",
+        "✔ payments.int.test.js (11842.0ms)",
+        "✔ webhooks.int.test.js (6204.5ms)",
+        "",
+        "tests 37   pass 35   fail 1   skipped 1",
+        "[teardown] stopping postgres",
+        "npm error Lifecycle script `test:integration` failed with error:",
+        "npm error code 1",
+        "npm error path /home/runner/work/api/api",
+        "npm error command failed",
+        "Error: Process completed with exit code 1."
+      ]
+    },
+    {
+      "n": 6,
+      "name": "Build image",
+      "status": "skipped",
+      "duration_ms": null,
+      "exit_code": null
+    },
+    {
+      "n": 7,
+      "name": "Deploy to staging",
+      "status": "skipped",
+      "duration_ms": null,
+      "exit_code": null
+    }
+  ]
+}

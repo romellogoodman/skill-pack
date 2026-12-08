@@ -1,0 +1,1 @@
+New sales hires keep misquoting our pricing. Deal Desk bounced three quotes last month. Can you turn pricing.md into an interactive explainer they work through in onboarding week? They should come out able to quote Team and Business correctly.

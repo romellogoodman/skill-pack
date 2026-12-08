@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "presentation",
+  "difficulty": "easy",
+  "why_hard": "Not hard: four static slides with large text and clean boundaries. The only wrinkle is that the slides share a background, so scene detection reports no cuts and the scenes have to be found from the sampled frames."
+}

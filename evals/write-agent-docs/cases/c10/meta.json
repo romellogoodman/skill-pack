@@ -1,0 +1,1 @@
+{"id": "c10", "category": "update-existing", "difficulty": "hard", "why_hard": "Nobody hands over a list of what changed: every sentence in two docs has to be re-verified against the repo. The drift is spread across paths, tooling, a version number, a dead link, an unlisted doc and a supporting doc that is itself stale, while some lines are still correct and must be left alone."}

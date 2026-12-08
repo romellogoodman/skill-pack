@@ -1,0 +1,1 @@
+{"id": "c05", "category": "progressive-disclosure", "difficulty": "medium", "why_hard": "The content is supplied, but the project already has a canonical-file-plus-import arrangement, so the link has to go in the right file and the import has to stay an import. Requires noticing the existing structure before writing."}

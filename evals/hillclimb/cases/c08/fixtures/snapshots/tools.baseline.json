@@ -1,0 +1,119 @@
+{
+  "tools": [
+    {
+      "name": "list_events",
+      "description": "List events on a calendar.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "calendar_id": {
+            "type": "string"
+          },
+          "start": {
+            "type": "string",
+            "description": "Start time."
+          },
+          "end": {
+            "type": "string",
+            "description": "End time."
+          }
+        },
+        "required": [
+          "calendar_id",
+          "start",
+          "end"
+        ]
+      }
+    },
+    {
+      "name": "find_free_slots",
+      "description": "Find times when all attendees are free.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "attendees": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "duration_minutes": {
+            "type": "integer"
+          },
+          "window_start": {
+            "type": "string"
+          },
+          "window_end": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "attendees",
+          "duration_minutes",
+          "window_start",
+          "window_end"
+        ]
+      }
+    },
+    {
+      "name": "create_event",
+      "description": "Create a calendar event.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "start": {
+            "type": "string"
+          },
+          "end": {
+            "type": "string"
+          },
+          "attendees": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "recurrence": {
+            "type": "string",
+            "description": "Recurrence rule."
+          }
+        },
+        "required": [
+          "title",
+          "start",
+          "end"
+        ]
+      }
+    },
+    {
+      "name": "update_event",
+      "description": "Update an event.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "event_id": {
+            "type": "string"
+          },
+          "changes": {
+            "type": "object"
+          },
+          "scope": {
+            "type": "string",
+            "enum": [
+              "this",
+              "following",
+              "all"
+            ]
+          }
+        },
+        "required": [
+          "event_id",
+          "changes"
+        ]
+      }
+    }
+  ]
+}

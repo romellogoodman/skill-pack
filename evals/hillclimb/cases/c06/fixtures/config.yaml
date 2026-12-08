@@ -1,0 +1,7 @@
+# Pallas triage bot
+model: claude-sonnet-4-5
+effort: high
+max_tokens: 4096
+tools:
+  - think
+prompt: prompts/triage.md

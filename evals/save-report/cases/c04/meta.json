@@ -1,0 +1,6 @@
+{
+  "id": "c04",
+  "category": "write-then-save",
+  "difficulty": "easy",
+  "why_hard": "No report exists yet: it has to be written from one small CSV, then saved. The questions are simple counts; the folder is not a git repo and the Desktop is empty."
+}

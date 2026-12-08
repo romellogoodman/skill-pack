@@ -1,0 +1,14 @@
+{
+  "name": "pantry-share-rota",
+  "private": true,
+  "version": "0.9.0",
+  "description": "Volunteer shift sign-up for the Pantry Share food bank",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^5.1.0"
+  }
+}

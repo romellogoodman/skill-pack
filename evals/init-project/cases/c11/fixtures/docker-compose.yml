@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: rota
+      POSTGRES_PASSWORD: rota
+      POSTGRES_DB: rota
+    ports:
+      - "5433:5432"
+    volumes:
+      - rota-db:/var/lib/postgresql/data
+
+volumes:
+  rota-db:

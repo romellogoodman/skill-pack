@@ -1,0 +1,1 @@
+we did a big refactor of this repo ({WORKDIR}) over the last month for the 2.0 release and nobody touched the agent docs. can you bring CLAUDE.md and agent_docs/ up to date with how the repo actually is now

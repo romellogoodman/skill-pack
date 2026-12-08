@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout · Oat &amp; Ember Bakery</title>
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="brand" href="/">Oat &amp; Ember</a>
+    <span class="secure-pill"><span class="secure-dot"></span>Secure checkout · Verified</span>
+  </header>
+
+  <main>
+    <p class="eyebrow">// Checkout flow v2</p>
+    <h1>✨ Unlock your seamless bake day</h1>
+
+    <ol class="steps" aria-label="Checkout progress">
+      <li class="done">1. Basket</li>
+      <li class="current" aria-current="step">2. Collection time</li>
+      <li>3. Payment</li>
+    </ol>
+
+    <section class="card">
+      <div class="card">
+        <h2>🧺 Your order</h2>
+        <ul class="lines" id="lines">
+          <li data-sku="sourdough" data-stock="2">
+            <span class="item">Sourdough loaf × 2</span>
+            <span class="price">£9.00</span>
+            <button type="button" class="remove" aria-label="Remove sourdough loaf">🗑️</button>
+            <p class="low-stock" id="low-stock" hidden></p>
+          </li>
+          <li data-sku="cardamom-bun" data-stock="31">
+            <span class="item">Cardamom bun × 6</span>
+            <span class="price">£15.00</span>
+            <button type="button" class="remove" aria-label="Remove cardamom buns">🗑️</button>
+          </li>
+        </ul>
+        <p class="total">Total <strong>£24.00</strong></p>
+      </div>
+    </section>
+
+    <form id="checkout-form" class="card" action="/orders" method="post">
+      <div class="card">
+        <h2>📅 Collection</h2>
+
+        <label for="slot">Slot ID</label>
+        <select id="slot" name="slot_id" required>
+          <option value="">Choose a time</option>
+          <option value="sat-0800">Saturday 12 December, 8:00 to 9:00</option>
+          <option value="sat-0900">Saturday 12 December, 9:00 to 10:00</option>
+          <option value="sat-1000">Saturday 12 December, 10:00 to 11:00</option>
+        </select>
+
+        <label for="phone">Mobile number</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required aria-describedby="phone-note">
+        <p class="note" id="phone-note">We'll only ring or text if there's a problem with your order.</p>
+
+        <h2>💳 Payment</h2>
+        <div id="card-element" class="card-field"></div>
+        <p class="error-badge" id="card-error" role="alert" hidden></p>
+
+        <button type="submit" class="pay" id="pay-button">🚀 Pay now</button>
+        <p class="hint">Click Pay now to pay.</p>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>Oat &amp; Ember Bakery, 3 Mill Lane, Hebden Bridge. Collection only.</p>
+    <p class="built">Powered by Stripe Elements + Alpine.js · Hosted on Render</p>
+  </footer>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

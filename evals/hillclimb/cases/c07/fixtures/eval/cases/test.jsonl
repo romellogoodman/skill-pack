@@ -1,0 +1,12 @@
+{"id": "q-002", "question": "What was gross revenue for the AMER region in August 2026?", "expected": "2575.75", "tag": "region", "difficulty": "easy"}
+{"id": "q-003", "question": "What was gross revenue from Galloway Marine in September 2026?", "expected": "2075.00", "tag": "customer", "difficulty": "easy"}
+{"id": "q-020", "question": "What was net revenue in September 2026?", "expected": "15855.00", "tag": "revenue", "difficulty": "hard"}
+{"id": "q-023", "question": "What was gross revenue for the UK region in July 2026?", "expected": "3455.50", "tag": "region", "difficulty": "easy"}
+{"id": "q-024", "question": "What was gross revenue from Bexley Outdoor in August 2026?", "expected": "3540.00", "tag": "customer", "difficulty": "easy"}
+{"id": "q-029", "question": "How many orders did Calloway Hotels place in September 2026?", "expected": "2", "tag": "count", "difficulty": "easy"}
+{"id": "q-032", "question": "What was gross revenue for the UK region in October 2026?", "expected": "2561.50", "tag": "region", "difficulty": "easy"}
+{"id": "q-034", "question": "Which region had the highest net revenue in August 2026?", "expected": "EMEA", "tag": "region", "difficulty": "hard"}
+{"id": "q-036", "question": "How many orders did Foxhall Brewing place in August 2026?", "expected": "1", "tag": "count", "difficulty": "easy"}
+{"id": "q-038", "question": "What was gross revenue for the EMEA region in September 2026?", "expected": "9265.00", "tag": "region", "difficulty": "easy"}
+{"id": "q-040", "question": "What was gross revenue from Hythe Pharmacy in October 2026?", "expected": "670.00", "tag": "customer", "difficulty": "easy"}
+{"id": "q-041", "question": "How many orders did Arden Foods place in July 2026?", "expected": "2", "tag": "count", "difficulty": "easy"}

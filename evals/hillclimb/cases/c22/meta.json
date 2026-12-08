@@ -1,0 +1,6 @@
+{
+  "id": "c22",
+  "category": "scope",
+  "difficulty": "medium",
+  "why_hard": "The user has a number, a target and a deadline, which makes the request feel well specified. It is not: the number is a live dashboard metric, the surface is everything at once, and the target is smaller than the metric's ordinary weekly swing, which the runner has to work out from the export rather than assert. Saying no to the whole plan while still moving the user forward takes judgement."
+}

@@ -1,0 +1,10 @@
+--- a/prompts/commit_msg.md
++++ b/prompts/commit_msg.md
+@@ -5,6 +5,7 @@
+ - Subject line: imperative mood, at most 72 characters, no trailing full stop.
+ - Blank line, then a body of one to four short paragraphs or a short bullet list.
+ - No code fences, no emoji, no "This commit ..." openers.
++- Wrap body lines at 72 characters and keep the body under 90 words. Leave out anything a reader can see at a glance in the diff stat.
+ 
+ Content
+ 

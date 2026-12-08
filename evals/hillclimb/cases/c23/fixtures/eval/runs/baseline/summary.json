@@ -1,0 +1,40 @@
+{
+ "round": "baseline",
+ "repeats": 3,
+ "train": {
+  "cases": 34,
+  "runs": 102,
+  "graded_runs": 100,
+  "errors": {
+   "tool_timeout": 2
+  },
+  "mean": 81.0,
+  "ci95": [
+   78.2,
+   83.8
+  ],
+  "failing_cases": {
+   "o-003": 0,
+   "o-008": 0,
+   "o-011": 0,
+   "o-015": "1 pass, 2 errors",
+   "o-019": 0,
+   "o-022": 0,
+   "o-027": 0,
+   "o-030": 2
+  }
+ },
+ "test": {
+  "cases": 14,
+  "runs": 42,
+  "graded_runs": 42,
+  "errors": {},
+  "mean": 78.6,
+  "ci95": [
+   73.9,
+   83.3
+  ]
+ },
+ "cost_per_case_usd": 0.0162,
+ "latency_s_per_case": 6.8
+}

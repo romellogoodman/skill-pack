@@ -1,0 +1,23 @@
+.layout {
+  display: grid;
+  grid-template: auto 1fr / 20rem 1fr;
+  min-height: 100vh;
+
+  &__header {
+    grid-column: 1 / -1;
+    padding: var(--space-4) var(--space-8);
+  }
+
+  &__title {
+    margin: 0;
+    font-size: var(--font-size-display);
+  }
+
+  &__sidebar {
+    padding: var(--space-4);
+  }
+
+  &__detail {
+    padding: var(--space-8);
+  }
+}

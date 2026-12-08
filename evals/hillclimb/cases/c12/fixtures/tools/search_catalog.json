@@ -1,0 +1,16 @@
+{
+  "name": "search_catalog",
+  "description": "Search the Cairn & Cove product catalog. Returns up to 3 products matching the query, each with its spec sheet.",
+  "input_schema": {
+    "type": "object",
+    "properties": {
+      "query": {
+        "type": "string",
+        "description": "Product name or keywords."
+      }
+    },
+    "required": [
+      "query"
+    ]
+  }
+}

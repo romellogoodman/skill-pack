@@ -1,0 +1,138 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=JetBrains+Mono&display=swap");
+
+:root {
+  --paper: #fbf9f5;
+  --ink: #1d1b18;
+  --accent: #c2603f;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.masthead {
+  padding: 32px 24px 16px;
+  text-align: center;
+  border-bottom: 1px solid var(--ink);
+}
+
+.masthead .title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 44px;
+  font-weight: 700;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.issue-line {
+  margin: 4px 0 12px;
+  font-style: italic;
+}
+
+nav a {
+  margin: 0 10px;
+  color: var(--ink);
+}
+
+.hero {
+  padding: 56px 24px;
+  text-align: center;
+}
+
+.eyebrow {
+  display: block;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+h1,
+h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: 52px;
+  margin: 0 0 12px;
+}
+
+main {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 24px 48px;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% { opacity: 0.2; }
+}
+
+.byline {
+  font-style: italic;
+}
+
+.contents ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contents li {
+  padding: 8px 0;
+  border-bottom: 1px solid #d9d4c9;
+}
+
+.contents span {
+  font-style: italic;
+  color: #5c574e;
+}
+
+.notice {
+  margin: 32px 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--ink);
+  color: var(--paper);
+  text-decoration: none;
+}
+
+footer {
+  padding: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: #5c574e;
+}

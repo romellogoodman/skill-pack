@@ -1,0 +1,3 @@
+# installed on export-01 as user "exports"
+MAILTO=data-alerts@example.com
+15 2 * * * cd /opt/nightly-exports && ./bin/run_export.sh >> /var/log/nightly-exports.log 2>&1

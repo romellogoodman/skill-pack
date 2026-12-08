@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "build-concept",
+  "difficulty": "hard",
+  "why_hard": "P-values are routinely mis-explained by experts and textbooks; the correct statement is a conditional probability that plain-language rewrites tend to invert. The page must stay correct in the prose, the simulation and every quiz key while speaking to non-statisticians."
+}

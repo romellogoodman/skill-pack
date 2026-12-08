@@ -1,0 +1,6 @@
+{
+  "id": "c22",
+  "category": "footage",
+  "difficulty": "hard",
+  "why_hard": "A quality-control request, at the edge of what a scene breakdown is for: find black frames and frozen picture in an export and say where. The film has five shots with real hard cuts, a 1.4-second black hole in the middle of one shot, and a 4.4-second freeze in another after which the motion jumps ahead. The defects have to be told apart from normal cuts and from an end card that is meant to sit still but is in fact animated, located to within a second, and the reviewer has to say how thoroughly the rest was checked."
+}

@@ -1,0 +1,1 @@
+{"id": "c12", "category": "audit-report", "difficulty": "medium", "why_hard": "The request names no target and the session has changed nothing, so the auditor has to work out what the UI of an unfamiliar server-rendered project is, say what it assumed, and cover template and stylesheet together. Real availability status sits next to a fake 'Live' pill."}

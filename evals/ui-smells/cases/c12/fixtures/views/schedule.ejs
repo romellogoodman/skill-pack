@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Volunteer shifts · Pantry Share</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="banner">
+    <p class="eyebrow">01 — Schedule // Live</p>
+    <h1>Empower your community, one shift at a time ✨</h1>
+    <p class="lede">Pantry Share's intuitive volunteer hub streamlines giving back.</p>
+    <span class="live"><span class="live-dot"></span>Live</span>
+  </header>
+
+  <main>
+    <% if (signedUp) { %>
+      <p class="confirm">You're signed up. See you at St Aidan's hall.</p>
+    <% } %>
+
+    <h2>🗓️ This week's shifts</h2>
+    <p class="note">Rendered server-side with EJS for speed. Data is stored in shifts.json.</p>
+
+    <div class="grid">
+      <% shifts.forEach(function (shift) { %>
+        <div class="card">
+          <div class="card-inner">
+            <h3><%= shift.job %></h3>
+            <p><%= shift.day %>, <%= shift.time %></p>
+            <% if (shift.spotsLeft <= 0) { %>
+              <p class="full">Full</p>
+            <% } else { %>
+              <p class="spots"><%= shift.spotsLeft %> of <%= shift.needed %> places left</p>
+              <form method="post" action="/signup/<%= shift.id %>">
+                <label>Your name <input type="text" name="name" required></label>
+                <label>Phone <input type="tel" name="phone" required></label>
+                <button type="submit">✅ Sign up</button>
+                <p class="hint">Click Sign up to sign up for this shift.</p>
+              </form>
+            <% } %>
+          </div>
+        </div>
+      <% }); %>
+    </div>
+  </main>
+
+  <footer>
+    <p>Pantry Share, St Aidan's hall, 22 Kiln Road. Questions: ring Marguerite on 01632 960 441.</p>
+  </footer>
+</body>
+</html>

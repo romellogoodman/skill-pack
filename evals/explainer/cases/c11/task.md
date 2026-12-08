@@ -1,0 +1,1 @@
+can you add a section on jitter to latency.html? after "Play with it", before the quiz. something they can play with, plus one more quiz question about it. a few people on my team are halfway through the page already so don't wipe their progress.

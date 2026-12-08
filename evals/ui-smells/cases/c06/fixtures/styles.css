@@ -1,0 +1,125 @@
+:root {
+  /* Hearthside wordmark, brand kit v3. Do not alter. */
+  --brand-gradient: linear-gradient(90deg, #e2572b, #f2a03d);
+  --ember: #e2572b;
+  --charcoal: #26221f;
+  --ash: #f4f2ef;
+}
+
+body {
+  margin: 0;
+  font-family: "Atkinson Hyperlegible", system-ui, sans-serif;
+  font-size: 18px;
+  color: var(--charcoal);
+  background: var(--ash);
+}
+
+.aurora {
+  position: fixed;
+  top: -200px;
+  right: -100px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #8b5cf6, #6366f1 60%, transparent 70%);
+  filter: blur(120px);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.top {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 20px 32px;
+}
+
+.wordmark {
+  font-size: 28px;
+  font-weight: 700;
+  text-decoration: none;
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.tagline {
+  margin: 0;
+  font-size: 13px;
+  color: #7a736c;
+}
+
+main {
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 16px 32px 64px;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  font-family: ui-monospace, "SF Mono", monospace;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: #6366f1;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 32px;
+}
+
+.photo-list {
+  list-style: none;
+  margin: 0 0 20px;
+  padding: 0;
+}
+
+.photo-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #ddd8d2;
+}
+
+.photo-list .status {
+  margin-left: auto;
+  font-size: 16px;
+  color: #7a736c;
+}
+
+.option {
+  display: block;
+  margin-bottom: 20px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.import {
+  font: inherit;
+  font-weight: 700;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 12px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  box-shadow: 0 8px 30px rgba(99, 102, 241, 0.45);
+  cursor: pointer;
+}
+
+.import:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.hint {
+  margin: 0;
+  font-size: 16px;
+  color: #7a736c;
+}

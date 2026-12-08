@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "review",
+  "difficulty": "hard",
+  "why_hard": "A conformance review with seven independent defects of different kinds (attribute, structure, inline CSS, typography) that each need an accurate line number. A reviewer has to know the whole contract and also know which unusual-looking things (several h1s, numbered spans) are correct."
+}

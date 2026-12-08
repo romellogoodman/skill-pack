@@ -1,0 +1,1 @@
+I've got two contractors starting on fieldnotes next week and the sync queue is the part everyone gets wrong. They assume a save that fails is lost, or that every edit made offline gets replayed one by one. Build me an explainer for how the queue works. Do it as a proto, my usual setup. I want a d3 timeline of ops moving through the queue, with a way to knock the network out.

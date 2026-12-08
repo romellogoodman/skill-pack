@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send documents · Marlow Street Clinic</title>
+  <link rel="stylesheet" href="upload.css">
+</head>
+<body>
+  <div class="aurora aurora-a" aria-hidden="true"></div>
+  <div class="aurora aurora-b" aria-hidden="true"></div>
+
+  <header>
+    <strong class="clinic">Marlow Street Clinic</strong>
+    <span class="trust"><span class="trust-dot"></span>Secure · Verified</span>
+    <span class="offline" id="offline-badge" hidden>You're offline</span>
+  </header>
+
+  <main>
+    <p class="eyebrow">// System status: optimal</p>
+    <h1>Seamlessly streamline your intake journey</h1>
+    <p class="sub">Chunked multipart upload via presigned S3 URLs, built for speed.</p>
+
+    <form id="upload-form">
+      <label class="drop" for="file-input">
+        <span class="drop-title">📄 Drop files here ✨</span>
+        <span class="drop-help">Referral letters, test results or ID. PDF, JPG or PNG, up to 20 MB each.</span>
+        <input type="file" id="file-input" name="documents" accept=".pdf,.jpg,.jpeg,.png" multiple>
+      </label>
+
+      <ul id="file-list" class="file-list"></ul>
+
+      <p class="privacy">Your files are encrypted before they leave this device. Only your care team at Marlow Street can open them.</p>
+
+      <div class="actions">
+        <button type="submit" id="upload-button" class="upload">🚀 Upload</button>
+        <p class="hint">Press Upload to upload your documents.</p>
+      </div>
+
+      <div class="progress" id="progress" hidden>
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <p id="progress-text" role="status"></p>
+      <p id="error-text" class="error" role="alert" hidden>Upload failed. Check your connection and try again. Nothing was sent.</p>
+    </form>
+  </main>
+
+  <script src="upload.js"></script>
+</body>
+</html>

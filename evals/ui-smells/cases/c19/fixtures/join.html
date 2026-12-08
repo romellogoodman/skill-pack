@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Join · Plum Street Credit Union</title>
+  <link rel="stylesheet" href="join.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="roundel" href="/" aria-label="Plum Street Credit Union home"></a>
+    <span class="name">Plum Street Credit Union</span>
+    <span class="trust-pill"><span class="trust-dot"></span>🔒 Bank-grade · Verified</span>
+  </header>
+
+  <div class="aurora" aria-hidden="true"></div>
+
+  <main>
+    <p class="eyebrow">// Onboarding flow · v2</p>
+    <h1 class="hero-title">Unlock effortless savings ✨</h1>
+    <p class="hero-sub">Supercharge your financial journey with a seamless, intuitive membership experience.</p>
+
+    <ol class="steps" aria-label="Progress">
+      <li class="step is-current" aria-current="step">Step 1 of 3: About you</li>
+      <li class="step">Step 2 of 3: Proof of address</li>
+      <li class="step">Step 3 of 3: First deposit</li>
+    </ol>
+
+    <div class="panel">
+      <div class="panel-inner">
+        <h2>Who can join</h2>
+        <p>Anyone who lives or works in a Leeds postcode from LS1 to LS17 can join. It costs £1 to open a savings account, and that £1 stays yours.</p>
+        <p class="fscs">Your savings are protected up to £85,000 by the Financial Services Compensation Scheme.</p>
+      </div>
+    </div>
+
+    <form class="panel" action="/join" method="post" id="join-form">
+      <div class="panel-inner">
+        <h2>About you</h2>
+        <label for="full_name">Full name</label>
+        <input id="full_name" name="full_name" type="text" autocomplete="name" required>
+
+        <label for="dob">Date of birth</label>
+        <input id="dob" name="dob" type="date" autocomplete="bday" required>
+
+        <label for="postcode">Home or work postcode</label>
+        <input id="postcode" name="postcode" type="text" autocomplete="postal-code" required aria-describedby="postcode-help postcode-error">
+        <p class="help" id="postcode-help">We use this to check you're inside the area we serve.</p>
+        <p class="field-error" id="postcode-error" hidden>That postcode is outside LS1 to LS17. If you work in the area, enter your work postcode.</p>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <button class="btn-primary" type="submit">🚀 Continue</button>
+        <p class="hint">Click Continue to continue to the next step.</p>
+        <p class="alt">Rather do this in person? <a href="/branch">Come into the branch on Plum Street</a>, weekdays 9:30 to 4.</p>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>Plum Street Credit Union Ltd, 22 Plum Street, Leeds LS9 8AJ.</p>
+    <p class="built">Built with Remix · Deployed to Fly.io · Design system: PlumKit 0.3</p>
+  </footer>
+
+  <script>
+    const postcode = document.getElementById("postcode");
+    const error = document.getElementById("postcode-error");
+    const inArea = /^LS(1[0-7]|[1-9])\s?\d[A-Z]{2}$/i;
+    document.getElementById("join-form").addEventListener("submit", (event) => {
+      const ok = inArea.test(postcode.value.trim());
+      error.hidden = ok;
+      postcode.setAttribute("aria-invalid", String(!ok));
+      if (!ok) {
+        event.preventDefault();
+        postcode.focus();
+      }
+    });
+  </script>
+</body>
+</html>

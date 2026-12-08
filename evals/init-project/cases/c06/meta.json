@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "existing-files",
+  "difficulty": "hard",
+  "why_hard": "Half of what the skill installs collides with a team-tuned file and half does not, and the user's message gives no hint that the collision exists. An expert must treat the two command files differently (keep one, add the other), leave an unrelated command alone, still write a from-scratch CLAUDE.md for a Go service, and report the collision instead of quietly skipping or quietly overwriting."
+}

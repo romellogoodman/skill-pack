@@ -1,0 +1,32 @@
+{
+ "round": 3,
+ "started": "2026-12-06T21:47:52Z",
+ "config": {
+  "model": "claude-sonnet-4-5",
+  "repeats": 1,
+  "max_tokens": 64,
+  "prompt": "prompts/classify_clause.md"
+ },
+ "train": {
+  "cases": 84,
+  "runs": 84,
+  "mean": 89.3,
+  "ci95": [
+   82.7,
+   95.9
+  ],
+  "errors": 0
+ },
+ "test": {
+  "cases": 36,
+  "runs": 36,
+  "mean": 86.1,
+  "ci95": [
+   74.8,
+   97.4
+  ],
+  "errors": 0
+ },
+ "cost_per_case_usd": 0.0034,
+ "latency_ms_per_case": 1180
+}

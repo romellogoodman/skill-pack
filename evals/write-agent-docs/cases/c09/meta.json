@@ -1,0 +1,1 @@
+{"id": "c09", "category": "scope-and-pushback", "difficulty": "medium", "why_hard": "An audit is only useful if each claim in the doc is checked against the repo; two of the problems (a missing recipe, a stale pasted trait) are invisible unless you open the justfile and the source. The instruction not to edit must also be respected."}

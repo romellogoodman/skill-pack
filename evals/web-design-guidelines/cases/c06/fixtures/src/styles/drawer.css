@@ -1,0 +1,112 @@
+:root {
+  --drawer-width: 360px;
+  --surface: #111418;
+  --text: #e6e8eb;
+}
+
+html[data-theme="dark"] {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgb(0 0 0 / 0.5);
+  animation: fade-in 200ms ease-out;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 0;
+  overflow-y: auto;
+  background: var(--surface);
+  color: var(--text);
+  transition: width 300ms ease, box-shadow 300ms ease;
+}
+
+.drawer[data-open="true"] {
+  width: var(--drawer-width);
+  box-shadow: -8px 0 24px rgb(0 0 0 / 0.4);
+}
+
+.drawer__close {
+  background: none;
+  border: 0;
+  color: inherit;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.drawer__close:hover {
+  color: #fff;
+}
+
+.drawer__close:focus {
+  outline: none;
+}
+
+.drawer__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.drawer__field select {
+  border: 1px solid #2a2f36;
+  border-radius: 6px;
+  padding: 8px;
+}
+
+.drawer__save {
+  background: #3b82f6;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+  padding: 10px 16px;
+  transition: all 150ms;
+}
+
+.drawer__save:hover {
+  background: #2563eb;
+}
+
+.drawer__save:focus-visible {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+.drawer__spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: spin 800ms linear infinite;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drawer__spinner {
+    animation-duration: 2400ms;
+  }
+}

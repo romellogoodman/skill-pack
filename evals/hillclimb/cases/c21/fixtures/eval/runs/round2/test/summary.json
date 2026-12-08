@@ -1,0 +1,24 @@
+{
+ "round": 2,
+ "split": "test",
+ "config": {
+  "model": "claude-sonnet-4-5",
+  "effort": "low",
+  "repeats": 3
+ },
+ "cases": 34,
+ "runs": 102,
+ "errors": {
+  "timeout": 2
+ },
+ "graded_runs": 100,
+ "passes": 86,
+ "mean": 86.0,
+ "ci95": [
+  83.4,
+  88.6
+ ],
+ "note": "errored runs are excluded from mean",
+ "cost_per_case_usd": 0.0147,
+ "latency_ms_per_case": 3180
+}

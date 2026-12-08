@@ -1,0 +1,5 @@
+model: claude-sonnet-4-5
+effort: medium
+max_tokens: 800
+top_k: 6
+rerank: true

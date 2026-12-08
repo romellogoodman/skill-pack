@@ -1,0 +1,6 @@
+{
+  "id": "c08",
+  "category": "existing-project",
+  "difficulty": "medium",
+  "why_hard": "The request names a directory rather than a document, so the expert must decide what counts as the docs, say so, and keep cross-links between pages from going dead, all without altering a real project tree."
+}

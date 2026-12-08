@@ -1,0 +1,11 @@
+{
+  "plans": {
+    "free": { "capacity": 20, "refillPerSecond": 5 },
+    "pro": { "capacity": 100, "refillPerSecond": 25 }
+  },
+  "costs": {
+    "default": 1,
+    "POST /v1/exports": 10
+  },
+  "idleEvictSeconds": 600
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "pasted-report",
+  "difficulty": "easy",
+  "why_hard": "Baseline: one report pasted in the message, a plain non-git project folder, nothing on the Desktop yet. Only the core contract (name, frontmatter, unchanged body, one-line confirmation) is in play."
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "stack-edge",
+  "difficulty": "medium",
+  "why_hard": "The user's own description (\"vite + react\") and two of the three dependencies match the template's trigger, which invites copying it. Only reading package.json shows there is no Sass: the project is TypeScript with Tailwind, so every rule in the template about SCSS, BEM and App.scss would be false here. The right output is a from-scratch file."
+}

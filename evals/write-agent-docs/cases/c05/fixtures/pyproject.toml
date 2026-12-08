@@ -1,0 +1,16 @@
+[project]
+name = "clinicbook"
+version = "0.19.0"
+description = "Appointment booking for a network of physiotherapy clinics"
+requires-python = ">=3.12"
+dependencies = ["django>=5.0,<5.1", "psycopg[binary]>=3.2", "django-environ>=0.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2", "pytest-django>=4.8", "ruff>=0.5", "factory-boy>=3.3"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "clinicbook.settings"
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 100

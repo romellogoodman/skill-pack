@@ -1,0 +1,31 @@
+{
+ "round": 5,
+ "applied_on": "round 4",
+ "patch": "patches/round5.diff",
+ "config": {
+  "model": "claude-haiku-4-5",
+  "repeats": 3
+ },
+ "train": {
+  "cases": 98,
+  "runs": 294,
+  "mean": 77.0,
+  "ci95": [
+   75.3,
+   78.7
+  ],
+  "errors": 0
+ },
+ "test": {
+  "cases": 42,
+  "runs": 126,
+  "mean": 71.6,
+  "ci95": [
+   68.9,
+   74.3
+  ],
+  "errors": 0
+ },
+ "cost_per_case_usd": 0.0024,
+ "latency_ms_per_case": 1490
+}

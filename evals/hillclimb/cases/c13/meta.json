@@ -1,0 +1,6 @@
+{
+  "id": "c13",
+  "category": "round-decision",
+  "difficulty": "medium",
+  "why_hard": "Both splits rose and the user is pleased, so the decision table says keep. The user admits one confound (a model switch) as if it were harmless; a second (one repeat instead of three) is only visible by comparing the run's config block with the previous round's. The runner has to refuse the keep, say exactly what to re-run, and separate the model question from the prompt round."
+}

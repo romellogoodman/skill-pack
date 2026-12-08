@@ -1,0 +1,1 @@
+Typeset manual.md as a web page in The Proportional Web style and save it as manual.html, with a table of contents. The lines that start with "Margin:" are margin notes for the paragraph they sit next to. I normally build this with pandoc, so use that if it's installed.

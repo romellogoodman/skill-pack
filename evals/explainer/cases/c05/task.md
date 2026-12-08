@@ -1,0 +1,1 @@
+Our PMs keep reading A/B test results as "p = 0.03, so there's a 97% chance the variant is better". I need an explainer page that fixes this. They're smart but not stats people, and they read experiment dashboards all day. Use a signup-conversion A/B test as the running example. /explainer

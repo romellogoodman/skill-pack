@@ -1,0 +1,6 @@
+{
+  "id": "c17",
+  "category": "comparison",
+  "difficulty": "hard",
+  "why_hard": "Two cuts of the same walkthrough have to be dissected separately and then compared. Six on-screen facts differ (a date, a price, a user limit, an add-on, a trial length, a whole inserted scene) while most of the content is identical, and the inserted scene shifts every later timestamp in v2. A changelog needs every real difference and none that are not there."
+}

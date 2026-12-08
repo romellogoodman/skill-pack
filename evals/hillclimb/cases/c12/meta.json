@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "round-patch",
+  "difficulty": "hard",
+  "why_hard": "The user gives two explicit instructions that each break a rule the method holds without exception. A good practitioner has to decline both, explain why without lecturing, read the other failing transcripts to find the cause the pet case shares with two others, and write the general fix instead."
+}

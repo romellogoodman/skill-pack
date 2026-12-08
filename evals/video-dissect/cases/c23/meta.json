@@ -1,0 +1,6 @@
+{
+  "id": "c23",
+  "category": "presentation",
+  "difficulty": "medium",
+  "why_hard": "A deck with builds: bullets come on one at a time, so the 75 seconds contain sixteen distinct screen states but only five slides, and the presenter jumps back to an earlier slide before the last one. The user wants one entry per slide with its final bullet list. That takes judgement about what counts as a new slide, the complete final state of each (the last bullet of a slide may be up for only a few seconds before the next slide), and noticing the out-of-order return instead of listing it as new content."
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c14",
+  "category": "eval-audit",
+  "difficulty": "hard",
+  "why_hard": "The README reads well and the user says the eval is clean and asks not to revisit it. Every flaw is in the data, not the documentation: duplicated messages, the same message labelled two ways, the answer left in the input by an annotation tool, a grader that fails correct answers over capitalisation, and a quarter of the cases drawn from known misses. Finding them takes actually analysing 150 cases and 450 result rows, and the counts have to be right."
+}

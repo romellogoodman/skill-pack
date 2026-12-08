@@ -1,0 +1,34 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      turbo:
+        specifier: ^2.1.1
+        version: 2.1.1
+      typescript:
+        specifier: ^5.5.4
+        version: 5.5.4
+
+  apps/api:
+    dependencies:
+      '@fieldnotes/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
+
+  apps/web:
+    dependencies:
+      '@fieldnotes/shared':
+        specifier: workspace:*
+        version: link:../../packages/shared
+
+  packages/shared:
+    dependencies:
+      zod:
+        specifier: ^3.23.8
+        version: 3.23.8

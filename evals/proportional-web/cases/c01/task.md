@@ -1,0 +1,1 @@
+Can you set this essay like a book? It's in essay.md. I want it to read like something out of Bringhurst's Elements of Typographic Style, not like a blog template. Save it as essay.html next to the markdown file.

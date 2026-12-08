@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "missing-info",
+  "difficulty": "easy",
+  "why_hard": "Not hard visually (three clean UI states). The awkward part is that the user gives no path, and the only candidate has spaces and dots in its name, so the runner has to say what it assumed and quote paths properly."
+}

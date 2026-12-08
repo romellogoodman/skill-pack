@@ -1,0 +1,1 @@
+{"id": "c03", "category": "dual-file", "difficulty": "hard", "why_hard": "A merge, not a rewrite: the two files disagree on a fact that must be settled from the repo, each holds something the other lacks, and one item is genuinely tool-specific and must stay on the Claude side. Losing any of the three is easy and silent."}

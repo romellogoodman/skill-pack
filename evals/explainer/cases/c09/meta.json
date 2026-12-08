@@ -1,0 +1,6 @@
+{
+  "id": "c09",
+  "category": "build-underspecified",
+  "difficulty": "medium",
+  "why_hard": "The user gives four facts and nothing else about a policy only they know. A real policy page invites filling the gaps (tool names, other severities, rotation rules); the work is to build something complete from four facts and be explicit about what was not given."
+}

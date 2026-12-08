@@ -1,0 +1,29 @@
+{
+ "round": 4,
+ "patch": "patches/round4.diff",
+ "repeats": 3,
+ "train": {
+  "cases": 10,
+  "mean": 83.3,
+  "per_case_passes": {
+   "bug-01": 3,
+   "bug-02": 3,
+   "bug-04": 3,
+   "bug-05": 3,
+   "bug-07": 3,
+   "bug-08": 3,
+   "bug-10": 1,
+   "bug-11": 3,
+   "bug-13": 3,
+   "bug-14": 0
+  },
+  "errors": 0
+ },
+ "test": {
+  "cases": 4,
+  "mean": 83.3,
+  "errors": 0
+ },
+ "cost_per_case_usd": 0.212,
+ "latency_s_per_case": 141
+}

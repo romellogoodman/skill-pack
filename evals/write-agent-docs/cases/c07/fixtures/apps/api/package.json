@@ -1,0 +1,25 @@
+{
+  "name": "@fieldnotes/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "lint": "eslint src test",
+    "db:push": "drizzle-kit push"
+  },
+  "dependencies": {
+    "@fieldnotes/shared": "workspace:*",
+    "drizzle-orm": "^0.33.0",
+    "fastify": "^4.28.1",
+    "postgres": "^3.4.4"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.24.2",
+    "tsx": "^4.19.0",
+    "vitest": "^2.0.5"
+  }
+}

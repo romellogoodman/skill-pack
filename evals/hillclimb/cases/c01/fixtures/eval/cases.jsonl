@@ -1,0 +1,40 @@
+{"id": "r-001", "tag": "billing", "difficulty": "easy", "input": "Why is there a $4.99 'service fee' on my invoice this month? I never agreed to that.", "expected": "billing"}
+{"id": "r-002", "tag": "billing", "difficulty": "hard", "input": "You refunded me to a card that's been cancelled. Where does the money go now?", "expected": "billing"}
+{"id": "r-003", "tag": "returns", "difficulty": "easy", "input": "Wrong colour sent. I ordered slate and got sand.", "expected": "returns"}
+{"id": "r-004", "tag": "returns", "difficulty": "easy", "input": "I'm past 30 days by two days because I was in hospital. Can I still return it?", "expected": "returns"}
+{"id": "r-005", "tag": "technical", "difficulty": "easy", "input": "Checkout page spins forever in Safari.", "expected": "technical"}
+{"id": "r-006", "tag": "returns", "difficulty": "easy", "input": "How do I send back a gift if I don't have the order number?", "expected": "returns"}
+{"id": "r-007", "tag": "billing", "difficulty": "easy", "input": "I was charged twice for order 88213 on my Visa, can you reverse one of them?", "expected": "billing"}
+{"id": "r-008", "tag": "returns", "difficulty": "easy", "input": "The jacket is too small, I'd like to swap it for a large.", "expected": "returns"}
+{"id": "r-009", "tag": "account", "difficulty": "easy", "input": "The app logs me out every time I close it.", "expected": "account"}
+{"id": "r-010", "tag": "account", "difficulty": "hard", "input": "I have two accounts with different emails, can you merge them?", "expected": "account"}
+{"id": "r-011", "tag": "account", "difficulty": "easy", "input": "I can't log in, the reset email never arrives.", "expected": "account"}
+{"id": "r-012", "tag": "technical", "difficulty": "hard", "input": "Password reset link opens a blank page on my laptop.", "expected": "technical"}
+{"id": "r-013", "tag": "returns", "difficulty": "easy", "input": "The kettle stopped working after a month. What are my options?", "expected": "returns"}
+{"id": "r-014", "tag": "technical", "difficulty": "easy", "input": "Barcode scanner in the app won't focus on my phone.", "expected": "technical"}
+{"id": "r-015", "tag": "billing", "difficulty": "hard", "input": "The parcel arrived damaged and I want my money back for the delivery charge at least.", "expected": "billing"}
+{"id": "r-016", "tag": "returns", "difficulty": "hard", "input": "I returned the boots three weeks ago and have heard nothing.", "expected": "returns"}
+{"id": "r-017", "tag": "shipping", "difficulty": "easy", "input": "Do you ship to Norway and what are the customs charges?", "expected": "shipping"}
+{"id": "r-018", "tag": "returns", "difficulty": "hard", "input": "I sent the item back but I've still not been refunded and my statement shows nothing.", "expected": "returns"}
+{"id": "r-019", "tag": "account", "difficulty": "easy", "input": "How do I change the name on my account after getting married?", "expected": "account"}
+{"id": "r-020", "tag": "billing", "difficulty": "easy", "input": "I switched to annual but you still took the monthly payment on the 3rd.", "expected": "billing"}
+{"id": "r-021", "tag": "account", "difficulty": "easy", "input": "Someone changed the email on my account and it wasn't me.", "expected": "account"}
+{"id": "r-022", "tag": "shipping", "difficulty": "easy", "input": "Tracking has said 'label created' for six days. Has this actually been sent?", "expected": "shipping"}
+{"id": "r-023", "tag": "billing", "difficulty": "easy", "input": "My promo code SPRING15 didn't apply at checkout but the money has already been taken.", "expected": "billing"}
+{"id": "r-024", "tag": "account", "difficulty": "hard", "input": "My saved card disappeared from my account and now checkout asks for it every time.", "expected": "account"}
+{"id": "r-025", "tag": "shipping", "difficulty": "easy", "input": "Courier says delivered but there's nothing here and no photo.", "expected": "shipping"}
+{"id": "r-026", "tag": "billing", "difficulty": "easy", "input": "Payment keeps failing with 'do not honour' even though my bank says it's fine on their end.", "expected": "billing"}
+{"id": "r-027", "tag": "account", "difficulty": "easy", "input": "Please delete my account and all my data.", "expected": "account"}
+{"id": "r-028", "tag": "technical", "difficulty": "hard", "input": "I get error 502 when I try to add anything to my basket.", "expected": "technical"}
+{"id": "r-029", "tag": "shipping", "difficulty": "hard", "input": "My return label says it was collected a week ago but nothing has moved since.", "expected": "shipping"}
+{"id": "r-030", "tag": "shipping", "difficulty": "easy", "input": "Can you change the delivery address on order 90417? I move on Friday.", "expected": "shipping"}
+{"id": "r-031", "tag": "technical", "difficulty": "easy", "input": "The size filter shows items that aren't available in that size.", "expected": "technical"}
+{"id": "r-032", "tag": "shipping", "difficulty": "easy", "input": "Need to hold delivery until the 20th, we're away.", "expected": "shipping"}
+{"id": "r-033", "tag": "shipping", "difficulty": "easy", "input": "Only one of the two boxes turned up. The other tracking number doesn't work.", "expected": "shipping"}
+{"id": "r-034", "tag": "technical", "difficulty": "easy", "input": "The app crashes when I open the order history on Android 15.", "expected": "technical"}
+{"id": "r-035", "tag": "billing", "difficulty": "easy", "input": "Can I get a VAT invoice for my last three orders? Company name is Larch & Co.", "expected": "billing"}
+{"id": "r-036", "tag": "account", "difficulty": "easy", "input": "Stop sending me marketing emails, I've unsubscribed twice.", "expected": "account"}
+{"id": "r-037", "tag": "returns", "difficulty": "easy", "input": "Can I return something bought in the sale?", "expected": "returns"}
+{"id": "r-038", "tag": "technical", "difficulty": "easy", "input": "Images on the product page don't load, just grey boxes.", "expected": "technical"}
+{"id": "r-039", "tag": "shipping", "difficulty": "hard", "input": "I paid for next-day and it's now day three.", "expected": "shipping"}
+{"id": "r-040", "tag": "technical", "difficulty": "easy", "input": "Push notifications arrive hours late.", "expected": "technical"}

@@ -1,0 +1,1 @@
+our CLAUDE.md has turned into a junk drawer over the last year and i'm pretty sure the agent ignores half of it now. can you fix it up? repo is {WORKDIR}. don't lose the stuff that's actually useful, some of it we learned the hard way

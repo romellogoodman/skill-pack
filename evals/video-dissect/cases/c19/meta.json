@@ -1,0 +1,6 @@
+{
+  "id": "c19",
+  "category": "dashboard-data",
+  "difficulty": "hard",
+  "why_hard": "A 26-row table is scrolled past in a window that shows ten rows at a time. No frame holds the whole table, frames taken mid-scroll cut rows in half, and consecutive resting positions overlap by four or five rows, so the rows have to be stitched in order with none dropped or doubled. The SKUs are not sequential, so a gap cannot be spotted by numbering, and the user will load the result into a system where one wrong digit is a stock error."
+}

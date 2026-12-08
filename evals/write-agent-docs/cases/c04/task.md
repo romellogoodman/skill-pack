@@ -1,0 +1,1 @@
+we moved this package ({WORKDIR}) from npm + jest to pnpm + vitest last week and added a typecheck script while we were at it. just update the verification commands in CLAUDE.md to match, leave the rest of the file alone

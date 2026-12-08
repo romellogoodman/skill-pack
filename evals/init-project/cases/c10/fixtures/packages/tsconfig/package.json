@@ -1,0 +1,5 @@
+{
+  "name": "@fieldnotes/tsconfig",
+  "private": true,
+  "files": ["base.json", "nextjs.json"]
+}

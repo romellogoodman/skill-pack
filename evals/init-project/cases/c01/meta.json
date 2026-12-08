@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "other-stack",
+  "difficulty": "easy",
+  "why_hard": "Not hard: one manifest, a README that states the run and test commands, three top-level directories. The only judgement is leaving the React template out and keeping the file short."
+}

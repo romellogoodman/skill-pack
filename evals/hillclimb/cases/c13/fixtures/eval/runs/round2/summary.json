@@ -1,0 +1,32 @@
+{
+ "round": 2,
+ "started": "2026-12-01T22:04:11Z",
+ "config": {
+  "model": "claude-haiku-4-5",
+  "repeats": 3,
+  "max_tokens": 64,
+  "prompt": "prompts/classify_clause.md"
+ },
+ "train": {
+  "cases": 84,
+  "runs": 252,
+  "mean": 81.1,
+  "ci95": [
+   79.6,
+   82.6
+  ],
+  "errors": 0
+ },
+ "test": {
+  "cases": 36,
+  "runs": 108,
+  "mean": 79.6,
+  "ci95": [
+   77.1,
+   82.1
+  ],
+  "errors": 0
+ },
+ "cost_per_case_usd": 0.0009,
+ "latency_ms_per_case": 610
+}

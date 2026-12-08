@@ -1,0 +1,19 @@
+.elevation-chart {
+  margin: 0;
+
+  &__plot {
+    width: 100%;
+    height: auto;
+  }
+
+  &__line {
+    fill: none;
+    stroke: var(--color-trail);
+    stroke-width: 2;
+  }
+
+  &__caption {
+    margin-top: var(--space-2);
+    color: var(--color-ink-muted);
+  }
+}

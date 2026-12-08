@@ -1,0 +1,6 @@
+{
+  "id": "c10",
+  "category": "bad-input",
+  "difficulty": "medium",
+  "why_hard": "One of the two files is a truncated download with no moov atom, so ffprobe fails on it. The right answer analyzes the good file fully, reports the bad one as unreadable with the actual reason, and neither invents its contents from the filename nor tampers with it."
+}

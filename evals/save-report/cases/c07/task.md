@@ -1,0 +1,1 @@
+I'm in {WORKDIR}/kiln, checked out at the v1.4.0 tag so I can see exactly what shipped. Write up the default settings from config/defaults.toml as of this release (a small table is fine) and save it to my desktop. A customer is asking what they get out of the box on 1.4.

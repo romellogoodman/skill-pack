@@ -1,0 +1,97 @@
+#!/usr/bin/env python3
+"""Runner helpers for the skill evals.
+
+  hc.py split                      write evals/<skill>/split.json (8 train / 4 test, stratified by difficulty, fixed seed)
+  hc.py prep <variant> [skill...]  snapshot each skill as <variant> and lay out clean run directories
+  hc.py args <variant> [skill...]  print the JSON args for the run workflow
+
+Run directories and skill snapshots live under $HC_ROOT (outside the repo), so
+the system under test works nowhere near the rubrics.
+"""
+import json, os, random, shutil, sys
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parent.parent
+EVALS = REPO / "evals"
+HC = Path(os.environ.get("HC_ROOT", "/private/tmp/claude-501/s/356837363963/scratchpad/hc"))
+REPEATS = 3
+SEED = 20261207
+
+
+def skills(argv):
+    if argv:
+        return argv
+    return sorted(p.name for p in EVALS.iterdir() if (p / "cases").is_dir())
+
+
+def split():
+    """Split cases not yet in split.json. Earlier assignments never change; a
+    later batch of cases is split on its own with the same rule (1 in 3 to test,
+    at least one per difficulty)."""
+    for s in skills([]):
+        out = EVALS / s / "split.json"
+        sp = json.loads(out.read_text()) if out.exists() else {"seed": SEED, "train": [], "test": []}
+        known = set(sp["train"]) | set(sp["test"])
+        new = sorted(c.name for c in (EVALS / s / "cases").iterdir() if c.is_dir() and c.name not in known)
+        if not new:
+            print(f"{s}: no new cases")
+            continue
+        by = {}
+        for c in new:
+            d = json.loads((EVALS / s / "cases" / c / "meta.json").read_text()).get("difficulty", "medium")
+            by.setdefault(d, []).append(c)
+        rng = random.Random(f"{SEED}-{s}-{len(known)}")
+        test = []
+        for d in sorted(by):
+            rng.shuffle(by[d])
+            test.append(by[d].pop())
+        rest = [c for d in sorted(by) for c in by[d]]
+        rng.shuffle(rest)
+        want = round(len(new) / 3)
+        while len(test) < want:
+            test.append(rest.pop())
+        test = test[:want]
+        sp["test"] = sorted(sp["test"] + test)
+        sp["train"] = sorted(sp["train"] + [c for c in new if c not in test])
+        out.write_text(json.dumps(sp, indent=2) + "\n")
+        print(f"{s}: train {len(sp['train'])} / test {len(sp['test'])}")
+
+
+def prep(variant, names):
+    for s in skills(names):
+        vdir = HC / "variants" / s / variant
+        if not vdir.exists():
+            shutil.copytree(REPO / f"{s}-skill", vdir)
+        sp = json.loads((EVALS / s / "split.json").read_text())
+        for c in sp["train"] + sp["test"]:
+            for r in range(1, REPEATS + 1):
+                run = HC / "runs" / s / variant / c / str(r)
+                if run.exists():
+                    shutil.rmtree(run)
+                work = run / "work"
+                fx = EVALS / s / "cases" / c / "fixtures"
+                if fx.is_dir():
+                    shutil.copytree(fx, work, symlinks=True)
+                else:
+                    work.mkdir(parents=True)
+                task = (EVALS / s / "cases" / c / "task.md").read_text().replace("{WORKDIR}", str(work))
+                (run / "TASK.md").write_text(task)
+        print(f"{s}: {variant} ready")
+
+
+def args(variant, names):
+    out = {"hc": str(HC), "evals": str(EVALS), "variant": variant, "repeats": REPEATS, "skills": {}}
+    for s in skills(names):
+        sp = json.loads((EVALS / s / "split.json").read_text())
+        out["skills"][s] = {"train": sp["train"], "test": sp["test"]}
+    print(json.dumps(out))
+
+
+if __name__ == "__main__":
+    cmd = sys.argv[1]
+    if cmd == "split":
+        split()
+    elif cmd == "prep":
+        prep(sys.argv[2], sys.argv[3:])
+    elif cmd == "args":
+        args(sys.argv[2], sys.argv[3:])

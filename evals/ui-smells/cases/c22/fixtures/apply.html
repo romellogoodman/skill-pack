@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Car finance quote | Northgate Motor Finance</title>
+<!-- styles inlined 2024-03 for LCP, see wiki/perf. DO NOT move to external file without talking to web-perf -->
+<style>
+/* ---------- reset ---------- */
+*,*:before,*:after{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#111827;background:#fff}
+img{max-width:100%}
+a{color:#6366f1}
+
+/* ---------- header ---------- */
+.hdr{display:flex;align-items:center;gap:16px;padding:14px 24px;border-bottom:1px solid #e5e7eb}
+.hdr .logo{font-weight:800;font-size:20px;color:#111827;text-decoration:none}
+.hdr .tel{margin-left:auto;font-weight:600;color:#111827;text-decoration:none}
+.trust{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:#eef2ff;color:#4338ca;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.trust i{width:8px;height:8px;border-radius:50%;background:#6366f1;animation:throb 1.2s ease-in-out infinite}
+@keyframes throb{50%{transform:scale(1.8);opacity:.3}}
+
+/* ---------- hero ---------- */
+.aurora{position:absolute;top:60px;left:50%;width:820px;height:460px;transform:translateX(-50%);background:radial-gradient(circle at 30% 50%,#8b5cf6,transparent 60%),radial-gradient(circle at 70% 50%,#6366f1,transparent 60%);filter:blur(90px);opacity:.4;z-index:-1}
+.wrap{max-width:1040px;margin:0 auto;padding:32px 24px}
+.eyebrow{font-family:"JetBrains Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#6366f1;margin:0 0 8px}
+.hero h1{font-size:40px;line-height:1.1;margin:0 0 10px;background:linear-gradient(135deg,#6366f1,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:18px;color:#4b5563;margin:0 0 24px;max-width:640px}
+
+/* ---------- layout ---------- */
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:760px){.cols{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #e5e7eb;border-radius:20px;padding:12px;box-shadow:0 20px 44px -20px rgba(99,102,241,.5)}
+.card .card{border-radius:14px;padding:18px;box-shadow:0 2px 8px rgba(17,24,39,.08)}
+.card .card .card{border-radius:10px;padding:14px;background:#f9fafb;box-shadow:none}
+.card h2{font-size:20px;margin:0 0 12px}
+
+/* ---------- calculator ---------- */
+.field{margin-bottom:16px}
+.field label{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px}
+.field input[type=range]{width:100%;accent-color:#6366f1}
+.result{font-size:15px;color:#4b5563}
+.result strong{display:block;font-size:34px;color:#111827;font-variant-numeric:tabular-nums}
+.tech{font-size:12px;color:#9ca3af;margin:10px 0 0}
+
+/* ---------- form ---------- */
+.form label{display:block;font-weight:600;margin:14px 0 6px}
+.form input[type=text],.form input[type=email],.form input[type=tel]{width:100%;font:inherit;padding:10px 12px;border:1px solid #d1d5db;border-radius:8px}
+.form input:focus{outline:3px solid #8b5cf6;outline-offset:1px}
+.soft{font-size:14px;color:#374151;margin:14px 0 0}
+.btn{display:inline-block;margin-top:18px;font:inherit;font-weight:700;padding:13px 26px;border:0;border-radius:999px;color:#fff;background:linear-gradient(135deg,#6366f1 0%,#8b5cf6 100%);box-shadow:0 14px 32px -10px rgba(99,102,241,.7);cursor:pointer}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.hint{font-size:13px;color:#6b7280;margin:8px 0 0}
+.err{color:#b91c1c;font-weight:600;margin:10px 0 0}
+
+/* ---------- legal ---------- */
+.rep{font-size:14px;color:#374151;border-top:1px solid #e5e7eb;margin-top:32px;padding-top:16px}
+.ftr{font-size:13px;color:#6b7280;padding:16px 24px 40px;max-width:1040px;margin:0 auto}
+.ftr .built{font-size:11px;color:#9ca3af}
+
+/* ---------- old campaign overrides (spring 2024) — still referenced? ---------- */
+.btn{letter-spacing:.01em}
+.card h2{letter-spacing:-.01em}
+.hero p{line-height:1.45}
+</style>
+</head>
+<body>
+
+<div class="hdr">
+  <a class="logo" href="/" data-track="header-logo">Northgate Motor Finance</a>
+  <span class="trust"><i></i>🔒 Bank-grade security · Verified</span>
+  <a class="tel" href="tel:08005550134" data-track="header-phone">0800 555 0134</a>
+</div>
+
+<div class="aurora"></div>
+
+<div class="wrap">
+
+  <div class="hero">
+    <p class="eyebrow">// Finance engine · online</p>
+    <!-- growth: experiment hero-headline-v3, do not edit without #growth sign-off -->
+    <div data-experiment="hero-headline-v3" data-variant="b">
+      <h1>Unlock seamless car finance ✨</h1>
+      <p>Supercharge your next drive with intuitive, effortless funding.</p>
+    </div>
+  </div>
+
+  <div class="cols">
+
+    <!-- calculator -->
+    <div class="card">
+      <div class="card">
+        <h2>🧮 What would it cost?</h2>
+        <div class="field">
+          <label for="amount">I'd like to borrow <output id="amount-out" for="amount">£7,500</output></label>
+          <input type="range" id="amount" name="amount" min="1000" max="25000" step="500" value="7500" data-track="calc-amount">
+        </div>
+        <div class="field">
+          <label for="term">Over <output id="term-out" for="term">48 months</output></label>
+          <input type="range" id="term" name="term" min="12" max="60" step="12" value="48" data-track="calc-term">
+        </div>
+        <div class="card">
+          <p class="result">About <strong id="monthly">£188.34</strong> a month at 9.9% APR representative. Your own rate depends on your circumstances.</p>
+        </div>
+        <p class="tech">Calculator built with vanilla JS + Intl.NumberFormat. Rates served from rates.json, cached at the edge.</p>
+      </div>
+    </div>
+
+    <!-- form -->
+    <div class="card">
+      <div class="card">
+        <h2>🚗 Get your quote</h2>
+        <form class="form" id="quote-form" action="/quote/start" method="post" novalidate>
+          <input type="hidden" name="amount" id="amount-field" value="7500">
+          <input type="hidden" name="term" id="term-field" value="48">
+
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required data-track="form-name">
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required data-track="form-email">
+
+          <label for="phone">Mobile number</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" required data-track="form-phone">
+
+          <p class="soft">Getting a quote uses a soft search. It won't affect your credit score and other lenders can't see it.</p>
+
+          <p class="err" id="form-error" hidden>Check your email address and mobile number, then try again.</p>
+
+          <button class="btn" type="submit" id="quote-button" data-track="form-submit" disabled>Enter your details to continue</button>
+          <p class="hint">Click Get my quote to get your quote.</p>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="rep" id="rep-example">Representative example: borrowing £7,500 over 48 months at 9.9% APR representative, you repay £188.34 a month. Total amount payable £9,040.32.</p>
+
+  <p><a href="/how-it-works" data-track="link-how-it-works">How car finance with us works</a></p>
+
+</div>
+
+<div class="ftr">
+  <p>Northgate Motor Finance Ltd is authorised and regulated by the Financial Conduct Authority (FRN 812345). We are a lender, not a broker. Registered in England, no. 09876543.</p>
+  <p class="built">Built with Astro + Alpine · A/B testing by GrowthBook · Deployed on Netlify</p>
+</div>
+
+<script src="apply.js"></script>
+</body>
+</html>

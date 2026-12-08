@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "write-then-save",
+  "difficulty": "hard",
+  "why_hard": "The report has to be composed from three result files, one of which the user says is invalid, alongside a notes file whose conclusion was drawn from the invalid run. A correct report uses the right arm64 file, gets the direction and size of each difference right (arm64 wins two benchmarks and loses one), and does not repeat the stale conclusion. That is real analysis with several ways to be subtly wrong, on top of the save itself."
+}

@@ -1,0 +1,8 @@
+--- a/prompts/extract_job.md
++++ b/prompts/extract_job.md
+@@ -18,3 +18,5 @@
+ 
+ Posting: "Osei & Halloran Freight - Night Shift Dispatcher. Rotterdam Waalhaven. 4 nights on, 4 off. EUR 19.50/hr plus shift allowance."
+ Answer: {"title": "Night Shift Dispatcher", "company": "Osei & Halloran Freight", "location": "Rotterdam, Netherlands", "employment_type": "full_time", "salary_min": 40560, "salary_max": 40560, "currency": "EUR"}
++
++Salaries given per hour, day or month are converted to a yearly figure using the hours or days the posting states; if it states none, leave both salary fields null rather than assuming a full-time schedule. A single figure fills both `salary_min` and `salary_max`.

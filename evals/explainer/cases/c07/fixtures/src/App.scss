@@ -1,0 +1,59 @@
+:root {
+  --color-bg: #fafaf7;
+  --color-text: #1d1f1c;
+  --color-border: #d8d8d0;
+  --color-accent: #2e6b4f;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, sans-serif;
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 18rem 1fr;
+  min-height: 100vh;
+
+  &__list {
+    border-right: 1px solid var(--color-border);
+    padding: 1rem;
+  }
+
+  &__new {
+    width: 100%;
+    padding: 0.5rem;
+    background: var(--color-accent);
+    color: #fff;
+    border: 0;
+    border-radius: 6px;
+  }
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+
+    &--active {
+      font-weight: 600;
+    }
+  }
+
+  &__status {
+    font-size: 0.8rem;
+    opacity: 0.7;
+  }
+
+  &__editor {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    gap: 0.75rem;
+    padding: 1rem;
+
+    &--empty {
+      place-items: center;
+      opacity: 0.6;
+    }
+  }
+}

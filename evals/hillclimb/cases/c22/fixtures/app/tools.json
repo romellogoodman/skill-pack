@@ -1,0 +1,32 @@
+[
+  {
+    "name": "search_docs",
+    "description": "Search the product documentation and return the best-matching passages.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "query": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "query"
+      ]
+    }
+  },
+  {
+    "name": "open_ticket",
+    "description": "Open a support ticket on the user's behalf.",
+    "input_schema": {
+      "type": "object",
+      "properties": {
+        "summary": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "summary"
+      ]
+    }
+  }
+]

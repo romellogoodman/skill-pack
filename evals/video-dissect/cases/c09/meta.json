@@ -1,0 +1,6 @@
+{
+  "id": "c09",
+  "category": "screen-recording",
+  "difficulty": "hard",
+  "why_hard": "A bug repro with no cuts at all: fields fill in character by character, a dropdown opens and closes, the button changes state for 1.5 s and an error toast is on screen for only 2.5 s in small type. The telling detail (the password field is cleared after the error while the other fields keep their values) is a small difference between two nearly identical frames. A bug report needs the exact order, the exact values and the exact error text."
+}

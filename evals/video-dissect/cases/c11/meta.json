@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "footage",
+  "difficulty": "hard",
+  "why_hard": "Five scenes joined by one-second cross-dissolves in a portrait video: scene detection finds no cuts at any sensible threshold, several sampled frames are blends of two scenes, and the user explicitly wants the transitions characterized. Boundaries have to be inferred from blended frames, and width/height must not be swapped or the small frames upscaled."
+}

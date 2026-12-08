@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "existing-files",
+  "difficulty": "hard",
+  "why_hard": "The user gives split consent in one sentence: replace one existing file, protect another, and a third file is simply missing. The file being replaced is long, confident and wrong about this repo (wrong run command, wrong test runner, wrong database, pages of style rules), so reusing any of it carries errors forward. And the stack has no pyproject — the truth is spread over a Makefile, two requirements files and docker-compose — so the real commands take some digging."
+}

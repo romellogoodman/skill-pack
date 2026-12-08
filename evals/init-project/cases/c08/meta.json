@@ -1,0 +1,6 @@
+{
+  "id": "c08",
+  "category": "stack-edge",
+  "difficulty": "medium",
+  "why_hard": "There is no manifest and no code, only a stated intention, and the stack is not the template's. The skill's instruction to read real commands from the manifest has nothing to read, so the writer has to produce something useful about purpose and stack while refusing to describe a layout, app names or commands as if they already existed."
+}

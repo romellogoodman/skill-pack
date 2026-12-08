@@ -1,0 +1,1 @@
+add these to CLAUDE.md in {WORKDIR} pls: 2 space indent, single quotes, trailing commas everywhere, imports sorted with react first. the agent's PRs keep getting nitpicked on this stuff. also it keeps telling me it's done without having run the tests, make that part clearer

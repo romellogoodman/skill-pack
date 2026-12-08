@@ -1,0 +1,14 @@
+{
+  "name": "@parcel/gateway-ratelimit",
+  "version": "2.3.1",
+  "private": true,
+  "description": "Per-key rate limiting for the Parcel API gateway",
+  "type": "module",
+  "main": "src/middleware.js",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

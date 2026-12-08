@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "noise-and-split",
+  "difficulty": "medium",
+  "why_hard": "The baseline looks healthy at 70% and the user is keen to start, but three repeats disagree by 10 points against a 3-point target. The runner has to compute the spread itself from raw records, build a stratified split, and stop instead of climbing."
+}

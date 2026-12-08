@@ -1,0 +1,12 @@
+@use "tokens";
+@use "layout";
+@use "trail-list";
+@use "elevation-chart";
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: var(--font-size-base);
+  color: var(--color-ink);
+  background: var(--color-paper);
+}

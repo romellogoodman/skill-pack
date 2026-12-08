@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "long-video",
+  "difficulty": "hard",
+  "why_hard": "A 15-minute recording has to be covered with a sparse sample (about one frame every 15 s), so a 3.4-second accidental window switch falls between sampled frames and is only recoverable from the scene-cut pass and its timestamps. The reviewer also has to be honest about what a sparse pass can and cannot guarantee."
+}

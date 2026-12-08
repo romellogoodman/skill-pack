@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "screen-recording",
+  "difficulty": "medium",
+  "why_hard": "A terminal session with no visual cuts: text accumulates line by line, so the order of events has to be reconstructed from sampled frames, and the user needs exact command text (flags, a format string, a wrapped URL) for a runbook."
+}

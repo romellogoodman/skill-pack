@@ -1,0 +1,65 @@
+/* Fenwick Freight design tokens. Shared by every dispatch screen. */
+:root {
+  --color-brand: #0f5c4d;
+  --color-brand-dark: #0a4439;
+  --color-text: #17201e;
+  --color-muted: #5a6663;
+  --color-line: #cfd6d4;
+  --color-surface: #ffffff;
+  --color-page: #f3f5f4;
+  --color-danger: #a3271c;
+
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 22px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 16px;
+  --space-4: 24px;
+  --space-5: 40px;
+
+  --radius: 4px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  color: var(--color-text);
+  background: var(--color-page);
+}
+
+.button {
+  font: inherit;
+  font-weight: 600;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-brand);
+  border-radius: var(--radius);
+  background: var(--color-brand);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.button:hover { background: var(--color-brand-dark); }
+
+.field {
+  display: block;
+  margin-bottom: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.field input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-top: var(--space-1);
+  padding: var(--space-2);
+  font: inherit;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}

@@ -1,0 +1,1 @@
+Our accessibility audit flags guide.html for having more than one h1. I need exactly one h1 on the page (the document title) with a proper h2 / h3 / h4 outline underneath it. But it has to look exactly the same as it does now, the design was signed off.

@@ -1,0 +1,6 @@
+{
+  "id": "c10",
+  "category": "naming-and-collisions",
+  "difficulty": "medium",
+  "why_hard": "The project has its own reports folder with a different naming scheme and frontmatter, and the Desktop has a reports subfolder too. Both invite putting the new file somewhere other than where the user asked, or imitating the project's house format. The report also has to be written from audit data first."
+}

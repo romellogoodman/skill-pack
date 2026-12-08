@@ -1,0 +1,1 @@
+we ended up with both a CLAUDE.md and an AGENTS.md in {WORKDIR} (half the team moved to codex, the rest still use claude code) and the two have drifted apart. can you sort it out so we only have to maintain one?
