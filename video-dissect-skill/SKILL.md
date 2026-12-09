@@ -23,7 +23,7 @@ ffprobe -v error -show_entries format=duration -of csv=p=0 "$VIDEO_PATH"
 ffprobe -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,codec_name -of csv=p=0 "$VIDEO_PATH"
 ```
 
-Report the video duration, resolution, framerate, and codec.
+The duration sets the sample rate below. Mention resolution, frame rate or codec only when they bear on what the user asked.
 
 ### Step 2: Pick an output directory
 
@@ -56,20 +56,18 @@ The printed `pts_time` values are the cut times in seconds, in order (`cut_0001.
 
 ### Step 4: View frames
 
-Read frames in batches of 10 using the Read tool. Read every cut frame, and every sample frame for short videos (< 40 frames). For longer videos, read every Nth sample frame for coverage, then go back to the frames either side of anything that changed.
+Read every cut frame, and every sample frame for short videos (< 40 frames). For longer videos, read every Nth sample frame for coverage, then go back to the frames either side of anything that changed.
 
 ### Step 5: Produce the breakdown
 
-Write a structured breakdown with:
+Shape the breakdown to the video and the question. Group consecutive similar frames into scenes, bounded by the cut times where there are cuts. A typical breakdown of a screen recording or demo looks like:
 
-1. **Video metadata** — duration, resolution, fps, codec, frames extracted (sample + cuts)
-2. **Scene-by-scene analysis** — group consecutive similar frames into scenes, bounded by the cut times where there are cuts. For each scene:
-   - Time range
-   - What's visible on screen
-   - Any text, UI elements, data, or interactions shown
-   - What changed from the previous scene
-3. **Key content extracted** — any readable text, data tables, code, URLs, or other structured information visible in the frames. Reproduce these in full where possible.
-4. **Summary** — a concise description of what the video shows overall
+1. **Overview** — length and what was extracted (sample + cuts)
+2. **Scene by scene** — time range, what's on screen, any text, UI, data or interactions, and what changed from the previous scene
+3. **Key content** — readable text, tables, code, URLs, reproduced in full where possible
+4. **Summary** — what the video shows overall
+
+A talk might instead be a list of slides with their titles and points, footage a list of shots, and a narrow question ("what error appears at the end?") a direct answer with the frames that show it.
 
 ### Notes
 
