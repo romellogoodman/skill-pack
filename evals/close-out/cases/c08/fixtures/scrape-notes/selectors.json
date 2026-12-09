@@ -1,0 +1,4 @@
+{
+  "episode": "[data-testid=episode-title]",
+  "notes": "[data-testid=episode-notes]"
+}

@@ -1,0 +1,8 @@
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "origin"]
+	url = /private/tmp/claude-501/s/223222691479/scratchpad/skill-pack-unhobble/evals/close-out/cases/c01/fixtures/tally

@@ -1,0 +1,7 @@
+{
+  "name": "signal-core",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}

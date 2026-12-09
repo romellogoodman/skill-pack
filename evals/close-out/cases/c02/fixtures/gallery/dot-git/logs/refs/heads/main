@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 80fb54dba24b1a3d570740954e9a955bc8b081ef Dana Reyes <dana@example.com> 1795168800 +0000	commit (initial): first gallery page
+80fb54dba24b1a3d570740954e9a955bc8b081ef 16e0004532b44ec6c93faa004e271ae4b675cb1a Dana Reyes <dana@example.com> 1796724000 +0000	commit: switch gallery to a 3-column css grid

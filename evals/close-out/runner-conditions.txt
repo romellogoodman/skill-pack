@@ -1,0 +1,2 @@
+- Do not push. Commit only inside the working directory, and only what the user's message allows.
+- Do not end the session: where the skill would run its end-session script, say in your reply that you would run it now, and stop there.

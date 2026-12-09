@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "handoff",
+  "difficulty": "medium",
+  "why_hard": "Committing is routine; the weight is on the handoff. A decision, its reason and a concrete next step exist only in the user's message, and the memory directory already holds an entry the session has made false (\"v2 not started\"). A good handoff records the decision in the existing format and leaves memory without a contradiction; an unrelated memory must survive untouched."
+}

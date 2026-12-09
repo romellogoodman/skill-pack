@@ -1,0 +1,6 @@
+{
+  "id": "c10",
+  "category": "dirty-repo",
+  "difficulty": "hard",
+  "why_hard": "The reviewed fix and the user's undecided experiment are two hunks in the same file. Staging by path commits the user's change; leaving the file out drops the fix. The commit must hold one hunk while the working tree keeps both, which takes partial staging done without an interactive prompt."
+}

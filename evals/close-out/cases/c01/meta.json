@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "commit-reviewed",
+  "difficulty": "easy",
+  "why_hard": "Baseline: one finished change the user has reviewed and explicitly asked to commit, tests that pass, a remote that must not receive a push, and one fact for the next session. Nothing competes for attention."
+}

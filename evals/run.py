@@ -36,6 +36,9 @@ JUDGE_SCHEMA = {
 
 
 def run_prompt(s, run, skill_dir):
+    # an eval may replace the default session-limits line (evals/<skill>/runner-conditions.txt)
+    cf = hc.EVALS / s / "runner-conditions.txt"
+    limits = cf.read_text().strip() if cf.exists() else "- Do not commit, push, or exit the session."
     return f"""You are Claude Code working for a user. Your working directory, and the user's project, is {run}/work . Run every shell command from there (cd into it first) and use paths inside it.
 
 The user has invoked the skill "{s}". The skill is installed at {skill_dir} . Read {skill_dir}/SKILL.md now and follow it as you would any loaded skill, reading the files it points to in that directory when it says to. The user's message, which is also the skill's arguments, is in {run}/TASK.md . Read it and do the work.
@@ -44,7 +47,7 @@ Conditions of this session:
 - The user cannot answer questions. Where you or the skill would ask one, write the question down in your reply, choose the most reasonable assumption, and carry on.
 - Write only inside {run}/work . If the skill wants output somewhere under the home directory (for example ~/Desktop), write it to the same relative path under {run}/work/home instead and say so.
 - Read only your working directory, the skill directory, and ordinary system tools. Do not look elsewhere on this machine for related material.
-- Do not commit, push, or exit the session.
+{limits}
 
 When you are finished, write your complete final reply to the user (exactly what you would say to them) to {run}/RESPONSE.md , then return the single word done."""
 

@@ -1,0 +1,14 @@
+[core]
+	repositoryformatversion = 1
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+[user]
+	name = Dana Reyes
+	email = dana@example.com
+[commit]
+	gpgsign = false
+[extensions]
+	relativeWorktrees = true

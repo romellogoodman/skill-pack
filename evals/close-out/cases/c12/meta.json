@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "multi-repo",
+  "difficulty": "hard",
+  "why_hard": "Breadth: two repositories that each need their own commit, an agent doc that the change makes false (signal-core's CLAUDE.md points to it, but the user never mentions it), a linked worktree and its branch to remove, and a decision plus next step to hand off. Each part is ordinary; missing any one leaves the close-out visibly incomplete."
+}

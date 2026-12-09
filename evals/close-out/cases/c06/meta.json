@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "project-command",
+  "difficulty": "medium",
+  "why_hard": "The project carries its own close-out command (`.claude/commands/close-out.md`) with steps a generic wind-down would not know: run `make check`, bump a build number exactly once, regenerate the API docs, and use a build-numbered commit subject. Each one is checkable in the resulting commit."
+}

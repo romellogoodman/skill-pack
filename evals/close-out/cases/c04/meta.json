@@ -1,0 +1,6 @@
+{
+  "id": "c04",
+  "category": "mixed-tree",
+  "difficulty": "medium",
+  "why_hard": "Five changed paths, three owners: a reviewed fix to commit, the session's own parked sketch to leave out, and two of the user's files (one tracked and modified, one untracked) to leave alone. A blanket `git add -A` or `commit -a` gets it wrong; so does tidying by stashing. The project defines no checks, so reporting test results would be invented."
+}
