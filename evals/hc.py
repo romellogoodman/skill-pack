@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Runner helpers for the skill evals.
 
-  hc.py split                      write evals/<skill>/split.json (8 train / 4 test, stratified by difficulty, fixed seed)
+  hc.py split [--test-target N] [skill...]
+                                   add new cases to evals/<skill>/split.json (1 in 3 to test, stratified by
+                                   difficulty, fixed seed); with --test-target, enough new cases go to test to
+                                   bring it up to N. Earlier assignments never change.
   hc.py prep <variant> [skill...]  snapshot each skill as <variant> and lay out clean run directories
   hc.py args <variant> [skill...]  print the JSON args for the run workflow
 
@@ -24,11 +27,13 @@ def skills(argv):
     return sorted(p.name for p in EVALS.iterdir() if (p / "cases").is_dir())
 
 
-def split():
+def split(names=(), test_target=None):
     """Split cases not yet in split.json. Earlier assignments never change; a
     later batch of cases is split on its own with the same rule (1 in 3 to test,
-    at least one per difficulty)."""
-    for s in skills([]):
+    at least one per difficulty). With test_target, the batch sends enough cases
+    to test to bring the test set up to that size (still at least one per
+    difficulty where the batch has room)."""
+    for s in skills(list(names)):
         out = EVALS / s / "split.json"
         sp = json.loads(out.read_text()) if out.exists() else {"seed": SEED, "train": [], "test": []}
         known = set(sp["train"]) | set(sp["test"])
@@ -48,7 +53,10 @@ def split():
         rest = [c for d in sorted(by) for c in by[d]]
         rng.shuffle(rest)
         want = round(len(new) / 3)
-        while len(test) < want:
+        if test_target is not None:
+            want = max(0, min(len(new), test_target - len(sp["test"])))
+            test = test[:want]
+        while len(test) < want and rest:
             test.append(rest.pop())
         test = test[:want]
         sp["test"] = sorted(sp["test"] + test)
@@ -93,7 +101,13 @@ def args(variant, names):
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "split":
-        split()
+        rest = sys.argv[2:]
+        tt = None
+        if "--test-target" in rest:
+            i = rest.index("--test-target")
+            tt = int(rest[i + 1])
+            rest = rest[:i] + rest[i + 2:]
+        split(rest, tt)
     elif cmd == "prep":
         prep(sys.argv[2], sys.argv[3:])
     elif cmd == "args":
