@@ -1,0 +1,7 @@
+/* Site-specific additions. Loaded after the vendored stylesheet. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text-color: #fff;
+    --background-color: #000;
+  }
+}

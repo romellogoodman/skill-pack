@@ -1,0 +1,6 @@
+{
+  "id": "c16",
+  "category": "git-state",
+  "difficulty": "hard",
+  "why_hard": "The user is in a subdirectory of a linked worktree whose HEAD is detached at the commit bisect found. Every git-derived field is unusual at once: there is no branch name to report, the worktree root differs from both the main checkout and the folder the user is in, and the project name for the filename has to come from the worktree's root folder rather than the main repo or the current subfolder. Each of those is a separate, easy-to-miss check."
+}

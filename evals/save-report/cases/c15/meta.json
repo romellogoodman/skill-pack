@@ -1,0 +1,6 @@
+{
+  "id": "c15",
+  "category": "naming-and-collisions",
+  "difficulty": "medium",
+  "why_hard": "Both halves of the filename come from text that is not filename-safe: a project folder with capitals and underscores, and a dictated title with an em dash and an ampersand. The filename must reduce both to a clean lowercase slug while the frontmatter keeps the title and the folder path exactly as they are. Last week's note, with a near-identical name, is already on the Desktop."
+}

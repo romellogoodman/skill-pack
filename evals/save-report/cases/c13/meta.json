@@ -1,0 +1,6 @@
+{
+  "id": "c13",
+  "category": "pasted-report",
+  "difficulty": "easy",
+  "why_hard": "A pasted report in an ordinary git repo on a non-default branch, with one unrelated file already on the Desktop. The only wrinkle is that the report's own body contains `---` rules and a fenced code block, which must come through unchanged and must not be confused with the frontmatter fences."
+}

@@ -1,0 +1,1 @@
+This is my December letter to the allotment society members (letter-december.md). This time I'd like to send them a link to a proper web page rather than an email, and I want it to look like a page from a printed book. The Proportional Web style, please. Save it as letter-december.html in the same folder.

@@ -1,0 +1,6 @@
+{
+  "id": "c14",
+  "category": "write-then-save",
+  "difficulty": "medium",
+  "why_hard": "The report has to be written from an npm audit file first. The counts are in the metadata block, but the fix details are split across nested `fixAvailable` values that are sometimes `true`, sometimes `false` and sometimes an object naming a different package (the esbuild fix is a vite major). The repo is on a branch whose name contains a slash, and last month's report with a near-identical name sits on the Desktop and must be left alone."
+}

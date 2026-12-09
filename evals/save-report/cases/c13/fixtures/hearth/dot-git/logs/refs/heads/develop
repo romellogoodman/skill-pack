@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 d10cea91a4e1c17cd3d97914c54318f4aea5a0ae Priya Nandakumar <priya@example.com> 1796794312 -0500	branch: Created from HEAD
+d10cea91a4e1c17cd3d97914c54318f4aea5a0ae 80e0c6801657cc74885464b2143afd2b6e7e3434 Priya Nandakumar <priya@example.com> 1794477720 +0000	commit: Upgrade to Django 5.2, move to STORAGES setting

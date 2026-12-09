@@ -1,0 +1,1 @@
+A few readers on phones say the justified text on my essay page (index.html) leaves big gaps between words. Can you switch the body text to ragged right instead? And while you're in there, make the lines a little shorter: around 60 characters instead of the current 66. Everything else about the look should stay exactly as it is.

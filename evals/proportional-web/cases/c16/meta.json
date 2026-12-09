@@ -1,0 +1,6 @@
+{
+  "id": "c16",
+  "category": "existing-project",
+  "difficulty": "hard",
+  "why_hard": "Four linked pages instead of one, so the stylesheet paths and the contents links have to resolve from wherever each page ends up. Markdown footnotes have to be turned into margin asides placed directly after the paragraph that held each reference, which means moving text from the bottom of the file to the middle and leaving no endnote copy behind. Chapter 2 opens with an attributed epigraph that needs blockquote and footer markup without typed quote marks. Across all of it no word of the author's text may change."
+}

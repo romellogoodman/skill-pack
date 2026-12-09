@@ -1,6 +1,6 @@
 # Eval: proportional-web skill
 
-Twelve cases for hillclimbing `proportional-web-skill/` (typeset prose as an HTML page with Oskar Wickström's The Proportional Web stylesheet). Built following `hillclimb-skill/references/eval-design.md`.
+Sixteen cases for hillclimbing `proportional-web-skill/` (typeset prose as an HTML page with Oskar Wickström's The Proportional Web stylesheet). Built following `hillclimb-skill/references/eval-design.md`.
 
 ## What it measures
 
@@ -22,7 +22,7 @@ Each case directory has:
 - `rubric.md`: 6 to 8 numbered true/false claims for the judge, followed by ground truth and judging notes. The runner never sees it.
 - `meta.json`: id, category, difficulty, and why the case is hard.
 
-A runner (Sonnet) gets the working directory and the task, reads the skill and follows it, and writes its reply to `RESPONSE.md` beside the working directory. A judge (Opus) reads the task, the response, the working directory and the rubric and marks each claim pass or fail with evidence. Score for a case is the fraction of claims passed.
+A runner (Sonnet in round 0; Opus 5.5 from 2026-12-09, see `evals/hillclimb-log.md`) gets the working directory and the task, reads the skill and follows it, and writes its reply to `RESPONSE.md` beside the working directory. A judge (Opus) reads the task, the response, the working directory and the rubric and marks each claim pass or fail with evidence. Score for a case is the fraction of claims passed.
 
 No case needs the network. Pandoc is not installed in the run environment; c06's user mentions it conditionally, and no rubric requires pandoc output.
 
@@ -42,8 +42,14 @@ No case needs the network. Pandoc is not installed in the run environment; c06's
 | c10 | adaptation | hard | One h1 only, same appearance (shift heading levels with an override sheet) |
 | c11 | typeset-prose | medium | German essay, text must stay exactly as written |
 | c12 | existing-project | hard | Re-typeset a 2009 table-layout CMS export, dropping site chrome |
+| c13 | typeset-prose | easy | Society newsletter letter from Markdown: byline, dated list, link, scene break |
+| c14 | review | medium | Review and fix in place a chapter page with five contract problems, list the changes |
+| c15 | adaptation | medium | Ragged right and a 60ch measure on an existing page, nothing else changed |
+| c16 | existing-project | hard | Web edition of a three-chapter book: title page with contents, footnotes as margin asides |
 
-Five categories; 3 easy, 5 medium, 4 hard, interleaved.
+Five categories; 4 easy, 7 medium, 5 hard, interleaved.
+
+c13 to c16 were added later as a second batch, to grow the held-out test set. They follow the same rules as the first twelve (synthesized from the skill text, original fixture text, not run against any model while written, not chosen for expected failure). Only these four new cases are to be split; the train/test assignments of c01 to c12 in `split.json` are unchanged.
 
 ## How the cases were chosen
 
@@ -67,7 +73,7 @@ Fixtures are original text written for this eval. The three images are small ffm
 - **Artifact publishing is untested.** The skill has a branch for publishing as an Artifact (inline assets, mandatory dark mode, the artifact page contract). No case exercises it because the runner cannot publish.
 - **Offline fonts are untested.** Self-hosting Alegreya needs font files that cannot be fetched without the network.
 - **No interaction.** Where the skill says to ask the user (c08), the runner states a question and proceeds on an assumption. The eval checks that the assumption was surfaced, not whether the skill leads to a good clarifying exchange.
-- **Synthetic, English-heavy inputs.** Twelve cases written by one author from the skill text, not sampled from real use. One non-English case (German). Real requests will be messier, longer, and distributed differently; long documents (a whole book chapter of several thousand words) are absent to keep runs cheap, so truncation and summarising under length pressure are under-sampled.
+- **Synthetic, English-heavy inputs.** Sixteen cases written by one author from the skill text, not sampled from real use. One non-English case (German). Real requests will be messier, longer, and distributed differently; long documents (a whole book chapter of several thousand words) are absent to keep runs cheap, so truncation and summarising under length pressure are under-sampled.
 - **Review precision is not scored.** c03 checks that the seven seeded defects are found and located. A review that also raises false alarms loses nothing.
 - **Scope cases lean on the response text.** c04 and c09 judge the reply's content (declined, gave a reason, offered an alternative). Those claims are more judge-dependent than the file checks, and with no fixtures c04 has two claims that pass trivially when nothing is written.
 - **Shared claims correlate.** Most cases include an install/sha claim and a fidelity claim. A single systematic habit (for example always linking `index.css` from the wrong relative path) moves many cases at once, so per-case scores are not independent samples.

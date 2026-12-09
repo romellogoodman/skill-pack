@@ -1,0 +1,3 @@
+def render(scene): ...
+# clamp scale
+# png export

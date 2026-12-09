@@ -1,0 +1,1 @@
+I'm in {WORKDIR}/ferry-app. The December npm audit output is in audit/npm-audit.json. Write me a short summary of it and save it to my desktop next to last month's: how many vulnerabilities at each severity, the critical and high ones with whether a fix is available for each, and which fixes would need a major version bump.

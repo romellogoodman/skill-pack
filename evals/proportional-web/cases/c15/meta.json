@@ -1,0 +1,6 @@
+{
+  "id": "c15",
+  "category": "adaptation",
+  "difficulty": "medium",
+  "why_hard": "Two small changes to a page that already uses the stylesheet. Both are one-line overrides once you know the stylesheet's custom property for the measure and its p rule, but they have to go in a separate sheet loaded after the vendored one (the vendored files must stay pristine), and nothing else about the look may move: no fonts, sizes, hyphenation or spacing changes slipped in alongside."
+}

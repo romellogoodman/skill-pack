@@ -1,8 +1,8 @@
 # save-report eval
 
-Twelve cases for hillclimbing `save-report-skill/`. Each case is a user
+Sixteen cases for hillclimbing `save-report-skill/`. Each case is a user
 message asking for a report to be saved to the Desktop, a small project to
-run it in, and a rubric of 7 or 8 true/false claims about the file that
+run it in, and a rubric of 7 to 9 true/false claims about the file that
 results.
 
 ## What it measures
@@ -47,6 +47,20 @@ for failures; nobody ran the skill on these cases while writing them.
 | c10 | naming-and-collisions | medium | Project has its own `docs/reports/` convention and the Desktop has a `reports/` folder |
 | c11 | yaml-escaping | hard | Working folder named `Q3 "final" numbers` |
 | c12 | write-then-save | hard | Comparison written from three result files, one superseded, plus a stale note |
+| c13 | pasted-report | easy | Pasted report containing `---` rules and a code block, repo on branch `develop` |
+| c14 | write-then-save | medium | npm audit summary (counts, fix availability, major bumps), branch with a slash, last month's report on the Desktop |
+| c15 | naming-and-collisions | medium | Folder `Field_Notes_2026` and a dictated title with an em dash and `&`; last week's note on the Desktop |
+| c16 | git-state | hard | Subdirectory of a linked worktree with HEAD detached at a bisect result |
+
+c13 to c16 were added later as a second batch, to grow the held-out test
+set. They were synthesized the same way as the first twelve and were not run
+against any model while written. Only these four new cases are to be split;
+the train/test assignments of c01 to c12 in `split.json` are unchanged.
+Because the skill is expected to move from a prose recipe to a helper
+script, their rubrics judge only the resulting file (path, name, parsed
+frontmatter values, body, untouched neighbours), not how it was produced:
+frontmatter is checked by its YAML-parsed values rather than its quoting
+style, and pasted bodies are checked with a sha256 of the body text.
 
 Hard cases are hard for a person too, and each `meta.json` says why: several
 easily-confused paths (c05), bookkeeping across two files and their
@@ -61,17 +75,12 @@ by the fixture, not by whatever the harness calls the working directory;
 each task says which folder the user is "in". Existing Desktop contents are
 at `fixtures/home/Desktop/`.
 
-Nine fixtures (c02, c03, c05, c06, c07, c08, c09, c10, c12) contain real git
-repositories, `.git` directories included. c05's linked worktree was made
-with `git worktree add --relative-paths`, so it survives being copied
+Twelve fixtures (c02, c03, c05, c06, c07, c08, c09, c10, c12, c13, c14, c16)
+contain git repositories, stored with a `dot-git` folder in place of `.git` (git will not store a nested `.git`); `hc.py prep` renames it back in each run's copy. c05's and c16's linked worktrees were
+made with `git worktree add --relative-paths`, so it survives being copied
 (checked with `shutil.copytree`); it needs git 2.48 or later to read.
 
-**Committing this folder:** git will not store a `.git` directory nested
-inside another repository. `git add evals/` records those fixtures as empty
-gitlinks, and a fresh clone would get projects with no history. Before
-committing, either pack each repo (`git bundle` or a tarball) and have the
-harness unpack it, or keep the fixtures out of version control and rebuild
-them. They were built by a script that used fixed author names and dates;
+They were built by a script that used fixed author names and dates;
 the commit hash in c07's rubric (`b861d3b`) depends on those, and the rubric
 tells the judge to confirm it with `git rev-parse --short HEAD` instead of
 trusting the number.
@@ -116,6 +125,6 @@ trusting the number.
   filesystem that allows `"` in folder names (c11), and `ruby` for parsing
   YAML since PyYAML is absent. One-line confirmation, and the allowed-tools
   restriction in the skill's frontmatter, are not checked.
-- **Twelve cases, three repeats.** Enough to see a large change, not a
+- **Sixteen cases, three repeats.** Enough to see a large change, not a
   small one; with a 4-case test split a single claim is about 3% of the
   test score.

@@ -1,0 +1,5 @@
+0000000000000000000000000000000000000000 837bec153dabd6434c6d95bdf90dc9036fc269be Priya Nandakumar <priya@example.com> 1794737100 +0000	commit (initial): Renderer skeleton
+837bec153dabd6434c6d95bdf90dc9036fc269be 48dd613032b1513d3f13119b3deac6239eacf39f Priya Nandakumar <priya@example.com> 1794823560 +0000	commit: Clamp scene scale
+48dd613032b1513d3f13119b3deac6239eacf39f fc60bfe267fece0a1044439d3806e1394b7111df Priya Nandakumar <priya@example.com> 1794910020 +0000	commit: Keep hairline strokes at least 1px
+fc60bfe267fece0a1044439d3806e1394b7111df b11ebc93256a608d81fd9888bb93b8cf27f9c962 Priya Nandakumar <priya@example.com> 1794996480 +0000	commit: Round stroke widths to whole pixels
+b11ebc93256a608d81fd9888bb93b8cf27f9c962 10ea3356cfadb811b0cb8ce3d22305d73f486ee4 Priya Nandakumar <priya@example.com> 1795082940 +0000	commit: PNG export
