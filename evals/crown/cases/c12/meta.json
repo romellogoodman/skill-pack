@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "page-geometry",
+  "difficulty": "hard",
+  "why_hard": "The literal CSS (margin-inside 0.6in) is exactly wrong here, because the stripped decoy page flips which pages Prince thinks are left and right. The runner must know or discover the parity shift, and the only way to confirm the result is to measure text positions on the rendered pages: the PDF looks equally plausible either way at a glance."
+}

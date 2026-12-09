@@ -1,0 +1,11 @@
+{
+  "name": "book-small-hours",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Small Hours \u2014 a quarter-letter zine",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:raw": "node scripts/build.mjs --raw"
+  }
+}

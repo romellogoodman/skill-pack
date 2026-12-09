@@ -1,0 +1,1 @@
+{WORKDIR}/book-harbour-lights is going to be saddle-stitched and the text sits too close to the fold. Give it 0.6in on the binding side and 0.4in on the outside edge, with the top and bottom margins left as they are. Rebuild it.

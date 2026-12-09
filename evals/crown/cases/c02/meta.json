@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "page-count",
+  "difficulty": "easy",
+  "why_hard": "The fix is three blank pages before the back cover, and the build script's own warning says where they go. Mistakes it catches: padding to 16, putting blanks after the back cover or inside the text, or squeezing the type or margins to reach 8 when the user said to keep the design."
+}

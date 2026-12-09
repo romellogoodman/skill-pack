@@ -1,0 +1,1 @@
+The page numbers in {WORKDIR}/book-paper-boats are off by one. The introduction is the third page of the zine but it has a 4 printed at the bottom, the hat boat page says 5, and so on. Fix it and rebuild.

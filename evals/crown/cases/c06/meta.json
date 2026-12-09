@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "prince-css",
+  "difficulty": "medium",
+  "why_hard": "The symptom is in the folios but the cause is a page that does not exist in the finished PDF. A runner has to connect the stripped decoy to Prince's page counter. The obvious shortcut, deleting the decoy, makes the numbers right and the cover wrong, and hard-coding offsets per page breaks the next time content moves."
+}

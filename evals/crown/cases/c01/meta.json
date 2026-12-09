@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "content-edit",
+  "difficulty": "easy",
+  "why_hard": "Three literal text edits in three Markdown files and a rebuild. The only traps are editing the wrong place (the rendered HTML in dist/ or the old snapshot instead of src/content), turning the two-line back cover into one line, and overwriting or deleting the previous print run's snapshot."
+}

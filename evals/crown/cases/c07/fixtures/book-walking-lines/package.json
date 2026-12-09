@@ -1,0 +1,11 @@
+{
+  "name": "book-walking-lines",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Walking Lines \u2014 a zine built with crown and PrinceXML",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:raw": "node scripts/build.mjs --raw"
+  }
+}

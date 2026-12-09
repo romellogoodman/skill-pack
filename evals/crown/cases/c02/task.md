@@ -1,0 +1,1 @@
+{WORKDIR}/book-rain-notes: the build keeps warning that it's not a multiple of 4 pages. I want to take it to the copy shop on Friday, so please make it print-ready. Keep the writing and the design exactly as they are.

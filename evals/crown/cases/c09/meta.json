@@ -1,0 +1,6 @@
+{
+  "id": "c09",
+  "category": "imposition",
+  "difficulty": "hard",
+  "why_hard": "Two kinds of reasoning. The page count: the cheapest way to fold 13 pages is 12, by noticing the existing blank, not 16 by padding. The folio map: saddle-stitch pairing has to be worked out (or read off the invariant that each folio's pages sum to last+first) with no imposition tool available offline, and it has to match the count that was actually built."
+}

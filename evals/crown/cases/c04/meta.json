@@ -1,0 +1,6 @@
+{
+  "id": "c04",
+  "category": "content-order",
+  "difficulty": "medium",
+  "why_hard": "The quoted order looks right at a glance and its effect, a page after the back cover, points away from the frontmatter. The tempting wrong fixes are renaming the file, giving it a large order, or renumbering every chapter, each of which either fails or changes files the user did not ask about."
+}

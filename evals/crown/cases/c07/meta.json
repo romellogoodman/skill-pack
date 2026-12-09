@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "page-geometry",
+  "difficulty": "medium",
+  "why_hard": "Two steps, and the second is invisible unless the runner rebuilds and counts. First it must see that the stylesheet's own @page overrides the config. Then it must notice that the larger page shortens the book from 12 to 11 pages and add a blank before the back cover. A runner that stops when the page size is right leaves a book that will not fold."
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c10",
+  "category": "new-book",
+  "difficulty": "medium",
+  "why_hard": "Starting from nothing means making every structural choice: copy and trim the kit, set the trim in the stylesheet's @page (not the config), lay out exactly 8 pages, keep a sacrificial first page so Prince's logo is stripped, and fit each saying on a 3.67 in page without overflow. Several of these fail silently: a wrong trim still builds, and a missing decoy only shows as a small logo on the cover."
+}

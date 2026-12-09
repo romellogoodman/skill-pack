@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "design-edit",
+  "difficulty": "hard",
+  "why_hard": "The requested change is two CSS values, but it has a knock-on effect (the book grows from 12 to 13 pages) that only shows if the runner rebuilds and counts. It also has a trap: the @page margins look backwards and are meant to be. A runner that tidies them while it is in the stylesheet moves the gutter to the wrong edge, and only a rendered measurement shows it."
+}

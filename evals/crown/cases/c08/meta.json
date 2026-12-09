@@ -1,0 +1,6 @@
+{
+  "id": "c08",
+  "category": "page-count",
+  "difficulty": "hard",
+  "why_hard": "The page count after inserting the section is only knowable by building, and the user overrides the usual placement of padding (blanks before the back cover) with their own: before the colophon, which must sit on the inside back cover. The runner has to insert the text verbatim, build, count, place two blanks by order value between the new section and the colophon, and rebuild to confirm."
+}

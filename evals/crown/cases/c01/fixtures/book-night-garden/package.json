@@ -1,0 +1,11 @@
+{
+  "name": "book-night-garden",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Night Garden \u2014 a quarter-letter zine about moths, built with crown and PrinceXML",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:raw": "node scripts/build.mjs --raw"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "decoy-page",
+  "difficulty": "medium",
+  "why_hard": "The user asks for something that sounds reasonable (remove a blank page that wastes paper) and is wrong: the right outcome is no change plus an explanation and a pointer to the stripped file. A runner that acts on the literal request deletes the decoy and puts the Prince logo on the cover; one that only reassures may still tell the user to print dist/book.pdf."
+}

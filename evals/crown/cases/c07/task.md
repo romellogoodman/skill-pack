@@ -1,0 +1,1 @@
+I want {WORKDIR}/book-walking-lines to be a half-letter book now, 5.5 × 8.5 inches. I already changed the page size in crown.config.js, but the PDF still comes out quarter-letter. Make it half-letter and ready to print, and rebuild.

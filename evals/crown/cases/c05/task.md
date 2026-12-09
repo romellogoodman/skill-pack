@@ -1,0 +1,1 @@
+I'm taking {WORKDIR}/book-quiet-machines to the copy shop tomorrow. I opened dist/book.pdf to check it and page 1 is blank apart from a little purple logo in the corner. There's also a basically empty file called src/content/000-decoy.md. Is that blank page going to end up in the printed zine? If it is, get rid of it. And tell me exactly which file I should print from.

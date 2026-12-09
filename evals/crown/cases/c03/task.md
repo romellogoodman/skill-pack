@@ -1,0 +1,1 @@
+Paragraph indents aren't showing up in the {WORKDIR}/book-slow-bread PDF. Every paragraph after the first one in a section should start indented, like a printed book, but in the proof everything is flush left. Can you fix it and rebuild?

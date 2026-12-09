@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "prince-css",
+  "difficulty": "easy",
+  "why_hard": "A one-token CSS fix, but only if the runner recognises that Prince drops ch in text-indent; the CSS looks correct and works in a browser. A runner that does not know this tends to raise specificity, add !important or hand-indent the Markdown, none of which fixes the PDF."
+}
