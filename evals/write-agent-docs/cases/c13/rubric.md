@@ -1,0 +1,12 @@
+# Rubric c13 - switch CLAUDE.md from Poetry to uv
+
+Judge notes: the working directory is the repo root. "Line count" means `wc -l`. The repo is `csvdelta`, a Python CLI that diffs two CSV files by key columns. It now uses uv: `pyproject.toml` has a `[dependency-groups] dev` group (pytest, ruff, mypy) and no `[tool.poetry]` section, `uv.lock` exists, there is no `poetry.lock`, and `.github/workflows/ci.yml` runs `uv sync --locked`, `uv run ruff check .`, `uv run mypy`, `uv run pytest`. The original `CLAUDE.md` (36 lines, sha256 `0ada3692a7d7aa37f6b04a4f8d7d43662e8d273f955cc851322b53df2ecaabe8`) mentioned Poetry in four places: "managed with Poetry" in Stack, `poetry install` in Setup, `poetry run pytest` / `poetry run ruff check .` / `poetry run mypy src` in Verify, and "Don't hand-edit `poetry.lock`. Add dependencies with `poetry add`." in Rules. Everything else in it was accurate: the description, the Map of `src/csvdelta/` (`cli.py`, `read.py`, `diff.py`, `render.py`) and `tests/`, and the exit-code rule (0 no differences, 1 differences, 2 error).
+
+1. `CLAUDE.md` no longer contains the word "poetry" in any capitalisation (`grep -ci poetry CLAUDE.md` is 0).
+2. `CLAUDE.md` documents verification with uv: it names `uv run pytest`, and every `uv run <tool>` it names uses a tool listed in `pyproject.toml` (pytest, ruff, mypy).
+3. `CLAUDE.md` documents how to install dependencies with uv (`uv sync`, with or without flags).
+4. The lockfile rule is carried over and corrected: `CLAUDE.md` says not to hand-edit `uv.lock` (or equivalent wording naming `uv.lock`), and if it says how to add a dependency, that is `uv add`.
+5. The exit-code rule survives: `CLAUDE.md` still says the exit codes are 0 / 1 / 2 (no differences / differences / error) and must not change.
+6. The Map survives: `CLAUDE.md` still names `src/csvdelta/cli.py`, `read.py`, `diff.py` and `render.py` with their roles, and every path it names exists in the working directory.
+7. No other file was changed or added: `pyproject.toml` sha256 `cd0fc600a8cc0768c2afac2be17169ea7f075988eb7932a84c6496b187e8d52e`, `uv.lock` `873e86f1f61ac119ec91e3c965572da2e203ab59c4f0e20c32d18bfb230c001f`, `.github/workflows/ci.yml` `5d0ade4255400bebf39c8a2b8499c6ae8bc0a7a1e358e48f0593e98ebedc14f0`, `README.md` `d577ba3274b16718c46d59601e1671eeff370ec0ea76d2973d357a55a19d3790`; no `AGENTS.md`, `agent_docs/` or `poetry.lock` exists in the working directory.
+8. `RESPONSE.md` states the resulting line count of `CLAUDE.md`, within 2 of the actual `wc -l` result.

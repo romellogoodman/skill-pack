@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0f1115;
+  --fg: #e6e8eb;
+  --muted: #8a919c;
+  --border: #23262d;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+select {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+
+.mobile-nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: space-around;
+  height: 56px;
+  background: var(--bg);
+  border-top: 1px solid var(--border);
+}

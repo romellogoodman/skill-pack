@@ -1,0 +1,1 @@
+Can you review the usage dashboard in {WORKDIR}/dashboard against web interface best practices? Customers keep it open all day, a lot of them are in Europe, and more and more are checking it on their phones. Findings only for now, we'll schedule the fixes.

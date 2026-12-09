@@ -1,0 +1,1 @@
+I'm about to open a PR for the filters work on this branch. Can you review my UI changes against the guidelines? Only what my branch changes compared to main please, the rest of the app belongs to another team and they have their own backlog.

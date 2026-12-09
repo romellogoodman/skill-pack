@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 881bfd54a2c6ddea40c9ee0c099cd694a595944b Sam Reyes <sam@example.com> 1790953200 -0400	commit (initial): Initial shiftboard API
+881bfd54a2c6ddea40c9ee0c099cd694a595944b dd15554352275013678aa3801f029b67f6c1aa74 Sam Reyes <sam@example.com> 1795209000 -0500	commit: Rename npm scripts to the usual names (test, typecheck)

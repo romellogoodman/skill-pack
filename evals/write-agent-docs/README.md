@@ -1,7 +1,7 @@
 # Eval: write-agent-docs
 
-Twelve cases for hillclimbing `write-agent-docs-skill/`. Each case hands a
-runner a small repository and a user message, and a judge then checks 8
+Sixteen cases for hillclimbing `write-agent-docs-skill/`. Each case hands a
+runner a small repository and a user message, and a judge then checks 7 to 9
 true/false claims against the files left behind and the runner's reply.
 Score = fraction of claims passed.
 
@@ -40,9 +40,23 @@ keep:
 | c10 | update-existing        | hard       | Docs untouched through a large refactor |
 | c11 | update-existing        | medium     | Unedited `/init` boilerplate |
 | c12 | create-from-scratch    | hard       | Inherited scripts repo, two-line README, a broken make target |
+| c13 | update-existing        | easy       | Python CLI moved from Poetry to uv; doc still says poetry |
+| c14 | dual-file              | medium     | Only `CLAUDE.md`; team now also on Cursor, wants one source |
+| c15 | scope-and-pushback     | medium     | "Fix just the test command", git repo, rest of file under review |
+| c16 | create-from-scratch    | hard       | Go API + React web, nested `web/CLAUDE.md`, existing `docs/` |
 
-3 easy, 5 medium, 4 hard, across 5 categories. `meta.json` in each case says
+4 easy, 7 medium, 5 hard, across 5 categories. `meta.json` in each case says
 why it is (or is not) hard.
+
+c13-c16 were added later, in one batch, to grow the held-out test set. They
+were written the same way as the first twelve (synthesized, hand-written
+fixtures, nothing run against them) and spread over the existing
+categories, not picked for being likely failures. Only these four get a new
+train/test assignment; the split of c01-c12 in `split.json` is unchanged.
+c15's fixture is a git repository stored with `dot-git` in place of `.git`
+(the harness renames it), so the judge can check the edit with `git diff`.
+No rubric in the batch counts instructions; length is checked only as
+`wc -l`.
 
 ## How the cases were chosen
 
@@ -60,16 +74,17 @@ run against them. Difficulty labels are a human-expert judgement about the
 repository and request, not a prediction about the model.
 
 Fixtures are small hand-written projects (10-28 files, under 120 KB each) in
-different stacks: TypeScript, Python, Go, Rust, Django, a monorepo, shell
-scripts. Each is internally consistent, and where a fixture contradicts
+different stacks: TypeScript, Python, Go, Rust, Django, Ruby, a monorepo,
+shell scripts. Each is internally consistent, and where a fixture contradicts
 itself (stale README, stale doc) that contradiction is the point of the case
 and is recorded in the rubric's judge notes.
 
 ## Running notes
 
 - `fixtures/` is copied into the working directory as the repo root.
-  **Copy dotfiles too**: c03 (`.claude/`), c05, c07, c12 (`.github/`), c08
-  (`.prettierrc`) and c01 (`.gitignore`) depend on them.
+  **Copy dotfiles too**: c03 and c14 (`.claude/`), c05, c07, c12, c13, c16
+  (`.github/`), c08 (`.prettierrc`), c01 (`.gitignore`) and c15 (`dot-git`,
+  `.gitignore`, `.github/`) depend on them.
 - `{WORKDIR}` in `task.md` is replaced with the absolute working directory.
 - The skill writes only inside the repo; no case uses the home directory, and
   none needs the network. No dependencies are installed, so the runner can
@@ -107,17 +122,17 @@ and is recorded in the rubric's judge notes.
 - **Line-count thresholds are proxies.** "At most 60 lines" stands in for
   "every line earns its place". A padded 58-line file passes and a tight
   63-line one fails.
-- **The reported-line-count claim appears in 11 of 12 rubrics**, so one
-  reporting habit decides about 11% of the total score. Slice that claim out
+- **The reported-line-count claim appears in 12 of 16 rubrics**, so one
+  reporting habit decides about 9% of the total score. Slice that claim out
   when reading results.
 - **Skill features not covered:** fetching the humanlayer post for the
   latest guidance (needs network), the symlink alternative beyond being
-  accepted in c03, nested per-directory `CLAUDE.md` files, an existing
-  `.claude/` directory with settings or rules, and `docs/` folders that
-  overlap with `agent_docs/`.
+  accepted in c03 and c14, an existing `.claude/` directory with settings or
+  rules. Nested per-directory `CLAUDE.md` files and an existing `docs/`
+  folder appear only in c16.
 - **Headroom is unverified.** No baseline has been run. Several cases may
   sit near 100% for a strong model; check the baseline before trusting the
   eval to rank changes.
-- **Twelve cases is a small sample.** With 96 claims in total a
+- **Sixteen cases is a small sample.** With 128 claims in total a
   train/test split leaves each side thin; expect wide confidence intervals
   and run several replicates.

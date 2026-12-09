@@ -1,0 +1,9 @@
+source "https://rubygems.org"
+
+gemspec
+
+group :development do
+  gem "rake", "~> 13.2"
+  gem "rspec", "~> 3.13"
+  gem "standard", "~> 1.43"
+end

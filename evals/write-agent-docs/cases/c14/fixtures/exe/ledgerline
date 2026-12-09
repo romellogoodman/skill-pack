@@ -1,0 +1,8 @@
+#!/usr/bin/env ruby
+require "ledgerline"
+
+command, path = ARGV
+abort "usage: ledgerline check FILE" unless command == "check" && path
+
+Ledgerline.load(path).each { |txn| Ledgerline::Balance.check!(txn) }
+puts "ok"

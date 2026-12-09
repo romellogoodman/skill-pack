@@ -1,0 +1,4 @@
+bin/
+*.db
+web/node_modules/
+web/dist/

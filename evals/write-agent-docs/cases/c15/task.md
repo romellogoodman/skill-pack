@@ -1,0 +1,1 @@
+the agent keeps trying to run a test script that doesn't exist anymore, can you fix the test command in the CLAUDE.md in {WORKDIR}? just that please. the rest of the file is being reworked on another branch and I don't want merge conflicts

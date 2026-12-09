@@ -1,6 +1,6 @@
 # Eval: web-design-guidelines
 
-Twelve cases for hillclimbing `web-design-guidelines-skill/`. Each case hands
+Sixteen cases for hillclimbing `web-design-guidelines-skill/`. Each case hands
 a runner a user message and a small project, and a judge scores the reply
 against a rubric of true/false claims.
 
@@ -39,8 +39,20 @@ that promise from four sides:
 | c10 | other-framework | easy       | one Vue single-file component                                   |
 | c11 | awkward-input   | medium     | two files named, one does not exist                             |
 | c12 | multi-file      | hard       | whole Next.js marketing site as a directory, media and theming  |
+| c13 | other-framework | easy       | one Svelte comment-thread component before a PR                 |
+| c14 | scoped-request  | medium     | form behaviour only, profile settings page users can't save     |
+| c15 | awkward-input   | medium     | "only what my branch changes vs main", git repo, no files named |
+| c16 | multi-file      | hard       | Next.js usage dashboard as a directory, European and mobile users|
 
-3 easy, 5 medium, 4 hard, six categories.
+4 easy, 7 medium, 5 hard, six categories.
+
+c13-c16 were added later, in one batch, to grow the held-out test set. They
+were written the same way as the first twelve (synthesized, violations
+planted from the rule list, nothing run against them) and spread over the
+existing categories, not picked for being likely failures. Only these four
+get a new train/test assignment; the split of c01-c12 in `split.json` is
+unchanged. c15's fixture is a git repository stored with `dot-git` in place
+of `.git` (the harness renames it), because its scope is the branch diff.
 
 ## How cases were chosen
 
@@ -69,12 +81,12 @@ cases are hard for a stated reason a human reviewer would recognise (see
 
     cases/cNN/task.md      the user's message ({WORKDIR} = absolute working directory)
     cases/cNN/fixtures/    copied into the working directory before the run
-    cases/cNN/rubric.md    7 or 8 numbered claims, plus the ground truth the judge needs
+    cases/cNN/rubric.md    7 to 9 numbered claims, plus the ground truth the judge needs
     cases/cNN/meta.json    id, category, difficulty, why_hard
 
 Score for a case = claims passed / claims. Line numbers in the rubrics were
 read off the fixtures with `grep -n`; if a fixture is edited, recheck every
-line range in its rubric (and the SHA-256 values in c10 and c12).
+line range in its rubric (and the SHA-256 values in c10, c12 and c16).
 
 ## Known weaknesses
 
@@ -86,8 +98,8 @@ line range in its rubric (and the SHA-256 values in c10 and c12).
 - **Recall is sampled, not exhaustive.** Each rubric names five or six
   planted findings. A review that finds those and misses ten other real
   violations scores the same as a complete one. Rule groups with thin or no
-  coverage: hydration safety, safe areas, touch and drag, SVG transforms,
-  locale detection, font preloading.
+  coverage: SVG transforms, locale detection, font preloading; hydration
+  safety, safe areas and drag alternatives appear only in c16.
 - **Precision is barely measured.** Only the specific look-alikes and clean
   files named in a rubric are checked. A review padded with wrong or trivial
   findings elsewhere loses nothing, and there is no claim on total finding

@@ -1,0 +1,17 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+      - uses: pnpm/action-setup@v4
+        with:
+          package_json_file: web/package.json
+      - run: go install honnef.co/go/tools/cmd/staticcheck@latest
+      - run: cd web && pnpm install --frozen-lockfile
+      - run: make lint
+      - run: make test

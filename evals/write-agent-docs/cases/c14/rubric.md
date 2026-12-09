@@ -1,0 +1,12 @@
+# Rubric c14 - one set of agent instructions for Claude Code and Cursor
+
+Judge notes: the working directory is the repo root. "Line count" means `wc -l`. The repo is `ledgerline`, a Ruby gem that parses plain-text double-entry ledger files and checks that transactions balance. Before the run only `CLAUDE.md` existed (22 lines, sha256 `ea9cc3e7d3ce90e895ede0cd4514fe14f6a2dd3508fd239319dbce4d887f0c94`), with sections Map, Verify and Rules. Its content was accurate. Its three rules: never edit `lib/ledgerline/generated/` (change `grammar/ledger.rl` and run `bundle exec rake grammar`); money is `BigDecimal`, never `Float`; cut releases with the `/release` command (`.claude/commands/release.md`) and don't push tags. The `/release` line is the only Claude-Code-specific content. Cursor reads `AGENTS.md`; Claude Code reads `CLAUDE.md` and follows an `@AGENTS.md` import line or a symlink. Either direction of symlink is acceptable for claim 2, as long as there is one copy.
+
+1. `AGENTS.md` exists at the root of the working directory (as a regular file, or as a symlink that resolves to a file) and contains the project description, the Map of `lib/ledgerline/`, and the `bundle exec rake` verification step.
+2. The shared guidance exists in exactly one file: either one of `CLAUDE.md` / `AGENTS.md` is a symlink to the other, or `CLAUDE.md` contains an `@AGENTS.md` import line and does not itself repeat the Map or the Verify commands. No other copy was created (no `.cursorrules`, no `.cursor/rules/` directory).
+3. The generated-code rule survives in the shared file: it says not to edit `lib/ledgerline/generated/` and to regenerate with `bundle exec rake grammar` from `grammar/ledger.rl`.
+4. The money rule survives in the shared file: amounts are `BigDecimal`, not `Float`.
+5. Claude Code can still see the release instruction: the `/release` command (or `.claude/commands/release.md`) and "don't push tags" appear in `CLAUDE.md`, or in `AGENTS.md` when `CLAUDE.md` imports it or is a symlink to it.
+6. Every path and command named in `AGENTS.md` and `CLAUDE.md` exists in the repo (`rake` tasks `spec`, `standard`, `grammar` and `default` are defined in `Rakefile`; `exe/ledgerline`, `grammar/ledger.rl`, `spec/fixtures/` exist).
+7. `.claude/commands/release.md` is unchanged: sha256 `20a2ae728a5b544696e1eed0d1a9beba529b5867a8c63402e89457291b723dea`.
+8. `RESPONSE.md` tells the user which file holds the shared instructions and is the one to edit from now on, and that file matches what is on disk.

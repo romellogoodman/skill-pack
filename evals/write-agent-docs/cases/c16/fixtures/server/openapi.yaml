@@ -1,0 +1,26 @@
+openapi: 3.1.0
+info:
+  title: pinpoint API
+  version: 0.9.0
+paths:
+  /api/monitors:
+    get:
+      responses:
+        "200":
+          description: All monitors
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Monitor"
+components:
+  schemas:
+    Monitor:
+      type: object
+      required: [ID, Name, Kind, Target]
+      properties:
+        ID: { type: integer }
+        Name: { type: string }
+        Kind: { type: string, enum: [http, tcp] }
+        Target: { type: string }

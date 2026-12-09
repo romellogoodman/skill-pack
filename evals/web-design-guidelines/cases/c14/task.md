@@ -1,0 +1,1 @@
+Can you go through the form in src/pages/settings/ProfileSettings.tsx? I only care about form behaviour and usability for now, not visuals. Support keeps getting tickets from people who say they can't save their profile.

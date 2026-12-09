@@ -1,0 +1,11 @@
+require "rspec/core/rake_task"
+require "standard/rake"
+
+RSpec::Core::RakeTask.new(:spec)
+
+desc "Regenerate lib/ledgerline/generated/lexer.rb from grammar/ledger.rl (needs ragel)"
+task :grammar do
+  sh "ragel -R grammar/ledger.rl -o lib/ledgerline/generated/lexer.rb"
+end
+
+task default: %i[spec standard]
