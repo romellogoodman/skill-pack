@@ -1,0 +1,627 @@
+# Every user, channel and block in this case's mock dataset. Tab-separated.
+# user	slug	name
+# channel	slug	title	owner	visibility	contents	are.na URL
+# block	id	type	title	state	added_by	source	channels it is in
+user	ruth-amsel	Ruth Amsel
+user	marco-pell	Marco Pell
+user	yuki-tanabe	Yuki Tanabe
+user	lin-cho	Lin Cho
+user	nora-quill	Nora Quill
+user	aiko-mori	Aiko Mori
+user	felipe-ota	Felipe Ota
+user	cass-lyle	Cass Lyle
+user	ben-salt	Ben Salt
+channel	library-signage-wayfinding	Library Signage & Wayfinding	ruth-amsel	public	50	https://www.are.na/ruth-amsel/library-signage-wayfinding
+channel	hand-painted-shelf-labels	Hand-painted Shelf Labels	ruth-amsel	public	27	https://www.are.na/ruth-amsel/hand-painted-shelf-labels
+channel	reading-rooms	Reading Rooms	ruth-amsel	public	52	https://www.are.na/ruth-amsel/reading-rooms
+channel	card-catalogs	Card Catalogs	ruth-amsel	public	36	https://www.are.na/ruth-amsel/card-catalogs
+channel	museum-labels	Museum Labels	yuki-tanabe	public	38	https://www.are.na/yuki-tanabe/museum-labels
+channel	typographic-wayfinding	Typographic Wayfinding	yuki-tanabe	public	70	https://www.are.na/yuki-tanabe/typographic-wayfinding
+channel	dewey-decimal-ephemera	Dewey Decimal Ephemera	marco-pell	public	44	https://www.are.na/marco-pell/dewey-decimal-ephemera
+channel	airport-signage	Airport Signage	lin-cho	public	61	https://www.are.na/lin-cho/airport-signage
+channel	walking-as-method	Walking as Method	nora-quill	public	48	https://www.are.na/nora-quill/walking-as-method
+channel	drift-derive	Drift & Dérive	felipe-ota	public	60	https://www.are.na/felipe-ota/drift-derive
+channel	desire-paths	Desire Paths	ben-salt	public	63	https://www.are.na/ben-salt/desire-paths
+channel	slow-looking	Slow Looking	aiko-mori	public	41	https://www.are.na/aiko-mori/slow-looking
+channel	city-field-notes	City Field Notes	cass-lyle	public	29	https://www.are.na/cass-lyle/city-field-notes
+channel	walking-reading	Walking — to read	nora-quill	public	24	https://www.are.na/nora-quill/walking-reading
+block	32864140	Image	Stack-end sign, Delft public library	available	marco-pell	https://libraryjournal.example/stack-end-sign-delft-public-library	library-signage-wayfinding,typographic-wayfinding,airport-signage
+block	32866663	Image	Floor directory, Delft public library	available	marco-pell	https://photos.example/floor-directory-delft-public-library	library-signage-wayfinding
+block	32869498	Image	Call-number range sign, Delft public library	available	yuki-tanabe	https://libraryjournal.example/call-number-range-sign-delft-public-libr	library-signage-wayfinding
+block	32870355	Image	Pictogram set, Delft public library	available	yuki-tanabe	https://wayfinding.example/pictogram-set-delft-public-library	library-signage-wayfinding,museum-labels,typographic-wayfinding
+block	32873810	Image	Stack-end sign, Helsinki Oodi	available	ruth-amsel	https://libraryjournal.example/stack-end-sign-helsinki-oodi	library-signage-wayfinding
+block	32874560	Image	Floor directory, Helsinki Oodi	available	ruth-amsel	https://libraryjournal.example/floor-directory-helsinki-oodi	library-signage-wayfinding,hand-painted-shelf-labels
+block	32876705	Image	Call-number range sign, Helsinki Oodi	available	ruth-amsel	https://photos.example/call-number-range-sign-helsinki-oodi	library-signage-wayfinding
+block	32876874	Image	Pictogram set, Helsinki Oodi	available	yuki-tanabe	https://wayfinding.example/pictogram-set-helsinki-oodi	library-signage-wayfinding,typographic-wayfinding
+block	32879871	Image	Stack-end sign, Seattle Central	available	marco-pell	https://photos.example/stack-end-sign-seattle-central	library-signage-wayfinding
+block	32880833	Image	Floor directory, Seattle Central	available	marco-pell	https://wayfinding.example/floor-directory-seattle-central	library-signage-wayfinding,museum-labels
+block	32882411	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://wayfinding.example/call-number-range-sign-seattle-central	library-signage-wayfinding
+block	32882603	Image	Pictogram set, Seattle Central	available	ruth-amsel	https://libraryjournal.example/pictogram-set-seattle-central	library-signage-wayfinding
+block	32884460	Image	Stack-end sign, a Carnegie branch	available	ruth-amsel	https://photos.example/stack-end-sign-a-carnegie-branch	library-signage-wayfinding,typographic-wayfinding
+block	32885546	Image	Floor directory, a Carnegie branch	available	marco-pell	https://wayfinding.example/floor-directory-a-carnegie-branch	library-signage-wayfinding
+block	32885907	Image	Call-number range sign, a Carnegie branch	available	ruth-amsel	https://libraryjournal.example/call-number-range-sign-a-carnegie-branch	library-signage-wayfinding,dewey-decimal-ephemera
+block	32889312	Image	Pictogram set, a Carnegie branch	available	ruth-amsel	https://wayfinding.example/pictogram-set-a-carnegie-branch	library-signage-wayfinding
+block	32890532	Image	Stack-end sign, Stuttgart city library	available	ruth-amsel	https://photos.example/stack-end-sign-stuttgart-city-library	library-signage-wayfinding
+block	32892255	Image	Floor directory, Stuttgart city library	available	ruth-amsel	https://libraryjournal.example/floor-directory-stuttgart-city-library	library-signage-wayfinding
+block	32895428	Image	Call-number range sign, Stuttgart city library	available	ruth-amsel	https://wayfinding.example/call-number-range-sign-stuttgart-city-li	library-signage-wayfinding
+block	32898738	Image	Pictogram set, Stuttgart city library	available	ruth-amsel	https://libraryjournal.example/pictogram-set-stuttgart-city-library	library-signage-wayfinding
+block	32900016	Image	Stack-end sign, a university law library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-university-law-library	library-signage-wayfinding,typographic-wayfinding
+block	32901006	Image	Floor directory, a university law library	available	marco-pell	https://photos.example/floor-directory-a-university-law-library	library-signage-wayfinding
+block	32904160	Link	Wayfinding standards for public libraries (guide)	available	marco-pell	https://wayfinding.example/wayfinding-standards-for-public-librarie	library-signage-wayfinding,dewey-decimal-ephemera
+block	32907271	Link	Why libraries stopped using Dewey on signs	available	marco-pell	https://photos.example/why-libraries-stopped-using-dewey-on-sig	library-signage-wayfinding
+block	32910370	Link	A pictogram system for library services	available	ruth-amsel	https://libraryjournal.example/a-pictogram-system-for-library-services	library-signage-wayfinding
+block	32911674	Link	Case study: re-signing a 1960s library	available	ruth-amsel	https://wayfinding.example/case-study-re-signing-a-1960s-library	library-signage-wayfinding,museum-labels
+block	32915089	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast	library-signage-wayfinding
+block	32915126	Link	Bilingual library signage: a review	available	ruth-amsel	https://photos.example/bilingual-library-signage-a-review	library-signage-wayfinding,hand-painted-shelf-labels
+block	32917069	Link	Shelf labels and the shelf-reading problem	available	ruth-amsel	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl	library-signage-wayfinding
+block	32920326	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://wayfinding.example/wayfinding-standards-for-public-librarie	library-signage-wayfinding
+block	32920382	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://photos.example/why-libraries-stopped-using-dewey-on-sig	library-signage-wayfinding,dewey-decimal-ephemera
+block	32922249	Link	A pictogram system for library services	available	yuki-tanabe	https://libraryjournal.example/a-pictogram-system-for-library-services	library-signage-wayfinding
+block	32923438	Link	Case study: re-signing a 1960s library	available	ruth-amsel	https://wayfinding.example/case-study-re-signing-a-1960s-library	library-signage-wayfinding
+block	32925721	Link	Accessible signage heights and contrast	available	ruth-amsel	https://libraryjournal.example/accessible-signage-heights-and-contrast	library-signage-wayfinding
+block	32926488	Link	Bilingual library signage: a review	available	ruth-amsel	https://photos.example/bilingual-library-signage-a-review	library-signage-wayfinding
+block	32929172	Link	Shelf labels and the shelf-reading problem	available	ruth-amsel	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl	library-signage-wayfinding
+block	32932019	Text	Observation: patrons read the floor, not the walls.	available	ruth-amsel		library-signage-wayfinding
+block	32932179	Text	Note on call-number ranges	available	ruth-amsel		library-signage-wayfinding
+block	32933998	Text	Signage audit checklist	available	ruth-amsel		library-signage-wayfinding
+block	32934421	Text	Visit notes	available	ruth-amsel		library-signage-wayfinding
+block	32936916	Text	Observation: patrons read the floor, not the walls.	available	ruth-amsel		library-signage-wayfinding
+block	32937722	Text	Note on call-number ranges	available	ruth-amsel		library-signage-wayfinding
+block	32938085	Text	Signage audit checklist	available	yuki-tanabe		library-signage-wayfinding
+block	32940159	Text	Visit notes	available	ruth-amsel		library-signage-wayfinding
+block	32943094	Attachment	Library signage manual (1974)	available	ruth-amsel		library-signage-wayfinding
+block	32944365	Attachment	Sign schedule spreadsheet export	available	marco-pell		library-signage-wayfinding
+block	32945530	Attachment	Pictogram specification sheet	available	ruth-amsel		library-signage-wayfinding
+block	32948628	Embed	Video: walking tour of a library sign system	available	ruth-amsel	https://wayfinding.example/video-walking-tour-of-a-library-sign-sys	library-signage-wayfinding
+block	32951822	Link	Accessible signage heights and contrast	available	marco-pell	https://typeworks.example/accessible-signage-heights-and-contrast-4675	typographic-wayfinding
+block	32951973	Image	Pictogram set, Calgary central	available	marco-pell	https://photos.example/pictogram-set-calgary-central-2077	typographic-wayfinding
+block	32955100	Image	Stack-end sign, Calgary central	available	yuki-tanabe	https://photos.example/stack-end-sign-calgary-central-9987	typographic-wayfinding
+block	32955432	Link	Accessible signage heights and contrast	available	lin-cho	https://wayfinding.example/accessible-signage-heights-and-contrast-6913	typographic-wayfinding
+block	32956088	Link	Accessible signage heights and contrast	available	lin-cho	https://typeworks.example/accessible-signage-heights-and-contrast-8137	typographic-wayfinding
+block	32959505	Link	Shelf labels and the shelf-reading problem	available	ruth-amsel	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-6818	typographic-wayfinding
+block	32961398	Link	Shelf labels and the shelf-reading problem	available	marco-pell	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-1024	typographic-wayfinding
+block	32964521	Text	Signage audit checklist	available	lin-cho		typographic-wayfinding
+block	32965656	Image	Stack-end sign, a university law library	available	marco-pell	https://photos.example/stack-end-sign-a-university-law-library-4472	typographic-wayfinding
+block	32968923	Text	Note on call-number ranges	available	yuki-tanabe		typographic-wayfinding
+block	32972311	Image	Pictogram set, Helsinki Oodi	available	ruth-amsel	https://photos.example/pictogram-set-helsinki-oodi-5786	typographic-wayfinding
+block	32975309	Image	Stack-end sign, Delft public library	available	lin-cho	https://photos.example/stack-end-sign-delft-public-library-7283	typographic-wayfinding
+block	32975507	Image	Call-number range sign, Stuttgart city library	available	marco-pell	https://photos.example/call-number-range-sign-stuttgart-city-li-7318	typographic-wayfinding
+block	32977896	Image	Call-number range sign, Seattle Central	available	marco-pell	https://photos.example/call-number-range-sign-seattle-central-9954	typographic-wayfinding
+block	32978020	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-3236	typographic-wayfinding
+block	32978704	Image	Stack-end sign, Delft public library	available	yuki-tanabe	https://photos.example/stack-end-sign-delft-public-library-7136	typographic-wayfinding
+block	32981841	Image	Call-number range sign, a university law library	available	lin-cho	https://photos.example/call-number-range-sign-a-university-law--5860	typographic-wayfinding
+block	32982592	Image	Call-number range sign, Stuttgart city library	available	lin-cho	https://photos.example/call-number-range-sign-stuttgart-city-li-5352	typographic-wayfinding
+block	32984229	Image	Pictogram set, a school library	available	ruth-amsel	https://photos.example/pictogram-set-a-school-library-4389	typographic-wayfinding
+block	32985499	Image	Call-number range sign, a Carnegie branch	available	lin-cho	https://photos.example/call-number-range-sign-a-carnegie-branch-1693	typographic-wayfinding
+block	32985714	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://wayfinding.example/wayfinding-standards-for-public-librarie-5637	typographic-wayfinding
+block	32987675	Link	Why libraries stopped using Dewey on signs	available	yuki-tanabe	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-7889	typographic-wayfinding
+block	32987715	Image	Stack-end sign, Calgary central	available	yuki-tanabe	https://photos.example/stack-end-sign-calgary-central-2388	typographic-wayfinding
+block	32987932	Image	Call-number range sign, Stuttgart city library	available	marco-pell	https://photos.example/call-number-range-sign-stuttgart-city-li-9343	typographic-wayfinding
+block	32989880	Link	Bilingual library signage: a review	available	yuki-tanabe	https://wayfinding.example/bilingual-library-signage-a-review-5774	typographic-wayfinding
+block	32990640	Image	Floor directory, Helsinki Oodi	available	ruth-amsel	https://photos.example/floor-directory-helsinki-oodi-6774	typographic-wayfinding
+block	32992366	Link	Case study: re-signing a 1960s library	available	lin-cho	https://typeworks.example/case-study-re-signing-a-1960s-library-9687	typographic-wayfinding
+block	32994957	Text	Note on call-number ranges	available	yuki-tanabe		typographic-wayfinding
+block	32998136	Image	Stack-end sign, Delft public library	available	marco-pell	https://photos.example/stack-end-sign-delft-public-library-9581	typographic-wayfinding
+block	32998890	Image	Stack-end sign, a university law library	available	marco-pell	https://photos.example/stack-end-sign-a-university-law-library-1935	typographic-wayfinding
+block	33000592	Image	Floor directory, Delft public library	available	yuki-tanabe	https://photos.example/floor-directory-delft-public-library-2973	typographic-wayfinding
+block	33000946	Image	Stack-end sign, Calgary central	available	marco-pell	https://photos.example/stack-end-sign-calgary-central-9382	typographic-wayfinding
+block	33001216	Image	Call-number range sign, a Carnegie branch	available	ruth-amsel	https://photos.example/call-number-range-sign-a-carnegie-branch-3228	typographic-wayfinding
+block	33001451	Image	Pictogram set, Stuttgart city library	available	lin-cho	https://photos.example/pictogram-set-stuttgart-city-library-6059	typographic-wayfinding
+block	33002530	Link	Accessible signage heights and contrast	available	yuki-tanabe	https://wayfinding.example/accessible-signage-heights-and-contrast-3653	typographic-wayfinding
+block	33004315	Link	Wayfinding standards for public libraries (guide)	available	marco-pell	https://typeworks.example/wayfinding-standards-for-public-librarie-5546	typographic-wayfinding
+block	33005622	Image	Floor directory, Helsinki Oodi	available	lin-cho	https://photos.example/floor-directory-helsinki-oodi-5493	typographic-wayfinding
+block	33009036	Link	Accessible signage heights and contrast	available	marco-pell	https://typeworks.example/accessible-signage-heights-and-contrast-7937	typographic-wayfinding
+block	33009504	Image	Stack-end sign, Seattle Central	available	lin-cho	https://photos.example/stack-end-sign-seattle-central-6547	typographic-wayfinding
+block	33010204	Image	Stack-end sign, a Carnegie branch	available	yuki-tanabe	https://photos.example/stack-end-sign-a-carnegie-branch-1014	typographic-wayfinding
+block	33010507	Image	Call-number range sign, Stuttgart city library	available	yuki-tanabe	https://photos.example/call-number-range-sign-stuttgart-city-li-9939	typographic-wayfinding
+block	33012101	Image	Pictogram set, a Carnegie branch	available	ruth-amsel	https://photos.example/pictogram-set-a-carnegie-branch-6303	typographic-wayfinding
+block	33014480	Image	Call-number range sign, Helsinki Oodi	available	lin-cho	https://photos.example/call-number-range-sign-helsinki-oodi-3296	typographic-wayfinding
+block	33015155	Image	Pictogram set, a university law library	available	ruth-amsel	https://photos.example/pictogram-set-a-university-law-library-2959	typographic-wayfinding
+block	33016878	Image	Call-number range sign, a university law library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-university-law--5363	typographic-wayfinding
+block	33017256	Text	Note on call-number ranges	available	lin-cho		typographic-wayfinding
+block	33020292	Link	Bilingual library signage: a review	available	ruth-amsel	https://wayfinding.example/bilingual-library-signage-a-review-5319	typographic-wayfinding
+block	33021310	Image	Pictogram set, Delft public library	available	ruth-amsel	https://photos.example/pictogram-set-delft-public-library-6366	typographic-wayfinding
+block	33024394	Image	Pictogram set, Delft public library	available	yuki-tanabe	https://photos.example/pictogram-set-delft-public-library-4971	typographic-wayfinding
+block	33024964	Image	Call-number range sign, Calgary central	available	yuki-tanabe	https://photos.example/call-number-range-sign-calgary-central-9886	typographic-wayfinding
+block	33026826	Link	A pictogram system for library services	available	ruth-amsel	https://typeworks.example/a-pictogram-system-for-library-services-6036	typographic-wayfinding
+block	33027382	Image	Stack-end sign, Helsinki Oodi	available	lin-cho	https://photos.example/stack-end-sign-helsinki-oodi-6541	typographic-wayfinding
+block	33029778	Image	Call-number range sign, a university law library	available	lin-cho	https://photos.example/call-number-range-sign-a-university-law--4938	typographic-wayfinding
+block	33032763	Image	Pictogram set, Stuttgart city library	available	yuki-tanabe	https://photos.example/pictogram-set-stuttgart-city-library-7233	typographic-wayfinding
+block	33033521	Text	Observation: patrons read the floor, not the walls.	available	lin-cho		typographic-wayfinding
+block	33036001	Link	Accessible signage heights and contrast	available	yuki-tanabe	https://typeworks.example/accessible-signage-heights-and-contrast-9372	typographic-wayfinding
+block	33038873	Image	Call-number range sign, Calgary central	available	ruth-amsel	https://photos.example/call-number-range-sign-calgary-central-7621	typographic-wayfinding
+block	33041861	Link	Bilingual library signage: a review	available	ruth-amsel	https://typeworks.example/bilingual-library-signage-a-review-2589	typographic-wayfinding
+block	33043317	Image	Call-number range sign, Helsinki Oodi	available	marco-pell	https://photos.example/call-number-range-sign-helsinki-oodi-8602	typographic-wayfinding
+block	33046204	Image	Floor directory, Helsinki Oodi	available	lin-cho	https://photos.example/floor-directory-helsinki-oodi-9102	typographic-wayfinding
+block	33048002	Image	Call-number range sign, Stuttgart city library	available	marco-pell	https://photos.example/call-number-range-sign-stuttgart-city-li-3518	typographic-wayfinding
+block	33048927	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://typeworks.example/wayfinding-standards-for-public-librarie-3774	typographic-wayfinding
+block	33051750	Image	Stack-end sign, Seattle Central	available	lin-cho	https://photos.example/stack-end-sign-seattle-central-7303	typographic-wayfinding
+block	33054772	Link	Accessible signage heights and contrast	available	ruth-amsel	https://typeworks.example/accessible-signage-heights-and-contrast-8850	typographic-wayfinding
+block	33056116	Image	Floor directory, Calgary central	available	lin-cho	https://photos.example/floor-directory-calgary-central-7724	typographic-wayfinding
+block	33056510	Image	Call-number range sign, Stuttgart city library	available	marco-pell	https://photos.example/call-number-range-sign-stuttgart-city-li-4954	museum-labels
+block	33057858	Image	Call-number range sign, a school library	available	lin-cho	https://photos.example/call-number-range-sign-a-school-library-2157	museum-labels
+block	33059674	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-9644	museum-labels
+block	33063027	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://wayfinding.example/wayfinding-standards-for-public-librarie-3589	museum-labels
+block	33063049	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast-5560	museum-labels
+block	33064404	Link	Shelf labels and the shelf-reading problem	available	marco-pell	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-5178	museum-labels
+block	33067834	Text	Signage audit checklist	available	yuki-tanabe		museum-labels
+block	33069152	Image	Call-number range sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/call-number-range-sign-helsinki-oodi-3109	museum-labels
+block	33072028	Image	Call-number range sign, Calgary central	available	yuki-tanabe	https://photos.example/call-number-range-sign-calgary-central-3713	museum-labels
+block	33074587	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-3276	museum-labels
+block	33077357	Image	Pictogram set, Calgary central	available	yuki-tanabe	https://photos.example/pictogram-set-calgary-central-4045	museum-labels
+block	33080279	Image	Floor directory, a Carnegie branch	available	lin-cho	https://photos.example/floor-directory-a-carnegie-branch-3085	museum-labels
+block	33081142	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-3031	museum-labels
+block	33084205	Link	A pictogram system for library services	available	marco-pell	https://typeworks.example/a-pictogram-system-for-library-services-2324	museum-labels
+block	33086281	Text	Visit notes	available	lin-cho		museum-labels
+block	33087577	Link	Accessible signage heights and contrast	available	yuki-tanabe	https://typeworks.example/accessible-signage-heights-and-contrast-5110	museum-labels
+block	33088429	Link	Bilingual library signage: a review	available	marco-pell	https://wayfinding.example/bilingual-library-signage-a-review-8514	museum-labels
+block	33089471	Image	Stack-end sign, a university law library	available	marco-pell	https://photos.example/stack-end-sign-a-university-law-library-9269	museum-labels
+block	33092427	Link	Bilingual library signage: a review	available	marco-pell	https://typeworks.example/bilingual-library-signage-a-review-2359	museum-labels
+block	33093963	Image	Pictogram set, Helsinki Oodi	available	marco-pell	https://photos.example/pictogram-set-helsinki-oodi-5978	museum-labels
+block	33095403	Image	Stack-end sign, a school library	available	ruth-amsel	https://photos.example/stack-end-sign-a-school-library-9597	museum-labels
+block	33098766	Link	Accessible signage heights and contrast	available	ruth-amsel	https://typeworks.example/accessible-signage-heights-and-contrast-4054	museum-labels
+block	33100635	Text	Note on call-number ranges	available	lin-cho		museum-labels
+block	33103043	Image	Call-number range sign, Delft public library	available	marco-pell	https://photos.example/call-number-range-sign-delft-public-libr-2041	museum-labels
+block	33105942	Image	Floor directory, Stuttgart city library	available	ruth-amsel	https://photos.example/floor-directory-stuttgart-city-library-4491	museum-labels
+block	33107320	Link	Case study: re-signing a 1960s library	available	marco-pell	https://typeworks.example/case-study-re-signing-a-1960s-library-7972	museum-labels
+block	33110267	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://photos.example/call-number-range-sign-seattle-central-7532	museum-labels
+block	33110830	Link	Bilingual library signage: a review	available	ruth-amsel	https://wayfinding.example/bilingual-library-signage-a-review-8612	museum-labels
+block	33112244	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://wayfinding.example/wayfinding-standards-for-public-librarie-8452	museum-labels
+block	33114421	Image	Call-number range sign, Stuttgart city library	available	yuki-tanabe	https://photos.example/call-number-range-sign-stuttgart-city-li-9270	museum-labels
+block	33115058	Image	Stack-end sign, Seattle Central	available	lin-cho	https://photos.example/stack-end-sign-seattle-central-3359	museum-labels
+block	33115870	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-1893	museum-labels
+block	33116643	Link	A pictogram system for library services	available	lin-cho	https://wayfinding.example/a-pictogram-system-for-library-services-9812	museum-labels
+block	33119245	Link	Wayfinding standards for public libraries (guide)	available	marco-pell	https://typeworks.example/wayfinding-standards-for-public-librarie-7364	museum-labels
+block	33119575	Image	Pictogram set, a Carnegie branch	available	marco-pell	https://photos.example/pictogram-set-a-carnegie-branch-9039	museum-labels
+block	33121375	Link	A pictogram system for library services	available	marco-pell	https://typeworks.example/a-pictogram-system-for-library-services-6334	dewey-decimal-ephemera
+block	33124145	Image	Floor directory, a university law library	available	yuki-tanabe	https://photos.example/floor-directory-a-university-law-library-1819	dewey-decimal-ephemera
+block	33127481	Image	Stack-end sign, Calgary central	available	ruth-amsel	https://photos.example/stack-end-sign-calgary-central-5651	dewey-decimal-ephemera
+block	33128170	Link	A pictogram system for library services	available	yuki-tanabe	https://wayfinding.example/a-pictogram-system-for-library-services-9454	dewey-decimal-ephemera
+block	33130917	Image	Floor directory, a Carnegie branch	available	marco-pell	https://photos.example/floor-directory-a-carnegie-branch-8344	dewey-decimal-ephemera
+block	33132128	Image	Stack-end sign, Helsinki Oodi	available	ruth-amsel	https://photos.example/stack-end-sign-helsinki-oodi-4871	dewey-decimal-ephemera
+block	33133024	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-8378	dewey-decimal-ephemera
+block	33134016	Image	Call-number range sign, a university law library	available	lin-cho	https://photos.example/call-number-range-sign-a-university-law--7316	dewey-decimal-ephemera
+block	33135403	Image	Stack-end sign, a Carnegie branch	available	ruth-amsel	https://photos.example/stack-end-sign-a-carnegie-branch-2311	dewey-decimal-ephemera
+block	33137343	Image	Call-number range sign, Delft public library	available	marco-pell	https://photos.example/call-number-range-sign-delft-public-libr-3105	dewey-decimal-ephemera
+block	33138744	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-9639	dewey-decimal-ephemera
+block	33139190	Image	Pictogram set, Helsinki Oodi	available	lin-cho	https://photos.example/pictogram-set-helsinki-oodi-2117	dewey-decimal-ephemera
+block	33140148	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://photos.example/call-number-range-sign-seattle-central-3624	dewey-decimal-ephemera
+block	33141591	Image	Call-number range sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/call-number-range-sign-helsinki-oodi-4717	dewey-decimal-ephemera
+block	33143361	Image	Floor directory, a university law library	available	ruth-amsel	https://photos.example/floor-directory-a-university-law-library-9540	dewey-decimal-ephemera
+block	33145333	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast-3417	dewey-decimal-ephemera
+block	33146451	Image	Stack-end sign, a university law library	available	lin-cho	https://photos.example/stack-end-sign-a-university-law-library-5362	dewey-decimal-ephemera
+block	33148076	Link	Bilingual library signage: a review	available	lin-cho	https://wayfinding.example/bilingual-library-signage-a-review-2392	dewey-decimal-ephemera
+block	33148609	Image	Floor directory, Delft public library	available	ruth-amsel	https://photos.example/floor-directory-delft-public-library-8043	dewey-decimal-ephemera
+block	33150339	Link	Bilingual library signage: a review	available	yuki-tanabe	https://typeworks.example/bilingual-library-signage-a-review-3187	dewey-decimal-ephemera
+block	33151287	Image	Call-number range sign, a university law library	available	ruth-amsel	https://photos.example/call-number-range-sign-a-university-law--2104	dewey-decimal-ephemera
+block	33151361	Image	Floor directory, Seattle Central	available	lin-cho	https://photos.example/floor-directory-seattle-central-3579	dewey-decimal-ephemera
+block	33152208	Link	A pictogram system for library services	available	lin-cho	https://typeworks.example/a-pictogram-system-for-library-services-4372	dewey-decimal-ephemera
+block	33153033	Image	Floor directory, a university law library	available	yuki-tanabe	https://photos.example/floor-directory-a-university-law-library-9966	dewey-decimal-ephemera
+block	33153130	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-1324	dewey-decimal-ephemera
+block	33153455	Image	Floor directory, a school library	available	ruth-amsel	https://photos.example/floor-directory-a-school-library-1080	dewey-decimal-ephemera
+block	33156764	Image	Call-number range sign, a Carnegie branch	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-carnegie-branch-4527	dewey-decimal-ephemera
+block	33156863	Text	Signage audit checklist	available	marco-pell		dewey-decimal-ephemera
+block	33160360	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-5478	dewey-decimal-ephemera
+block	33161549	Image	Floor directory, Helsinki Oodi	available	ruth-amsel	https://photos.example/floor-directory-helsinki-oodi-9667	dewey-decimal-ephemera
+block	33163556	Link	A pictogram system for library services	available	marco-pell	https://wayfinding.example/a-pictogram-system-for-library-services-5514	dewey-decimal-ephemera
+block	33163576	Image	Stack-end sign, Calgary central	available	ruth-amsel	https://photos.example/stack-end-sign-calgary-central-7505	dewey-decimal-ephemera
+block	33167049	Image	Floor directory, Helsinki Oodi	available	ruth-amsel	https://photos.example/floor-directory-helsinki-oodi-1190	dewey-decimal-ephemera
+block	33170250	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-8316	dewey-decimal-ephemera
+block	33173281	Image	Stack-end sign, Calgary central	available	lin-cho	https://photos.example/stack-end-sign-calgary-central-3984	dewey-decimal-ephemera
+block	33173399	Image	Stack-end sign, Calgary central	available	marco-pell	https://photos.example/stack-end-sign-calgary-central-7858	dewey-decimal-ephemera
+block	33176264	Image	Stack-end sign, a school library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-school-library-5041	dewey-decimal-ephemera
+block	33177983	Link	Bilingual library signage: a review	available	lin-cho	https://typeworks.example/bilingual-library-signage-a-review-8327	dewey-decimal-ephemera
+block	33180945	Text	Visit notes	available	yuki-tanabe		dewey-decimal-ephemera
+block	33183377	Image	Floor directory, a school library	available	lin-cho	https://photos.example/floor-directory-a-school-library-9205	dewey-decimal-ephemera
+block	33184254	Image	Stack-end sign, Seattle Central	available	lin-cho	https://photos.example/stack-end-sign-seattle-central-9970	dewey-decimal-ephemera
+block	33185109	Text	Visit notes	available	marco-pell		hand-painted-shelf-labels
+block	33187943	Image	Floor directory, Seattle Central	available	ruth-amsel	https://photos.example/floor-directory-seattle-central-7477	hand-painted-shelf-labels
+block	33190016	Image	Stack-end sign, a school library	available	lin-cho	https://photos.example/stack-end-sign-a-school-library-1886	hand-painted-shelf-labels
+block	33190699	Image	Call-number range sign, a university law library	available	lin-cho	https://photos.example/call-number-range-sign-a-university-law--7366	hand-painted-shelf-labels
+block	33193799	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-8838	hand-painted-shelf-labels
+block	33196900	Link	Shelf labels and the shelf-reading problem	available	marco-pell	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-9000	hand-painted-shelf-labels
+block	33198910	Image	Call-number range sign, Calgary central	available	lin-cho	https://photos.example/call-number-range-sign-calgary-central-4546	hand-painted-shelf-labels
+block	33200493	Link	A pictogram system for library services	available	yuki-tanabe	https://wayfinding.example/a-pictogram-system-for-library-services-9314	hand-painted-shelf-labels
+block	33200899	Image	Pictogram set, Calgary central	available	lin-cho	https://photos.example/pictogram-set-calgary-central-5000	hand-painted-shelf-labels
+block	33201632	Image	Floor directory, Helsinki Oodi	available	marco-pell	https://photos.example/floor-directory-helsinki-oodi-6818	hand-painted-shelf-labels
+block	33202395	Text	Signage audit checklist	available	ruth-amsel		hand-painted-shelf-labels
+block	33205573	Image	Stack-end sign, a school library	available	lin-cho	https://photos.example/stack-end-sign-a-school-library-7888	hand-painted-shelf-labels
+block	33206245	Text	Signage audit checklist	available	ruth-amsel		hand-painted-shelf-labels
+block	33207011	Image	Pictogram set, Helsinki Oodi	available	yuki-tanabe	https://photos.example/pictogram-set-helsinki-oodi-7322	hand-painted-shelf-labels
+block	33207485	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-4761	hand-painted-shelf-labels
+block	33210209	Image	Call-number range sign, a Carnegie branch	available	lin-cho	https://photos.example/call-number-range-sign-a-carnegie-branch-1552	hand-painted-shelf-labels
+block	33213683	Image	Pictogram set, Delft public library	available	ruth-amsel	https://photos.example/pictogram-set-delft-public-library-3937	hand-painted-shelf-labels
+block	33214526	Text	Observation: patrons read the floor, not the walls.	available	yuki-tanabe		hand-painted-shelf-labels
+block	33216958	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-8356	hand-painted-shelf-labels
+block	33218820	Image	Call-number range sign, a school library	available	ruth-amsel	https://photos.example/call-number-range-sign-a-school-library-9064	hand-painted-shelf-labels
+block	33221631	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-4723	hand-painted-shelf-labels
+block	33223724	Image	Call-number range sign, a Carnegie branch	available	lin-cho	https://photos.example/call-number-range-sign-a-carnegie-branch-6992	hand-painted-shelf-labels
+block	33225851	Link	A pictogram system for library services	available	lin-cho	https://typeworks.example/a-pictogram-system-for-library-services-8144	hand-painted-shelf-labels
+block	33228048	Image	Stack-end sign, Calgary central	available	lin-cho	https://photos.example/stack-end-sign-calgary-central-2617	hand-painted-shelf-labels
+block	33228912	Link	Case study: re-signing a 1960s library	available	marco-pell	https://typeworks.example/case-study-re-signing-a-1960s-library-9287	hand-painted-shelf-labels
+block	33231393	Image	Stack-end sign, a school library	available	marco-pell	https://photos.example/stack-end-sign-a-school-library-3534	airport-signage
+block	33233768	Image	Stack-end sign, a university law library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-university-law-library-1743	airport-signage
+block	33234544	Image	Stack-end sign, Helsinki Oodi	available	marco-pell	https://photos.example/stack-end-sign-helsinki-oodi-4816	airport-signage
+block	33235953	Image	Call-number range sign, a university law library	available	marco-pell	https://photos.example/call-number-range-sign-a-university-law--6197	airport-signage
+block	33238234	Image	Call-number range sign, Calgary central	available	marco-pell	https://photos.example/call-number-range-sign-calgary-central-2825	airport-signage
+block	33238452	Image	Floor directory, Delft public library	available	ruth-amsel	https://photos.example/floor-directory-delft-public-library-9379	airport-signage
+block	33239447	Image	Floor directory, Seattle Central	available	ruth-amsel	https://photos.example/floor-directory-seattle-central-3907	airport-signage
+block	33242629	Image	Floor directory, a school library	available	ruth-amsel	https://photos.example/floor-directory-a-school-library-9450	airport-signage
+block	33245991	Image	Call-number range sign, a school library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-school-library-3016	airport-signage
+block	33248432	Image	Stack-end sign, a university law library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-university-law-library-8562	airport-signage
+block	33251932	Image	Floor directory, a university law library	available	ruth-amsel	https://photos.example/floor-directory-a-university-law-library-3286	airport-signage
+block	33254413	Image	Pictogram set, Helsinki Oodi	available	yuki-tanabe	https://photos.example/pictogram-set-helsinki-oodi-1919	airport-signage
+block	33257669	Image	Stack-end sign, a university law library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-university-law-library-8796	airport-signage
+block	33259675	Image	Pictogram set, Helsinki Oodi	available	lin-cho	https://photos.example/pictogram-set-helsinki-oodi-6272	airport-signage
+block	33260749	Text	Note on call-number ranges	available	lin-cho		airport-signage
+block	33263938	Image	Floor directory, Seattle Central	available	lin-cho	https://photos.example/floor-directory-seattle-central-8656	airport-signage
+block	33264258	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://typeworks.example/wayfinding-standards-for-public-librarie-3766	airport-signage
+block	33265930	Text	Observation: patrons read the floor, not the walls.	available	marco-pell		airport-signage
+block	33268959	Image	Pictogram set, Helsinki Oodi	available	marco-pell	https://photos.example/pictogram-set-helsinki-oodi-6920	airport-signage
+block	33271738	Image	Stack-end sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/stack-end-sign-helsinki-oodi-4260	airport-signage
+block	33271952	Image	Call-number range sign, Calgary central	available	marco-pell	https://photos.example/call-number-range-sign-calgary-central-5760	airport-signage
+block	33272906	Image	Stack-end sign, Calgary central	available	lin-cho	https://photos.example/stack-end-sign-calgary-central-3203	airport-signage
+block	33275229	Link	Why libraries stopped using Dewey on signs	available	yuki-tanabe	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-3168	airport-signage
+block	33278499	Text	Note on call-number ranges	available	lin-cho		airport-signage
+block	33280167	Image	Pictogram set, Stuttgart city library	available	yuki-tanabe	https://photos.example/pictogram-set-stuttgart-city-library-3220	airport-signage
+block	33283204	Text	Visit notes	available	marco-pell		airport-signage
+block	33284579	Image	Call-number range sign, Calgary central	available	yuki-tanabe	https://photos.example/call-number-range-sign-calgary-central-4918	airport-signage
+block	33287429	Text	Note on call-number ranges	available	marco-pell		airport-signage
+block	33288322	Image	Call-number range sign, Seattle Central	available	yuki-tanabe	https://photos.example/call-number-range-sign-seattle-central-1686	airport-signage
+block	33289412	Image	Call-number range sign, a Carnegie branch	available	lin-cho	https://photos.example/call-number-range-sign-a-carnegie-branch-4089	airport-signage
+block	33292618	Image	Stack-end sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/stack-end-sign-helsinki-oodi-2098	airport-signage
+block	33294918	Image	Pictogram set, Seattle Central	available	yuki-tanabe	https://photos.example/pictogram-set-seattle-central-1851	airport-signage
+block	33297931	Text	Observation: patrons read the floor, not the walls.	available	marco-pell		airport-signage
+block	33298777	Image	Stack-end sign, Helsinki Oodi	available	marco-pell	https://photos.example/stack-end-sign-helsinki-oodi-9973	airport-signage
+block	33301778	Image	Call-number range sign, Seattle Central	available	marco-pell	https://photos.example/call-number-range-sign-seattle-central-2209	airport-signage
+block	33305088	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://photos.example/call-number-range-sign-seattle-central-3722	airport-signage
+block	33305740	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-5641	airport-signage
+block	33307026	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://photos.example/call-number-range-sign-seattle-central-9868	airport-signage
+block	33309297	Image	Call-number range sign, a school library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-school-library-4578	airport-signage
+block	33309657	Image	Floor directory, a university law library	available	yuki-tanabe	https://photos.example/floor-directory-a-university-law-library-2269	airport-signage
+block	33312519	Text	Note on call-number ranges	available	lin-cho		airport-signage
+block	33314360	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-5094	airport-signage
+block	33316339	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-1877	airport-signage
+block	33318145	Image	Call-number range sign, a Carnegie branch	available	ruth-amsel	https://photos.example/call-number-range-sign-a-carnegie-branch-2301	airport-signage
+block	33319558	Link	Accessible signage heights and contrast	available	lin-cho	https://wayfinding.example/accessible-signage-heights-and-contrast-6541	airport-signage
+block	33319896	Image	Floor directory, a university law library	available	marco-pell	https://photos.example/floor-directory-a-university-law-library-7359	airport-signage
+block	33320549	Image	Floor directory, Calgary central	available	marco-pell	https://photos.example/floor-directory-calgary-central-3847	airport-signage
+block	33321769	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-6499	airport-signage
+block	33324362	Image	Stack-end sign, Stuttgart city library	available	yuki-tanabe	https://photos.example/stack-end-sign-stuttgart-city-library-7736	airport-signage
+block	33324760	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-2487	airport-signage
+block	33327840	Image	Call-number range sign, Seattle Central	available	lin-cho	https://photos.example/call-number-range-sign-seattle-central-8762	airport-signage
+block	33331285	Image	Stack-end sign, Stuttgart city library	available	ruth-amsel	https://photos.example/stack-end-sign-stuttgart-city-library-2402	airport-signage
+block	33332618	Image	Call-number range sign, a school library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-school-library-2112	airport-signage
+block	33334477	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://wayfinding.example/wayfinding-standards-for-public-librarie-4561	airport-signage
+block	33337447	Image	Call-number range sign, a school library	available	marco-pell	https://photos.example/call-number-range-sign-a-school-library-8100	airport-signage
+block	33340420	Image	Call-number range sign, a Carnegie branch	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-carnegie-branch-6828	airport-signage
+block	33341649	Image	Call-number range sign, Seattle Central	available	lin-cho	https://photos.example/call-number-range-sign-seattle-central-2542	airport-signage
+block	33343119	Link	Bilingual library signage: a review	available	marco-pell	https://typeworks.example/bilingual-library-signage-a-review-2589	airport-signage
+block	33344913	Image	Floor directory, Seattle Central	available	lin-cho	https://photos.example/floor-directory-seattle-central-4225	airport-signage
+block	33344916	Image	Floor directory, Delft public library	available	marco-pell	https://photos.example/floor-directory-delft-public-library-6094	airport-signage
+block	33345189	Image	Pictogram set, a university law library	available	lin-cho	https://photos.example/pictogram-set-a-university-law-library-7870	reading-rooms
+block	33345578	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-2515	reading-rooms
+block	33347085	Image	Stack-end sign, Calgary central	available	marco-pell	https://photos.example/stack-end-sign-calgary-central-7286	reading-rooms
+block	33349280	Text	Visit notes	available	marco-pell		reading-rooms
+block	33350054	Image	Floor directory, a school library	available	marco-pell	https://photos.example/floor-directory-a-school-library-6051	reading-rooms
+block	33351870	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast-7155	reading-rooms
+block	33354144	Text	Signage audit checklist	available	yuki-tanabe		reading-rooms
+block	33354318	Image	Floor directory, Seattle Central	available	ruth-amsel	https://photos.example/floor-directory-seattle-central-5452	reading-rooms
+block	33354750	Image	Pictogram set, a university law library	available	marco-pell	https://photos.example/pictogram-set-a-university-law-library-4703	reading-rooms
+block	33354805	Image	Floor directory, Helsinki Oodi	available	marco-pell	https://photos.example/floor-directory-helsinki-oodi-7753	reading-rooms
+block	33357411	Image	Call-number range sign, a school library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-school-library-5535	reading-rooms
+block	33360161	Link	Case study: re-signing a 1960s library	available	lin-cho	https://wayfinding.example/case-study-re-signing-a-1960s-library-3989	reading-rooms
+block	33361905	Link	Wayfinding standards for public libraries (guide)	available	marco-pell	https://wayfinding.example/wayfinding-standards-for-public-librarie-1052	reading-rooms
+block	33362587	Link	Case study: re-signing a 1960s library	available	marco-pell	https://wayfinding.example/case-study-re-signing-a-1960s-library-2601	reading-rooms
+block	33365254	Link	Shelf labels and the shelf-reading problem	available	ruth-amsel	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-6008	reading-rooms
+block	33368459	Text	Note on call-number ranges	available	lin-cho		reading-rooms
+block	33369779	Text	Signage audit checklist	available	ruth-amsel		reading-rooms
+block	33369813	Image	Stack-end sign, a Carnegie branch	available	marco-pell	https://photos.example/stack-end-sign-a-carnegie-branch-6477	reading-rooms
+block	33370132	Link	Bilingual library signage: a review	available	yuki-tanabe	https://typeworks.example/bilingual-library-signage-a-review-7987	reading-rooms
+block	33370323	Image	Floor directory, Seattle Central	available	marco-pell	https://photos.example/floor-directory-seattle-central-1706	reading-rooms
+block	33373049	Image	Call-number range sign, Helsinki Oodi	available	marco-pell	https://photos.example/call-number-range-sign-helsinki-oodi-5963	reading-rooms
+block	33375065	Image	Pictogram set, Calgary central	available	yuki-tanabe	https://photos.example/pictogram-set-calgary-central-5525	reading-rooms
+block	33377023	Image	Stack-end sign, Delft public library	available	yuki-tanabe	https://photos.example/stack-end-sign-delft-public-library-8637	reading-rooms
+block	33377423	Image	Pictogram set, Seattle Central	available	marco-pell	https://photos.example/pictogram-set-seattle-central-1831	reading-rooms
+block	33378206	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-5267	reading-rooms
+block	33381575	Image	Floor directory, Delft public library	available	yuki-tanabe	https://photos.example/floor-directory-delft-public-library-7145	reading-rooms
+block	33383644	Link	Wayfinding standards for public libraries (guide)	available	lin-cho	https://typeworks.example/wayfinding-standards-for-public-librarie-7395	reading-rooms
+block	33384297	Link	A pictogram system for library services	available	yuki-tanabe	https://wayfinding.example/a-pictogram-system-for-library-services-3426	reading-rooms
+block	33387649	Image	Stack-end sign, Stuttgart city library	available	yuki-tanabe	https://photos.example/stack-end-sign-stuttgart-city-library-6710	reading-rooms
+block	33389498	Image	Call-number range sign, a university law library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-university-law--8727	reading-rooms
+block	33392587	Image	Call-number range sign, a Carnegie branch	available	ruth-amsel	https://photos.example/call-number-range-sign-a-carnegie-branch-8829	reading-rooms
+block	33394056	Image	Call-number range sign, Stuttgart city library	available	lin-cho	https://photos.example/call-number-range-sign-stuttgart-city-li-5237	reading-rooms
+block	33396930	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://wayfinding.example/wayfinding-standards-for-public-librarie-4746	reading-rooms
+block	33400335	Image	Pictogram set, Delft public library	available	yuki-tanabe	https://photos.example/pictogram-set-delft-public-library-2750	reading-rooms
+block	33401547	Image	Stack-end sign, a school library	available	marco-pell	https://photos.example/stack-end-sign-a-school-library-6106	reading-rooms
+block	33402054	Image	Stack-end sign, a school library	available	marco-pell	https://photos.example/stack-end-sign-a-school-library-7180	reading-rooms
+block	33403402	Image	Pictogram set, Calgary central	available	marco-pell	https://photos.example/pictogram-set-calgary-central-8806	reading-rooms
+block	33406268	Image	Floor directory, Stuttgart city library	available	lin-cho	https://photos.example/floor-directory-stuttgart-city-library-9823	reading-rooms
+block	33408268	Link	Case study: re-signing a 1960s library	available	lin-cho	https://wayfinding.example/case-study-re-signing-a-1960s-library-7041	reading-rooms
+block	33410619	Image	Pictogram set, Stuttgart city library	available	yuki-tanabe	https://photos.example/pictogram-set-stuttgart-city-library-9664	reading-rooms
+block	33411909	Image	Floor directory, a university law library	available	ruth-amsel	https://photos.example/floor-directory-a-university-law-library-5066	reading-rooms
+block	33413569	Link	Case study: re-signing a 1960s library	available	ruth-amsel	https://typeworks.example/case-study-re-signing-a-1960s-library-7232	reading-rooms
+block	33416168	Image	Pictogram set, Stuttgart city library	available	yuki-tanabe	https://photos.example/pictogram-set-stuttgart-city-library-9899	reading-rooms
+block	33416223	Image	Stack-end sign, Stuttgart city library	available	lin-cho	https://photos.example/stack-end-sign-stuttgart-city-library-2337	reading-rooms
+block	33416510	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast-5603	reading-rooms
+block	33418325	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-5507	reading-rooms
+block	33419034	Link	Accessible signage heights and contrast	available	lin-cho	https://typeworks.example/accessible-signage-heights-and-contrast-9457	reading-rooms
+block	33419329	Link	Bilingual library signage: a review	available	lin-cho	https://wayfinding.example/bilingual-library-signage-a-review-5497	reading-rooms
+block	33420660	Text	Visit notes	available	lin-cho		reading-rooms
+block	33421179	Image	Call-number range sign, Delft public library	available	lin-cho	https://photos.example/call-number-range-sign-delft-public-libr-9834	reading-rooms
+block	33421799	Image	Pictogram set, Stuttgart city library	available	marco-pell	https://photos.example/pictogram-set-stuttgart-city-library-5525	reading-rooms
+block	33422618	Image	Call-number range sign, Calgary central	available	lin-cho	https://photos.example/call-number-range-sign-calgary-central-8067	reading-rooms
+block	33424736	Image	Call-number range sign, Calgary central	available	marco-pell	https://photos.example/call-number-range-sign-calgary-central-8978	card-catalogs
+block	33427542	Image	Call-number range sign, a university law library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-university-law--4325	card-catalogs
+block	33427895	Link	Bilingual library signage: a review	available	marco-pell	https://wayfinding.example/bilingual-library-signage-a-review-3841	card-catalogs
+block	33428476	Image	Pictogram set, Delft public library	available	marco-pell	https://photos.example/pictogram-set-delft-public-library-1215	card-catalogs
+block	33428736	Image	Stack-end sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/stack-end-sign-helsinki-oodi-6974	card-catalogs
+block	33430002	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://wayfinding.example/wayfinding-standards-for-public-librarie-5771	card-catalogs
+block	33432097	Image	Floor directory, a Carnegie branch	available	yuki-tanabe	https://photos.example/floor-directory-a-carnegie-branch-9859	card-catalogs
+block	33434767	Image	Stack-end sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/stack-end-sign-helsinki-oodi-9927	card-catalogs
+block	33436334	Image	Floor directory, a Carnegie branch	available	lin-cho	https://photos.example/floor-directory-a-carnegie-branch-3010	card-catalogs
+block	33436940	Image	Floor directory, Helsinki Oodi	available	yuki-tanabe	https://photos.example/floor-directory-helsinki-oodi-3898	card-catalogs
+block	33437128	Image	Call-number range sign, Delft public library	available	marco-pell	https://photos.example/call-number-range-sign-delft-public-libr-1993	card-catalogs
+block	33437928	Link	Bilingual library signage: a review	available	lin-cho	https://wayfinding.example/bilingual-library-signage-a-review-9146	card-catalogs
+block	33440733	Image	Stack-end sign, Stuttgart city library	available	lin-cho	https://photos.example/stack-end-sign-stuttgart-city-library-2767	card-catalogs
+block	33443056	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-7909	card-catalogs
+block	33443274	Image	Call-number range sign, Calgary central	available	marco-pell	https://photos.example/call-number-range-sign-calgary-central-6763	card-catalogs
+block	33446646	Image	Floor directory, Seattle Central	available	marco-pell	https://photos.example/floor-directory-seattle-central-2453	card-catalogs
+block	33448150	Image	Floor directory, a university law library	available	marco-pell	https://photos.example/floor-directory-a-university-law-library-3239	card-catalogs
+block	33451506	Image	Stack-end sign, a university law library	available	ruth-amsel	https://photos.example/stack-end-sign-a-university-law-library-4211	card-catalogs
+block	33452288	Link	Case study: re-signing a 1960s library	available	lin-cho	https://typeworks.example/case-study-re-signing-a-1960s-library-9836	card-catalogs
+block	33455574	Text	Visit notes	available	ruth-amsel		card-catalogs
+block	33457311	Image	Floor directory, Calgary central	available	marco-pell	https://photos.example/floor-directory-calgary-central-8906	card-catalogs
+block	33457356	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-9485	card-catalogs
+block	33458135	Text	Visit notes	available	marco-pell		card-catalogs
+block	33458404	Image	Pictogram set, Seattle Central	available	marco-pell	https://photos.example/pictogram-set-seattle-central-4170	card-catalogs
+block	33460430	Image	Call-number range sign, Stuttgart city library	available	lin-cho	https://photos.example/call-number-range-sign-stuttgart-city-li-1611	card-catalogs
+block	33463808	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://typeworks.example/wayfinding-standards-for-public-librarie-5106	card-catalogs
+block	33464365	Image	Floor directory, a university law library	available	lin-cho	https://photos.example/floor-directory-a-university-law-library-6917	card-catalogs
+block	33464851	Image	Pictogram set, Helsinki Oodi	available	ruth-amsel	https://photos.example/pictogram-set-helsinki-oodi-5474	card-catalogs
+block	33466963	Image	Call-number range sign, a school library	available	lin-cho	https://photos.example/call-number-range-sign-a-school-library-9431	card-catalogs
+block	33470280	Link	Accessible signage heights and contrast	available	ruth-amsel	https://typeworks.example/accessible-signage-heights-and-contrast-8622	card-catalogs
+block	33470954	Link	Shelf labels and the shelf-reading problem	available	marco-pell	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-5728	card-catalogs
+block	33472359	Link	Case study: re-signing a 1960s library	available	marco-pell	https://wayfinding.example/case-study-re-signing-a-1960s-library-9613	card-catalogs
+block	33475527	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-5179	card-catalogs
+block	33476591	Image	Floor directory, Delft public library	available	ruth-amsel	https://photos.example/floor-directory-delft-public-library-2924	card-catalogs
+block	33479037	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-2524	card-catalogs
+block	33479448	Image	Stack-end sign, Stuttgart city library	available	lin-cho	https://photos.example/stack-end-sign-stuttgart-city-library-4814	card-catalogs
+block	37374500	Link	The Pedestrian Archive	available	aiko-mori	<base>/web/essays/the-pedestrian-archive	walking-as-method,drift-derive,desire-paths,slow-looking,city-field-notes,walking-reading
+block	37377808	Link	Against the Map: Notes on Drifting	available	aiko-mori	<base>/web/essays/against-the-map	walking-as-method,drift-derive,desire-paths,slow-looking,walking-reading
+block	37379279	Link	Desire Lines and the Planner's Shame	available	felipe-ota	<base>/web/essays/desire-lines-and-the-planners-shame	walking-as-method,desire-paths,slow-looking,city-field-notes,walking-reading
+block	37381359	Link	Walking Slowly Through Data	available	nora-quill	<base>/web/essays/walking-slowly-through-data	walking-as-method,slow-looking,city-field-notes,walking-reading
+block	37384706	Link	Ten Minutes on a Corner	available	aiko-mori	<base>/web/essays/ten-minutes-on-a-corner	walking-as-method,slow-looking
+block	37385144	Link	The Night Walk Ledger	available	felipe-ota	<base>/web/essays/the-night-walk-ledger	walking-as-method,walking-reading
+block	37385449	Link	Maps Drawn by Feet	available	aiko-mori	<base>/web/essays/maps-drawn-by-feet	walking-as-method
+block	37385781	Link	The Commute as Fieldwork	failed	nora-quill	<base>/web/essays/the-commute-as-fieldwork	walking-as-method,drift-derive,desire-paths,slow-looking,walking-reading
+block	37388742	Link	Why Walking Writers Lie	available	felipe-ota	<base>/web/essays/why-walking-writers-lie	walking-as-method,drift-derive,city-field-notes,walking-reading
+block	37389938	Link	Thread: best walking essays	available	cass-lyle	<base>/web/social/status/18822	walking-as-method,city-field-notes,walking-reading
+block	37391251	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-5370	walking-as-method
+block	37394593	Image	Bus shelter at dusk	available	nora-quill	https://photos.example/bus-shelter-at-dusk-9082	walking-as-method
+block	37394925	Image	Worn path across a lawn	available	nora-quill	https://photos.example/worn-path-across-a-lawn-6156	walking-as-method
+block	37396703	Image	Hand-drawn walking map	available	nora-quill	https://photos.example/hand-drawn-walking-map-8934	walking-as-method
+block	37398413	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-7124	walking-as-method
+block	37400968	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-5064	walking-as-method
+block	37402989	Image	Shadows on a footbridge	available	nora-quill	https://photos.example/shadows-on-a-footbridge-9670	walking-as-method
+block	37404769	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-7039	walking-as-method
+block	37406092	Image	Worn path across a lawn	available	nora-quill	https://photos.example/worn-path-across-a-lawn-4620	walking-as-method
+block	37408896	Link	Ordnance survey symbols	available	nora-quill	https://mapsymbols.example/ordnance-survey-symbols-8023	walking-as-method
+block	37412377	Image	Hand-drawn walking map	available	nora-quill	https://photos.example/hand-drawn-walking-map-7154	walking-as-method
+block	37415129	Image	Bus shelter at dusk	available	nora-quill	https://photos.example/bus-shelter-at-dusk-2666	walking-as-method
+block	37416831	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-8593	walking-as-method
+block	37419437	Image	Shadows on a footbridge	available	nora-quill	https://photos.example/shadows-on-a-footbridge-1606	walking-as-method
+block	37419569	Link	Ordnance survey symbols	available	nora-quill	https://walkingfest.example/ordnance-survey-symbols-1826	walking-as-method
+block	37421435	Link	Ordnance survey symbols	available	nora-quill	https://mapsymbols.example/ordnance-survey-symbols-4247	walking-as-method
+block	37423312	Image	Shadows on a footbridge	available	nora-quill	https://photos.example/shadows-on-a-footbridge-5787	walking-as-method
+block	37424335	Image	Bus shelter at dusk	available	nora-quill	https://photos.example/bus-shelter-at-dusk-2785	walking-as-method
+block	37427646	Image	Footpath through a car park	available	nora-quill	https://photos.example/footpath-through-a-car-park-3430	walking-as-method
+block	37429346	Image	Footpath through a car park	available	nora-quill	https://photos.example/footpath-through-a-car-park-2303	walking-as-method
+block	37430160	Image	Hand-drawn walking map	available	nora-quill	https://photos.example/hand-drawn-walking-map-9363	walking-as-method
+block	37430528	Text	observation	available	nora-quill		walking-as-method
+block	37433851	Text	route note	available	nora-quill		walking-as-method
+block	37436399	Image	Hand-drawn walking map	available	nora-quill	https://photos.example/hand-drawn-walking-map-8961	walking-as-method
+block	37436653	Link	Ordnance survey symbols	available	nora-quill	https://mapsymbols.example/ordnance-survey-symbols-6966	walking-as-method
+block	37439537	Text	walk score	available	nora-quill		walking-as-method
+block	37441320	Image	Hand-drawn walking map	available	nora-quill	https://photos.example/hand-drawn-walking-map-7518	walking-as-method
+block	37442169	Link	Walking festival programme	available	nora-quill	https://walkingfest.example/walking-festival-programme-2833	walking-as-method
+block	37444058	Image	Footpath through a car park	available	nora-quill	https://photos.example/footpath-through-a-car-park-4841	walking-as-method
+block	37444698	Link	Walking festival programme	available	nora-quill	https://walkingfest.example/walking-festival-programme-1330	walking-as-method
+block	37447137	Text	observation	available	nora-quill		walking-as-method
+block	37449498	Link	Ordnance survey symbols	available	nora-quill	https://walkingfest.example/ordnance-survey-symbols-6397	walking-as-method
+block	37451616	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-9065	walking-as-method
+block	37452300	Text	walk score	available	nora-quill		walking-as-method
+block	37455452	Image	Bus shelter at dusk	available	nora-quill	https://photos.example/bus-shelter-at-dusk-8431	walking-as-method
+block	37455762	Text	observation	available	nora-quill		walking-as-method
+block	37456193	Image	Hand-drawn walking map	available	nora-quill	https://photos.example/hand-drawn-walking-map-8321	walking-as-method
+block	37458638	Image	Footpath through a car park	available	nora-quill	https://photos.example/footpath-through-a-car-park-4731	walking-as-method
+block	37459293	Image	Bus shelter at dusk	available	felipe-ota	https://photos.example/bus-shelter-at-dusk-6915	drift-derive
+block	37460374	Link	Footpath closure notice	available	felipe-ota	https://mapsymbols.example/footpath-closure-notice-7464	drift-derive
+block	37463090	Image	Shadows on a footbridge	available	felipe-ota	https://photos.example/shadows-on-a-footbridge-5102	drift-derive
+block	37464725	Image	Route traced on tracing paper	available	felipe-ota	https://photos.example/route-traced-on-tracing-paper-8907	drift-derive
+block	37465249	Link	Pedometer app review	available	felipe-ota	https://walkingfest.example/pedometer-app-review-2277	drift-derive
+block	37465683	Image	Worn path across a lawn	available	felipe-ota	https://photos.example/worn-path-across-a-lawn-4721	drift-derive
+block	37467036	Text	prompt	available	felipe-ota		drift-derive
+block	37467371	Image	Worn path across a lawn	available	felipe-ota	https://photos.example/worn-path-across-a-lawn-5737	drift-derive
+block	37467619	Text	prompt	available	felipe-ota		drift-derive
+block	37469754	Text	route note	available	felipe-ota		drift-derive
+block	37470057	Text	prompt	available	felipe-ota		drift-derive
+block	37471413	Text	prompt	available	felipe-ota		drift-derive
+block	37473543	Image	Route traced on tracing paper	available	felipe-ota	https://photos.example/route-traced-on-tracing-paper-5218	drift-derive
+block	37475177	Link	Ordnance survey symbols	available	felipe-ota	https://mapsymbols.example/ordnance-survey-symbols-6093	drift-derive
+block	37476452	Text	walk score	available	felipe-ota		drift-derive
+block	37479747	Text	walk score	available	felipe-ota		drift-derive
+block	37480990	Image	Hand-drawn walking map	available	felipe-ota	https://photos.example/hand-drawn-walking-map-1453	drift-derive
+block	37483481	Image	Footpath through a car park	available	felipe-ota	https://photos.example/footpath-through-a-car-park-4928	drift-derive
+block	37483570	Text	route note	available	felipe-ota		drift-derive
+block	37486446	Image	Hand-drawn walking map	available	felipe-ota	https://photos.example/hand-drawn-walking-map-7089	drift-derive
+block	37487766	Text	prompt	available	felipe-ota		drift-derive
+block	37488850	Link	Pedometer app review	available	felipe-ota	https://walkingfest.example/pedometer-app-review-8186	drift-derive
+block	37489524	Text	prompt	available	felipe-ota		drift-derive
+block	37493013	Image	Footpath through a car park	available	felipe-ota	https://photos.example/footpath-through-a-car-park-4528	drift-derive
+block	37495026	Image	Route traced on tracing paper	available	felipe-ota	https://photos.example/route-traced-on-tracing-paper-4281	drift-derive
+block	37498252	Text	walk score	available	felipe-ota		drift-derive
+block	37501309	Link	Ordnance survey symbols	available	felipe-ota	https://mapsymbols.example/ordnance-survey-symbols-7325	drift-derive
+block	37504683	Image	Worn path across a lawn	available	felipe-ota	https://photos.example/worn-path-across-a-lawn-9978	drift-derive
+block	37504717	Text	prompt	available	felipe-ota		drift-derive
+block	37506659	Image	Footpath through a car park	available	felipe-ota	https://photos.example/footpath-through-a-car-park-5991	drift-derive
+block	37509790	Image	Worn path across a lawn	available	felipe-ota	https://photos.example/worn-path-across-a-lawn-6671	drift-derive
+block	37511106	Link	Ordnance survey symbols	available	felipe-ota	https://walkingfest.example/ordnance-survey-symbols-9603	drift-derive
+block	37511406	Image	Bus shelter at dusk	available	felipe-ota	https://photos.example/bus-shelter-at-dusk-3626	drift-derive
+block	37513937	Text	observation	available	felipe-ota		drift-derive
+block	37516670	Image	Worn path across a lawn	available	felipe-ota	https://photos.example/worn-path-across-a-lawn-2435	drift-derive
+block	37518975	Image	Hand-drawn walking map	available	felipe-ota	https://photos.example/hand-drawn-walking-map-2654	drift-derive
+block	37521282	Link	Walking festival programme	available	felipe-ota	https://mapsymbols.example/walking-festival-programme-3874	drift-derive
+block	37521459	Text	route note	available	felipe-ota		drift-derive
+block	37523474	Image	Shadows on a footbridge	available	felipe-ota	https://photos.example/shadows-on-a-footbridge-3164	drift-derive
+block	37523720	Link	Pedometer app review	available	felipe-ota	https://walkingfest.example/pedometer-app-review-3842	drift-derive
+block	37527195	Image	Shadows on a footbridge	available	felipe-ota	https://photos.example/shadows-on-a-footbridge-4568	drift-derive
+block	37528558	Image	Route traced on tracing paper	available	felipe-ota	https://photos.example/route-traced-on-tracing-paper-1918	drift-derive
+block	37529668	Text	observation	available	felipe-ota		drift-derive
+block	37530910	Image	Hand-drawn walking map	available	felipe-ota	https://photos.example/hand-drawn-walking-map-2951	drift-derive
+block	37532082	Image	Hand-drawn walking map	available	felipe-ota	https://photos.example/hand-drawn-walking-map-5991	drift-derive
+block	37535373	Image	Hand-drawn walking map	available	felipe-ota	https://photos.example/hand-drawn-walking-map-4774	drift-derive
+block	37537486	Link	Ordnance survey symbols	available	felipe-ota	https://mapsymbols.example/ordnance-survey-symbols-4085	drift-derive
+block	37540823	Image	Route traced on tracing paper	available	felipe-ota	https://photos.example/route-traced-on-tracing-paper-6554	drift-derive
+block	37540965	Link	Pedometer app review	available	felipe-ota	https://mapsymbols.example/pedometer-app-review-8617	drift-derive
+block	37544186	Text	walk score	available	felipe-ota		drift-derive
+block	37544764	Text	route note	available	felipe-ota		drift-derive
+block	37547183	Link	Footpath closure notice	available	felipe-ota	https://walkingfest.example/footpath-closure-notice-4875	drift-derive
+block	37547324	Text	walk score	available	felipe-ota		drift-derive
+block	37547682	Image	Worn path across a lawn	available	felipe-ota	https://photos.example/worn-path-across-a-lawn-5976	drift-derive
+block	37548351	Image	Hand-drawn walking map	available	felipe-ota	https://photos.example/hand-drawn-walking-map-4144	drift-derive
+block	37550727	Image	Worn path across a lawn	available	felipe-ota	https://photos.example/worn-path-across-a-lawn-8657	drift-derive
+block	37550738	Image	Shadows on a footbridge	available	ben-salt	https://photos.example/shadows-on-a-footbridge-3003	desire-paths
+block	37552197	Text	observation	available	ben-salt		desire-paths
+block	37552676	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-4734	desire-paths
+block	37553704	Image	Shadows on a footbridge	available	ben-salt	https://photos.example/shadows-on-a-footbridge-1078	desire-paths
+block	37554718	Text	walk score	available	ben-salt		desire-paths
+block	37558128	Image	Hand-drawn walking map	available	ben-salt	https://photos.example/hand-drawn-walking-map-1133	desire-paths
+block	37558900	Image	Worn path across a lawn	available	ben-salt	https://photos.example/worn-path-across-a-lawn-7279	desire-paths
+block	37562157	Image	Shadows on a footbridge	available	ben-salt	https://photos.example/shadows-on-a-footbridge-3675	desire-paths
+block	37562963	Image	Shadows on a footbridge	available	ben-salt	https://photos.example/shadows-on-a-footbridge-5031	desire-paths
+block	37563503	Link	Walking festival programme	available	ben-salt	https://mapsymbols.example/walking-festival-programme-2077	desire-paths
+block	37565650	Image	Route traced on tracing paper	available	ben-salt	https://photos.example/route-traced-on-tracing-paper-8160	desire-paths
+block	37566428	Image	Shadows on a footbridge	available	ben-salt	https://photos.example/shadows-on-a-footbridge-4857	desire-paths
+block	37568315	Link	Walking festival programme	available	ben-salt	https://mapsymbols.example/walking-festival-programme-4447	desire-paths
+block	37571395	Image	Worn path across a lawn	available	ben-salt	https://photos.example/worn-path-across-a-lawn-1471	desire-paths
+block	37574594	Link	Walking festival programme	available	ben-salt	https://walkingfest.example/walking-festival-programme-2746	desire-paths
+block	37577215	Text	observation	available	ben-salt		desire-paths
+block	37578373	Text	observation	available	ben-salt		desire-paths
+block	37579712	Image	Hand-drawn walking map	available	ben-salt	https://photos.example/hand-drawn-walking-map-6080	desire-paths
+block	37582386	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-6932	desire-paths
+block	37583523	Link	Walking festival programme	available	ben-salt	https://mapsymbols.example/walking-festival-programme-1666	desire-paths
+block	37584247	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-8417	desire-paths
+block	37584919	Text	prompt	available	ben-salt		desire-paths
+block	37587905	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-3916	desire-paths
+block	37589591	Link	Footpath closure notice	available	ben-salt	https://mapsymbols.example/footpath-closure-notice-5104	desire-paths
+block	37592167	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-3143	desire-paths
+block	37594889	Image	Hand-drawn walking map	available	ben-salt	https://photos.example/hand-drawn-walking-map-4871	desire-paths
+block	37595556	Link	Ordnance survey symbols	available	ben-salt	https://walkingfest.example/ordnance-survey-symbols-5386	desire-paths
+block	37597810	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-9270	desire-paths
+block	37598610	Image	Footpath through a car park	available	ben-salt	https://photos.example/footpath-through-a-car-park-6890	desire-paths
+block	37600727	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-5462	desire-paths
+block	37600905	Image	Route traced on tracing paper	available	ben-salt	https://photos.example/route-traced-on-tracing-paper-4914	desire-paths
+block	37601059	Link	Walking festival programme	available	ben-salt	https://walkingfest.example/walking-festival-programme-7037	desire-paths
+block	37603890	Image	Shadows on a footbridge	available	ben-salt	https://photos.example/shadows-on-a-footbridge-3714	desire-paths
+block	37605148	Link	Footpath closure notice	available	ben-salt	https://mapsymbols.example/footpath-closure-notice-1649	desire-paths
+block	37607445	Image	Worn path across a lawn	available	ben-salt	https://photos.example/worn-path-across-a-lawn-7567	desire-paths
+block	37609842	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-9261	desire-paths
+block	37610603	Link	Footpath closure notice	available	ben-salt	https://mapsymbols.example/footpath-closure-notice-2409	desire-paths
+block	37611693	Image	Worn path across a lawn	available	ben-salt	https://photos.example/worn-path-across-a-lawn-9670	desire-paths
+block	37615119	Image	Shadows on a footbridge	available	ben-salt	https://photos.example/shadows-on-a-footbridge-2984	desire-paths
+block	37617233	Link	Footpath closure notice	available	ben-salt	https://walkingfest.example/footpath-closure-notice-6445	desire-paths
+block	37617588	Image	Footpath through a car park	available	ben-salt	https://photos.example/footpath-through-a-car-park-8663	desire-paths
+block	37618994	Image	Hand-drawn walking map	available	ben-salt	https://photos.example/hand-drawn-walking-map-2871	desire-paths
+block	37619108	Text	walk score	available	ben-salt		desire-paths
+block	37620272	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-9122	desire-paths
+block	37621227	Image	Footpath through a car park	available	ben-salt	https://photos.example/footpath-through-a-car-park-7990	desire-paths
+block	37623261	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-6728	desire-paths
+block	37625308	Text	prompt	available	ben-salt		desire-paths
+block	37627318	Text	observation	available	ben-salt		desire-paths
+block	37627801	Image	Worn path across a lawn	available	ben-salt	https://photos.example/worn-path-across-a-lawn-9850	desire-paths
+block	37629908	Link	Walking festival programme	available	ben-salt	https://mapsymbols.example/walking-festival-programme-3486	desire-paths
+block	37631473	Image	Hand-drawn walking map	available	ben-salt	https://photos.example/hand-drawn-walking-map-8334	desire-paths
+block	37632937	Image	Bus shelter at dusk	available	ben-salt	https://photos.example/bus-shelter-at-dusk-2997	desire-paths
+block	37634094	Image	Footpath through a car park	available	ben-salt	https://photos.example/footpath-through-a-car-park-3865	desire-paths
+block	37637256	Link	Footpath closure notice	available	ben-salt	https://mapsymbols.example/footpath-closure-notice-2989	desire-paths
+block	37637696	Image	Worn path across a lawn	available	ben-salt	https://photos.example/worn-path-across-a-lawn-6749	desire-paths
+block	37639745	Image	Footpath through a car park	available	ben-salt	https://photos.example/footpath-through-a-car-park-9857	desire-paths
+block	37640352	Text	route note	available	ben-salt		desire-paths
+block	37641374	Text	prompt	available	ben-salt		desire-paths
+block	37643005	Text	route note	available	ben-salt		desire-paths
+block	37644136	Text	walk score	available	aiko-mori		slow-looking
+block	37646972	Text	observation	available	aiko-mori		slow-looking
+block	37648666	Text	prompt	available	aiko-mori		slow-looking
+block	37652046	Text	observation	available	aiko-mori		slow-looking
+block	37652109	Image	Route traced on tracing paper	available	aiko-mori	https://photos.example/route-traced-on-tracing-paper-2510	slow-looking
+block	37654609	Text	observation	available	aiko-mori		slow-looking
+block	37656492	Link	Footpath closure notice	available	aiko-mori	https://walkingfest.example/footpath-closure-notice-5946	slow-looking
+block	37658491	Image	Route traced on tracing paper	available	aiko-mori	https://photos.example/route-traced-on-tracing-paper-1041	slow-looking
+block	37659128	Link	Footpath closure notice	available	aiko-mori	https://walkingfest.example/footpath-closure-notice-7463	slow-looking
+block	37662089	Image	Hand-drawn walking map	available	aiko-mori	https://photos.example/hand-drawn-walking-map-1615	slow-looking
+block	37665297	Link	Pedometer app review	available	aiko-mori	https://walkingfest.example/pedometer-app-review-6896	slow-looking
+block	37667242	Image	Shadows on a footbridge	available	aiko-mori	https://photos.example/shadows-on-a-footbridge-2319	slow-looking
+block	37670697	Link	Pedometer app review	available	aiko-mori	https://mapsymbols.example/pedometer-app-review-5818	slow-looking
+block	37672626	Image	Bus shelter at dusk	available	aiko-mori	https://photos.example/bus-shelter-at-dusk-3552	slow-looking
+block	37673483	Text	walk score	available	aiko-mori		slow-looking
+block	37674853	Text	prompt	available	aiko-mori		slow-looking
+block	37676349	Text	walk score	available	aiko-mori		slow-looking
+block	37678004	Image	Bus shelter at dusk	available	aiko-mori	https://photos.example/bus-shelter-at-dusk-2003	slow-looking
+block	37681016	Image	Bus shelter at dusk	available	aiko-mori	https://photos.example/bus-shelter-at-dusk-1236	slow-looking
+block	37681469	Text	walk score	available	aiko-mori		slow-looking
+block	37684317	Image	Worn path across a lawn	available	aiko-mori	https://photos.example/worn-path-across-a-lawn-9361	slow-looking
+block	37687135	Text	walk score	available	aiko-mori		slow-looking
+block	37688013	Image	Worn path across a lawn	available	aiko-mori	https://photos.example/worn-path-across-a-lawn-1213	slow-looking
+block	37689548	Text	route note	available	aiko-mori		slow-looking
+block	37691269	Text	prompt	available	aiko-mori		slow-looking
+block	37693081	Link	Footpath closure notice	available	aiko-mori	https://walkingfest.example/footpath-closure-notice-5800	slow-looking
+block	37693979	Image	Hand-drawn walking map	available	aiko-mori	https://photos.example/hand-drawn-walking-map-9227	slow-looking
+block	37694448	Image	Footpath through a car park	available	aiko-mori	https://photos.example/footpath-through-a-car-park-8406	slow-looking
+block	37697050	Text	prompt	available	aiko-mori		slow-looking
+block	37697104	Image	Hand-drawn walking map	available	aiko-mori	https://photos.example/hand-drawn-walking-map-7188	slow-looking
+block	37697478	Image	Shadows on a footbridge	available	aiko-mori	https://photos.example/shadows-on-a-footbridge-8272	slow-looking
+block	37700480	Link	Footpath closure notice	available	aiko-mori	https://mapsymbols.example/footpath-closure-notice-2982	slow-looking
+block	37703535	Text	observation	available	aiko-mori		slow-looking
+block	37705099	Image	Hand-drawn walking map	available	aiko-mori	https://photos.example/hand-drawn-walking-map-3289	slow-looking
+block	37707079	Link	Footpath closure notice	available	aiko-mori	https://mapsymbols.example/footpath-closure-notice-3459	slow-looking
+block	37708097	Text	observation	available	cass-lyle		city-field-notes
+block	37710299	Text	walk score	available	cass-lyle		city-field-notes
+block	37711027	Text	route note	available	cass-lyle		city-field-notes
+block	37712373	Text	route note	available	cass-lyle		city-field-notes
+block	37713245	Image	Footpath through a car park	available	cass-lyle	https://photos.example/footpath-through-a-car-park-7885	city-field-notes
+block	37713519	Image	Route traced on tracing paper	available	cass-lyle	https://photos.example/route-traced-on-tracing-paper-4727	city-field-notes
+block	37716801	Text	walk score	available	cass-lyle		city-field-notes
+block	37719961	Link	Pedometer app review	available	cass-lyle	https://walkingfest.example/pedometer-app-review-7103	city-field-notes
+block	37721445	Text	walk score	available	cass-lyle		city-field-notes
+block	37723172	Image	Footpath through a car park	available	cass-lyle	https://photos.example/footpath-through-a-car-park-6873	city-field-notes
+block	37723613	Image	Route traced on tracing paper	available	cass-lyle	https://photos.example/route-traced-on-tracing-paper-7450	city-field-notes
+block	37723899	Text	prompt	available	cass-lyle		city-field-notes
+block	37724878	Text	prompt	available	cass-lyle		city-field-notes
+block	37726060	Image	Worn path across a lawn	available	cass-lyle	https://photos.example/worn-path-across-a-lawn-8262	city-field-notes
+block	37729091	Text	route note	available	cass-lyle		city-field-notes
+block	37730041	Text	prompt	available	cass-lyle		city-field-notes
+block	37730739	Text	walk score	available	cass-lyle		city-field-notes
+block	37734216	Link	Pedometer app review	available	cass-lyle	https://walkingfest.example/pedometer-app-review-1185	city-field-notes
+block	37736892	Link	Footpath closure notice	available	cass-lyle	https://walkingfest.example/footpath-closure-notice-7097	city-field-notes
+block	37737596	Image	Hand-drawn walking map	available	cass-lyle	https://photos.example/hand-drawn-walking-map-9799	city-field-notes
+block	37740093	Text	prompt	available	cass-lyle		city-field-notes
+block	37740146	Text	prompt	available	cass-lyle		city-field-notes
+block	37743154	Image	Shadows on a footbridge	available	cass-lyle	https://photos.example/shadows-on-a-footbridge-7629	city-field-notes
+block	37744110	Image	Route traced on tracing paper	available	cass-lyle	https://photos.example/route-traced-on-tracing-paper-6044	city-field-notes
+block	37747048	Text	observation	available	nora-quill		walking-reading
+block	37749624	Image	Footpath through a car park	available	nora-quill	https://photos.example/footpath-through-a-car-park-3226	walking-reading
+block	37751827	Image	Worn path across a lawn	available	nora-quill	https://photos.example/worn-path-across-a-lawn-5449	walking-reading
+block	37752731	Text	observation	available	nora-quill		walking-reading
+block	37755303	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-8946	walking-reading
+block	37755975	Image	Bus shelter at dusk	available	nora-quill	https://photos.example/bus-shelter-at-dusk-7140	walking-reading
+block	37757421	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-7560	walking-reading
+block	37758178	Link	Pedometer app review	available	nora-quill	https://walkingfest.example/pedometer-app-review-9661	walking-reading
+block	37759930	Image	Shadows on a footbridge	available	nora-quill	https://photos.example/shadows-on-a-footbridge-8122	walking-reading
+block	37761716	Text	walk score	available	nora-quill		walking-reading
+block	37765078	Image	Route traced on tracing paper	available	nora-quill	https://photos.example/route-traced-on-tracing-paper-8899	walking-reading
+block	37766781	Text	route note	available	nora-quill		walking-reading
+block	37766861	Link	Footpath closure notice	available	nora-quill	https://walkingfest.example/footpath-closure-notice-5590	walking-reading
+block	37767716	Link	Walking festival programme	available	nora-quill	https://mapsymbols.example/walking-festival-programme-9966	walking-reading
+block	37769924	Image	Shadows on a footbridge	available	nora-quill	https://photos.example/shadows-on-a-footbridge-1319	walking-reading
+block	37773342	Text	route note	available	nora-quill		walking-reading

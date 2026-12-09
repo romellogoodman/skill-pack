@@ -1,0 +1,842 @@
+# Every user, channel and block in this case's mock dataset. Tab-separated.
+# user	slug	name
+# channel	slug	title	owner	visibility	contents	are.na URL
+# block	id	type	title	state	added_by	source	channels it is in
+user	amara-diallo	Amara Diallo
+user	jonas-weil	Jonas Weil
+user	kit-moreau	Kit Moreau
+user	ifeoma-ude	Ifeoma Ude
+user	noemi-hart	Noemi Hart
+user	sol-bianchi	Sol Bianchi
+user	lio-sand	Lio Sand
+user	tess-oyama	Tess Oyama
+user	noor-haddad	Noor Haddad
+user	ana-petrov	Ana Petrov
+user	marek-dub	Marek Dub
+user	jae-rivers	Jae Rivers
+user	kai-lund	Kai Lund
+user	mo-asante	Mo Asante
+user	zoe-park	Zoe Park
+channel	maintenance-care	Maintenance & Care	amara-diallo	public	95	https://www.are.na/amara-diallo/maintenance-care
+channel	right-to-repair	Right to Repair	jonas-weil	public	63	https://www.are.na/jonas-weil/right-to-repair
+channel	repair-cafes	Repair Cafés	amara-diallo	public	41	https://www.are.na/amara-diallo/repair-cafes
+channel	broken-world-thinking	Broken World Thinking	ifeoma-ude	public	37	https://www.are.na/ifeoma-ude/broken-world-thinking
+channel	visible-mending	Visible Mending	kit-moreau	public	58	https://www.are.na/kit-moreau/visible-mending
+channel	infrastructure-upkeep	Infrastructure Upkeep	noemi-hart	public	43	https://www.are.na/noemi-hart/infrastructure-upkeep
+channel	repair-reading	repair	sol-bianchi	public	3	https://www.are.na/sol-bianchi/repair-reading
+channel	teardown-guides	Teardown Guides	jonas-weil	public	46	https://www.are.na/jonas-weil/teardown-guides
+channel	permacomputing	Permacomputing	lio-sand	public	70	https://www.are.na/lio-sand/permacomputing
+channel	solar-powered-web	Solar-Powered Web	noor-haddad	public	45	https://www.are.na/noor-haddad/solar-powered-web
+channel	salvage-electronics	Salvage Electronics	lio-sand	public	39	https://www.are.na/lio-sand/salvage-electronics
+channel	frugal-software	Frugal Software	tess-oyama	public	28	https://www.are.na/tess-oyama/frugal-software
+channel	collapse-informatics	Collapse Informatics	marek-dub	public	51	https://www.are.na/marek-dub/collapse-informatics
+channel	small-web	Small Web	noor-haddad	public	66	https://www.are.na/noor-haddad/small-web
+channel	size-coding-demoscene	Size-coding & Demoscene	jae-rivers	public	34	https://www.are.na/jae-rivers/size-coding-demoscene
+channel	e-waste-geographies	E-waste Geographies	ana-petrov	public	30	https://www.are.na/ana-petrov/e-waste-geographies
+channel	degrowth-reading	Degrowth Reading	kai-lund	public	40	https://www.are.na/kai-lund/degrowth-reading
+channel	offline-first	Offline-First	mo-asante	public	25	https://www.are.na/mo-asante/offline-first
+channel	low-energy-interfaces	Low-Energy Interfaces	zoe-park	public	22	https://www.are.na/zoe-park/low-energy-interfaces
+channel	lio-reading-queue	lio's reading queue	lio-sand	private	15	https://www.are.na/lio-sand/lio-reading-queue
+block	33738658	Link	In Praise of Upkeep	available	amara-diallo	https://longform-care.example/in-praise-of-upkeep	maintenance-care,right-to-repair,repair-cafes,broken-world-thinking,visible-mending,infrastructure-upkeep,teardown-guides
+block	33740349	Attachment	Repair manifesto (one-page PDF)	available	jonas-weil		maintenance-care,right-to-repair,repair-cafes,broken-world-thinking
+block	33741368	Text	Care as infrastructure	available	amara-diallo		maintenance-care,broken-world-thinking,infrastructure-upkeep,repair-reading
+block	33744616	Image	Sashiko-mended work jacket	available	kit-moreau	https://photos.example/kit/sashiko-jacket	maintenance-care,repair-cafes,visible-mending
+block	33745694	Link	Parts pairing and the end of the fixable phone	available	jonas-weil	https://repairwatch.example/parts-pairing	maintenance-care,right-to-repair,broken-world-thinking,teardown-guides
+block	33748029	Link	Repair café host guide	available	amara-diallo	https://repaircafe-network.example/host-guide	right-to-repair,repair-cafes,visible-mending
+block	33748600	Link	Kintsugi is not repair	available	ifeoma-ude	https://craftcritique.example/kintsugi-is-not-repair	broken-world-thinking,visible-mending
+block	33749234	Link	Who fixes the fixers? Labour in repair shops	available	ifeoma-ude	https://labourjournal.example/who-fixes-the-fixers	broken-world-thinking,infrastructure-upkeep
+block	33751858	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-2983	maintenance-care
+block	33751992	Link	Repairability scores explained	available	amara-diallo	https://longform-care.example/repairability-scores-explained-5029	maintenance-care
+block	33754930	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-6455	maintenance-care
+block	33756898	Link	The maintenance turn in design research	available	amara-diallo	https://makerjournal.example/the-maintenance-turn-in-design-research-2236	maintenance-care
+block	33759748	Link	A history of the darning egg	available	amara-diallo	https://makerjournal.example/a-history-of-the-darning-egg-3889	maintenance-care
+block	33761050	Text	quote	available	amara-diallo		maintenance-care
+block	33763461	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-5284	maintenance-care
+block	33765063	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-4827	maintenance-care
+block	33767350	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-7643	maintenance-care
+block	33770392	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-4415	maintenance-care
+block	33773137	Image	Phone with replaced screen	available	amara-diallo	https://photos.example/phone-with-replaced-screen-9765	maintenance-care
+block	33774637	Text	reading note	available	amara-diallo		maintenance-care
+block	33777743	Link	Spare parts availability by brand	available	amara-diallo	https://makerjournal.example/spare-parts-availability-by-brand-5147	maintenance-care
+block	33780539	Link	The maintenance turn in design research	available	amara-diallo	https://makerjournal.example/the-maintenance-turn-in-design-research-7277	maintenance-care
+block	33782822	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-8893	maintenance-care
+block	33785306	Link	Planned obsolescence, revisited	available	amara-diallo	https://makerjournal.example/planned-obsolescence-revisited-3175	maintenance-care
+block	33786410	Text	event recap	available	amara-diallo		maintenance-care
+block	33786495	Link	Fixing as a hobby: survey results	available	amara-diallo	https://longform-care.example/fixing-as-a-hobby-survey-results-2782	maintenance-care
+block	33789247	Attachment	Spare parts list	available	amara-diallo		maintenance-care
+block	33790910	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-6529	maintenance-care
+block	33794361	Link	Spare parts availability by brand	available	amara-diallo	https://longform-care.example/spare-parts-availability-by-brand-1987	maintenance-care
+block	33796318	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--7806	maintenance-care
+block	33798085	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-5682	maintenance-care
+block	33799768	Link	Spare parts availability by brand	available	amara-diallo	https://repairwatch.example/spare-parts-availability-by-brand-5286	maintenance-care
+block	33800275	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-3995	maintenance-care
+block	33801049	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-3688	maintenance-care
+block	33801666	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-5311	maintenance-care
+block	33801893	Link	Fixing as a hobby: survey results	available	amara-diallo	https://makerjournal.example/fixing-as-a-hobby-survey-results-6771	maintenance-care
+block	33803339	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-4309	maintenance-care
+block	33804677	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-5465	maintenance-care
+block	33807756	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-6463	maintenance-care
+block	33808313	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--4247	maintenance-care
+block	33810550	Link	Spare parts availability by brand	available	amara-diallo	https://longform-care.example/spare-parts-availability-by-brand-3111	maintenance-care
+block	33810579	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-3595	maintenance-care
+block	33812989	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--2486	maintenance-care
+block	33813507	Link	Repairability scores explained	available	amara-diallo	https://makerjournal.example/repairability-scores-explained-6756	maintenance-care
+block	33815478	Text	quote	available	amara-diallo		maintenance-care
+block	33818319	Text	event recap	available	amara-diallo		maintenance-care
+block	33820956	Attachment	Spare parts list	available	amara-diallo		maintenance-care
+block	33824181	Attachment	Spare parts list	available	amara-diallo		maintenance-care
+block	33825035	Text	question for the group	available	amara-diallo		maintenance-care
+block	33826165	Link	Planned obsolescence, revisited	available	amara-diallo	https://longform-care.example/planned-obsolescence-revisited-1147	maintenance-care
+block	33829538	Link	Planned obsolescence, revisited	available	amara-diallo	https://makerjournal.example/planned-obsolescence-revisited-5747	maintenance-care
+block	33832982	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-4800	maintenance-care
+block	33833788	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-1464	maintenance-care
+block	33834842	Link	The maintenance turn in design research	available	amara-diallo	https://repairwatch.example/the-maintenance-turn-in-design-research-3085	maintenance-care
+block	33837487	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-7861	maintenance-care
+block	33839614	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-8756	maintenance-care
+block	33841760	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-8057	maintenance-care
+block	33844669	Link	Municipal repair grants	available	amara-diallo	https://longform-care.example/municipal-repair-grants-2470	maintenance-care
+block	33847254	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-6521	maintenance-care
+block	33847331	Link	The maintenance turn in design research	available	amara-diallo	https://repairwatch.example/the-maintenance-turn-in-design-research-1039	maintenance-care
+block	33850318	Text	quote	available	amara-diallo		maintenance-care
+block	33853185	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-8360	maintenance-care
+block	33855426	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-1299	maintenance-care
+block	33856174	Link	Why bridges fail slowly	available	amara-diallo	https://repairwatch.example/why-bridges-fail-slowly-9011	maintenance-care
+block	33859434	Text	event recap	available	amara-diallo		maintenance-care
+block	33859436	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-5368	maintenance-care
+block	33860336	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-1958	maintenance-care
+block	33862353	Text	event recap	available	amara-diallo		maintenance-care
+block	33864881	Link	A history of the darning egg	available	amara-diallo	https://makerjournal.example/a-history-of-the-darning-egg-7835	maintenance-care
+block	33867851	Link	Spare parts availability by brand	available	amara-diallo	https://longform-care.example/spare-parts-availability-by-brand-4398	maintenance-care
+block	33870742	Link	Planned obsolescence, revisited	available	amara-diallo	https://makerjournal.example/planned-obsolescence-revisited-6169	maintenance-care
+block	33873839	Attachment	Spare parts list	available	amara-diallo		maintenance-care
+block	33874631	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-5274	maintenance-care
+block	33877595	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-6270	maintenance-care
+block	33878697	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-3593	maintenance-care
+block	33879359	Link	Repairability scores explained	available	amara-diallo	https://longform-care.example/repairability-scores-explained-3524	maintenance-care
+block	33880211	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-4644	maintenance-care
+block	33881852	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-9617	maintenance-care
+block	33885208	Text	reading note	available	amara-diallo		maintenance-care
+block	33888391	Link	Repairability scores explained	available	amara-diallo	https://makerjournal.example/repairability-scores-explained-9365	maintenance-care
+block	33889407	Link	Teardown: a cheap kettle	available	amara-diallo	https://longform-care.example/teardown-a-cheap-kettle-9868	maintenance-care
+block	33891225	Link	A history of the darning egg	available	amara-diallo	https://longform-care.example/a-history-of-the-darning-egg-4239	maintenance-care
+block	33893296	Link	The maintenance turn in design research	available	amara-diallo	https://repairwatch.example/the-maintenance-turn-in-design-research-2556	maintenance-care
+block	33894613	Link	Planned obsolescence, revisited	available	amara-diallo	https://longform-care.example/planned-obsolescence-revisited-5233	maintenance-care
+block	33894826	Link	Fixing as a hobby: survey results	available	amara-diallo	https://makerjournal.example/fixing-as-a-hobby-survey-results-7252	maintenance-care
+block	33897152	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-1244	maintenance-care
+block	33900056	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-1862	maintenance-care
+block	33901506	Text	question for the group	available	amara-diallo		maintenance-care
+block	33904693	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-9192	maintenance-care
+block	33906295	Link	The maintenance turn in design research	available	amara-diallo	https://longform-care.example/the-maintenance-turn-in-design-research-6918	maintenance-care
+block	33908856	Link	Fixing as a hobby: survey results	available	amara-diallo	https://makerjournal.example/fixing-as-a-hobby-survey-results-7038	maintenance-care
+block	33910866	Image	Phone with replaced screen	available	amara-diallo	https://photos.example/phone-with-replaced-screen-9769	maintenance-care
+block	33912880	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-6073	maintenance-care
+block	33913512	Link	A history of the darning egg	available	amara-diallo	https://repairwatch.example/a-history-of-the-darning-egg-1734	maintenance-care
+block	33913982	Link	A history of the darning egg	available	amara-diallo	https://longform-care.example/a-history-of-the-darning-egg-1708	maintenance-care
+block	33915444	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--9901	maintenance-care
+block	33917240	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-9548	maintenance-care
+block	33919931	Link	Spare parts availability by brand	available	jonas-weil	https://longform-care.example/spare-parts-availability-by-brand-4016	right-to-repair
+block	33922727	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--1138	right-to-repair
+block	33925816	Link	A history of the darning egg	available	jonas-weil	https://repairwatch.example/a-history-of-the-darning-egg-5794	right-to-repair
+block	33926893	Attachment	Spare parts list	available	jonas-weil		right-to-repair
+block	33929412	Text	quote	available	jonas-weil		right-to-repair
+block	33931838	Text	question for the group	available	jonas-weil		right-to-repair
+block	33934822	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--5306	right-to-repair
+block	33936450	Text	reading note	available	jonas-weil		right-to-repair
+block	33937863	Text	quote	available	jonas-weil		right-to-repair
+block	33940395	Text	reading note	available	jonas-weil		right-to-repair
+block	33943042	Text	reading note	available	jonas-weil		right-to-repair
+block	33943384	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-7329	right-to-repair
+block	33945013	Image	Phone with replaced screen	available	jonas-weil	https://photos.example/phone-with-replaced-screen-1387	right-to-repair
+block	33945481	Text	question for the group	available	jonas-weil		right-to-repair
+block	33946806	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-2427	right-to-repair
+block	33946836	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--9076	right-to-repair
+block	33950331	Image	Darned sock heel	available	jonas-weil	https://photos.example/darned-sock-heel-4276	right-to-repair
+block	33952206	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-9489	right-to-repair
+block	33954318	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--4262	right-to-repair
+block	33955071	Link	Municipal repair grants	available	jonas-weil	https://makerjournal.example/municipal-repair-grants-7469	right-to-repair
+block	33956823	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-6786	right-to-repair
+block	33958229	Link	Spare parts availability by brand	available	jonas-weil	https://repairwatch.example/spare-parts-availability-by-brand-9265	right-to-repair
+block	33960144	Link	Fixing as a hobby: survey results	available	jonas-weil	https://makerjournal.example/fixing-as-a-hobby-survey-results-9847	right-to-repair
+block	33961264	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-9931	right-to-repair
+block	33962217	Link	A history of the darning egg	available	jonas-weil	https://repairwatch.example/a-history-of-the-darning-egg-6146	right-to-repair
+block	33963520	Link	The maintenance turn in design research	available	jonas-weil	https://makerjournal.example/the-maintenance-turn-in-design-research-3227	right-to-repair
+block	33965388	Link	Teardown: a cheap kettle	available	jonas-weil	https://makerjournal.example/teardown-a-cheap-kettle-2155	right-to-repair
+block	33967134	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-2215	right-to-repair
+block	33968186	Link	Teardown: a cheap kettle	available	jonas-weil	https://repairwatch.example/teardown-a-cheap-kettle-4390	right-to-repair
+block	33970229	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-9049	right-to-repair
+block	33971034	Image	Phone with replaced screen	available	jonas-weil	https://photos.example/phone-with-replaced-screen-9364	right-to-repair
+block	33973927	Image	Phone with replaced screen	available	jonas-weil	https://photos.example/phone-with-replaced-screen-5057	right-to-repair
+block	33975460	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-6092	right-to-repair
+block	33975838	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--3397	right-to-repair
+block	33978465	Link	Spare parts availability by brand	available	jonas-weil	https://longform-care.example/spare-parts-availability-by-brand-8800	right-to-repair
+block	33981185	Link	Repairability scores explained	available	jonas-weil	https://repairwatch.example/repairability-scores-explained-5228	right-to-repair
+block	33983263	Text	reading note	available	jonas-weil		right-to-repair
+block	33985215	Link	A history of the darning egg	available	jonas-weil	https://longform-care.example/a-history-of-the-darning-egg-9128	right-to-repair
+block	33985268	Link	Municipal repair grants	available	jonas-weil	https://longform-care.example/municipal-repair-grants-8215	right-to-repair
+block	33988585	Link	Repairability scores explained	available	jonas-weil	https://longform-care.example/repairability-scores-explained-2997	right-to-repair
+block	33990569	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-1903	right-to-repair
+block	33991563	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--3111	right-to-repair
+block	33991838	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-3924	right-to-repair
+block	33992019	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-3846	right-to-repair
+block	33993559	Attachment	Spare parts list	available	jonas-weil		right-to-repair
+block	33995858	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-5084	right-to-repair
+block	33997155	Link	Repairability scores explained	available	jonas-weil	https://longform-care.example/repairability-scores-explained-8472	right-to-repair
+block	34000525	Link	A history of the darning egg	available	jonas-weil	https://repairwatch.example/a-history-of-the-darning-egg-8371	right-to-repair
+block	34001693	Link	The maintenance turn in design research	available	jonas-weil	https://makerjournal.example/the-maintenance-turn-in-design-research-3129	right-to-repair
+block	34004280	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-5886	right-to-repair
+block	34007194	Link	Repairability scores explained	available	jonas-weil	https://longform-care.example/repairability-scores-explained-8722	right-to-repair
+block	34010481	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-6448	right-to-repair
+block	34012509	Text	question for the group	available	jonas-weil		right-to-repair
+block	34014372	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-5904	right-to-repair
+block	34015661	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-2773	right-to-repair
+block	34016144	Link	Teardown: a cheap kettle	available	jonas-weil	https://longform-care.example/teardown-a-cheap-kettle-7487	right-to-repair
+block	34018158	Link	Municipal repair grants	available	jonas-weil	https://repairwatch.example/municipal-repair-grants-4445	right-to-repair
+block	34021045	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-3339	right-to-repair
+block	34023953	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--8998	repair-cafes
+block	34026080	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-3666	repair-cafes
+block	34028435	Link	Fixing as a hobby: survey results	available	amara-diallo	https://longform-care.example/fixing-as-a-hobby-survey-results-5452	repair-cafes
+block	34030393	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-6373	repair-cafes
+block	34032153	Link	A history of the darning egg	available	amara-diallo	https://repairwatch.example/a-history-of-the-darning-egg-8531	repair-cafes
+block	34034891	Link	Repairability scores explained	available	amara-diallo	https://repairwatch.example/repairability-scores-explained-9470	repair-cafes
+block	34035057	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-6605	repair-cafes
+block	34035162	Text	quote	available	amara-diallo		repair-cafes
+block	34035775	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-3648	repair-cafes
+block	34036631	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-7840	repair-cafes
+block	34038009	Attachment	Spare parts list	available	amara-diallo		repair-cafes
+block	34040149	Link	Municipal repair grants	available	amara-diallo	https://repairwatch.example/municipal-repair-grants-4256	repair-cafes
+block	34042259	Link	A history of the darning egg	available	amara-diallo	https://makerjournal.example/a-history-of-the-darning-egg-8255	repair-cafes
+block	34043043	Link	Municipal repair grants	available	amara-diallo	https://repairwatch.example/municipal-repair-grants-4494	repair-cafes
+block	34045377	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--6082	repair-cafes
+block	34046101	Link	Repairability scores explained	available	amara-diallo	https://repairwatch.example/repairability-scores-explained-8562	repair-cafes
+block	34047002	Link	A history of the darning egg	available	amara-diallo	https://longform-care.example/a-history-of-the-darning-egg-6172	repair-cafes
+block	34047925	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-5758	repair-cafes
+block	34049211	Link	The maintenance turn in design research	available	amara-diallo	https://longform-care.example/the-maintenance-turn-in-design-research-8505	repair-cafes
+block	34051087	Attachment	Repair café sign-in form	available	amara-diallo		repair-cafes
+block	34051304	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-3438	repair-cafes
+block	34054198	Link	Spare parts availability by brand	available	amara-diallo	https://makerjournal.example/spare-parts-availability-by-brand-8924	repair-cafes
+block	34056714	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-6971	repair-cafes
+block	34059205	Text	question for the group	available	amara-diallo		repair-cafes
+block	34059901	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-8933	repair-cafes
+block	34061608	Attachment	Spare parts list	available	amara-diallo		repair-cafes
+block	34061933	Image	Phone with replaced screen	available	amara-diallo	https://photos.example/phone-with-replaced-screen-9106	repair-cafes
+block	34063083	Link	The maintenance turn in design research	available	amara-diallo	https://longform-care.example/the-maintenance-turn-in-design-research-3646	repair-cafes
+block	34066480	Link	Municipal repair grants	available	amara-diallo	https://longform-care.example/municipal-repair-grants-5477	repair-cafes
+block	34069778	Link	The maintenance turn in design research	available	amara-diallo	https://longform-care.example/the-maintenance-turn-in-design-research-2477	repair-cafes
+block	34072606	Text	reading note	available	amara-diallo		repair-cafes
+block	34074357	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-1841	repair-cafes
+block	34074794	Link	The maintenance turn in design research	available	amara-diallo	https://repairwatch.example/the-maintenance-turn-in-design-research-4258	repair-cafes
+block	34076343	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--6068	repair-cafes
+block	34077952	Image	Phone with replaced screen	available	amara-diallo	https://photos.example/phone-with-replaced-screen-6076	repair-cafes
+block	34081286	Attachment	Spare parts list	available	amara-diallo		repair-cafes
+block	34081614	Link	Municipal repair grants	available	amara-diallo	https://makerjournal.example/municipal-repair-grants-9232	repair-cafes
+block	34082527	Image	Soldering station	available	ifeoma-ude	https://photos.example/soldering-station-7327	broken-world-thinking
+block	34085853	Attachment	Spare parts list	available	ifeoma-ude		broken-world-thinking
+block	34088876	Link	The maintenance turn in design research	available	ifeoma-ude	https://longform-care.example/the-maintenance-turn-in-design-research-4651	broken-world-thinking
+block	34089061	Text	question for the group	available	ifeoma-ude		broken-world-thinking
+block	34092440	Link	Teardown: a cheap kettle	available	ifeoma-ude	https://repairwatch.example/teardown-a-cheap-kettle-5195	broken-world-thinking
+block	34095846	Link	Teardown: a cheap kettle	available	ifeoma-ude	https://longform-care.example/teardown-a-cheap-kettle-1855	broken-world-thinking
+block	34096924	Image	Phone with replaced screen	available	ifeoma-ude	https://photos.example/phone-with-replaced-screen-3368	broken-world-thinking
+block	34097826	Image	Darned sock heel	available	ifeoma-ude	https://photos.example/darned-sock-heel-5456	broken-world-thinking
+block	34099306	Link	A history of the darning egg	available	ifeoma-ude	https://repairwatch.example/a-history-of-the-darning-egg-7038	broken-world-thinking
+block	34100600	Image	Darned sock heel	available	ifeoma-ude	https://photos.example/darned-sock-heel-6756	broken-world-thinking
+block	34101517	Text	reading note	available	ifeoma-ude		broken-world-thinking
+block	34103362	Text	reading note	available	ifeoma-ude		broken-world-thinking
+block	34104382	Text	event recap	available	ifeoma-ude		broken-world-thinking
+block	34104436	Link	Fixing as a hobby: survey results	available	ifeoma-ude	https://longform-care.example/fixing-as-a-hobby-survey-results-6137	broken-world-thinking
+block	34107758	Image	Workbench at a repair café	available	ifeoma-ude	https://photos.example/workbench-at-a-repair-caf--1399	broken-world-thinking
+block	34110548	Image	Darned sock heel	available	ifeoma-ude	https://photos.example/darned-sock-heel-5274	broken-world-thinking
+block	34111804	Link	Why bridges fail slowly	available	ifeoma-ude	https://longform-care.example/why-bridges-fail-slowly-4596	broken-world-thinking
+block	34112307	Image	Phone with replaced screen	available	ifeoma-ude	https://photos.example/phone-with-replaced-screen-6516	broken-world-thinking
+block	34115283	Image	Phone with replaced screen	available	ifeoma-ude	https://photos.example/phone-with-replaced-screen-8340	broken-world-thinking
+block	34117831	Attachment	Spare parts list	available	ifeoma-ude		broken-world-thinking
+block	34119235	Text	quote	available	ifeoma-ude		broken-world-thinking
+block	34121134	Image	Phone with replaced screen	available	ifeoma-ude	https://photos.example/phone-with-replaced-screen-3838	broken-world-thinking
+block	34123051	Link	The maintenance turn in design research	available	ifeoma-ude	https://makerjournal.example/the-maintenance-turn-in-design-research-2876	broken-world-thinking
+block	34124167	Text	question for the group	available	ifeoma-ude		broken-world-thinking
+block	34124828	Text	event recap	available	ifeoma-ude		broken-world-thinking
+block	34125720	Text	event recap	available	ifeoma-ude		broken-world-thinking
+block	34128826	Image	Mended chair	available	ifeoma-ude	https://photos.example/mended-chair-6011	broken-world-thinking
+block	34132129	Image	Mended chair	available	ifeoma-ude	https://photos.example/mended-chair-2807	broken-world-thinking
+block	34135317	Link	Teardown: a cheap kettle	available	ifeoma-ude	https://longform-care.example/teardown-a-cheap-kettle-4659	broken-world-thinking
+block	34136338	Image	Workbench at a repair café	available	ifeoma-ude	https://photos.example/workbench-at-a-repair-caf--9746	broken-world-thinking
+block	34136719	Image	Bridge inspection photo	available	ifeoma-ude	https://photos.example/bridge-inspection-photo-4096	broken-world-thinking
+block	34137032	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-1792	visible-mending
+block	34138113	Image	Workbench at a repair café	available	kit-moreau	https://photos.example/workbench-at-a-repair-caf--2765	visible-mending
+block	34140531	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-2419	visible-mending
+block	34142645	Link	Why bridges fail slowly	available	kit-moreau	https://repairwatch.example/why-bridges-fail-slowly-5819	visible-mending
+block	34145819	Link	Municipal repair grants	available	kit-moreau	https://repairwatch.example/municipal-repair-grants-4079	visible-mending
+block	34148995	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-8430	visible-mending
+block	34149099	Image	Bridge inspection photo	available	kit-moreau	https://photos.example/bridge-inspection-photo-4855	visible-mending
+block	34149467	Link	Fixing as a hobby: survey results	available	kit-moreau	https://repairwatch.example/fixing-as-a-hobby-survey-results-1263	visible-mending
+block	34151617	Link	Repairability scores explained	available	kit-moreau	https://longform-care.example/repairability-scores-explained-9153	visible-mending
+block	34154264	Link	Fixing as a hobby: survey results	available	kit-moreau	https://makerjournal.example/fixing-as-a-hobby-survey-results-6050	visible-mending
+block	34154473	Image	Workbench at a repair café	available	kit-moreau	https://photos.example/workbench-at-a-repair-caf--7684	visible-mending
+block	34157618	Link	A history of the darning egg	available	kit-moreau	https://repairwatch.example/a-history-of-the-darning-egg-6600	visible-mending
+block	34159519	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-8247	visible-mending
+block	34162123	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-6392	visible-mending
+block	34163034	Link	Planned obsolescence, revisited	available	kit-moreau	https://repairwatch.example/planned-obsolescence-revisited-9920	visible-mending
+block	34165578	Attachment	Repair café sign-in form	available	kit-moreau		visible-mending
+block	34166397	Link	The maintenance turn in design research	available	kit-moreau	https://longform-care.example/the-maintenance-turn-in-design-research-6786	visible-mending
+block	34167119	Text	event recap	available	kit-moreau		visible-mending
+block	34167211	Link	Why bridges fail slowly	available	kit-moreau	https://makerjournal.example/why-bridges-fail-slowly-2636	visible-mending
+block	34170209	Link	Fixing as a hobby: survey results	available	kit-moreau	https://longform-care.example/fixing-as-a-hobby-survey-results-5230	visible-mending
+block	34170446	Link	Spare parts availability by brand	available	kit-moreau	https://makerjournal.example/spare-parts-availability-by-brand-2163	visible-mending
+block	34171225	Link	Fixing as a hobby: survey results	available	kit-moreau	https://repairwatch.example/fixing-as-a-hobby-survey-results-5495	visible-mending
+block	34173737	Image	Phone with replaced screen	available	kit-moreau	https://photos.example/phone-with-replaced-screen-3944	visible-mending
+block	34174549	Link	A history of the darning egg	available	kit-moreau	https://makerjournal.example/a-history-of-the-darning-egg-8812	visible-mending
+block	34174949	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-7084	visible-mending
+block	34175597	Link	A history of the darning egg	available	kit-moreau	https://makerjournal.example/a-history-of-the-darning-egg-1027	visible-mending
+block	34177396	Text	question for the group	available	kit-moreau		visible-mending
+block	34179916	Image	Phone with replaced screen	available	kit-moreau	https://photos.example/phone-with-replaced-screen-3400	visible-mending
+block	34180582	Link	Spare parts availability by brand	available	kit-moreau	https://makerjournal.example/spare-parts-availability-by-brand-4397	visible-mending
+block	34182845	Image	Workbench at a repair café	available	kit-moreau	https://photos.example/workbench-at-a-repair-caf--2158	visible-mending
+block	34184408	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-5886	visible-mending
+block	34186154	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-8579	visible-mending
+block	34187343	Image	Phone with replaced screen	available	kit-moreau	https://photos.example/phone-with-replaced-screen-8268	visible-mending
+block	34188890	Image	Soldering station	available	kit-moreau	https://photos.example/soldering-station-7163	visible-mending
+block	34190572	Text	reading note	available	kit-moreau		visible-mending
+block	34192412	Text	reading note	available	kit-moreau		visible-mending
+block	34194090	Text	event recap	available	kit-moreau		visible-mending
+block	34195468	Link	A history of the darning egg	available	kit-moreau	https://makerjournal.example/a-history-of-the-darning-egg-5176	visible-mending
+block	34195862	Link	Spare parts availability by brand	available	kit-moreau	https://longform-care.example/spare-parts-availability-by-brand-6293	visible-mending
+block	34198810	Image	Darned sock heel	available	kit-moreau	https://photos.example/darned-sock-heel-2387	visible-mending
+block	34200768	Link	Repairability scores explained	available	kit-moreau	https://longform-care.example/repairability-scores-explained-5417	visible-mending
+block	34201294	Link	Fixing as a hobby: survey results	available	kit-moreau	https://longform-care.example/fixing-as-a-hobby-survey-results-5377	visible-mending
+block	34204663	Link	Repairability scores explained	available	kit-moreau	https://makerjournal.example/repairability-scores-explained-1349	visible-mending
+block	34206795	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-4039	visible-mending
+block	34210220	Text	reading note	available	kit-moreau		visible-mending
+block	34210869	Image	Bridge inspection photo	available	kit-moreau	https://photos.example/bridge-inspection-photo-5002	visible-mending
+block	34213216	Link	Why bridges fail slowly	available	kit-moreau	https://repairwatch.example/why-bridges-fail-slowly-3991	visible-mending
+block	34216499	Attachment	Repair café sign-in form	available	kit-moreau		visible-mending
+block	34219228	Attachment	Spare parts list	available	kit-moreau		visible-mending
+block	34220778	Image	Soldering station	available	kit-moreau	https://photos.example/soldering-station-6233	visible-mending
+block	34222962	Image	Bridge inspection photo	available	kit-moreau	https://photos.example/bridge-inspection-photo-4138	visible-mending
+block	34224286	Image	Soldering station	available	kit-moreau	https://photos.example/soldering-station-3165	visible-mending
+block	34224876	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-3657	visible-mending
+block	34228087	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-4279	visible-mending
+block	34229101	Link	Why bridges fail slowly	available	noemi-hart	https://repairwatch.example/why-bridges-fail-slowly-9584	infrastructure-upkeep
+block	34231617	Image	Workbench at a repair café	available	noemi-hart	https://photos.example/workbench-at-a-repair-caf--9492	infrastructure-upkeep
+block	34232793	Link	Fixing as a hobby: survey results	available	noemi-hart	https://repairwatch.example/fixing-as-a-hobby-survey-results-6695	infrastructure-upkeep
+block	34233889	Link	Planned obsolescence, revisited	available	noemi-hart	https://longform-care.example/planned-obsolescence-revisited-3455	infrastructure-upkeep
+block	34236491	Link	Fixing as a hobby: survey results	available	noemi-hart	https://repairwatch.example/fixing-as-a-hobby-survey-results-8033	infrastructure-upkeep
+block	34239698	Image	Workbench at a repair café	available	noemi-hart	https://photos.example/workbench-at-a-repair-caf--9943	infrastructure-upkeep
+block	34242367	Text	question for the group	available	noemi-hart		infrastructure-upkeep
+block	34242801	Image	Phone with replaced screen	available	noemi-hart	https://photos.example/phone-with-replaced-screen-1274	infrastructure-upkeep
+block	34242951	Link	Municipal repair grants	available	noemi-hart	https://repairwatch.example/municipal-repair-grants-5933	infrastructure-upkeep
+block	34244734	Image	Workbench at a repair café	available	noemi-hart	https://photos.example/workbench-at-a-repair-caf--5986	infrastructure-upkeep
+block	34247148	Link	A history of the darning egg	available	noemi-hart	https://longform-care.example/a-history-of-the-darning-egg-5751	infrastructure-upkeep
+block	34250382	Link	Fixing as a hobby: survey results	available	noemi-hart	https://longform-care.example/fixing-as-a-hobby-survey-results-6530	infrastructure-upkeep
+block	34253486	Image	Darned sock heel	available	noemi-hart	https://photos.example/darned-sock-heel-7255	infrastructure-upkeep
+block	34255662	Link	Fixing as a hobby: survey results	available	noemi-hart	https://longform-care.example/fixing-as-a-hobby-survey-results-8909	infrastructure-upkeep
+block	34255828	Text	quote	available	noemi-hart		infrastructure-upkeep
+block	34258981	Link	The maintenance turn in design research	available	noemi-hart	https://longform-care.example/the-maintenance-turn-in-design-research-2416	infrastructure-upkeep
+block	34259973	Link	Planned obsolescence, revisited	available	noemi-hart	https://repairwatch.example/planned-obsolescence-revisited-1467	infrastructure-upkeep
+block	34260382	Image	Soldering station	available	noemi-hart	https://photos.example/soldering-station-8856	infrastructure-upkeep
+block	34262121	Image	Bridge inspection photo	available	noemi-hart	https://photos.example/bridge-inspection-photo-4116	infrastructure-upkeep
+block	34263127	Link	Why bridges fail slowly	available	noemi-hart	https://makerjournal.example/why-bridges-fail-slowly-5321	infrastructure-upkeep
+block	34265760	Text	reading note	available	noemi-hart		infrastructure-upkeep
+block	34268496	Link	Spare parts availability by brand	available	noemi-hart	https://longform-care.example/spare-parts-availability-by-brand-4116	infrastructure-upkeep
+block	34270160	Link	Spare parts availability by brand	available	noemi-hart	https://longform-care.example/spare-parts-availability-by-brand-8822	infrastructure-upkeep
+block	34271782	Link	Why bridges fail slowly	available	noemi-hart	https://makerjournal.example/why-bridges-fail-slowly-6627	infrastructure-upkeep
+block	34271967	Image	Workbench at a repair café	available	noemi-hart	https://photos.example/workbench-at-a-repair-caf--3906	infrastructure-upkeep
+block	34272593	Link	Municipal repair grants	available	noemi-hart	https://makerjournal.example/municipal-repair-grants-3547	infrastructure-upkeep
+block	34275491	Attachment	Repair café sign-in form	available	noemi-hart		infrastructure-upkeep
+block	34276194	Image	Patched denim knee	available	noemi-hart	https://photos.example/patched-denim-knee-3952	infrastructure-upkeep
+block	34279390	Link	Repairability scores explained	available	noemi-hart	https://makerjournal.example/repairability-scores-explained-6359	infrastructure-upkeep
+block	34280159	Link	A history of the darning egg	available	noemi-hart	https://makerjournal.example/a-history-of-the-darning-egg-5921	infrastructure-upkeep
+block	34280438	Image	Mended chair	available	noemi-hart	https://photos.example/mended-chair-5682	infrastructure-upkeep
+block	34281429	Image	Phone with replaced screen	available	noemi-hart	https://photos.example/phone-with-replaced-screen-6786	infrastructure-upkeep
+block	34281976	Link	Teardown: a cheap kettle	available	noemi-hart	https://makerjournal.example/teardown-a-cheap-kettle-3237	infrastructure-upkeep
+block	34282656	Link	Municipal repair grants	available	noemi-hart	https://makerjournal.example/municipal-repair-grants-1387	infrastructure-upkeep
+block	34283816	Image	Darned sock heel	available	noemi-hart	https://photos.example/darned-sock-heel-4643	infrastructure-upkeep
+block	34286525	Link	Municipal repair grants	available	noemi-hart	https://longform-care.example/municipal-repair-grants-7292	infrastructure-upkeep
+block	34288172	Image	Patched denim knee	available	noemi-hart	https://photos.example/patched-denim-knee-9382	infrastructure-upkeep
+block	34290002	Link	Planned obsolescence, revisited	available	noemi-hart	https://longform-care.example/planned-obsolescence-revisited-9129	infrastructure-upkeep
+block	34292682	Image	Soldering station	available	noemi-hart	https://photos.example/soldering-station-6382	infrastructure-upkeep
+block	34296130	Image	Bridge inspection photo	available	noemi-hart	https://photos.example/bridge-inspection-photo-4587	infrastructure-upkeep
+block	34298375	Text	event recap	available	sol-bianchi		repair-reading
+block	34300120	Link	Fixing as a hobby: survey results	available	sol-bianchi	https://makerjournal.example/fixing-as-a-hobby-survey-results-1944	repair-reading
+block	34303203	Text	quote	available	jonas-weil		teardown-guides
+block	34305789	Link	Why bridges fail slowly	available	jonas-weil	https://makerjournal.example/why-bridges-fail-slowly-7825	teardown-guides
+block	34307473	Link	Municipal repair grants	available	jonas-weil	https://makerjournal.example/municipal-repair-grants-3644	teardown-guides
+block	34310378	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--9213	teardown-guides
+block	34313287	Text	quote	available	jonas-weil		teardown-guides
+block	34315072	Image	Darned sock heel	available	jonas-weil	https://photos.example/darned-sock-heel-1254	teardown-guides
+block	34317991	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--4564	teardown-guides
+block	34320656	Text	question for the group	available	jonas-weil		teardown-guides
+block	34320832	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-4327	teardown-guides
+block	34323860	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-2123	teardown-guides
+block	34324717	Link	Teardown: a cheap kettle	available	jonas-weil	https://longform-care.example/teardown-a-cheap-kettle-6475	teardown-guides
+block	34328107	Link	A history of the darning egg	available	jonas-weil	https://makerjournal.example/a-history-of-the-darning-egg-7478	teardown-guides
+block	34329310	Text	question for the group	available	jonas-weil		teardown-guides
+block	34330648	Link	Municipal repair grants	available	jonas-weil	https://longform-care.example/municipal-repair-grants-4725	teardown-guides
+block	34331251	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--9725	teardown-guides
+block	34332499	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-8900	teardown-guides
+block	34333530	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-7934	teardown-guides
+block	34334965	Image	Darned sock heel	available	jonas-weil	https://photos.example/darned-sock-heel-6669	teardown-guides
+block	34338353	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-1745	teardown-guides
+block	34340847	Link	Why bridges fail slowly	available	jonas-weil	https://makerjournal.example/why-bridges-fail-slowly-5297	teardown-guides
+block	34342905	Link	A history of the darning egg	available	jonas-weil	https://makerjournal.example/a-history-of-the-darning-egg-2823	teardown-guides
+block	34343736	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-5715	teardown-guides
+block	34345512	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-8751	teardown-guides
+block	34347135	Text	question for the group	available	jonas-weil		teardown-guides
+block	34347496	Link	Fixing as a hobby: survey results	available	jonas-weil	https://longform-care.example/fixing-as-a-hobby-survey-results-1286	teardown-guides
+block	34349351	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--1356	teardown-guides
+block	34352734	Text	reading note	available	jonas-weil		teardown-guides
+block	34353149	Text	quote	available	jonas-weil		teardown-guides
+block	34355725	Link	Repairability scores explained	available	jonas-weil	https://longform-care.example/repairability-scores-explained-4161	teardown-guides
+block	34358462	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-1468	teardown-guides
+block	34361688	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-9571	teardown-guides
+block	34363122	Attachment	Spare parts list	available	jonas-weil		teardown-guides
+block	34363460	Link	Spare parts availability by brand	available	jonas-weil	https://makerjournal.example/spare-parts-availability-by-brand-5439	teardown-guides
+block	34365296	Link	Spare parts availability by brand	available	jonas-weil	https://longform-care.example/spare-parts-availability-by-brand-4551	teardown-guides
+block	34368672	Link	Fixing as a hobby: survey results	available	jonas-weil	https://longform-care.example/fixing-as-a-hobby-survey-results-9194	teardown-guides
+block	34371666	Link	Municipal repair grants	available	jonas-weil	https://longform-care.example/municipal-repair-grants-6829	teardown-guides
+block	34371991	Link	The maintenance turn in design research	available	jonas-weil	https://repairwatch.example/the-maintenance-turn-in-design-research-8295	teardown-guides
+block	34374751	Link	Teardown: a cheap kettle	available	jonas-weil	https://longform-care.example/teardown-a-cheap-kettle-2080	teardown-guides
+block	34376347	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-1905	teardown-guides
+block	34377328	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-9613	teardown-guides
+block	34379123	Image	Phone with replaced screen	available	jonas-weil	https://photos.example/phone-with-replaced-screen-7655	teardown-guides
+block	34381130	Link	Why bridges fail slowly	available	jonas-weil	https://longform-care.example/why-bridges-fail-slowly-4601	teardown-guides
+block	34381444	Link	Municipal repair grants	available	jonas-weil	https://repairwatch.example/municipal-repair-grants-8712	teardown-guides
+block	34381972	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-3588	teardown-guides
+block	35805433	Link	Designing for the decade after the cloud	available	lio-sand	https://afterthecloud.example/essay	permacomputing,solar-powered-web,salvage-electronics,frugal-software,collapse-informatics,small-web,degrowth-reading,offline-first,low-energy-interfaces
+block	35808798	Link	Tiny virtual machines that outlive their hardware	available	tess-oyama	https://tinyvm.example/	permacomputing,solar-powered-web,salvage-electronics,frugal-software,size-coding-demoscene
+block	35810578	Image	Solar server status page at 34% battery	available	noor-haddad	https://photos.example/noor/solar-status	permacomputing,solar-powered-web,small-web
+block	35811970	Text	Rule of thumb: if it needs a fan, rethink it	available	lio-sand		permacomputing,solar-powered-web,salvage-electronics,frugal-software,collapse-informatics
+block	35813744	Link	Refurbishing ThinkPads for a community lab	available	lio-sand	https://salvagelab.example/thinkpads	permacomputing,salvage-electronics,lio-reading-queue
+block	35816063	Link	Dithering for e-ink and low bandwidth	available	noor-haddad	https://dither.example/e-ink	permacomputing,solar-powered-web
+block	35817730	Image	Shipping container of monitors, Agbogbloshie	available	ana-petrov	https://photos.example/ana/container	permacomputing,e-waste-geographies
+block	35819408	Link	Collapse-ready software checklist	available	marek-dub	https://collapse-informatics.example/checklist	permacomputing,solar-powered-web,collapse-informatics,lio-reading-queue
+block	35822659	Link	Writing software for 8-bit machines today	available	lio-sand	https://salvagelab.example/writing-software-for-8-bit-machines-toda-9355	permacomputing
+block	35825560	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-7421	permacomputing
+block	35828566	Link	Writing software for 8-bit machines today	available	lio-sand	https://salvagelab.example/writing-software-for-8-bit-machines-toda-4986	permacomputing
+block	35830262	Link	Repairing a 1990s laptop	available	lio-sand	https://salvagelab.example/repairing-a-1990s-laptop-9369	permacomputing
+block	35831498	Link	Energy cost of a web page	available	lio-sand	https://lowtech-notes.example/energy-cost-of-a-web-page-6990	permacomputing
+block	35831784	Text	question	available	lio-sand		permacomputing
+block	35833666	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-2883	permacomputing
+block	35836162	Image	Pile of salvaged motherboards	available	lio-sand	https://photos.example/pile-of-salvaged-motherboards-9784	permacomputing
+block	35839392	Link	Static site generators compared by energy	available	lio-sand	https://salvagelab.example/static-site-generators-compared-by-energ-2311	permacomputing
+block	35842654	Link	Battery-aware scheduling	available	lio-sand	https://lowtech-notes.example/battery-aware-scheduling-6444	permacomputing
+block	35843084	Link	A webring revival	available	lio-sand	https://salvagelab.example/a-webring-revival-4810	permacomputing
+block	35844148	Link	Running a server on a phone	available	lio-sand	https://lowtech-notes.example/running-a-server-on-a-phone-1335	permacomputing
+block	35847646	Text	principle	available	lio-sand		permacomputing
+block	35849027	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-4883	permacomputing
+block	35850676	Link	Running a server on a phone	available	lio-sand	https://smallweb.example/running-a-server-on-a-phone-9745	permacomputing
+block	35852122	Image	Pile of salvaged motherboards	available	lio-sand	https://photos.example/pile-of-salvaged-motherboards-5418	permacomputing
+block	35855593	Link	Gemini protocol primer	available	lio-sand	https://salvagelab.example/gemini-protocol-primer-8648	permacomputing
+block	35857681	Link	Repairing a 1990s laptop	available	lio-sand	https://salvagelab.example/repairing-a-1990s-laptop-2778	permacomputing
+block	35859725	Link	Repairing a 1990s laptop	available	lio-sand	https://salvagelab.example/repairing-a-1990s-laptop-2628	permacomputing
+block	35863106	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-7819	permacomputing
+block	35863900	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-5840	permacomputing
+block	35865206	Link	Gemini protocol primer	available	lio-sand	https://lowtech-notes.example/gemini-protocol-primer-3338	permacomputing
+block	35868125	Link	Energy cost of a web page	available	lio-sand	https://salvagelab.example/energy-cost-of-a-web-page-3782	permacomputing
+block	35868178	Link	Battery-aware scheduling	available	lio-sand	https://salvagelab.example/battery-aware-scheduling-7287	permacomputing
+block	35870034	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-9567	permacomputing
+block	35871702	Image	Solar panel on a balcony	available	lio-sand	https://photos.example/solar-panel-on-a-balcony-1018	permacomputing
+block	35872802	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-7303	permacomputing
+block	35874073	Link	Energy cost of a web page	available	lio-sand	https://lowtech-notes.example/energy-cost-of-a-web-page-5376	permacomputing
+block	35875675	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-2439	permacomputing
+block	35877790	Link	Running a server on a phone	available	lio-sand	https://lowtech-notes.example/running-a-server-on-a-phone-7082	permacomputing
+block	35881252	Link	A webring revival	available	lio-sand	https://salvagelab.example/a-webring-revival-8492	permacomputing
+block	35883948	Link	Writing software for 8-bit machines today	available	lio-sand	https://lowtech-notes.example/writing-software-for-8-bit-machines-toda-1527	permacomputing
+block	35884445	Link	Gemini protocol primer	available	lio-sand	https://salvagelab.example/gemini-protocol-primer-2234	permacomputing
+block	35885653	Text	principle	available	lio-sand		permacomputing
+block	35885844	Image	Solar panel on a balcony	available	lio-sand	https://photos.example/solar-panel-on-a-balcony-5645	permacomputing
+block	35885891	Image	Solar panel on a balcony	available	lio-sand	https://photos.example/solar-panel-on-a-balcony-4703	permacomputing
+block	35889107	Link	Running a server on a phone	available	lio-sand	https://salvagelab.example/running-a-server-on-a-phone-9083	permacomputing
+block	35890071	Link	Gemini protocol primer	available	lio-sand	https://smallweb.example/gemini-protocol-primer-7493	permacomputing
+block	35892479	Link	Static site generators compared by energy	available	lio-sand	https://lowtech-notes.example/static-site-generators-compared-by-energ-6926	permacomputing
+block	35894131	Text	principle	available	lio-sand		permacomputing
+block	35894523	Link	Static site generators compared by energy	available	lio-sand	https://salvagelab.example/static-site-generators-compared-by-energ-8425	permacomputing
+block	35897095	Link	Running a server on a phone	available	lio-sand	https://salvagelab.example/running-a-server-on-a-phone-9680	permacomputing
+block	35899295	Link	A webring revival	available	lio-sand	https://smallweb.example/a-webring-revival-3850	permacomputing
+block	35900971	Image	E-ink dashboard	available	lio-sand	https://photos.example/e-ink-dashboard-6493	permacomputing
+block	35903566	Image	Pile of salvaged motherboards	available	lio-sand	https://photos.example/pile-of-salvaged-motherboards-9404	permacomputing
+block	35904958	Text	question	available	lio-sand		permacomputing
+block	35906618	Link	Running a server on a phone	available	lio-sand	https://smallweb.example/running-a-server-on-a-phone-1556	permacomputing
+block	35909034	Link	Energy cost of a web page	available	lio-sand	https://lowtech-notes.example/energy-cost-of-a-web-page-5491	permacomputing
+block	35911429	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-5893	permacomputing
+block	35913078	Link	Repairing a 1990s laptop	available	lio-sand	https://salvagelab.example/repairing-a-1990s-laptop-7066	permacomputing
+block	35915626	Link	Gemini protocol primer	available	lio-sand	https://lowtech-notes.example/gemini-protocol-primer-2056	permacomputing
+block	35918688	Link	Battery-aware scheduling	available	lio-sand	https://lowtech-notes.example/battery-aware-scheduling-7115	permacomputing
+block	35921491	Link	Running a server on a phone	available	lio-sand	https://salvagelab.example/running-a-server-on-a-phone-2700	permacomputing
+block	35923767	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-8730	permacomputing
+block	35924726	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-8433	permacomputing
+block	35926252	Image	Pile of salvaged motherboards	available	lio-sand	https://photos.example/pile-of-salvaged-motherboards-4097	permacomputing
+block	35926832	Link	Running a server on a phone	available	lio-sand	https://lowtech-notes.example/running-a-server-on-a-phone-6876	permacomputing
+block	35927746	Link	Repairing a 1990s laptop	available	lio-sand	https://lowtech-notes.example/repairing-a-1990s-laptop-9649	permacomputing
+block	35930827	Link	Gemini protocol primer	available	lio-sand	https://lowtech-notes.example/gemini-protocol-primer-5604	permacomputing
+block	35931946	Link	Battery-aware scheduling	available	lio-sand	https://smallweb.example/battery-aware-scheduling-9588	permacomputing
+block	35933872	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-4981	permacomputing
+block	35935867	Image	E-ink dashboard	available	lio-sand	https://photos.example/e-ink-dashboard-2863	permacomputing
+block	35936455	Image	Solar panel on a balcony	available	noor-haddad	https://photos.example/solar-panel-on-a-balcony-7870	solar-powered-web
+block	35939854	Link	Repairing a 1990s laptop	available	noor-haddad	https://salvagelab.example/repairing-a-1990s-laptop-3215	solar-powered-web
+block	35941789	Text	question	available	noor-haddad		solar-powered-web
+block	35943516	Link	Battery-aware scheduling	available	noor-haddad	https://salvagelab.example/battery-aware-scheduling-1972	solar-powered-web
+block	35946117	Image	1-bit illustration	available	noor-haddad	https://photos.example/1-bit-illustration-5199	solar-powered-web
+block	35946305	Link	Running a server on a phone	available	noor-haddad	https://smallweb.example/running-a-server-on-a-phone-4015	solar-powered-web
+block	35948536	Link	Writing software for 8-bit machines today	available	noor-haddad	https://lowtech-notes.example/writing-software-for-8-bit-machines-toda-9606	solar-powered-web
+block	35949308	Text	principle	available	noor-haddad		solar-powered-web
+block	35952284	Image	E-ink dashboard	available	noor-haddad	https://photos.example/e-ink-dashboard-8715	solar-powered-web
+block	35954464	Link	Battery-aware scheduling	available	noor-haddad	https://salvagelab.example/battery-aware-scheduling-3366	solar-powered-web
+block	35955515	Image	E-ink dashboard	available	noor-haddad	https://photos.example/e-ink-dashboard-9213	solar-powered-web
+block	35956338	Image	Solar panel on a balcony	available	noor-haddad	https://photos.example/solar-panel-on-a-balcony-8407	solar-powered-web
+block	35957376	Image	E-ink dashboard	available	noor-haddad	https://photos.example/e-ink-dashboard-6142	solar-powered-web
+block	35960748	Text	question	available	noor-haddad		solar-powered-web
+block	35961193	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-4706	solar-powered-web
+block	35962702	Link	Repairing a 1990s laptop	available	noor-haddad	https://lowtech-notes.example/repairing-a-1990s-laptop-7702	solar-powered-web
+block	35963030	Link	Gemini protocol primer	available	noor-haddad	https://salvagelab.example/gemini-protocol-primer-8099	solar-powered-web
+block	35966461	Image	E-ink dashboard	available	noor-haddad	https://photos.example/e-ink-dashboard-1238	solar-powered-web
+block	35966882	Text	question	available	noor-haddad		solar-powered-web
+block	35969672	Link	Battery-aware scheduling	available	noor-haddad	https://lowtech-notes.example/battery-aware-scheduling-2845	solar-powered-web
+block	35971692	Image	E-ink dashboard	available	noor-haddad	https://photos.example/e-ink-dashboard-1162	solar-powered-web
+block	35974460	Link	Running a server on a phone	available	noor-haddad	https://smallweb.example/running-a-server-on-a-phone-7780	solar-powered-web
+block	35977271	Image	Solar panel on a balcony	available	noor-haddad	https://photos.example/solar-panel-on-a-balcony-9765	solar-powered-web
+block	35978479	Link	Running a server on a phone	available	noor-haddad	https://lowtech-notes.example/running-a-server-on-a-phone-6095	solar-powered-web
+block	35981960	Image	1-bit illustration	available	noor-haddad	https://photos.example/1-bit-illustration-3432	solar-powered-web
+block	35983555	Link	A webring revival	available	noor-haddad	https://lowtech-notes.example/a-webring-revival-3982	solar-powered-web
+block	35983719	Image	1-bit illustration	available	noor-haddad	https://photos.example/1-bit-illustration-4744	solar-powered-web
+block	35986448	Text	reading note	available	noor-haddad		solar-powered-web
+block	35987127	Text	reading note	available	noor-haddad		solar-powered-web
+block	35989958	Link	Energy cost of a web page	available	noor-haddad	https://smallweb.example/energy-cost-of-a-web-page-3158	solar-powered-web
+block	35990213	Link	Gemini protocol primer	available	noor-haddad	https://smallweb.example/gemini-protocol-primer-2917	solar-powered-web
+block	35992588	Link	Repairing a 1990s laptop	available	noor-haddad	https://lowtech-notes.example/repairing-a-1990s-laptop-8312	solar-powered-web
+block	35995546	Link	Battery-aware scheduling	available	noor-haddad	https://smallweb.example/battery-aware-scheduling-3649	solar-powered-web
+block	35998187	Text	principle	available	noor-haddad		solar-powered-web
+block	36001354	Link	A webring revival	available	noor-haddad	https://smallweb.example/a-webring-revival-4073	solar-powered-web
+block	36002094	Image	E-ink dashboard	available	noor-haddad	https://photos.example/e-ink-dashboard-9234	solar-powered-web
+block	36002788	Link	Running a server on a phone	available	noor-haddad	https://smallweb.example/running-a-server-on-a-phone-2786	solar-powered-web
+block	36003590	Link	Energy cost of a web page	available	noor-haddad	https://salvagelab.example/energy-cost-of-a-web-page-7569	solar-powered-web
+block	36003754	Image	1-bit illustration	available	noor-haddad	https://photos.example/1-bit-illustration-6458	solar-powered-web
+block	36006441	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-1497	salvage-electronics
+block	36008862	Text	principle	available	lio-sand		salvage-electronics
+block	36009826	Image	E-ink dashboard	available	lio-sand	https://photos.example/e-ink-dashboard-6142	salvage-electronics
+block	36011766	Link	A webring revival	available	lio-sand	https://smallweb.example/a-webring-revival-9882	salvage-electronics
+block	36014286	Image	Pile of salvaged motherboards	available	lio-sand	https://photos.example/pile-of-salvaged-motherboards-1621	salvage-electronics
+block	36014711	Link	Energy cost of a web page	available	lio-sand	https://smallweb.example/energy-cost-of-a-web-page-7239	salvage-electronics
+block	36014862	Link	Static site generators compared by energy	available	lio-sand	https://smallweb.example/static-site-generators-compared-by-energ-6856	salvage-electronics
+block	36016154	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-5444	salvage-electronics
+block	36018973	Text	reading note	available	lio-sand		salvage-electronics
+block	36020839	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-9899	salvage-electronics
+block	36022222	Link	Writing software for 8-bit machines today	available	lio-sand	https://salvagelab.example/writing-software-for-8-bit-machines-toda-5031	salvage-electronics
+block	36022310	Text	question	available	lio-sand		salvage-electronics
+block	36025350	Text	question	available	lio-sand		salvage-electronics
+block	36026549	Text	reading note	available	lio-sand		salvage-electronics
+block	36028013	Link	A webring revival	available	lio-sand	https://salvagelab.example/a-webring-revival-3256	salvage-electronics
+block	36028213	Link	Battery-aware scheduling	available	lio-sand	https://salvagelab.example/battery-aware-scheduling-1382	salvage-electronics
+block	36031674	Link	Repairing a 1990s laptop	available	lio-sand	https://salvagelab.example/repairing-a-1990s-laptop-9093	salvage-electronics
+block	36034743	Text	principle	available	lio-sand		salvage-electronics
+block	36035165	Text	reading note	available	lio-sand		salvage-electronics
+block	36035214	Text	reading note	available	lio-sand		salvage-electronics
+block	36036540	Image	Solar panel on a balcony	available	lio-sand	https://photos.example/solar-panel-on-a-balcony-1936	salvage-electronics
+block	36039672	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-2227	salvage-electronics
+block	36041039	Text	reading note	available	lio-sand		salvage-electronics
+block	36043353	Text	question	available	lio-sand		salvage-electronics
+block	36044063	Link	Gemini protocol primer	available	lio-sand	https://lowtech-notes.example/gemini-protocol-primer-1651	salvage-electronics
+block	36044411	Text	question	available	lio-sand		salvage-electronics
+block	36047724	Link	Battery-aware scheduling	available	lio-sand	https://smallweb.example/battery-aware-scheduling-1750	salvage-electronics
+block	36050476	Text	question	available	lio-sand		salvage-electronics
+block	36053044	Text	reading note	available	lio-sand		salvage-electronics
+block	36053568	Link	Writing software for 8-bit machines today	available	lio-sand	https://salvagelab.example/writing-software-for-8-bit-machines-toda-3320	salvage-electronics
+block	36055949	Image	Pile of salvaged motherboards	available	lio-sand	https://photos.example/pile-of-salvaged-motherboards-9737	salvage-electronics
+block	36059124	Link	Static site generators compared by energy	available	lio-sand	https://lowtech-notes.example/static-site-generators-compared-by-energ-3524	salvage-electronics
+block	36059718	Image	Solar panel on a balcony	available	lio-sand	https://photos.example/solar-panel-on-a-balcony-2456	salvage-electronics
+block	36059954	Link	Running a server on a phone	available	lio-sand	https://smallweb.example/running-a-server-on-a-phone-9955	salvage-electronics
+block	36060450	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-3055	salvage-electronics
+block	36062013	Link	Writing software for 8-bit machines today	available	tess-oyama	https://lowtech-notes.example/writing-software-for-8-bit-machines-toda-9489	frugal-software
+block	36064134	Link	A webring revival	available	tess-oyama	https://salvagelab.example/a-webring-revival-9468	frugal-software
+block	36065553	Link	Energy cost of a web page	available	tess-oyama	https://smallweb.example/energy-cost-of-a-web-page-6632	frugal-software
+block	36066859	Link	A webring revival	available	tess-oyama	https://salvagelab.example/a-webring-revival-9530	frugal-software
+block	36067385	Link	Battery-aware scheduling	available	tess-oyama	https://salvagelab.example/battery-aware-scheduling-9023	frugal-software
+block	36070233	Text	question	available	tess-oyama		frugal-software
+block	36071195	Link	Battery-aware scheduling	available	tess-oyama	https://salvagelab.example/battery-aware-scheduling-2057	frugal-software
+block	36073952	Link	Static site generators compared by energy	available	tess-oyama	https://smallweb.example/static-site-generators-compared-by-energ-2180	frugal-software
+block	36074961	Image	E-ink dashboard	available	tess-oyama	https://photos.example/e-ink-dashboard-4235	frugal-software
+block	36076955	Text	question	available	tess-oyama		frugal-software
+block	36080001	Image	Pile of salvaged motherboards	available	tess-oyama	https://photos.example/pile-of-salvaged-motherboards-2849	frugal-software
+block	36082949	Link	Running a server on a phone	available	tess-oyama	https://lowtech-notes.example/running-a-server-on-a-phone-4939	frugal-software
+block	36086130	Image	E-ink dashboard	available	tess-oyama	https://photos.example/e-ink-dashboard-3381	frugal-software
+block	36088489	Link	Writing software for 8-bit machines today	available	tess-oyama	https://lowtech-notes.example/writing-software-for-8-bit-machines-toda-2736	frugal-software
+block	36089891	Link	Gemini protocol primer	available	tess-oyama	https://salvagelab.example/gemini-protocol-primer-7288	frugal-software
+block	36093098	Link	Writing software for 8-bit machines today	available	tess-oyama	https://salvagelab.example/writing-software-for-8-bit-machines-toda-8894	frugal-software
+block	36096456	Link	Gemini protocol primer	available	tess-oyama	https://smallweb.example/gemini-protocol-primer-3270	frugal-software
+block	36098003	Image	E-ink dashboard	available	tess-oyama	https://photos.example/e-ink-dashboard-5841	frugal-software
+block	36101430	Text	question	available	tess-oyama		frugal-software
+block	36104432	Link	A webring revival	available	tess-oyama	https://lowtech-notes.example/a-webring-revival-4805	frugal-software
+block	36107368	Text	principle	available	tess-oyama		frugal-software
+block	36107377	Link	Static site generators compared by energy	available	tess-oyama	https://lowtech-notes.example/static-site-generators-compared-by-energ-5362	frugal-software
+block	36110592	Link	Writing software for 8-bit machines today	available	tess-oyama	https://smallweb.example/writing-software-for-8-bit-machines-toda-5024	frugal-software
+block	36113156	Link	A webring revival	available	tess-oyama	https://lowtech-notes.example/a-webring-revival-7203	frugal-software
+block	36116492	Link	Static site generators compared by energy	available	tess-oyama	https://smallweb.example/static-site-generators-compared-by-energ-8909	frugal-software
+block	36118338	Text	principle	available	marek-dub		collapse-informatics
+block	36119446	Link	Battery-aware scheduling	available	marek-dub	https://lowtech-notes.example/battery-aware-scheduling-6671	collapse-informatics
+block	36121905	Link	Writing software for 8-bit machines today	available	marek-dub	https://smallweb.example/writing-software-for-8-bit-machines-toda-4064	collapse-informatics
+block	36125342	Text	question	available	marek-dub		collapse-informatics
+block	36127079	Link	Energy cost of a web page	available	marek-dub	https://lowtech-notes.example/energy-cost-of-a-web-page-6990	collapse-informatics
+block	36129827	Image	Pile of salvaged motherboards	available	marek-dub	https://photos.example/pile-of-salvaged-motherboards-2550	collapse-informatics
+block	36132784	Image	Solar panel on a balcony	available	marek-dub	https://photos.example/solar-panel-on-a-balcony-5562	collapse-informatics
+block	36135997	Link	Gemini protocol primer	available	marek-dub	https://smallweb.example/gemini-protocol-primer-6353	collapse-informatics
+block	36136457	Link	Gemini protocol primer	available	marek-dub	https://smallweb.example/gemini-protocol-primer-7867	collapse-informatics
+block	36136656	Link	Repairing a 1990s laptop	available	marek-dub	https://smallweb.example/repairing-a-1990s-laptop-4384	collapse-informatics
+block	36136816	Link	Energy cost of a web page	available	marek-dub	https://lowtech-notes.example/energy-cost-of-a-web-page-4775	collapse-informatics
+block	36136868	Text	reading note	available	marek-dub		collapse-informatics
+block	36139440	Text	question	available	marek-dub		collapse-informatics
+block	36139898	Link	Battery-aware scheduling	available	marek-dub	https://salvagelab.example/battery-aware-scheduling-1749	collapse-informatics
+block	36141891	Image	Raspberry Pi in a jam jar	available	marek-dub	https://photos.example/raspberry-pi-in-a-jam-jar-5032	collapse-informatics
+block	36145228	Link	Static site generators compared by energy	available	marek-dub	https://salvagelab.example/static-site-generators-compared-by-energ-3247	collapse-informatics
+block	36146191	Link	Repairing a 1990s laptop	available	marek-dub	https://lowtech-notes.example/repairing-a-1990s-laptop-5447	collapse-informatics
+block	36149622	Image	Raspberry Pi in a jam jar	available	marek-dub	https://photos.example/raspberry-pi-in-a-jam-jar-6264	collapse-informatics
+block	36151301	Link	A webring revival	available	marek-dub	https://lowtech-notes.example/a-webring-revival-2749	collapse-informatics
+block	36151776	Image	E-ink dashboard	available	marek-dub	https://photos.example/e-ink-dashboard-6156	collapse-informatics
+block	36152595	Image	Pile of salvaged motherboards	available	marek-dub	https://photos.example/pile-of-salvaged-motherboards-4992	collapse-informatics
+block	36154312	Image	Solar panel on a balcony	available	marek-dub	https://photos.example/solar-panel-on-a-balcony-7086	collapse-informatics
+block	36154689	Text	question	available	marek-dub		collapse-informatics
+block	36157925	Text	question	available	marek-dub		collapse-informatics
+block	36159881	Link	Running a server on a phone	available	marek-dub	https://salvagelab.example/running-a-server-on-a-phone-1952	collapse-informatics
+block	36160439	Link	A webring revival	available	marek-dub	https://lowtech-notes.example/a-webring-revival-3936	collapse-informatics
+block	36160720	Text	reading note	available	marek-dub		collapse-informatics
+block	36164083	Text	reading note	available	marek-dub		collapse-informatics
+block	36166705	Image	Solar panel on a balcony	available	marek-dub	https://photos.example/solar-panel-on-a-balcony-4254	collapse-informatics
+block	36169100	Image	E-ink dashboard	available	marek-dub	https://photos.example/e-ink-dashboard-8412	collapse-informatics
+block	36171107	Image	1-bit illustration	available	marek-dub	https://photos.example/1-bit-illustration-9005	collapse-informatics
+block	36174001	Link	Writing software for 8-bit machines today	available	marek-dub	https://lowtech-notes.example/writing-software-for-8-bit-machines-toda-8903	collapse-informatics
+block	36175744	Link	Battery-aware scheduling	available	marek-dub	https://salvagelab.example/battery-aware-scheduling-6920	collapse-informatics
+block	36176597	Link	Running a server on a phone	available	marek-dub	https://salvagelab.example/running-a-server-on-a-phone-4825	collapse-informatics
+block	36178851	Link	Gemini protocol primer	available	marek-dub	https://salvagelab.example/gemini-protocol-primer-8545	collapse-informatics
+block	36180352	Text	question	available	marek-dub		collapse-informatics
+block	36183228	Link	Energy cost of a web page	available	marek-dub	https://smallweb.example/energy-cost-of-a-web-page-1907	collapse-informatics
+block	36184791	Link	Running a server on a phone	available	marek-dub	https://smallweb.example/running-a-server-on-a-phone-1261	collapse-informatics
+block	36187815	Link	Battery-aware scheduling	available	marek-dub	https://salvagelab.example/battery-aware-scheduling-2181	collapse-informatics
+block	36188755	Image	E-ink dashboard	available	marek-dub	https://photos.example/e-ink-dashboard-7211	collapse-informatics
+block	36189229	Image	Solar panel on a balcony	available	marek-dub	https://photos.example/solar-panel-on-a-balcony-8424	collapse-informatics
+block	36191642	Image	1-bit illustration	available	marek-dub	https://photos.example/1-bit-illustration-4924	collapse-informatics
+block	36194564	Link	Battery-aware scheduling	available	marek-dub	https://smallweb.example/battery-aware-scheduling-3526	collapse-informatics
+block	36196013	Link	Gemini protocol primer	available	marek-dub	https://smallweb.example/gemini-protocol-primer-8020	collapse-informatics
+block	36196543	Text	reading note	available	marek-dub		collapse-informatics
+block	36199297	Image	Raspberry Pi in a jam jar	available	marek-dub	https://photos.example/raspberry-pi-in-a-jam-jar-4038	collapse-informatics
+block	36201574	Text	principle	available	marek-dub		collapse-informatics
+block	36203775	Text	reading note	available	marek-dub		collapse-informatics
+block	36204517	Image	Pile of salvaged motherboards	available	noor-haddad	https://photos.example/pile-of-salvaged-motherboards-7849	small-web
+block	36207942	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-9491	small-web
+block	36210113	Link	Running a server on a phone	available	noor-haddad	https://salvagelab.example/running-a-server-on-a-phone-3394	small-web
+block	36212194	Image	Solar panel on a balcony	available	noor-haddad	https://photos.example/solar-panel-on-a-balcony-1027	small-web
+block	36212623	Link	Energy cost of a web page	available	noor-haddad	https://lowtech-notes.example/energy-cost-of-a-web-page-2294	small-web
+block	36212815	Image	Solar panel on a balcony	available	noor-haddad	https://photos.example/solar-panel-on-a-balcony-9597	small-web
+block	36214855	Link	Energy cost of a web page	available	noor-haddad	https://smallweb.example/energy-cost-of-a-web-page-9719	small-web
+block	36218189	Link	Static site generators compared by energy	available	noor-haddad	https://lowtech-notes.example/static-site-generators-compared-by-energ-5095	small-web
+block	36218843	Link	Battery-aware scheduling	available	noor-haddad	https://salvagelab.example/battery-aware-scheduling-7342	small-web
+block	36221186	Link	Repairing a 1990s laptop	available	noor-haddad	https://smallweb.example/repairing-a-1990s-laptop-7709	small-web
+block	36222695	Image	Solar panel on a balcony	available	noor-haddad	https://photos.example/solar-panel-on-a-balcony-6814	small-web
+block	36226177	Text	principle	available	noor-haddad		small-web
+block	36226305	Link	A webring revival	available	noor-haddad	https://lowtech-notes.example/a-webring-revival-9339	small-web
+block	36228364	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-1761	small-web
+block	36230052	Text	question	available	noor-haddad		small-web
+block	36232871	Text	question	available	noor-haddad		small-web
+block	36235054	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-6637	small-web
+block	36238483	Link	Gemini protocol primer	available	noor-haddad	https://lowtech-notes.example/gemini-protocol-primer-1151	small-web
+block	36239049	Text	principle	available	noor-haddad		small-web
+block	36241390	Link	Energy cost of a web page	available	noor-haddad	https://smallweb.example/energy-cost-of-a-web-page-4369	small-web
+block	36243799	Link	A webring revival	available	noor-haddad	https://salvagelab.example/a-webring-revival-1042	small-web
+block	36244649	Image	Pile of salvaged motherboards	available	noor-haddad	https://photos.example/pile-of-salvaged-motherboards-5197	small-web
+block	36247585	Link	Repairing a 1990s laptop	available	noor-haddad	https://lowtech-notes.example/repairing-a-1990s-laptop-6357	small-web
+block	36249802	Link	Battery-aware scheduling	available	noor-haddad	https://smallweb.example/battery-aware-scheduling-5074	small-web
+block	36251249	Link	Repairing a 1990s laptop	available	noor-haddad	https://salvagelab.example/repairing-a-1990s-laptop-1234	small-web
+block	36251315	Link	Static site generators compared by energy	available	noor-haddad	https://lowtech-notes.example/static-site-generators-compared-by-energ-9822	small-web
+block	36252508	Link	Gemini protocol primer	available	noor-haddad	https://smallweb.example/gemini-protocol-primer-6012	small-web
+block	36253618	Link	Gemini protocol primer	available	noor-haddad	https://salvagelab.example/gemini-protocol-primer-1202	small-web
+block	36254928	Image	1-bit illustration	available	noor-haddad	https://photos.example/1-bit-illustration-8502	small-web
+block	36257095	Link	Gemini protocol primer	available	noor-haddad	https://salvagelab.example/gemini-protocol-primer-3729	small-web
+block	36258972	Link	Static site generators compared by energy	available	noor-haddad	https://lowtech-notes.example/static-site-generators-compared-by-energ-7507	small-web
+block	36261468	Text	principle	available	noor-haddad		small-web
+block	36262453	Link	Energy cost of a web page	available	noor-haddad	https://lowtech-notes.example/energy-cost-of-a-web-page-3537	small-web
+block	36264665	Link	Writing software for 8-bit machines today	available	noor-haddad	https://lowtech-notes.example/writing-software-for-8-bit-machines-toda-8096	small-web
+block	36265265	Link	Gemini protocol primer	available	noor-haddad	https://smallweb.example/gemini-protocol-primer-3699	small-web
+block	36267379	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-3033	small-web
+block	36269025	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-3137	small-web
+block	36269694	Link	Gemini protocol primer	available	noor-haddad	https://salvagelab.example/gemini-protocol-primer-6990	small-web
+block	36269767	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-7342	small-web
+block	36272384	Link	Writing software for 8-bit machines today	available	noor-haddad	https://smallweb.example/writing-software-for-8-bit-machines-toda-6401	small-web
+block	36272751	Link	Energy cost of a web page	available	noor-haddad	https://salvagelab.example/energy-cost-of-a-web-page-1130	small-web
+block	36273829	Link	Battery-aware scheduling	available	noor-haddad	https://lowtech-notes.example/battery-aware-scheduling-3098	small-web
+block	36274548	Text	principle	available	noor-haddad		small-web
+block	36274823	Link	Repairing a 1990s laptop	available	noor-haddad	https://smallweb.example/repairing-a-1990s-laptop-7918	small-web
+block	36277252	Image	E-ink dashboard	available	noor-haddad	https://photos.example/e-ink-dashboard-8722	small-web
+block	36279570	Link	Running a server on a phone	available	noor-haddad	https://salvagelab.example/running-a-server-on-a-phone-6107	small-web
+block	36282522	Link	Repairing a 1990s laptop	available	noor-haddad	https://smallweb.example/repairing-a-1990s-laptop-1080	small-web
+block	36285741	Text	question	available	noor-haddad		small-web
+block	36287550	Image	Solar panel on a balcony	available	noor-haddad	https://photos.example/solar-panel-on-a-balcony-5610	small-web
+block	36288156	Link	Gemini protocol primer	available	noor-haddad	https://lowtech-notes.example/gemini-protocol-primer-1172	small-web
+block	36289571	Link	Writing software for 8-bit machines today	available	noor-haddad	https://smallweb.example/writing-software-for-8-bit-machines-toda-4241	small-web
+block	36290682	Link	Static site generators compared by energy	available	noor-haddad	https://salvagelab.example/static-site-generators-compared-by-energ-9681	small-web
+block	36292443	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-2385	small-web
+block	36292846	Image	Pile of salvaged motherboards	available	noor-haddad	https://photos.example/pile-of-salvaged-motherboards-8511	small-web
+block	36293704	Image	1-bit illustration	available	noor-haddad	https://photos.example/1-bit-illustration-9969	small-web
+block	36294991	Link	Gemini protocol primer	available	noor-haddad	https://salvagelab.example/gemini-protocol-primer-9242	small-web
+block	36296035	Image	Raspberry Pi in a jam jar	available	noor-haddad	https://photos.example/raspberry-pi-in-a-jam-jar-8038	small-web
+block	36298335	Link	Repairing a 1990s laptop	available	noor-haddad	https://smallweb.example/repairing-a-1990s-laptop-1180	small-web
+block	36300668	Text	principle	available	noor-haddad		small-web
+block	36304099	Link	Battery-aware scheduling	available	noor-haddad	https://smallweb.example/battery-aware-scheduling-8022	small-web
+block	36304943	Link	Static site generators compared by energy	available	noor-haddad	https://salvagelab.example/static-site-generators-compared-by-energ-2985	small-web
+block	36308050	Link	Battery-aware scheduling	available	noor-haddad	https://lowtech-notes.example/battery-aware-scheduling-9579	small-web
+block	36310311	Link	Writing software for 8-bit machines today	available	noor-haddad	https://lowtech-notes.example/writing-software-for-8-bit-machines-toda-4872	small-web
+block	36311414	Link	Repairing a 1990s laptop	available	noor-haddad	https://salvagelab.example/repairing-a-1990s-laptop-6508	small-web
+block	36314321	Image	Raspberry Pi in a jam jar	available	jae-rivers	https://photos.example/raspberry-pi-in-a-jam-jar-6418	size-coding-demoscene
+block	36314792	Image	1-bit illustration	available	jae-rivers	https://photos.example/1-bit-illustration-2124	size-coding-demoscene
+block	36315259	Text	reading note	available	jae-rivers		size-coding-demoscene
+block	36317493	Link	Running a server on a phone	available	jae-rivers	https://lowtech-notes.example/running-a-server-on-a-phone-4489	size-coding-demoscene
+block	36317903	Link	Battery-aware scheduling	available	jae-rivers	https://lowtech-notes.example/battery-aware-scheduling-2653	size-coding-demoscene
+block	36318052	Image	Pile of salvaged motherboards	available	jae-rivers	https://photos.example/pile-of-salvaged-motherboards-6733	size-coding-demoscene
+block	36320730	Text	principle	available	jae-rivers		size-coding-demoscene
+block	36324151	Text	question	available	jae-rivers		size-coding-demoscene
+block	36326571	Link	Running a server on a phone	available	jae-rivers	https://salvagelab.example/running-a-server-on-a-phone-7925	size-coding-demoscene
+block	36328103	Link	Writing software for 8-bit machines today	available	jae-rivers	https://salvagelab.example/writing-software-for-8-bit-machines-toda-7577	size-coding-demoscene
+block	36331262	Image	Pile of salvaged motherboards	available	jae-rivers	https://photos.example/pile-of-salvaged-motherboards-3771	size-coding-demoscene
+block	36334522	Link	Repairing a 1990s laptop	available	jae-rivers	https://lowtech-notes.example/repairing-a-1990s-laptop-3757	size-coding-demoscene
+block	36337146	Link	Static site generators compared by energy	available	jae-rivers	https://salvagelab.example/static-site-generators-compared-by-energ-3396	size-coding-demoscene
+block	36337787	Image	Solar panel on a balcony	available	jae-rivers	https://photos.example/solar-panel-on-a-balcony-7438	size-coding-demoscene
+block	36340550	Link	Energy cost of a web page	available	jae-rivers	https://smallweb.example/energy-cost-of-a-web-page-3445	size-coding-demoscene
+block	36340818	Link	Repairing a 1990s laptop	available	jae-rivers	https://lowtech-notes.example/repairing-a-1990s-laptop-2316	size-coding-demoscene
+block	36341037	Link	Static site generators compared by energy	available	jae-rivers	https://smallweb.example/static-site-generators-compared-by-energ-8885	size-coding-demoscene
+block	36341840	Link	A webring revival	available	jae-rivers	https://salvagelab.example/a-webring-revival-1936	size-coding-demoscene
+block	36344839	Link	Battery-aware scheduling	available	jae-rivers	https://lowtech-notes.example/battery-aware-scheduling-1274	size-coding-demoscene
+block	36345686	Image	Solar panel on a balcony	available	jae-rivers	https://photos.example/solar-panel-on-a-balcony-9508	size-coding-demoscene
+block	36346553	Image	Solar panel on a balcony	available	jae-rivers	https://photos.example/solar-panel-on-a-balcony-7710	size-coding-demoscene
+block	36348601	Link	Running a server on a phone	available	jae-rivers	https://lowtech-notes.example/running-a-server-on-a-phone-3760	size-coding-demoscene
+block	36350329	Text	principle	available	jae-rivers		size-coding-demoscene
+block	36350542	Image	Pile of salvaged motherboards	available	jae-rivers	https://photos.example/pile-of-salvaged-motherboards-3217	size-coding-demoscene
+block	36353184	Image	E-ink dashboard	available	jae-rivers	https://photos.example/e-ink-dashboard-5868	size-coding-demoscene
+block	36354139	Link	Running a server on a phone	available	jae-rivers	https://salvagelab.example/running-a-server-on-a-phone-4597	size-coding-demoscene
+block	36355595	Text	question	available	jae-rivers		size-coding-demoscene
+block	36358093	Link	Static site generators compared by energy	available	jae-rivers	https://lowtech-notes.example/static-site-generators-compared-by-energ-1977	size-coding-demoscene
+block	36358978	Link	Repairing a 1990s laptop	available	jae-rivers	https://lowtech-notes.example/repairing-a-1990s-laptop-9539	size-coding-demoscene
+block	36361077	Link	Repairing a 1990s laptop	available	jae-rivers	https://lowtech-notes.example/repairing-a-1990s-laptop-5530	size-coding-demoscene
+block	36363891	Link	Writing software for 8-bit machines today	available	jae-rivers	https://salvagelab.example/writing-software-for-8-bit-machines-toda-5710	size-coding-demoscene
+block	36365580	Link	Battery-aware scheduling	available	jae-rivers	https://lowtech-notes.example/battery-aware-scheduling-7280	size-coding-demoscene
+block	36365630	Image	Pile of salvaged motherboards	available	jae-rivers	https://photos.example/pile-of-salvaged-motherboards-7080	size-coding-demoscene
+block	36366185	Text	principle	available	ana-petrov		e-waste-geographies
+block	36367735	Link	Static site generators compared by energy	available	ana-petrov	https://lowtech-notes.example/static-site-generators-compared-by-energ-4154	e-waste-geographies
+block	36369289	Link	Running a server on a phone	available	ana-petrov	https://lowtech-notes.example/running-a-server-on-a-phone-6406	e-waste-geographies
+block	36371522	Image	E-ink dashboard	available	ana-petrov	https://photos.example/e-ink-dashboard-7529	e-waste-geographies
+block	36372188	Link	A webring revival	available	ana-petrov	https://lowtech-notes.example/a-webring-revival-5381	e-waste-geographies
+block	36373274	Link	Energy cost of a web page	available	ana-petrov	https://salvagelab.example/energy-cost-of-a-web-page-8533	e-waste-geographies
+block	36375870	Link	Writing software for 8-bit machines today	available	ana-petrov	https://smallweb.example/writing-software-for-8-bit-machines-toda-6611	e-waste-geographies
+block	36378742	Link	Battery-aware scheduling	available	ana-petrov	https://smallweb.example/battery-aware-scheduling-6077	e-waste-geographies
+block	36378914	Link	Battery-aware scheduling	available	ana-petrov	https://lowtech-notes.example/battery-aware-scheduling-8441	e-waste-geographies
+block	36381473	Image	E-ink dashboard	available	ana-petrov	https://photos.example/e-ink-dashboard-4588	e-waste-geographies
+block	36383586	Link	Static site generators compared by energy	available	ana-petrov	https://salvagelab.example/static-site-generators-compared-by-energ-2553	e-waste-geographies
+block	36384831	Link	Battery-aware scheduling	available	ana-petrov	https://smallweb.example/battery-aware-scheduling-3415	e-waste-geographies
+block	36387149	Link	Writing software for 8-bit machines today	available	ana-petrov	https://salvagelab.example/writing-software-for-8-bit-machines-toda-5106	e-waste-geographies
+block	36388363	Link	Running a server on a phone	available	ana-petrov	https://salvagelab.example/running-a-server-on-a-phone-8567	e-waste-geographies
+block	36389435	Text	principle	available	ana-petrov		e-waste-geographies
+block	36390834	Link	Static site generators compared by energy	available	ana-petrov	https://smallweb.example/static-site-generators-compared-by-energ-4031	e-waste-geographies
+block	36393072	Link	Writing software for 8-bit machines today	available	ana-petrov	https://lowtech-notes.example/writing-software-for-8-bit-machines-toda-7926	e-waste-geographies
+block	36395021	Link	Energy cost of a web page	available	ana-petrov	https://lowtech-notes.example/energy-cost-of-a-web-page-6960	e-waste-geographies
+block	36396044	Image	Raspberry Pi in a jam jar	available	ana-petrov	https://photos.example/raspberry-pi-in-a-jam-jar-7352	e-waste-geographies
+block	36398767	Link	A webring revival	available	ana-petrov	https://salvagelab.example/a-webring-revival-1512	e-waste-geographies
+block	36400474	Image	Pile of salvaged motherboards	available	ana-petrov	https://photos.example/pile-of-salvaged-motherboards-7544	e-waste-geographies
+block	36402651	Link	Battery-aware scheduling	available	ana-petrov	https://smallweb.example/battery-aware-scheduling-8606	e-waste-geographies
+block	36405022	Text	principle	available	ana-petrov		e-waste-geographies
+block	36407698	Link	Repairing a 1990s laptop	available	ana-petrov	https://salvagelab.example/repairing-a-1990s-laptop-1612	e-waste-geographies
+block	36408010	Link	Running a server on a phone	available	ana-petrov	https://lowtech-notes.example/running-a-server-on-a-phone-8456	e-waste-geographies
+block	36410490	Link	Repairing a 1990s laptop	available	ana-petrov	https://salvagelab.example/repairing-a-1990s-laptop-8939	e-waste-geographies
+block	36411537	Text	question	available	ana-petrov		e-waste-geographies
+block	36413665	Text	reading note	available	ana-petrov		e-waste-geographies
+block	36416856	Image	Raspberry Pi in a jam jar	available	ana-petrov	https://photos.example/raspberry-pi-in-a-jam-jar-3462	e-waste-geographies
+block	36417571	Text	question	available	kai-lund		degrowth-reading
+block	36419705	Text	question	available	kai-lund		degrowth-reading
+block	36420712	Text	question	available	kai-lund		degrowth-reading
+block	36422185	Link	Static site generators compared by energy	available	kai-lund	https://smallweb.example/static-site-generators-compared-by-energ-4349	degrowth-reading
+block	36424336	Link	Running a server on a phone	available	kai-lund	https://salvagelab.example/running-a-server-on-a-phone-6521	degrowth-reading
+block	36424894	Link	Gemini protocol primer	available	kai-lund	https://salvagelab.example/gemini-protocol-primer-7153	degrowth-reading
+block	36425830	Image	Pile of salvaged motherboards	available	kai-lund	https://photos.example/pile-of-salvaged-motherboards-6662	degrowth-reading
+block	36428191	Text	question	available	kai-lund		degrowth-reading
+block	36429792	Link	Energy cost of a web page	available	kai-lund	https://salvagelab.example/energy-cost-of-a-web-page-4764	degrowth-reading
+block	36430839	Text	principle	available	kai-lund		degrowth-reading
+block	36433804	Link	Energy cost of a web page	available	kai-lund	https://salvagelab.example/energy-cost-of-a-web-page-5803	degrowth-reading
+block	36434376	Image	E-ink dashboard	available	kai-lund	https://photos.example/e-ink-dashboard-3993	degrowth-reading
+block	36435615	Link	Static site generators compared by energy	available	kai-lund	https://smallweb.example/static-site-generators-compared-by-energ-2648	degrowth-reading
+block	36436759	Image	1-bit illustration	available	kai-lund	https://photos.example/1-bit-illustration-2047	degrowth-reading
+block	36438276	Link	Static site generators compared by energy	available	kai-lund	https://smallweb.example/static-site-generators-compared-by-energ-1733	degrowth-reading
+block	36440959	Image	Pile of salvaged motherboards	available	kai-lund	https://photos.example/pile-of-salvaged-motherboards-4124	degrowth-reading
+block	36443537	Link	Energy cost of a web page	available	kai-lund	https://lowtech-notes.example/energy-cost-of-a-web-page-8135	degrowth-reading
+block	36445714	Text	reading note	available	kai-lund		degrowth-reading
+block	36448843	Link	Repairing a 1990s laptop	available	kai-lund	https://salvagelab.example/repairing-a-1990s-laptop-2479	degrowth-reading
+block	36450834	Link	Battery-aware scheduling	available	kai-lund	https://smallweb.example/battery-aware-scheduling-4895	degrowth-reading
+block	36453014	Image	1-bit illustration	available	kai-lund	https://photos.example/1-bit-illustration-2473	degrowth-reading
+block	36454537	Image	Raspberry Pi in a jam jar	available	kai-lund	https://photos.example/raspberry-pi-in-a-jam-jar-1600	degrowth-reading
+block	36456165	Text	question	available	kai-lund		degrowth-reading
+block	36458991	Text	question	available	kai-lund		degrowth-reading
+block	36459886	Link	Battery-aware scheduling	available	kai-lund	https://smallweb.example/battery-aware-scheduling-4216	degrowth-reading
+block	36462878	Link	Repairing a 1990s laptop	available	kai-lund	https://lowtech-notes.example/repairing-a-1990s-laptop-8114	degrowth-reading
+block	36465037	Image	1-bit illustration	available	kai-lund	https://photos.example/1-bit-illustration-2976	degrowth-reading
+block	36466789	Link	Gemini protocol primer	available	kai-lund	https://salvagelab.example/gemini-protocol-primer-7215	degrowth-reading
+block	36466992	Image	E-ink dashboard	available	kai-lund	https://photos.example/e-ink-dashboard-9926	degrowth-reading
+block	36470332	Image	Solar panel on a balcony	available	kai-lund	https://photos.example/solar-panel-on-a-balcony-9437	degrowth-reading
+block	36473672	Image	E-ink dashboard	available	kai-lund	https://photos.example/e-ink-dashboard-2555	degrowth-reading
+block	36474642	Image	1-bit illustration	available	kai-lund	https://photos.example/1-bit-illustration-6923	degrowth-reading
+block	36475272	Image	E-ink dashboard	available	kai-lund	https://photos.example/e-ink-dashboard-5577	degrowth-reading
+block	36476021	Link	Repairing a 1990s laptop	available	kai-lund	https://smallweb.example/repairing-a-1990s-laptop-8011	degrowth-reading
+block	36477383	Link	Gemini protocol primer	available	kai-lund	https://salvagelab.example/gemini-protocol-primer-3844	degrowth-reading
+block	36477871	Link	Battery-aware scheduling	available	kai-lund	https://salvagelab.example/battery-aware-scheduling-8933	degrowth-reading
+block	36480319	Link	Writing software for 8-bit machines today	available	kai-lund	https://salvagelab.example/writing-software-for-8-bit-machines-toda-4836	degrowth-reading
+block	36482650	Link	Battery-aware scheduling	available	kai-lund	https://salvagelab.example/battery-aware-scheduling-2341	degrowth-reading
+block	36483113	Text	reading note	available	kai-lund		degrowth-reading
+block	36483555	Link	Battery-aware scheduling	available	mo-asante	https://smallweb.example/battery-aware-scheduling-4368	offline-first
+block	36486167	Image	E-ink dashboard	available	mo-asante	https://photos.example/e-ink-dashboard-7967	offline-first
+block	36486791	Image	E-ink dashboard	available	mo-asante	https://photos.example/e-ink-dashboard-9130	offline-first
+block	36488220	Link	Gemini protocol primer	available	mo-asante	https://lowtech-notes.example/gemini-protocol-primer-1570	offline-first
+block	36489955	Image	E-ink dashboard	available	mo-asante	https://photos.example/e-ink-dashboard-7622	offline-first
+block	36490143	Image	Raspberry Pi in a jam jar	available	mo-asante	https://photos.example/raspberry-pi-in-a-jam-jar-8624	offline-first
+block	36492130	Link	Repairing a 1990s laptop	available	mo-asante	https://salvagelab.example/repairing-a-1990s-laptop-9659	offline-first
+block	36492154	Link	Static site generators compared by energy	available	mo-asante	https://lowtech-notes.example/static-site-generators-compared-by-energ-6598	offline-first
+block	36494772	Text	reading note	available	mo-asante		offline-first
+block	36495367	Text	question	available	mo-asante		offline-first
+block	36496361	Link	Writing software for 8-bit machines today	available	mo-asante	https://smallweb.example/writing-software-for-8-bit-machines-toda-9979	offline-first
+block	36499320	Link	Gemini protocol primer	available	mo-asante	https://salvagelab.example/gemini-protocol-primer-2356	offline-first
+block	36499649	Text	question	available	mo-asante		offline-first
+block	36501364	Link	Gemini protocol primer	available	mo-asante	https://lowtech-notes.example/gemini-protocol-primer-5152	offline-first
+block	36502804	Text	principle	available	mo-asante		offline-first
+block	36506150	Text	principle	available	mo-asante		offline-first
+block	36507178	Image	1-bit illustration	available	mo-asante	https://photos.example/1-bit-illustration-4887	offline-first
+block	36510370	Text	principle	available	mo-asante		offline-first
+block	36511413	Link	Energy cost of a web page	available	mo-asante	https://lowtech-notes.example/energy-cost-of-a-web-page-7741	offline-first
+block	36513575	Link	A webring revival	available	mo-asante	https://lowtech-notes.example/a-webring-revival-8862	offline-first
+block	36514686	Link	Battery-aware scheduling	available	mo-asante	https://smallweb.example/battery-aware-scheduling-5019	offline-first
+block	36516592	Image	Pile of salvaged motherboards	available	mo-asante	https://photos.example/pile-of-salvaged-motherboards-9468	offline-first
+block	36517265	Link	A webring revival	available	mo-asante	https://smallweb.example/a-webring-revival-7116	offline-first
+block	36517362	Text	principle	available	mo-asante		offline-first
+block	36518881	Image	1-bit illustration	available	zoe-park	https://photos.example/1-bit-illustration-9856	low-energy-interfaces
+block	36519080	Link	Battery-aware scheduling	available	zoe-park	https://smallweb.example/battery-aware-scheduling-8107	low-energy-interfaces
+block	36522225	Link	Gemini protocol primer	available	zoe-park	https://salvagelab.example/gemini-protocol-primer-5151	low-energy-interfaces
+block	36523519	Text	reading note	available	zoe-park		low-energy-interfaces
+block	36524939	Image	Pile of salvaged motherboards	available	zoe-park	https://photos.example/pile-of-salvaged-motherboards-4517	low-energy-interfaces
+block	36525982	Image	1-bit illustration	available	zoe-park	https://photos.example/1-bit-illustration-4977	low-energy-interfaces
+block	36527501	Text	question	available	zoe-park		low-energy-interfaces
+block	36529811	Link	Running a server on a phone	available	zoe-park	https://salvagelab.example/running-a-server-on-a-phone-8582	low-energy-interfaces
+block	36532984	Link	Repairing a 1990s laptop	available	zoe-park	https://lowtech-notes.example/repairing-a-1990s-laptop-4336	low-energy-interfaces
+block	36536122	Link	Gemini protocol primer	available	zoe-park	https://smallweb.example/gemini-protocol-primer-3560	low-energy-interfaces
+block	36537886	Link	Energy cost of a web page	available	zoe-park	https://lowtech-notes.example/energy-cost-of-a-web-page-5183	low-energy-interfaces
+block	36539966	Image	Solar panel on a balcony	available	zoe-park	https://photos.example/solar-panel-on-a-balcony-5808	low-energy-interfaces
+block	36541340	Text	principle	available	zoe-park		low-energy-interfaces
+block	36542311	Link	Repairing a 1990s laptop	available	zoe-park	https://salvagelab.example/repairing-a-1990s-laptop-5845	low-energy-interfaces
+block	36542994	Image	E-ink dashboard	available	zoe-park	https://photos.example/e-ink-dashboard-9572	low-energy-interfaces
+block	36544748	Link	Repairing a 1990s laptop	available	zoe-park	https://salvagelab.example/repairing-a-1990s-laptop-8107	low-energy-interfaces
+block	36547987	Image	E-ink dashboard	available	zoe-park	https://photos.example/e-ink-dashboard-7833	low-energy-interfaces
+block	36549425	Link	Writing software for 8-bit machines today	available	zoe-park	https://smallweb.example/writing-software-for-8-bit-machines-toda-2868	low-energy-interfaces
+block	36549939	Text	principle	available	zoe-park		low-energy-interfaces
+block	36551404	Image	1-bit illustration	available	zoe-park	https://photos.example/1-bit-illustration-8478	low-energy-interfaces
+block	36553983	Image	Raspberry Pi in a jam jar	available	zoe-park	https://photos.example/raspberry-pi-in-a-jam-jar-7000	low-energy-interfaces
+block	36554422	Link	Battery-aware scheduling	available	lio-sand	https://smallweb.example/battery-aware-scheduling-3431	lio-reading-queue
+block	36555564	Link	Writing software for 8-bit machines today	available	lio-sand	https://salvagelab.example/writing-software-for-8-bit-machines-toda-3928	lio-reading-queue
+block	36556600	Image	Pile of salvaged motherboards	available	lio-sand	https://photos.example/pile-of-salvaged-motherboards-2981	lio-reading-queue
+block	36557063	Link	Static site generators compared by energy	available	lio-sand	https://lowtech-notes.example/static-site-generators-compared-by-energ-4231	lio-reading-queue
+block	36557237	Link	A webring revival	available	lio-sand	https://salvagelab.example/a-webring-revival-3235	lio-reading-queue
+block	36557915	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-9480	lio-reading-queue
+block	36558293	Image	Raspberry Pi in a jam jar	available	lio-sand	https://photos.example/raspberry-pi-in-a-jam-jar-5097	lio-reading-queue
+block	36559948	Image	1-bit illustration	available	lio-sand	https://photos.example/1-bit-illustration-6743	lio-reading-queue
+block	36560090	Link	Battery-aware scheduling	available	lio-sand	https://lowtech-notes.example/battery-aware-scheduling-3425	lio-reading-queue
+block	36561394	Link	A webring revival	available	lio-sand	https://smallweb.example/a-webring-revival-6886	lio-reading-queue
+block	36561657	Text	reading note	available	lio-sand		lio-reading-queue
+block	36562169	Link	Running a server on a phone	available	lio-sand	https://lowtech-notes.example/running-a-server-on-a-phone-3455	lio-reading-queue
+block	36564282	Link	Static site generators compared by energy	available	lio-sand	https://lowtech-notes.example/static-site-generators-compared-by-energ-4160	lio-reading-queue

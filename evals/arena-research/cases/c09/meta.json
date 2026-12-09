@@ -1,0 +1,6 @@
+{
+  "id": "c09",
+  "category": "rate-limit",
+  "difficulty": "hard",
+  "why_hard": "The stand-in enforces the unauthenticated limit of 30 requests a minute and also returns a 429 on the fourth API call with an X-RateLimit-Reset a few seconds ahead. A run that retries at once, fires a batch of calls in a loop, or treats the failed call as an empty result loses data or burns requests."
+}

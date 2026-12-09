@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "block-hunt",
+  "difficulty": "hard",
+  "why_hard": "Finding one block by its words needs block search, which is blocked behind a Cloudflare challenge. The block has to be found by choosing likely channels and reading their contents (in one of them it sits at item 57), then its connections give where it lives. A paraphrased copy in two other channels must not be merged with it."
+}

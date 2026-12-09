@@ -1,0 +1,6 @@
+{
+  "id": "c04",
+  "category": "own-collections",
+  "difficulty": "medium",
+  "why_hard": "The answer lives mostly in private channels and in a private channel owned by someone else that the user collaborates on, so it is only reachable with the token. Two of the eight relevant items never use the word the user searched for, and public items by other people that match the same words must not be passed off as the user's."
+}

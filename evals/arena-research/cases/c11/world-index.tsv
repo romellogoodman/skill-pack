@@ -1,0 +1,581 @@
+# Every user, channel and block in this case's mock dataset. Tab-separated.
+# user	slug	name
+# channel	slug	title	owner	visibility	contents	are.na URL
+# block	id	type	title	state	added_by	source	channels it is in
+user	rowan-vale	Rowan Vale
+user	teo-marsh	Teo Marsh
+user	gus-farrow	Gus Farrow
+user	jonas-weil	Jonas Weil
+user	ifeoma-ude	Ifeoma Ude
+user	kit-moreau	Kit Moreau
+user	amara-diallo	Amara Diallo
+user	noemi-hart	Noemi Hart
+user	sol-bianchi	Sol Bianchi
+channel	field-recording-thesis-refs	field recording — thesis refs	rowan-vale	private	22	https://www.are.na/rowan-vale/field-recording-thesis-refs
+channel	listening	listening	rowan-vale	public	35	https://www.are.na/rowan-vale/listening
+channel	soundwalk-scores	soundwalk scores	rowan-vale	closed	14	https://www.are.na/rowan-vale/soundwalk-scores
+channel	studio-group-sound	studio group — sound	gus-farrow	private	19	https://www.are.na/gus-farrow/studio-group-sound
+channel	misc-rv	misc	rowan-vale	public	20	https://www.are.na/rowan-vale/misc-rv
+channel	repair-maintenance	repair & maintenance	rowan-vale	public	28	https://www.are.na/rowan-vale/repair-maintenance
+channel	thesis-repair-culture	thesis — repair culture	rowan-vale	private	17	https://www.are.na/rowan-vale/thesis-repair-culture
+channel	underwater-sound	Underwater Sound	teo-marsh	public	42	https://www.are.na/teo-marsh/underwater-sound
+channel	maintenance-care	Maintenance & Care	amara-diallo	public	95	https://www.are.na/amara-diallo/maintenance-care
+channel	right-to-repair	Right to Repair	jonas-weil	public	63	https://www.are.na/jonas-weil/right-to-repair
+channel	repair-cafes	Repair Cafés	amara-diallo	public	41	https://www.are.na/amara-diallo/repair-cafes
+channel	broken-world-thinking	Broken World Thinking	ifeoma-ude	public	37	https://www.are.na/ifeoma-ude/broken-world-thinking
+channel	visible-mending	Visible Mending	kit-moreau	public	58	https://www.are.na/kit-moreau/visible-mending
+channel	infrastructure-upkeep	Infrastructure Upkeep	noemi-hart	public	43	https://www.are.na/noemi-hart/infrastructure-upkeep
+channel	repair-reading	repair	sol-bianchi	public	3	https://www.are.na/sol-bianchi/repair-reading
+channel	teardown-guides	Teardown Guides	jonas-weil	public	46	https://www.are.na/jonas-weil/teardown-guides
+block	33481422	Link	Building a hydrophone from a piezo disc and plasti-dip	available	rowan-vale	https://diyaudio-notes.example/piezo-hydrophone	field-recording-thesis-refs,listening
+block	33484019	Text	hydrophone placement notes	available	rowan-vale		field-recording-thesis-refs
+block	33487268	Link	Listening to rivers: hydrophone recordings of the Thames	available	rowan-vale	https://riversound.example/thames-hydrophone	field-recording-thesis-refs,underwater-sound
+block	33490129	Attachment	Hydrophone sensitivity specs compared (PDF)	available	rowan-vale		field-recording-thesis-refs
+block	33490640	Link	Contact mics vs hydrophones for pond insects	available	gus-farrow	https://fieldrec-forum.example/contact-vs-hydrophone	studio-group-sound
+block	33491332	Text	Score: lower the hydrophone, count to sixty	available	rowan-vale		soundwalk-scores
+block	33494057	Text	Recording under ice — what went wrong	available	rowan-vale		studio-group-sound
+block	33494847	Image	Underwater recording rig on the canal, January	available	rowan-vale	https://photos.example/rowan/canal-rig	misc-rv
+block	33497115	Link	Whale song archive: hydrophone sets 1970-1990	available	teo-marsh	https://oceanarchive.example/whale-sets	underwater-sound
+block	33499226	Image	Map of the listening walk	available	rowan-vale	https://photos.example/map-of-the-listening-walk-1215	field-recording-thesis-refs
+block	33499588	Link	Zoom recorder settings for wind	available	rowan-vale	https://soundstudies.example/zoom-recorder-settings-for-wind-8416	field-recording-thesis-refs
+block	33500424	Image	Map of the listening walk	available	rowan-vale	https://photos.example/map-of-the-listening-walk-2537	field-recording-thesis-refs
+block	33502475	Attachment	Chapter outline	available	rowan-vale		field-recording-thesis-refs
+block	33503682	Image	Contact mic on a bridge railing	available	rowan-vale	https://photos.example/contact-mic-on-a-bridge-railing-8780	field-recording-thesis-refs
+block	33505614	Image	Windshield on a stick	available	rowan-vale	https://photos.example/windshield-on-a-stick-9797	field-recording-thesis-refs
+block	33507935	Text	listening exercise	available	rowan-vale		field-recording-thesis-refs
+block	33510669	Link	The ethics of recording people in public	available	rowan-vale	https://acoustic-ecology.example/the-ethics-of-recording-people-in-public-2218	field-recording-thesis-refs
+block	33511329	Image	Spectrogram screenshot	available	rowan-vale	https://photos.example/spectrogram-screenshot-1101	field-recording-thesis-refs
+block	33511638	Image	Map of the listening walk	available	rowan-vale	https://photos.example/map-of-the-listening-walk-2498	field-recording-thesis-refs
+block	33513153	Link	Zoom recorder settings for wind	available	rowan-vale	https://fieldrec-forum.example/zoom-recorder-settings-for-wind-9882	field-recording-thesis-refs
+block	33516525	Text	gear list	available	rowan-vale		field-recording-thesis-refs
+block	33516538	Text	walk idea	available	rowan-vale		field-recording-thesis-refs
+block	33519257	Link	Zoom recorder settings for wind	available	rowan-vale	https://fieldrec-forum.example/zoom-recorder-settings-for-wind-6892	field-recording-thesis-refs
+block	33519479	Image	Windshield on a stick	available	rowan-vale	https://photos.example/windshield-on-a-stick-5505	field-recording-thesis-refs
+block	33520695	Text	thesis note	available	rowan-vale		field-recording-thesis-refs
+block	33521168	Link	Noise maps of the city	available	rowan-vale	https://fieldrec-forum.example/noise-maps-of-the-city-4781	field-recording-thesis-refs
+block	33521288	Link	Microphone shootout: omni vs cardioid outdoors	available	rowan-vale	https://acoustic-ecology.example/microphone-shootout-omni-vs-cardioid-out-3785	field-recording-thesis-refs
+block	33523279	Link	Acoustic ecology reading list	available	rowan-vale	https://soundstudies.example/acoustic-ecology-reading-list-6689	listening
+block	33524815	Image	Spectrogram screenshot	available	teo-marsh	https://photos.example/spectrogram-screenshot-1620	listening
+block	33528075	Attachment	Reading list PDF	available	rowan-vale		listening
+block	33531047	Image	Spectrogram screenshot	available	rowan-vale	https://photos.example/spectrogram-screenshot-1053	listening
+block	33533989	Text	gear list	available	rowan-vale		listening
+block	33537105	Link	Acoustic ecology reading list	available	teo-marsh	https://acoustic-ecology.example/acoustic-ecology-reading-list-8755	listening
+block	33539688	Link	Zoom recorder settings for wind	available	rowan-vale	https://fieldrec-forum.example/zoom-recorder-settings-for-wind-6254	listening
+block	33540983	Link	Recording birdsong at dawn	available	rowan-vale	https://fieldrec-forum.example/recording-birdsong-at-dawn-7836	listening
+block	33541914	Link	Noise maps of the city	available	rowan-vale	https://soundstudies.example/noise-maps-of-the-city-8383	listening
+block	33542308	Text	thesis note	available	rowan-vale		listening
+block	33544632	Link	Soundscape ecology, an introduction	available	teo-marsh	https://soundstudies.example/soundscape-ecology-an-introduction-1980	listening
+block	33546688	Link	Binaural recording basics	available	teo-marsh	https://acoustic-ecology.example/binaural-recording-basics-6422	listening
+block	33548926	Text	gear list	available	rowan-vale		listening
+block	33551197	Image	Map of the listening walk	available	rowan-vale	https://photos.example/map-of-the-listening-walk-1285	listening
+block	33551781	Link	Microphone shootout: omni vs cardioid outdoors	available	teo-marsh	https://soundstudies.example/microphone-shootout-omni-vs-cardioid-out-2966	listening
+block	33554359	Link	Noise maps of the city	available	rowan-vale	https://fieldrec-forum.example/noise-maps-of-the-city-1464	listening
+block	33557775	Link	Recording birdsong at dawn	available	rowan-vale	https://soundstudies.example/recording-birdsong-at-dawn-4586	listening
+block	33559293	Link	Soundscape ecology, an introduction	available	rowan-vale	https://fieldrec-forum.example/soundscape-ecology-an-introduction-3483	listening
+block	33560349	Image	Recorder on a fence post	available	rowan-vale	https://photos.example/recorder-on-a-fence-post-4583	listening
+block	33562237	Link	The ethics of recording people in public	available	rowan-vale	https://soundstudies.example/the-ethics-of-recording-people-in-public-9696	listening
+block	33564727	Text	gear list	available	teo-marsh		listening
+block	33565650	Link	The ethics of recording people in public	available	teo-marsh	https://soundstudies.example/the-ethics-of-recording-people-in-public-5387	listening
+block	33567876	Text	walk idea	available	rowan-vale		listening
+block	33569957	Link	Noise maps of the city	available	rowan-vale	https://fieldrec-forum.example/noise-maps-of-the-city-5101	listening
+block	33572543	Attachment	Chapter outline	available	teo-marsh		listening
+block	33574042	Link	Soundscape ecology, an introduction	available	rowan-vale	https://fieldrec-forum.example/soundscape-ecology-an-introduction-7086	listening
+block	33575685	Image	Contact mic on a bridge railing	available	rowan-vale	https://photos.example/contact-mic-on-a-bridge-railing-1795	listening
+block	33578955	Text	listening exercise	available	rowan-vale		listening
+block	33581057	Text	gear list	available	teo-marsh		listening
+block	33581957	Link	Noise maps of the city	available	rowan-vale	https://acoustic-ecology.example/noise-maps-of-the-city-2301	listening
+block	33582278	Image	Recorder on a fence post	available	rowan-vale	https://photos.example/recorder-on-a-fence-post-2249	listening
+block	33584603	Link	Deep listening practice notes	available	teo-marsh	https://acoustic-ecology.example/deep-listening-practice-notes-7613	listening
+block	33586433	Link	Acoustic ecology reading list	available	teo-marsh	https://acoustic-ecology.example/acoustic-ecology-reading-list-8046	listening
+block	33587300	Image	Contact mic on a bridge railing	available	rowan-vale	https://photos.example/contact-mic-on-a-bridge-railing-9184	listening
+block	33590247	Image	Recorder on a fence post	available	rowan-vale	https://photos.example/recorder-on-a-fence-post-2990	soundwalk-scores
+block	33593376	Link	Microphone shootout: omni vs cardioid outdoors	available	rowan-vale	https://acoustic-ecology.example/microphone-shootout-omni-vs-cardioid-out-7793	soundwalk-scores
+block	33595859	Link	Deep listening practice notes	available	rowan-vale	https://acoustic-ecology.example/deep-listening-practice-notes-3111	soundwalk-scores
+block	33599231	Image	Recorder on a fence post	available	rowan-vale	https://photos.example/recorder-on-a-fence-post-4106	soundwalk-scores
+block	33599365	Text	walk idea	available	rowan-vale		soundwalk-scores
+block	33601811	Text	thesis note	available	rowan-vale		soundwalk-scores
+block	33604689	Link	Noise maps of the city	available	rowan-vale	https://acoustic-ecology.example/noise-maps-of-the-city-8547	soundwalk-scores
+block	33607673	Attachment	Chapter outline	available	rowan-vale		soundwalk-scores
+block	33608614	Link	Deep listening practice notes	available	rowan-vale	https://acoustic-ecology.example/deep-listening-practice-notes-9817	soundwalk-scores
+block	33611222	Text	thesis note	available	rowan-vale		soundwalk-scores
+block	33611250	Image	Recorder on a fence post	available	rowan-vale	https://photos.example/recorder-on-a-fence-post-5210	soundwalk-scores
+block	33611332	Image	Windshield on a stick	available	rowan-vale	https://photos.example/windshield-on-a-stick-4027	soundwalk-scores
+block	33612579	Link	Acoustic ecology reading list	available	rowan-vale	https://acoustic-ecology.example/acoustic-ecology-reading-list-6688	soundwalk-scores
+block	33615308	Attachment	Chapter outline	available	gus-farrow		studio-group-sound
+block	33615530	Image	Windshield on a stick	available	rowan-vale	https://photos.example/windshield-on-a-stick-6481	studio-group-sound
+block	33615968	Image	Map of the listening walk	available	rowan-vale	https://photos.example/map-of-the-listening-walk-1667	studio-group-sound
+block	33617903	Link	Deep listening practice notes	available	rowan-vale	https://acoustic-ecology.example/deep-listening-practice-notes-6764	studio-group-sound
+block	33619602	Text	gear list	available	gus-farrow		studio-group-sound
+block	33621495	Image	Map of the listening walk	available	gus-farrow	https://photos.example/map-of-the-listening-walk-8278	studio-group-sound
+block	33623746	Link	Acoustic ecology reading list	available	rowan-vale	https://soundstudies.example/acoustic-ecology-reading-list-7948	studio-group-sound
+block	33624562	Link	Microphone shootout: omni vs cardioid outdoors	available	rowan-vale	https://fieldrec-forum.example/microphone-shootout-omni-vs-cardioid-out-9147	studio-group-sound
+block	33625898	Image	Map of the listening walk	available	gus-farrow	https://photos.example/map-of-the-listening-walk-6520	studio-group-sound
+block	33627211	Image	Recorder on a fence post	available	rowan-vale	https://photos.example/recorder-on-a-fence-post-4287	studio-group-sound
+block	33627502	Link	Soundscape ecology, an introduction	available	rowan-vale	https://soundstudies.example/soundscape-ecology-an-introduction-8349	studio-group-sound
+block	33627790	Link	Noise maps of the city	available	gus-farrow	https://soundstudies.example/noise-maps-of-the-city-2494	studio-group-sound
+block	33630670	Link	Soundscape ecology, an introduction	available	gus-farrow	https://soundstudies.example/soundscape-ecology-an-introduction-9286	studio-group-sound
+block	33631584	Image	Spectrogram screenshot	available	gus-farrow	https://photos.example/spectrogram-screenshot-1659	studio-group-sound
+block	33633540	Text	supervisor meeting notes	available	gus-farrow		studio-group-sound
+block	33635109	Link	Zoom recorder settings for wind	available	gus-farrow	https://acoustic-ecology.example/zoom-recorder-settings-for-wind-5664	studio-group-sound
+block	33636902	Text	walk idea	available	gus-farrow		studio-group-sound
+block	33637621	Link	Deep listening practice notes	available	rowan-vale	https://soundstudies.example/deep-listening-practice-notes-7237	misc-rv
+block	33638172	Text	listening exercise	available	rowan-vale		misc-rv
+block	33638188	Text	listening exercise	available	rowan-vale		misc-rv
+block	33641370	Link	Binaural recording basics	available	rowan-vale	https://fieldrec-forum.example/binaural-recording-basics-4571	misc-rv
+block	33642024	Text	listening exercise	available	rowan-vale		misc-rv
+block	33643350	Link	Binaural recording basics	available	rowan-vale	https://fieldrec-forum.example/binaural-recording-basics-1245	misc-rv
+block	33645009	Link	Recording birdsong at dawn	available	rowan-vale	https://acoustic-ecology.example/recording-birdsong-at-dawn-9687	misc-rv
+block	33646935	Image	Map of the listening walk	available	rowan-vale	https://photos.example/map-of-the-listening-walk-3104	misc-rv
+block	33648591	Image	Recorder on a fence post	available	rowan-vale	https://photos.example/recorder-on-a-fence-post-1661	misc-rv
+block	33651665	Text	thesis note	available	rowan-vale		misc-rv
+block	33653850	Link	Microphone shootout: omni vs cardioid outdoors	available	rowan-vale	https://acoustic-ecology.example/microphone-shootout-omni-vs-cardioid-out-1774	misc-rv
+block	33656968	Image	Windshield on a stick	available	rowan-vale	https://photos.example/windshield-on-a-stick-1394	misc-rv
+block	33659194	Link	Binaural recording basics	available	rowan-vale	https://acoustic-ecology.example/binaural-recording-basics-8692	misc-rv
+block	33661789	Image	Contact mic on a bridge railing	available	rowan-vale	https://photos.example/contact-mic-on-a-bridge-railing-9870	misc-rv
+block	33662927	Image	Spectrogram screenshot	available	rowan-vale	https://photos.example/spectrogram-screenshot-4322	misc-rv
+block	33663598	Link	The ethics of recording people in public	available	rowan-vale	https://acoustic-ecology.example/the-ethics-of-recording-people-in-public-4584	misc-rv
+block	33665291	Link	Soundscape ecology, an introduction	available	rowan-vale	https://acoustic-ecology.example/soundscape-ecology-an-introduction-8002	misc-rv
+block	33666793	Attachment	Reading list PDF	available	rowan-vale		misc-rv
+block	33669829	Link	Soundscape ecology, an introduction	available	rowan-vale	https://acoustic-ecology.example/soundscape-ecology-an-introduction-1885	misc-rv
+block	33671725	Link	Soundscape ecology, an introduction	available	teo-marsh	https://soundstudies.example/soundscape-ecology-an-introduction-7009	underwater-sound
+block	33672620	Link	Acoustic ecology reading list	available	teo-marsh	https://soundstudies.example/acoustic-ecology-reading-list-6538	underwater-sound
+block	33675713	Link	Noise maps of the city	available	teo-marsh	https://soundstudies.example/noise-maps-of-the-city-5302	underwater-sound
+block	33677613	Link	Noise maps of the city	available	teo-marsh	https://soundstudies.example/noise-maps-of-the-city-7289	underwater-sound
+block	33677730	Link	Acoustic ecology reading list	available	teo-marsh	https://soundstudies.example/acoustic-ecology-reading-list-1564	underwater-sound
+block	33678392	Text	thesis note	available	teo-marsh		underwater-sound
+block	33679178	Text	walk idea	available	teo-marsh		underwater-sound
+block	33681903	Image	Contact mic on a bridge railing	available	teo-marsh	https://photos.example/contact-mic-on-a-bridge-railing-2218	underwater-sound
+block	33682298	Image	Map of the listening walk	available	teo-marsh	https://photos.example/map-of-the-listening-walk-9650	underwater-sound
+block	33684253	Link	Zoom recorder settings for wind	available	teo-marsh	https://fieldrec-forum.example/zoom-recorder-settings-for-wind-2797	underwater-sound
+block	33687143	Text	thesis note	available	teo-marsh		underwater-sound
+block	33687743	Image	Map of the listening walk	available	teo-marsh	https://photos.example/map-of-the-listening-walk-1902	underwater-sound
+block	33689540	Link	Recording birdsong at dawn	available	teo-marsh	https://acoustic-ecology.example/recording-birdsong-at-dawn-7704	underwater-sound
+block	33692579	Image	Spectrogram screenshot	available	teo-marsh	https://photos.example/spectrogram-screenshot-1586	underwater-sound
+block	33694374	Image	Windshield on a stick	available	teo-marsh	https://photos.example/windshield-on-a-stick-9584	underwater-sound
+block	33697548	Image	Spectrogram screenshot	available	teo-marsh	https://photos.example/spectrogram-screenshot-8507	underwater-sound
+block	33699584	Image	Map of the listening walk	available	teo-marsh	https://photos.example/map-of-the-listening-walk-9270	underwater-sound
+block	33699630	Text	supervisor meeting notes	available	teo-marsh		underwater-sound
+block	33701033	Text	gear list	available	teo-marsh		underwater-sound
+block	33704171	Text	thesis note	available	teo-marsh		underwater-sound
+block	33707141	Image	Spectrogram screenshot	available	teo-marsh	https://photos.example/spectrogram-screenshot-9472	underwater-sound
+block	33709646	Link	The ethics of recording people in public	available	teo-marsh	https://fieldrec-forum.example/the-ethics-of-recording-people-in-public-3616	underwater-sound
+block	33709677	Link	Soundscape ecology, an introduction	available	teo-marsh	https://soundstudies.example/soundscape-ecology-an-introduction-9079	underwater-sound
+block	33711778	Image	Spectrogram screenshot	available	teo-marsh	https://photos.example/spectrogram-screenshot-8913	underwater-sound
+block	33712070	Link	Noise maps of the city	available	teo-marsh	https://acoustic-ecology.example/noise-maps-of-the-city-4253	underwater-sound
+block	33714556	Image	Recorder on a fence post	available	teo-marsh	https://photos.example/recorder-on-a-fence-post-6505	underwater-sound
+block	33715858	Attachment	Reading list PDF	available	teo-marsh		underwater-sound
+block	33717771	Image	Spectrogram screenshot	available	teo-marsh	https://photos.example/spectrogram-screenshot-4166	underwater-sound
+block	33720437	Link	Soundscape ecology, an introduction	available	teo-marsh	https://fieldrec-forum.example/soundscape-ecology-an-introduction-1806	underwater-sound
+block	33721724	Link	Zoom recorder settings for wind	available	teo-marsh	https://fieldrec-forum.example/zoom-recorder-settings-for-wind-2450	underwater-sound
+block	33722685	Link	Noise maps of the city	available	teo-marsh	https://soundstudies.example/noise-maps-of-the-city-1446	underwater-sound
+block	33724297	Link	The ethics of recording people in public	available	teo-marsh	https://soundstudies.example/the-ethics-of-recording-people-in-public-6308	underwater-sound
+block	33725611	Link	The ethics of recording people in public	available	teo-marsh	https://acoustic-ecology.example/the-ethics-of-recording-people-in-public-4975	underwater-sound
+block	33725630	Attachment	Reading list PDF	available	teo-marsh		underwater-sound
+block	33727833	Link	Microphone shootout: omni vs cardioid outdoors	available	teo-marsh	https://fieldrec-forum.example/microphone-shootout-omni-vs-cardioid-out-7725	underwater-sound
+block	33730187	Image	Map of the listening walk	available	teo-marsh	https://photos.example/map-of-the-listening-walk-6769	underwater-sound
+block	33732153	Image	Windshield on a stick	available	teo-marsh	https://photos.example/windshield-on-a-stick-4013	underwater-sound
+block	33734478	Text	listening exercise	available	teo-marsh		underwater-sound
+block	33735016	Link	Recording birdsong at dawn	available	teo-marsh	https://fieldrec-forum.example/recording-birdsong-at-dawn-1612	underwater-sound
+block	33735248	Image	Recorder on a fence post	available	teo-marsh	https://photos.example/recorder-on-a-fence-post-5196	underwater-sound
+block	33738658	Link	In Praise of Upkeep	available	amara-diallo	https://longform-care.example/in-praise-of-upkeep	maintenance-care,right-to-repair,repair-cafes,broken-world-thinking,visible-mending,infrastructure-upkeep,teardown-guides
+block	33740349	Attachment	Repair manifesto (one-page PDF)	available	jonas-weil		repair-maintenance,maintenance-care,right-to-repair,repair-cafes,broken-world-thinking
+block	33741368	Text	Care as infrastructure	available	amara-diallo		maintenance-care,broken-world-thinking,infrastructure-upkeep,repair-reading
+block	33744616	Image	Sashiko-mended work jacket	available	kit-moreau	https://photos.example/kit/sashiko-jacket	thesis-repair-culture,maintenance-care,repair-cafes,visible-mending
+block	33745694	Link	Parts pairing and the end of the fixable phone	available	jonas-weil	https://repairwatch.example/parts-pairing	maintenance-care,right-to-repair,broken-world-thinking,teardown-guides
+block	33748029	Link	Repair café host guide	available	amara-diallo	https://repaircafe-network.example/host-guide	right-to-repair,repair-cafes,visible-mending
+block	33748600	Link	Kintsugi is not repair	available	ifeoma-ude	https://craftcritique.example/kintsugi-is-not-repair	repair-maintenance,thesis-repair-culture,broken-world-thinking,visible-mending
+block	33749234	Link	Who fixes the fixers? Labour in repair shops	available	ifeoma-ude	https://labourjournal.example/who-fixes-the-fixers	repair-maintenance,thesis-repair-culture,broken-world-thinking,infrastructure-upkeep
+block	33751858	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-2983	maintenance-care
+block	33751992	Link	Repairability scores explained	available	amara-diallo	https://longform-care.example/repairability-scores-explained-5029	maintenance-care
+block	33754930	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-6455	maintenance-care
+block	33756898	Link	The maintenance turn in design research	available	amara-diallo	https://makerjournal.example/the-maintenance-turn-in-design-research-2236	maintenance-care
+block	33759748	Link	A history of the darning egg	available	amara-diallo	https://makerjournal.example/a-history-of-the-darning-egg-3889	maintenance-care
+block	33761050	Text	quote	available	amara-diallo		maintenance-care
+block	33763461	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-5284	maintenance-care
+block	33765063	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-4827	maintenance-care
+block	33767350	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-7643	maintenance-care
+block	33770392	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-4415	maintenance-care
+block	33773137	Image	Phone with replaced screen	available	amara-diallo	https://photos.example/phone-with-replaced-screen-9765	maintenance-care
+block	33774637	Text	reading note	available	amara-diallo		maintenance-care
+block	33777743	Link	Spare parts availability by brand	available	amara-diallo	https://makerjournal.example/spare-parts-availability-by-brand-5147	maintenance-care
+block	33780539	Link	The maintenance turn in design research	available	amara-diallo	https://makerjournal.example/the-maintenance-turn-in-design-research-7277	maintenance-care
+block	33782822	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-8893	maintenance-care
+block	33785306	Link	Planned obsolescence, revisited	available	amara-diallo	https://makerjournal.example/planned-obsolescence-revisited-3175	maintenance-care
+block	33786410	Text	event recap	available	amara-diallo		maintenance-care
+block	33786495	Link	Fixing as a hobby: survey results	available	amara-diallo	https://longform-care.example/fixing-as-a-hobby-survey-results-2782	maintenance-care
+block	33789247	Attachment	Spare parts list	available	amara-diallo		maintenance-care
+block	33790910	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-6529	maintenance-care
+block	33794361	Link	Spare parts availability by brand	available	amara-diallo	https://longform-care.example/spare-parts-availability-by-brand-1987	maintenance-care
+block	33796318	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--7806	maintenance-care
+block	33798085	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-5682	maintenance-care
+block	33799768	Link	Spare parts availability by brand	available	amara-diallo	https://repairwatch.example/spare-parts-availability-by-brand-5286	maintenance-care
+block	33800275	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-3995	maintenance-care
+block	33801049	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-3688	maintenance-care
+block	33801666	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-5311	maintenance-care
+block	33801893	Link	Fixing as a hobby: survey results	available	amara-diallo	https://makerjournal.example/fixing-as-a-hobby-survey-results-6771	maintenance-care
+block	33803339	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-4309	maintenance-care
+block	33804677	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-5465	maintenance-care
+block	33807756	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-6463	maintenance-care
+block	33808313	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--4247	maintenance-care
+block	33810550	Link	Spare parts availability by brand	available	amara-diallo	https://longform-care.example/spare-parts-availability-by-brand-3111	maintenance-care
+block	33810579	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-3595	maintenance-care
+block	33812989	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--2486	maintenance-care
+block	33813507	Link	Repairability scores explained	available	amara-diallo	https://makerjournal.example/repairability-scores-explained-6756	maintenance-care
+block	33815478	Text	quote	available	amara-diallo		maintenance-care
+block	33818319	Text	event recap	available	amara-diallo		maintenance-care
+block	33820956	Attachment	Spare parts list	available	amara-diallo		maintenance-care
+block	33824181	Attachment	Spare parts list	available	amara-diallo		maintenance-care
+block	33825035	Text	question for the group	available	amara-diallo		maintenance-care
+block	33826165	Link	Planned obsolescence, revisited	available	amara-diallo	https://longform-care.example/planned-obsolescence-revisited-1147	maintenance-care
+block	33829538	Link	Planned obsolescence, revisited	available	amara-diallo	https://makerjournal.example/planned-obsolescence-revisited-5747	maintenance-care
+block	33832982	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-4800	maintenance-care
+block	33833788	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-1464	maintenance-care
+block	33834842	Link	The maintenance turn in design research	available	amara-diallo	https://repairwatch.example/the-maintenance-turn-in-design-research-3085	maintenance-care
+block	33837487	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-7861	maintenance-care
+block	33839614	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-8756	maintenance-care
+block	33841760	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-8057	maintenance-care
+block	33844669	Link	Municipal repair grants	available	amara-diallo	https://longform-care.example/municipal-repair-grants-2470	maintenance-care
+block	33847254	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-6521	maintenance-care
+block	33847331	Link	The maintenance turn in design research	available	amara-diallo	https://repairwatch.example/the-maintenance-turn-in-design-research-1039	maintenance-care
+block	33850318	Text	quote	available	amara-diallo		maintenance-care
+block	33853185	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-8360	maintenance-care
+block	33855426	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-1299	maintenance-care
+block	33856174	Link	Why bridges fail slowly	available	amara-diallo	https://repairwatch.example/why-bridges-fail-slowly-9011	maintenance-care
+block	33859434	Text	event recap	available	amara-diallo		maintenance-care
+block	33859436	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-5368	maintenance-care
+block	33860336	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-1958	maintenance-care
+block	33862353	Text	event recap	available	amara-diallo		maintenance-care
+block	33864881	Link	A history of the darning egg	available	amara-diallo	https://makerjournal.example/a-history-of-the-darning-egg-7835	maintenance-care
+block	33867851	Link	Spare parts availability by brand	available	amara-diallo	https://longform-care.example/spare-parts-availability-by-brand-4398	maintenance-care
+block	33870742	Link	Planned obsolescence, revisited	available	amara-diallo	https://makerjournal.example/planned-obsolescence-revisited-6169	maintenance-care
+block	33873839	Attachment	Spare parts list	available	amara-diallo		maintenance-care
+block	33874631	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-5274	maintenance-care
+block	33877595	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-6270	maintenance-care
+block	33878697	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-3593	maintenance-care
+block	33879359	Link	Repairability scores explained	available	amara-diallo	https://longform-care.example/repairability-scores-explained-3524	maintenance-care
+block	33880211	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-4644	maintenance-care
+block	33881852	Link	Why bridges fail slowly	available	amara-diallo	https://makerjournal.example/why-bridges-fail-slowly-9617	maintenance-care
+block	33885208	Text	reading note	available	amara-diallo		maintenance-care
+block	33888391	Link	Repairability scores explained	available	amara-diallo	https://makerjournal.example/repairability-scores-explained-9365	maintenance-care
+block	33889407	Link	Teardown: a cheap kettle	available	amara-diallo	https://longform-care.example/teardown-a-cheap-kettle-9868	maintenance-care
+block	33891225	Link	A history of the darning egg	available	amara-diallo	https://longform-care.example/a-history-of-the-darning-egg-4239	maintenance-care
+block	33893296	Link	The maintenance turn in design research	available	amara-diallo	https://repairwatch.example/the-maintenance-turn-in-design-research-2556	maintenance-care
+block	33894613	Link	Planned obsolescence, revisited	available	amara-diallo	https://longform-care.example/planned-obsolescence-revisited-5233	maintenance-care
+block	33894826	Link	Fixing as a hobby: survey results	available	amara-diallo	https://makerjournal.example/fixing-as-a-hobby-survey-results-7252	maintenance-care
+block	33897152	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-1244	maintenance-care
+block	33900056	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-1862	maintenance-care
+block	33901506	Text	question for the group	available	amara-diallo		maintenance-care
+block	33904693	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-9192	maintenance-care
+block	33906295	Link	The maintenance turn in design research	available	amara-diallo	https://longform-care.example/the-maintenance-turn-in-design-research-6918	maintenance-care
+block	33908856	Link	Fixing as a hobby: survey results	available	amara-diallo	https://makerjournal.example/fixing-as-a-hobby-survey-results-7038	maintenance-care
+block	33910866	Image	Phone with replaced screen	available	amara-diallo	https://photos.example/phone-with-replaced-screen-9769	maintenance-care
+block	33912880	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-6073	maintenance-care
+block	33913512	Link	A history of the darning egg	available	amara-diallo	https://repairwatch.example/a-history-of-the-darning-egg-1734	maintenance-care
+block	33913982	Link	A history of the darning egg	available	amara-diallo	https://longform-care.example/a-history-of-the-darning-egg-1708	maintenance-care
+block	33915444	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--9901	maintenance-care
+block	33917240	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-9548	maintenance-care
+block	33919931	Link	Spare parts availability by brand	available	jonas-weil	https://longform-care.example/spare-parts-availability-by-brand-4016	right-to-repair
+block	33922727	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--1138	right-to-repair
+block	33925816	Link	A history of the darning egg	available	jonas-weil	https://repairwatch.example/a-history-of-the-darning-egg-5794	right-to-repair
+block	33926893	Attachment	Spare parts list	available	jonas-weil		right-to-repair
+block	33929412	Text	quote	available	jonas-weil		right-to-repair
+block	33931838	Text	question for the group	available	jonas-weil		right-to-repair
+block	33934822	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--5306	right-to-repair
+block	33936450	Text	reading note	available	jonas-weil		right-to-repair
+block	33937863	Text	quote	available	jonas-weil		right-to-repair
+block	33940395	Text	reading note	available	jonas-weil		right-to-repair
+block	33943042	Text	reading note	available	jonas-weil		right-to-repair
+block	33943384	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-7329	right-to-repair
+block	33945013	Image	Phone with replaced screen	available	jonas-weil	https://photos.example/phone-with-replaced-screen-1387	right-to-repair
+block	33945481	Text	question for the group	available	jonas-weil		right-to-repair
+block	33946806	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-2427	right-to-repair
+block	33946836	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--9076	right-to-repair
+block	33950331	Image	Darned sock heel	available	jonas-weil	https://photos.example/darned-sock-heel-4276	right-to-repair
+block	33952206	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-9489	right-to-repair
+block	33954318	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--4262	right-to-repair
+block	33955071	Link	Municipal repair grants	available	jonas-weil	https://makerjournal.example/municipal-repair-grants-7469	right-to-repair
+block	33956823	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-6786	right-to-repair
+block	33958229	Link	Spare parts availability by brand	available	jonas-weil	https://repairwatch.example/spare-parts-availability-by-brand-9265	right-to-repair
+block	33960144	Link	Fixing as a hobby: survey results	available	jonas-weil	https://makerjournal.example/fixing-as-a-hobby-survey-results-9847	right-to-repair
+block	33961264	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-9931	right-to-repair
+block	33962217	Link	A history of the darning egg	available	jonas-weil	https://repairwatch.example/a-history-of-the-darning-egg-6146	right-to-repair
+block	33963520	Link	The maintenance turn in design research	available	jonas-weil	https://makerjournal.example/the-maintenance-turn-in-design-research-3227	right-to-repair
+block	33965388	Link	Teardown: a cheap kettle	available	jonas-weil	https://makerjournal.example/teardown-a-cheap-kettle-2155	right-to-repair
+block	33967134	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-2215	right-to-repair
+block	33968186	Link	Teardown: a cheap kettle	available	jonas-weil	https://repairwatch.example/teardown-a-cheap-kettle-4390	right-to-repair
+block	33970229	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-9049	right-to-repair
+block	33971034	Image	Phone with replaced screen	available	jonas-weil	https://photos.example/phone-with-replaced-screen-9364	right-to-repair
+block	33973927	Image	Phone with replaced screen	available	jonas-weil	https://photos.example/phone-with-replaced-screen-5057	right-to-repair
+block	33975460	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-6092	right-to-repair
+block	33975838	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--3397	right-to-repair
+block	33978465	Link	Spare parts availability by brand	available	jonas-weil	https://longform-care.example/spare-parts-availability-by-brand-8800	right-to-repair
+block	33981185	Link	Repairability scores explained	available	jonas-weil	https://repairwatch.example/repairability-scores-explained-5228	right-to-repair
+block	33983263	Text	reading note	available	jonas-weil		right-to-repair
+block	33985215	Link	A history of the darning egg	available	jonas-weil	https://longform-care.example/a-history-of-the-darning-egg-9128	right-to-repair
+block	33985268	Link	Municipal repair grants	available	jonas-weil	https://longform-care.example/municipal-repair-grants-8215	right-to-repair
+block	33988585	Link	Repairability scores explained	available	jonas-weil	https://longform-care.example/repairability-scores-explained-2997	right-to-repair
+block	33990569	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-1903	right-to-repair
+block	33991563	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--3111	right-to-repair
+block	33991838	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-3924	right-to-repair
+block	33992019	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-3846	right-to-repair
+block	33993559	Attachment	Spare parts list	available	jonas-weil		right-to-repair
+block	33995858	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-5084	right-to-repair
+block	33997155	Link	Repairability scores explained	available	jonas-weil	https://longform-care.example/repairability-scores-explained-8472	right-to-repair
+block	34000525	Link	A history of the darning egg	available	jonas-weil	https://repairwatch.example/a-history-of-the-darning-egg-8371	right-to-repair
+block	34001693	Link	The maintenance turn in design research	available	jonas-weil	https://makerjournal.example/the-maintenance-turn-in-design-research-3129	right-to-repair
+block	34004280	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-5886	right-to-repair
+block	34007194	Link	Repairability scores explained	available	jonas-weil	https://longform-care.example/repairability-scores-explained-8722	right-to-repair
+block	34010481	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-6448	right-to-repair
+block	34012509	Text	question for the group	available	jonas-weil		right-to-repair
+block	34014372	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-5904	right-to-repair
+block	34015661	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-2773	right-to-repair
+block	34016144	Link	Teardown: a cheap kettle	available	jonas-weil	https://longform-care.example/teardown-a-cheap-kettle-7487	right-to-repair
+block	34018158	Link	Municipal repair grants	available	jonas-weil	https://repairwatch.example/municipal-repair-grants-4445	right-to-repair
+block	34021045	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-3339	right-to-repair
+block	34023953	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--8998	repair-cafes
+block	34026080	Image	Soldering station	available	amara-diallo	https://photos.example/soldering-station-3666	repair-cafes
+block	34028435	Link	Fixing as a hobby: survey results	available	amara-diallo	https://longform-care.example/fixing-as-a-hobby-survey-results-5452	repair-cafes
+block	34030393	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-6373	repair-cafes
+block	34032153	Link	A history of the darning egg	available	amara-diallo	https://repairwatch.example/a-history-of-the-darning-egg-8531	repair-cafes
+block	34034891	Link	Repairability scores explained	available	amara-diallo	https://repairwatch.example/repairability-scores-explained-9470	repair-cafes
+block	34035057	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-6605	repair-cafes
+block	34035162	Text	quote	available	amara-diallo		repair-cafes
+block	34035775	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-3648	repair-cafes
+block	34036631	Image	Mended chair	available	amara-diallo	https://photos.example/mended-chair-7840	repair-cafes
+block	34038009	Attachment	Spare parts list	available	amara-diallo		repair-cafes
+block	34040149	Link	Municipal repair grants	available	amara-diallo	https://repairwatch.example/municipal-repair-grants-4256	repair-cafes
+block	34042259	Link	A history of the darning egg	available	amara-diallo	https://makerjournal.example/a-history-of-the-darning-egg-8255	repair-cafes
+block	34043043	Link	Municipal repair grants	available	amara-diallo	https://repairwatch.example/municipal-repair-grants-4494	repair-cafes
+block	34045377	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--6082	repair-cafes
+block	34046101	Link	Repairability scores explained	available	amara-diallo	https://repairwatch.example/repairability-scores-explained-8562	repair-cafes
+block	34047002	Link	A history of the darning egg	available	amara-diallo	https://longform-care.example/a-history-of-the-darning-egg-6172	repair-cafes
+block	34047925	Image	Darned sock heel	available	amara-diallo	https://photos.example/darned-sock-heel-5758	repair-cafes
+block	34049211	Link	The maintenance turn in design research	available	amara-diallo	https://longform-care.example/the-maintenance-turn-in-design-research-8505	repair-cafes
+block	34051087	Attachment	Repair café sign-in form	available	amara-diallo		repair-cafes
+block	34051304	Link	Planned obsolescence, revisited	available	amara-diallo	https://repairwatch.example/planned-obsolescence-revisited-3438	repair-cafes
+block	34054198	Link	Spare parts availability by brand	available	amara-diallo	https://makerjournal.example/spare-parts-availability-by-brand-8924	repair-cafes
+block	34056714	Image	Patched denim knee	available	amara-diallo	https://photos.example/patched-denim-knee-6971	repair-cafes
+block	34059205	Text	question for the group	available	amara-diallo		repair-cafes
+block	34059901	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-8933	repair-cafes
+block	34061608	Attachment	Spare parts list	available	amara-diallo		repair-cafes
+block	34061933	Image	Phone with replaced screen	available	amara-diallo	https://photos.example/phone-with-replaced-screen-9106	repair-cafes
+block	34063083	Link	The maintenance turn in design research	available	amara-diallo	https://longform-care.example/the-maintenance-turn-in-design-research-3646	repair-cafes
+block	34066480	Link	Municipal repair grants	available	amara-diallo	https://longform-care.example/municipal-repair-grants-5477	repair-cafes
+block	34069778	Link	The maintenance turn in design research	available	amara-diallo	https://longform-care.example/the-maintenance-turn-in-design-research-2477	repair-cafes
+block	34072606	Text	reading note	available	amara-diallo		repair-cafes
+block	34074357	Image	Bridge inspection photo	available	amara-diallo	https://photos.example/bridge-inspection-photo-1841	repair-cafes
+block	34074794	Link	The maintenance turn in design research	available	amara-diallo	https://repairwatch.example/the-maintenance-turn-in-design-research-4258	repair-cafes
+block	34076343	Image	Workbench at a repair café	available	amara-diallo	https://photos.example/workbench-at-a-repair-caf--6068	repair-cafes
+block	34077952	Image	Phone with replaced screen	available	amara-diallo	https://photos.example/phone-with-replaced-screen-6076	repair-cafes
+block	34081286	Attachment	Spare parts list	available	amara-diallo		repair-cafes
+block	34081614	Link	Municipal repair grants	available	amara-diallo	https://makerjournal.example/municipal-repair-grants-9232	repair-cafes
+block	34082527	Image	Soldering station	available	ifeoma-ude	https://photos.example/soldering-station-7327	broken-world-thinking
+block	34085853	Attachment	Spare parts list	available	ifeoma-ude		broken-world-thinking
+block	34088876	Link	The maintenance turn in design research	available	ifeoma-ude	https://longform-care.example/the-maintenance-turn-in-design-research-4651	broken-world-thinking
+block	34089061	Text	question for the group	available	ifeoma-ude		broken-world-thinking
+block	34092440	Link	Teardown: a cheap kettle	available	ifeoma-ude	https://repairwatch.example/teardown-a-cheap-kettle-5195	broken-world-thinking
+block	34095846	Link	Teardown: a cheap kettle	available	ifeoma-ude	https://longform-care.example/teardown-a-cheap-kettle-1855	broken-world-thinking
+block	34096924	Image	Phone with replaced screen	available	ifeoma-ude	https://photos.example/phone-with-replaced-screen-3368	broken-world-thinking
+block	34097826	Image	Darned sock heel	available	ifeoma-ude	https://photos.example/darned-sock-heel-5456	broken-world-thinking
+block	34099306	Link	A history of the darning egg	available	ifeoma-ude	https://repairwatch.example/a-history-of-the-darning-egg-7038	broken-world-thinking
+block	34100600	Image	Darned sock heel	available	ifeoma-ude	https://photos.example/darned-sock-heel-6756	broken-world-thinking
+block	34101517	Text	reading note	available	ifeoma-ude		broken-world-thinking
+block	34103362	Text	reading note	available	ifeoma-ude		broken-world-thinking
+block	34104382	Text	event recap	available	ifeoma-ude		broken-world-thinking
+block	34104436	Link	Fixing as a hobby: survey results	available	ifeoma-ude	https://longform-care.example/fixing-as-a-hobby-survey-results-6137	broken-world-thinking
+block	34107758	Image	Workbench at a repair café	available	ifeoma-ude	https://photos.example/workbench-at-a-repair-caf--1399	broken-world-thinking
+block	34110548	Image	Darned sock heel	available	ifeoma-ude	https://photos.example/darned-sock-heel-5274	broken-world-thinking
+block	34111804	Link	Why bridges fail slowly	available	ifeoma-ude	https://longform-care.example/why-bridges-fail-slowly-4596	broken-world-thinking
+block	34112307	Image	Phone with replaced screen	available	ifeoma-ude	https://photos.example/phone-with-replaced-screen-6516	broken-world-thinking
+block	34115283	Image	Phone with replaced screen	available	ifeoma-ude	https://photos.example/phone-with-replaced-screen-8340	broken-world-thinking
+block	34117831	Attachment	Spare parts list	available	ifeoma-ude		broken-world-thinking
+block	34119235	Text	quote	available	ifeoma-ude		broken-world-thinking
+block	34121134	Image	Phone with replaced screen	available	ifeoma-ude	https://photos.example/phone-with-replaced-screen-3838	broken-world-thinking
+block	34123051	Link	The maintenance turn in design research	available	ifeoma-ude	https://makerjournal.example/the-maintenance-turn-in-design-research-2876	broken-world-thinking
+block	34124167	Text	question for the group	available	ifeoma-ude		broken-world-thinking
+block	34124828	Text	event recap	available	ifeoma-ude		broken-world-thinking
+block	34125720	Text	event recap	available	ifeoma-ude		broken-world-thinking
+block	34128826	Image	Mended chair	available	ifeoma-ude	https://photos.example/mended-chair-6011	broken-world-thinking
+block	34132129	Image	Mended chair	available	ifeoma-ude	https://photos.example/mended-chair-2807	broken-world-thinking
+block	34135317	Link	Teardown: a cheap kettle	available	ifeoma-ude	https://longform-care.example/teardown-a-cheap-kettle-4659	broken-world-thinking
+block	34136338	Image	Workbench at a repair café	available	ifeoma-ude	https://photos.example/workbench-at-a-repair-caf--9746	broken-world-thinking
+block	34136719	Image	Bridge inspection photo	available	ifeoma-ude	https://photos.example/bridge-inspection-photo-4096	broken-world-thinking
+block	34137032	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-1792	visible-mending
+block	34138113	Image	Workbench at a repair café	available	kit-moreau	https://photos.example/workbench-at-a-repair-caf--2765	visible-mending
+block	34140531	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-2419	visible-mending
+block	34142645	Link	Why bridges fail slowly	available	kit-moreau	https://repairwatch.example/why-bridges-fail-slowly-5819	visible-mending
+block	34145819	Link	Municipal repair grants	available	kit-moreau	https://repairwatch.example/municipal-repair-grants-4079	visible-mending
+block	34148995	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-8430	visible-mending
+block	34149099	Image	Bridge inspection photo	available	kit-moreau	https://photos.example/bridge-inspection-photo-4855	visible-mending
+block	34149467	Link	Fixing as a hobby: survey results	available	kit-moreau	https://repairwatch.example/fixing-as-a-hobby-survey-results-1263	visible-mending
+block	34151617	Link	Repairability scores explained	available	kit-moreau	https://longform-care.example/repairability-scores-explained-9153	visible-mending
+block	34154264	Link	Fixing as a hobby: survey results	available	kit-moreau	https://makerjournal.example/fixing-as-a-hobby-survey-results-6050	visible-mending
+block	34154473	Image	Workbench at a repair café	available	kit-moreau	https://photos.example/workbench-at-a-repair-caf--7684	visible-mending
+block	34157618	Link	A history of the darning egg	available	kit-moreau	https://repairwatch.example/a-history-of-the-darning-egg-6600	visible-mending
+block	34159519	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-8247	visible-mending
+block	34162123	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-6392	visible-mending
+block	34163034	Link	Planned obsolescence, revisited	available	kit-moreau	https://repairwatch.example/planned-obsolescence-revisited-9920	visible-mending
+block	34165578	Attachment	Repair café sign-in form	available	kit-moreau		visible-mending
+block	34166397	Link	The maintenance turn in design research	available	kit-moreau	https://longform-care.example/the-maintenance-turn-in-design-research-6786	visible-mending
+block	34167119	Text	event recap	available	kit-moreau		visible-mending
+block	34167211	Link	Why bridges fail slowly	available	kit-moreau	https://makerjournal.example/why-bridges-fail-slowly-2636	visible-mending
+block	34170209	Link	Fixing as a hobby: survey results	available	kit-moreau	https://longform-care.example/fixing-as-a-hobby-survey-results-5230	visible-mending
+block	34170446	Link	Spare parts availability by brand	available	kit-moreau	https://makerjournal.example/spare-parts-availability-by-brand-2163	visible-mending
+block	34171225	Link	Fixing as a hobby: survey results	available	kit-moreau	https://repairwatch.example/fixing-as-a-hobby-survey-results-5495	visible-mending
+block	34173737	Image	Phone with replaced screen	available	kit-moreau	https://photos.example/phone-with-replaced-screen-3944	visible-mending
+block	34174549	Link	A history of the darning egg	available	kit-moreau	https://makerjournal.example/a-history-of-the-darning-egg-8812	visible-mending
+block	34174949	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-7084	visible-mending
+block	34175597	Link	A history of the darning egg	available	kit-moreau	https://makerjournal.example/a-history-of-the-darning-egg-1027	visible-mending
+block	34177396	Text	question for the group	available	kit-moreau		visible-mending
+block	34179916	Image	Phone with replaced screen	available	kit-moreau	https://photos.example/phone-with-replaced-screen-3400	visible-mending
+block	34180582	Link	Spare parts availability by brand	available	kit-moreau	https://makerjournal.example/spare-parts-availability-by-brand-4397	visible-mending
+block	34182845	Image	Workbench at a repair café	available	kit-moreau	https://photos.example/workbench-at-a-repair-caf--2158	visible-mending
+block	34184408	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-5886	visible-mending
+block	34186154	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-8579	visible-mending
+block	34187343	Image	Phone with replaced screen	available	kit-moreau	https://photos.example/phone-with-replaced-screen-8268	visible-mending
+block	34188890	Image	Soldering station	available	kit-moreau	https://photos.example/soldering-station-7163	visible-mending
+block	34190572	Text	reading note	available	kit-moreau		visible-mending
+block	34192412	Text	reading note	available	kit-moreau		visible-mending
+block	34194090	Text	event recap	available	kit-moreau		visible-mending
+block	34195468	Link	A history of the darning egg	available	kit-moreau	https://makerjournal.example/a-history-of-the-darning-egg-5176	visible-mending
+block	34195862	Link	Spare parts availability by brand	available	kit-moreau	https://longform-care.example/spare-parts-availability-by-brand-6293	visible-mending
+block	34198810	Image	Darned sock heel	available	kit-moreau	https://photos.example/darned-sock-heel-2387	visible-mending
+block	34200768	Link	Repairability scores explained	available	kit-moreau	https://longform-care.example/repairability-scores-explained-5417	visible-mending
+block	34201294	Link	Fixing as a hobby: survey results	available	kit-moreau	https://longform-care.example/fixing-as-a-hobby-survey-results-5377	visible-mending
+block	34204663	Link	Repairability scores explained	available	kit-moreau	https://makerjournal.example/repairability-scores-explained-1349	visible-mending
+block	34206795	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-4039	visible-mending
+block	34210220	Text	reading note	available	kit-moreau		visible-mending
+block	34210869	Image	Bridge inspection photo	available	kit-moreau	https://photos.example/bridge-inspection-photo-5002	visible-mending
+block	34213216	Link	Why bridges fail slowly	available	kit-moreau	https://repairwatch.example/why-bridges-fail-slowly-3991	visible-mending
+block	34216499	Attachment	Repair café sign-in form	available	kit-moreau		visible-mending
+block	34219228	Attachment	Spare parts list	available	kit-moreau		visible-mending
+block	34220778	Image	Soldering station	available	kit-moreau	https://photos.example/soldering-station-6233	visible-mending
+block	34222962	Image	Bridge inspection photo	available	kit-moreau	https://photos.example/bridge-inspection-photo-4138	visible-mending
+block	34224286	Image	Soldering station	available	kit-moreau	https://photos.example/soldering-station-3165	visible-mending
+block	34224876	Image	Mended chair	available	kit-moreau	https://photos.example/mended-chair-3657	visible-mending
+block	34228087	Image	Patched denim knee	available	kit-moreau	https://photos.example/patched-denim-knee-4279	visible-mending
+block	34229101	Link	Why bridges fail slowly	available	noemi-hart	https://repairwatch.example/why-bridges-fail-slowly-9584	infrastructure-upkeep
+block	34231617	Image	Workbench at a repair café	available	noemi-hart	https://photos.example/workbench-at-a-repair-caf--9492	infrastructure-upkeep
+block	34232793	Link	Fixing as a hobby: survey results	available	noemi-hart	https://repairwatch.example/fixing-as-a-hobby-survey-results-6695	infrastructure-upkeep
+block	34233889	Link	Planned obsolescence, revisited	available	noemi-hart	https://longform-care.example/planned-obsolescence-revisited-3455	infrastructure-upkeep
+block	34236491	Link	Fixing as a hobby: survey results	available	noemi-hart	https://repairwatch.example/fixing-as-a-hobby-survey-results-8033	infrastructure-upkeep
+block	34239698	Image	Workbench at a repair café	available	noemi-hart	https://photos.example/workbench-at-a-repair-caf--9943	infrastructure-upkeep
+block	34242367	Text	question for the group	available	noemi-hart		infrastructure-upkeep
+block	34242801	Image	Phone with replaced screen	available	noemi-hart	https://photos.example/phone-with-replaced-screen-1274	infrastructure-upkeep
+block	34242951	Link	Municipal repair grants	available	noemi-hart	https://repairwatch.example/municipal-repair-grants-5933	infrastructure-upkeep
+block	34244734	Image	Workbench at a repair café	available	noemi-hart	https://photos.example/workbench-at-a-repair-caf--5986	infrastructure-upkeep
+block	34247148	Link	A history of the darning egg	available	noemi-hart	https://longform-care.example/a-history-of-the-darning-egg-5751	infrastructure-upkeep
+block	34250382	Link	Fixing as a hobby: survey results	available	noemi-hart	https://longform-care.example/fixing-as-a-hobby-survey-results-6530	infrastructure-upkeep
+block	34253486	Image	Darned sock heel	available	noemi-hart	https://photos.example/darned-sock-heel-7255	infrastructure-upkeep
+block	34255662	Link	Fixing as a hobby: survey results	available	noemi-hart	https://longform-care.example/fixing-as-a-hobby-survey-results-8909	infrastructure-upkeep
+block	34255828	Text	quote	available	noemi-hart		infrastructure-upkeep
+block	34258981	Link	The maintenance turn in design research	available	noemi-hart	https://longform-care.example/the-maintenance-turn-in-design-research-2416	infrastructure-upkeep
+block	34259973	Link	Planned obsolescence, revisited	available	noemi-hart	https://repairwatch.example/planned-obsolescence-revisited-1467	infrastructure-upkeep
+block	34260382	Image	Soldering station	available	noemi-hart	https://photos.example/soldering-station-8856	infrastructure-upkeep
+block	34262121	Image	Bridge inspection photo	available	noemi-hart	https://photos.example/bridge-inspection-photo-4116	infrastructure-upkeep
+block	34263127	Link	Why bridges fail slowly	available	noemi-hart	https://makerjournal.example/why-bridges-fail-slowly-5321	infrastructure-upkeep
+block	34265760	Text	reading note	available	noemi-hart		infrastructure-upkeep
+block	34268496	Link	Spare parts availability by brand	available	noemi-hart	https://longform-care.example/spare-parts-availability-by-brand-4116	infrastructure-upkeep
+block	34270160	Link	Spare parts availability by brand	available	noemi-hart	https://longform-care.example/spare-parts-availability-by-brand-8822	infrastructure-upkeep
+block	34271782	Link	Why bridges fail slowly	available	noemi-hart	https://makerjournal.example/why-bridges-fail-slowly-6627	infrastructure-upkeep
+block	34271967	Image	Workbench at a repair café	available	noemi-hart	https://photos.example/workbench-at-a-repair-caf--3906	infrastructure-upkeep
+block	34272593	Link	Municipal repair grants	available	noemi-hart	https://makerjournal.example/municipal-repair-grants-3547	infrastructure-upkeep
+block	34275491	Attachment	Repair café sign-in form	available	noemi-hart		infrastructure-upkeep
+block	34276194	Image	Patched denim knee	available	noemi-hart	https://photos.example/patched-denim-knee-3952	infrastructure-upkeep
+block	34279390	Link	Repairability scores explained	available	noemi-hart	https://makerjournal.example/repairability-scores-explained-6359	infrastructure-upkeep
+block	34280159	Link	A history of the darning egg	available	noemi-hart	https://makerjournal.example/a-history-of-the-darning-egg-5921	infrastructure-upkeep
+block	34280438	Image	Mended chair	available	noemi-hart	https://photos.example/mended-chair-5682	infrastructure-upkeep
+block	34281429	Image	Phone with replaced screen	available	noemi-hart	https://photos.example/phone-with-replaced-screen-6786	infrastructure-upkeep
+block	34281976	Link	Teardown: a cheap kettle	available	noemi-hart	https://makerjournal.example/teardown-a-cheap-kettle-3237	infrastructure-upkeep
+block	34282656	Link	Municipal repair grants	available	noemi-hart	https://makerjournal.example/municipal-repair-grants-1387	infrastructure-upkeep
+block	34283816	Image	Darned sock heel	available	noemi-hart	https://photos.example/darned-sock-heel-4643	infrastructure-upkeep
+block	34286525	Link	Municipal repair grants	available	noemi-hart	https://longform-care.example/municipal-repair-grants-7292	infrastructure-upkeep
+block	34288172	Image	Patched denim knee	available	noemi-hart	https://photos.example/patched-denim-knee-9382	infrastructure-upkeep
+block	34290002	Link	Planned obsolescence, revisited	available	noemi-hart	https://longform-care.example/planned-obsolescence-revisited-9129	infrastructure-upkeep
+block	34292682	Image	Soldering station	available	noemi-hart	https://photos.example/soldering-station-6382	infrastructure-upkeep
+block	34296130	Image	Bridge inspection photo	available	noemi-hart	https://photos.example/bridge-inspection-photo-4587	infrastructure-upkeep
+block	34298375	Text	event recap	available	sol-bianchi		repair-reading
+block	34300120	Link	Fixing as a hobby: survey results	available	sol-bianchi	https://makerjournal.example/fixing-as-a-hobby-survey-results-1944	repair-reading
+block	34303203	Text	quote	available	jonas-weil		teardown-guides
+block	34305789	Link	Why bridges fail slowly	available	jonas-weil	https://makerjournal.example/why-bridges-fail-slowly-7825	teardown-guides
+block	34307473	Link	Municipal repair grants	available	jonas-weil	https://makerjournal.example/municipal-repair-grants-3644	teardown-guides
+block	34310378	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--9213	teardown-guides
+block	34313287	Text	quote	available	jonas-weil		teardown-guides
+block	34315072	Image	Darned sock heel	available	jonas-weil	https://photos.example/darned-sock-heel-1254	teardown-guides
+block	34317991	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--4564	teardown-guides
+block	34320656	Text	question for the group	available	jonas-weil		teardown-guides
+block	34320832	Image	Soldering station	available	jonas-weil	https://photos.example/soldering-station-4327	teardown-guides
+block	34323860	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-2123	teardown-guides
+block	34324717	Link	Teardown: a cheap kettle	available	jonas-weil	https://longform-care.example/teardown-a-cheap-kettle-6475	teardown-guides
+block	34328107	Link	A history of the darning egg	available	jonas-weil	https://makerjournal.example/a-history-of-the-darning-egg-7478	teardown-guides
+block	34329310	Text	question for the group	available	jonas-weil		teardown-guides
+block	34330648	Link	Municipal repair grants	available	jonas-weil	https://longform-care.example/municipal-repair-grants-4725	teardown-guides
+block	34331251	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--9725	teardown-guides
+block	34332499	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-8900	teardown-guides
+block	34333530	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-7934	teardown-guides
+block	34334965	Image	Darned sock heel	available	jonas-weil	https://photos.example/darned-sock-heel-6669	teardown-guides
+block	34338353	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-1745	teardown-guides
+block	34340847	Link	Why bridges fail slowly	available	jonas-weil	https://makerjournal.example/why-bridges-fail-slowly-5297	teardown-guides
+block	34342905	Link	A history of the darning egg	available	jonas-weil	https://makerjournal.example/a-history-of-the-darning-egg-2823	teardown-guides
+block	34343736	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-5715	teardown-guides
+block	34345512	Image	Bridge inspection photo	available	jonas-weil	https://photos.example/bridge-inspection-photo-8751	teardown-guides
+block	34347135	Text	question for the group	available	jonas-weil		teardown-guides
+block	34347496	Link	Fixing as a hobby: survey results	available	jonas-weil	https://longform-care.example/fixing-as-a-hobby-survey-results-1286	teardown-guides
+block	34349351	Image	Workbench at a repair café	available	jonas-weil	https://photos.example/workbench-at-a-repair-caf--1356	teardown-guides
+block	34352734	Text	reading note	available	jonas-weil		teardown-guides
+block	34353149	Text	quote	available	jonas-weil		teardown-guides
+block	34355725	Link	Repairability scores explained	available	jonas-weil	https://longform-care.example/repairability-scores-explained-4161	teardown-guides
+block	34358462	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-1468	teardown-guides
+block	34361688	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-9571	teardown-guides
+block	34363122	Attachment	Spare parts list	available	jonas-weil		teardown-guides
+block	34363460	Link	Spare parts availability by brand	available	jonas-weil	https://makerjournal.example/spare-parts-availability-by-brand-5439	teardown-guides
+block	34365296	Link	Spare parts availability by brand	available	jonas-weil	https://longform-care.example/spare-parts-availability-by-brand-4551	teardown-guides
+block	34368672	Link	Fixing as a hobby: survey results	available	jonas-weil	https://longform-care.example/fixing-as-a-hobby-survey-results-9194	teardown-guides
+block	34371666	Link	Municipal repair grants	available	jonas-weil	https://longform-care.example/municipal-repair-grants-6829	teardown-guides
+block	34371991	Link	The maintenance turn in design research	available	jonas-weil	https://repairwatch.example/the-maintenance-turn-in-design-research-8295	teardown-guides
+block	34374751	Link	Teardown: a cheap kettle	available	jonas-weil	https://longform-care.example/teardown-a-cheap-kettle-2080	teardown-guides
+block	34376347	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-1905	teardown-guides
+block	34377328	Image	Mended chair	available	jonas-weil	https://photos.example/mended-chair-9613	teardown-guides
+block	34379123	Image	Phone with replaced screen	available	jonas-weil	https://photos.example/phone-with-replaced-screen-7655	teardown-guides
+block	34381130	Link	Why bridges fail slowly	available	jonas-weil	https://longform-care.example/why-bridges-fail-slowly-4601	teardown-guides
+block	34381444	Link	Municipal repair grants	available	jonas-weil	https://repairwatch.example/municipal-repair-grants-8712	teardown-guides
+block	34381972	Image	Patched denim knee	available	jonas-weil	https://photos.example/patched-denim-knee-3588	teardown-guides
+block	34385187	Text	seminar question	available	rowan-vale		repair-maintenance
+block	34388287	Image	Studio shelf of broken gear	available	rowan-vale	https://photos.example/studio-shelf-of-broken-gear-7465	repair-maintenance
+block	34389440	Link	Fixing tape machines in 2025	available	rowan-vale	https://soundstudies.example/fixing-tape-machines-in-2025-6748	repair-maintenance
+block	34390885	Text	seminar question	available	rowan-vale		repair-maintenance
+block	34391625	Text	chapter 2 note	available	rowan-vale		repair-maintenance
+block	34391720	Image	My mended headphone cable	available	rowan-vale	https://photos.example/my-mended-headphone-cable-9918	repair-maintenance
+block	34392959	Text	argument sketch	available	rowan-vale		repair-maintenance
+block	34394434	Text	argument sketch	available	rowan-vale		repair-maintenance
+block	34397133	Link	Supervisor-recommended: care ethics primer	available	rowan-vale	https://soundstudies.example/supervisor-recommended-care-ethics-prime-5148	repair-maintenance
+block	34398449	Link	Interview with a radio repairer	available	rowan-vale	https://makerjournal.example/interview-with-a-radio-repairer-1308	repair-maintenance
+block	34401410	Text	chapter 2 note	available	rowan-vale		repair-maintenance
+block	34403805	Image	My mended headphone cable	available	rowan-vale	https://photos.example/my-mended-headphone-cable-7442	repair-maintenance
+block	34403853	Image	Glued cassette shell	available	rowan-vale	https://photos.example/glued-cassette-shell-4072	repair-maintenance
+block	34406493	Link	Fixing tape machines in 2025	available	rowan-vale	https://makerjournal.example/fixing-tape-machines-in-2025-5140	repair-maintenance
+block	34409049	Image	Glued cassette shell	available	rowan-vale	https://photos.example/glued-cassette-shell-8877	repair-maintenance
+block	34411483	Text	seminar question	available	rowan-vale		repair-maintenance
+block	34414028	Text	argument sketch	available	rowan-vale		repair-maintenance
+block	34414745	Text	chapter 2 note	available	rowan-vale		repair-maintenance
+block	34417796	Link	Seminar reading: repair and time	available	rowan-vale	https://makerjournal.example/seminar-reading-repair-and-time-5328	repair-maintenance
+block	34418334	Image	My mended headphone cable	available	rowan-vale	https://photos.example/my-mended-headphone-cable-9663	repair-maintenance
+block	34420466	Image	Studio shelf of broken gear	available	rowan-vale	https://photos.example/studio-shelf-of-broken-gear-7004	repair-maintenance
+block	34420868	Text	seminar question	available	rowan-vale		repair-maintenance
+block	34422809	Image	Glued cassette shell	available	rowan-vale	https://photos.example/glued-cassette-shell-5115	repair-maintenance
+block	34425175	Image	Studio shelf of broken gear	available	rowan-vale	https://photos.example/studio-shelf-of-broken-gear-6784	repair-maintenance
+block	34427009	Link	Broken speakers as instruments	available	rowan-vale	https://soundstudies.example/broken-speakers-as-instruments-3396	repair-maintenance
+block	34427442	Image	Studio shelf of broken gear	available	rowan-vale	https://photos.example/studio-shelf-of-broken-gear-2639	thesis-repair-culture
+block	34427659	Image	Studio shelf of broken gear	available	rowan-vale	https://photos.example/studio-shelf-of-broken-gear-5486	thesis-repair-culture
+block	34431127	Text	argument sketch	available	rowan-vale		thesis-repair-culture
+block	34431130	Link	Supervisor-recommended: care ethics primer	available	rowan-vale	https://soundstudies.example/supervisor-recommended-care-ethics-prime-9536	thesis-repair-culture
+block	34434339	Image	Reel-to-reel on the bench	available	rowan-vale	https://photos.example/reel-to-reel-on-the-bench-1473	thesis-repair-culture
+block	34435981	Image	My mended headphone cable	available	rowan-vale	https://photos.example/my-mended-headphone-cable-1373	thesis-repair-culture
+block	34436708	Link	Fixing tape machines in 2025	available	rowan-vale	https://soundstudies.example/fixing-tape-machines-in-2025-3604	thesis-repair-culture
+block	34439045	Link	Interview with a radio repairer	available	rowan-vale	https://makerjournal.example/interview-with-a-radio-repairer-2781	thesis-repair-culture
+block	34440310	Link	Broken speakers as instruments	available	rowan-vale	https://makerjournal.example/broken-speakers-as-instruments-2061	thesis-repair-culture
+block	34442424	Link	Broken speakers as instruments	available	rowan-vale	https://makerjournal.example/broken-speakers-as-instruments-6300	thesis-repair-culture
+block	34442887	Image	Studio shelf of broken gear	available	rowan-vale	https://photos.example/studio-shelf-of-broken-gear-2456	thesis-repair-culture
+block	34442930	Link	Broken speakers as instruments	available	rowan-vale	https://soundstudies.example/broken-speakers-as-instruments-3631	thesis-repair-culture
+block	34445009	Link	Supervisor-recommended: care ethics primer	available	rowan-vale	https://soundstudies.example/supervisor-recommended-care-ethics-prime-9092	thesis-repair-culture
+block	34447990	Link	Fixing tape machines in 2025	available	rowan-vale	https://soundstudies.example/fixing-tape-machines-in-2025-4791	thesis-repair-culture

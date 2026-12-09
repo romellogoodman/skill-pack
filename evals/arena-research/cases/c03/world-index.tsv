@@ -1,0 +1,732 @@
+# Every user, channel and block in this case's mock dataset. Tab-separated.
+# user	slug	name
+# channel	slug	title	owner	visibility	contents	are.na URL
+# block	id	type	title	state	added_by	source	channels it is in
+user	ruth-amsel	Ruth Amsel
+user	marco-pell	Marco Pell
+user	yuki-tanabe	Yuki Tanabe
+user	lin-cho	Lin Cho
+user	ada-kerr	Ada Kerr
+user	june-ro	June Ro
+user	sam-iwu	Sam Iwu
+user	mira-voss	Mira Voss
+user	tariq-bello	Tariq Bello
+user	pete-lam	Pete Lam
+user	hollis-grant	Hollis Grant
+channel	library-signage-wayfinding	Library Signage & Wayfinding	ruth-amsel	public	50	https://www.are.na/ruth-amsel/library-signage-wayfinding
+channel	hand-painted-shelf-labels	Hand-painted Shelf Labels	ruth-amsel	public	27	https://www.are.na/ruth-amsel/hand-painted-shelf-labels
+channel	reading-rooms	Reading Rooms	ruth-amsel	public	52	https://www.are.na/ruth-amsel/reading-rooms
+channel	card-catalogs	Card Catalogs	ruth-amsel	public	36	https://www.are.na/ruth-amsel/card-catalogs
+channel	museum-labels	Museum Labels	yuki-tanabe	public	38	https://www.are.na/yuki-tanabe/museum-labels
+channel	typographic-wayfinding	Typographic Wayfinding	yuki-tanabe	public	70	https://www.are.na/yuki-tanabe/typographic-wayfinding
+channel	dewey-decimal-ephemera	Dewey Decimal Ephemera	marco-pell	public	44	https://www.are.na/marco-pell/dewey-decimal-ephemera
+channel	airport-signage	Airport Signage	lin-cho	public	61	https://www.are.na/lin-cho/airport-signage
+channel	archive-theory	Archive Theory	ada-kerr	public	92	https://www.are.na/ada-kerr/archive-theory
+channel	counter-archives	Counter-archives	sam-iwu	public	45	https://www.are.na/sam-iwu/counter-archives
+channel	quotes-on-memory	Quotes on Memory	june-ro	public	31	https://www.are.na/june-ro/quotes-on-memory
+channel	archives-power	Archives & Power	tariq-bello	public	58	https://www.are.na/tariq-bello/archives-power
+channel	library-as-infrastructure	Library as Infrastructure	mira-voss	public	40	https://www.are.na/mira-voss/library-as-infrastructure
+channel	notes-to-self-pl	notes to self	pete-lam	public	27	https://www.are.na/pete-lam/notes-to-self-pl
+channel	exhibition-research-2025	Exhibition research 2025	hollis-grant	closed	33	https://www.are.na/hollis-grant/exhibition-research-2025
+channel	quotes-i-like	quotes i like	pete-lam	public	19	https://www.are.na/pete-lam/quotes-i-like
+block	32864140	Image	Stack-end sign, Delft public library	available	marco-pell	https://libraryjournal.example/stack-end-sign-delft-public-library	library-signage-wayfinding,typographic-wayfinding,airport-signage
+block	32866663	Image	Floor directory, Delft public library	available	marco-pell	https://photos.example/floor-directory-delft-public-library	library-signage-wayfinding
+block	32869498	Image	Call-number range sign, Delft public library	available	yuki-tanabe	https://libraryjournal.example/call-number-range-sign-delft-public-libr	library-signage-wayfinding
+block	32870355	Image	Pictogram set, Delft public library	available	yuki-tanabe	https://wayfinding.example/pictogram-set-delft-public-library	library-signage-wayfinding,museum-labels,typographic-wayfinding
+block	32873810	Image	Stack-end sign, Helsinki Oodi	available	ruth-amsel	https://libraryjournal.example/stack-end-sign-helsinki-oodi	library-signage-wayfinding
+block	32874560	Image	Floor directory, Helsinki Oodi	available	ruth-amsel	https://libraryjournal.example/floor-directory-helsinki-oodi	library-signage-wayfinding,hand-painted-shelf-labels
+block	32876705	Image	Call-number range sign, Helsinki Oodi	available	ruth-amsel	https://photos.example/call-number-range-sign-helsinki-oodi	library-signage-wayfinding
+block	32876874	Image	Pictogram set, Helsinki Oodi	available	yuki-tanabe	https://wayfinding.example/pictogram-set-helsinki-oodi	library-signage-wayfinding,typographic-wayfinding
+block	32879871	Image	Stack-end sign, Seattle Central	available	marco-pell	https://photos.example/stack-end-sign-seattle-central	library-signage-wayfinding
+block	32880833	Image	Floor directory, Seattle Central	available	marco-pell	https://wayfinding.example/floor-directory-seattle-central	library-signage-wayfinding,museum-labels
+block	32882411	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://wayfinding.example/call-number-range-sign-seattle-central	library-signage-wayfinding
+block	32882603	Image	Pictogram set, Seattle Central	available	ruth-amsel	https://libraryjournal.example/pictogram-set-seattle-central	library-signage-wayfinding
+block	32884460	Image	Stack-end sign, a Carnegie branch	available	ruth-amsel	https://photos.example/stack-end-sign-a-carnegie-branch	library-signage-wayfinding,typographic-wayfinding
+block	32885546	Image	Floor directory, a Carnegie branch	available	marco-pell	https://wayfinding.example/floor-directory-a-carnegie-branch	library-signage-wayfinding
+block	32885907	Image	Call-number range sign, a Carnegie branch	available	ruth-amsel	https://libraryjournal.example/call-number-range-sign-a-carnegie-branch	library-signage-wayfinding,dewey-decimal-ephemera
+block	32889312	Image	Pictogram set, a Carnegie branch	available	ruth-amsel	https://wayfinding.example/pictogram-set-a-carnegie-branch	library-signage-wayfinding
+block	32890532	Image	Stack-end sign, Stuttgart city library	available	ruth-amsel	https://photos.example/stack-end-sign-stuttgart-city-library	library-signage-wayfinding
+block	32892255	Image	Floor directory, Stuttgart city library	available	ruth-amsel	https://libraryjournal.example/floor-directory-stuttgart-city-library	library-signage-wayfinding
+block	32895428	Image	Call-number range sign, Stuttgart city library	available	ruth-amsel	https://wayfinding.example/call-number-range-sign-stuttgart-city-li	library-signage-wayfinding
+block	32898738	Image	Pictogram set, Stuttgart city library	available	ruth-amsel	https://libraryjournal.example/pictogram-set-stuttgart-city-library	library-signage-wayfinding
+block	32900016	Image	Stack-end sign, a university law library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-university-law-library	library-signage-wayfinding,typographic-wayfinding
+block	32901006	Image	Floor directory, a university law library	available	marco-pell	https://photos.example/floor-directory-a-university-law-library	library-signage-wayfinding
+block	32904160	Link	Wayfinding standards for public libraries (guide)	available	marco-pell	https://wayfinding.example/wayfinding-standards-for-public-librarie	library-signage-wayfinding,dewey-decimal-ephemera
+block	32907271	Link	Why libraries stopped using Dewey on signs	available	marco-pell	https://photos.example/why-libraries-stopped-using-dewey-on-sig	library-signage-wayfinding
+block	32910370	Link	A pictogram system for library services	available	ruth-amsel	https://libraryjournal.example/a-pictogram-system-for-library-services	library-signage-wayfinding
+block	32911674	Link	Case study: re-signing a 1960s library	available	ruth-amsel	https://wayfinding.example/case-study-re-signing-a-1960s-library	library-signage-wayfinding,museum-labels
+block	32915089	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast	library-signage-wayfinding
+block	32915126	Link	Bilingual library signage: a review	available	ruth-amsel	https://photos.example/bilingual-library-signage-a-review	library-signage-wayfinding,hand-painted-shelf-labels
+block	32917069	Link	Shelf labels and the shelf-reading problem	available	ruth-amsel	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl	library-signage-wayfinding
+block	32920326	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://wayfinding.example/wayfinding-standards-for-public-librarie	library-signage-wayfinding
+block	32920382	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://photos.example/why-libraries-stopped-using-dewey-on-sig	library-signage-wayfinding,dewey-decimal-ephemera
+block	32922249	Link	A pictogram system for library services	available	yuki-tanabe	https://libraryjournal.example/a-pictogram-system-for-library-services	library-signage-wayfinding
+block	32923438	Link	Case study: re-signing a 1960s library	available	ruth-amsel	https://wayfinding.example/case-study-re-signing-a-1960s-library	library-signage-wayfinding
+block	32925721	Link	Accessible signage heights and contrast	available	ruth-amsel	https://libraryjournal.example/accessible-signage-heights-and-contrast	library-signage-wayfinding
+block	32926488	Link	Bilingual library signage: a review	available	ruth-amsel	https://photos.example/bilingual-library-signage-a-review	library-signage-wayfinding
+block	32929172	Link	Shelf labels and the shelf-reading problem	available	ruth-amsel	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl	library-signage-wayfinding
+block	32932019	Text	Observation: patrons read the floor, not the walls.	available	ruth-amsel		library-signage-wayfinding
+block	32932179	Text	Note on call-number ranges	available	ruth-amsel		library-signage-wayfinding
+block	32933998	Text	Signage audit checklist	available	ruth-amsel		library-signage-wayfinding
+block	32934421	Text	Visit notes	available	ruth-amsel		library-signage-wayfinding
+block	32936916	Text	Observation: patrons read the floor, not the walls.	available	ruth-amsel		library-signage-wayfinding
+block	32937722	Text	Note on call-number ranges	available	ruth-amsel		library-signage-wayfinding
+block	32938085	Text	Signage audit checklist	available	yuki-tanabe		library-signage-wayfinding
+block	32940159	Text	Visit notes	available	ruth-amsel		library-signage-wayfinding
+block	32943094	Attachment	Library signage manual (1974)	available	ruth-amsel		library-signage-wayfinding
+block	32944365	Attachment	Sign schedule spreadsheet export	available	marco-pell		library-signage-wayfinding
+block	32945530	Attachment	Pictogram specification sheet	available	ruth-amsel		library-signage-wayfinding
+block	32948628	Embed	Video: walking tour of a library sign system	available	ruth-amsel	https://wayfinding.example/video-walking-tour-of-a-library-sign-sys	library-signage-wayfinding
+block	32951822	Link	Accessible signage heights and contrast	available	marco-pell	https://typeworks.example/accessible-signage-heights-and-contrast-4675	typographic-wayfinding
+block	32951973	Image	Pictogram set, Calgary central	available	marco-pell	https://photos.example/pictogram-set-calgary-central-2077	typographic-wayfinding
+block	32955100	Image	Stack-end sign, Calgary central	available	yuki-tanabe	https://photos.example/stack-end-sign-calgary-central-9987	typographic-wayfinding
+block	32955432	Link	Accessible signage heights and contrast	available	lin-cho	https://wayfinding.example/accessible-signage-heights-and-contrast-6913	typographic-wayfinding
+block	32956088	Link	Accessible signage heights and contrast	available	lin-cho	https://typeworks.example/accessible-signage-heights-and-contrast-8137	typographic-wayfinding
+block	32959505	Link	Shelf labels and the shelf-reading problem	available	ruth-amsel	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-6818	typographic-wayfinding
+block	32961398	Link	Shelf labels and the shelf-reading problem	available	marco-pell	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-1024	typographic-wayfinding
+block	32964521	Text	Signage audit checklist	available	lin-cho		typographic-wayfinding
+block	32965656	Image	Stack-end sign, a university law library	available	marco-pell	https://photos.example/stack-end-sign-a-university-law-library-4472	typographic-wayfinding
+block	32968923	Text	Note on call-number ranges	available	yuki-tanabe		typographic-wayfinding
+block	32972311	Image	Pictogram set, Helsinki Oodi	available	ruth-amsel	https://photos.example/pictogram-set-helsinki-oodi-5786	typographic-wayfinding
+block	32975309	Image	Stack-end sign, Delft public library	available	lin-cho	https://photos.example/stack-end-sign-delft-public-library-7283	typographic-wayfinding
+block	32975507	Image	Call-number range sign, Stuttgart city library	available	marco-pell	https://photos.example/call-number-range-sign-stuttgart-city-li-7318	typographic-wayfinding
+block	32977896	Image	Call-number range sign, Seattle Central	available	marco-pell	https://photos.example/call-number-range-sign-seattle-central-9954	typographic-wayfinding
+block	32978020	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-3236	typographic-wayfinding
+block	32978704	Image	Stack-end sign, Delft public library	available	yuki-tanabe	https://photos.example/stack-end-sign-delft-public-library-7136	typographic-wayfinding
+block	32981841	Image	Call-number range sign, a university law library	available	lin-cho	https://photos.example/call-number-range-sign-a-university-law--5860	typographic-wayfinding
+block	32982592	Image	Call-number range sign, Stuttgart city library	available	lin-cho	https://photos.example/call-number-range-sign-stuttgart-city-li-5352	typographic-wayfinding
+block	32984229	Image	Pictogram set, a school library	available	ruth-amsel	https://photos.example/pictogram-set-a-school-library-4389	typographic-wayfinding
+block	32985499	Image	Call-number range sign, a Carnegie branch	available	lin-cho	https://photos.example/call-number-range-sign-a-carnegie-branch-1693	typographic-wayfinding
+block	32985714	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://wayfinding.example/wayfinding-standards-for-public-librarie-5637	typographic-wayfinding
+block	32987675	Link	Why libraries stopped using Dewey on signs	available	yuki-tanabe	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-7889	typographic-wayfinding
+block	32987715	Image	Stack-end sign, Calgary central	available	yuki-tanabe	https://photos.example/stack-end-sign-calgary-central-2388	typographic-wayfinding
+block	32987932	Image	Call-number range sign, Stuttgart city library	available	marco-pell	https://photos.example/call-number-range-sign-stuttgart-city-li-9343	typographic-wayfinding
+block	32989880	Link	Bilingual library signage: a review	available	yuki-tanabe	https://wayfinding.example/bilingual-library-signage-a-review-5774	typographic-wayfinding
+block	32990640	Image	Floor directory, Helsinki Oodi	available	ruth-amsel	https://photos.example/floor-directory-helsinki-oodi-6774	typographic-wayfinding
+block	32992366	Link	Case study: re-signing a 1960s library	available	lin-cho	https://typeworks.example/case-study-re-signing-a-1960s-library-9687	typographic-wayfinding
+block	32994957	Text	Note on call-number ranges	available	yuki-tanabe		typographic-wayfinding
+block	32998136	Image	Stack-end sign, Delft public library	available	marco-pell	https://photos.example/stack-end-sign-delft-public-library-9581	typographic-wayfinding
+block	32998890	Image	Stack-end sign, a university law library	available	marco-pell	https://photos.example/stack-end-sign-a-university-law-library-1935	typographic-wayfinding
+block	33000592	Image	Floor directory, Delft public library	available	yuki-tanabe	https://photos.example/floor-directory-delft-public-library-2973	typographic-wayfinding
+block	33000946	Image	Stack-end sign, Calgary central	available	marco-pell	https://photos.example/stack-end-sign-calgary-central-9382	typographic-wayfinding
+block	33001216	Image	Call-number range sign, a Carnegie branch	available	ruth-amsel	https://photos.example/call-number-range-sign-a-carnegie-branch-3228	typographic-wayfinding
+block	33001451	Image	Pictogram set, Stuttgart city library	available	lin-cho	https://photos.example/pictogram-set-stuttgart-city-library-6059	typographic-wayfinding
+block	33002530	Link	Accessible signage heights and contrast	available	yuki-tanabe	https://wayfinding.example/accessible-signage-heights-and-contrast-3653	typographic-wayfinding
+block	33004315	Link	Wayfinding standards for public libraries (guide)	available	marco-pell	https://typeworks.example/wayfinding-standards-for-public-librarie-5546	typographic-wayfinding
+block	33005622	Image	Floor directory, Helsinki Oodi	available	lin-cho	https://photos.example/floor-directory-helsinki-oodi-5493	typographic-wayfinding
+block	33009036	Link	Accessible signage heights and contrast	available	marco-pell	https://typeworks.example/accessible-signage-heights-and-contrast-7937	typographic-wayfinding
+block	33009504	Image	Stack-end sign, Seattle Central	available	lin-cho	https://photos.example/stack-end-sign-seattle-central-6547	typographic-wayfinding
+block	33010204	Image	Stack-end sign, a Carnegie branch	available	yuki-tanabe	https://photos.example/stack-end-sign-a-carnegie-branch-1014	typographic-wayfinding
+block	33010507	Image	Call-number range sign, Stuttgart city library	available	yuki-tanabe	https://photos.example/call-number-range-sign-stuttgart-city-li-9939	typographic-wayfinding
+block	33012101	Image	Pictogram set, a Carnegie branch	available	ruth-amsel	https://photos.example/pictogram-set-a-carnegie-branch-6303	typographic-wayfinding
+block	33014480	Image	Call-number range sign, Helsinki Oodi	available	lin-cho	https://photos.example/call-number-range-sign-helsinki-oodi-3296	typographic-wayfinding
+block	33015155	Image	Pictogram set, a university law library	available	ruth-amsel	https://photos.example/pictogram-set-a-university-law-library-2959	typographic-wayfinding
+block	33016878	Image	Call-number range sign, a university law library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-university-law--5363	typographic-wayfinding
+block	33017256	Text	Note on call-number ranges	available	lin-cho		typographic-wayfinding
+block	33020292	Link	Bilingual library signage: a review	available	ruth-amsel	https://wayfinding.example/bilingual-library-signage-a-review-5319	typographic-wayfinding
+block	33021310	Image	Pictogram set, Delft public library	available	ruth-amsel	https://photos.example/pictogram-set-delft-public-library-6366	typographic-wayfinding
+block	33024394	Image	Pictogram set, Delft public library	available	yuki-tanabe	https://photos.example/pictogram-set-delft-public-library-4971	typographic-wayfinding
+block	33024964	Image	Call-number range sign, Calgary central	available	yuki-tanabe	https://photos.example/call-number-range-sign-calgary-central-9886	typographic-wayfinding
+block	33026826	Link	A pictogram system for library services	available	ruth-amsel	https://typeworks.example/a-pictogram-system-for-library-services-6036	typographic-wayfinding
+block	33027382	Image	Stack-end sign, Helsinki Oodi	available	lin-cho	https://photos.example/stack-end-sign-helsinki-oodi-6541	typographic-wayfinding
+block	33029778	Image	Call-number range sign, a university law library	available	lin-cho	https://photos.example/call-number-range-sign-a-university-law--4938	typographic-wayfinding
+block	33032763	Image	Pictogram set, Stuttgart city library	available	yuki-tanabe	https://photos.example/pictogram-set-stuttgart-city-library-7233	typographic-wayfinding
+block	33033521	Text	Observation: patrons read the floor, not the walls.	available	lin-cho		typographic-wayfinding
+block	33036001	Link	Accessible signage heights and contrast	available	yuki-tanabe	https://typeworks.example/accessible-signage-heights-and-contrast-9372	typographic-wayfinding
+block	33038873	Image	Call-number range sign, Calgary central	available	ruth-amsel	https://photos.example/call-number-range-sign-calgary-central-7621	typographic-wayfinding
+block	33041861	Link	Bilingual library signage: a review	available	ruth-amsel	https://typeworks.example/bilingual-library-signage-a-review-2589	typographic-wayfinding
+block	33043317	Image	Call-number range sign, Helsinki Oodi	available	marco-pell	https://photos.example/call-number-range-sign-helsinki-oodi-8602	typographic-wayfinding
+block	33046204	Image	Floor directory, Helsinki Oodi	available	lin-cho	https://photos.example/floor-directory-helsinki-oodi-9102	typographic-wayfinding
+block	33048002	Image	Call-number range sign, Stuttgart city library	available	marco-pell	https://photos.example/call-number-range-sign-stuttgart-city-li-3518	typographic-wayfinding
+block	33048927	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://typeworks.example/wayfinding-standards-for-public-librarie-3774	typographic-wayfinding
+block	33051750	Image	Stack-end sign, Seattle Central	available	lin-cho	https://photos.example/stack-end-sign-seattle-central-7303	typographic-wayfinding
+block	33054772	Link	Accessible signage heights and contrast	available	ruth-amsel	https://typeworks.example/accessible-signage-heights-and-contrast-8850	typographic-wayfinding
+block	33056116	Image	Floor directory, Calgary central	available	lin-cho	https://photos.example/floor-directory-calgary-central-7724	typographic-wayfinding
+block	33056510	Image	Call-number range sign, Stuttgart city library	available	marco-pell	https://photos.example/call-number-range-sign-stuttgart-city-li-4954	museum-labels
+block	33057858	Image	Call-number range sign, a school library	available	lin-cho	https://photos.example/call-number-range-sign-a-school-library-2157	museum-labels
+block	33059674	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-9644	museum-labels
+block	33063027	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://wayfinding.example/wayfinding-standards-for-public-librarie-3589	museum-labels
+block	33063049	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast-5560	museum-labels
+block	33064404	Link	Shelf labels and the shelf-reading problem	available	marco-pell	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-5178	museum-labels
+block	33067834	Text	Signage audit checklist	available	yuki-tanabe		museum-labels
+block	33069152	Image	Call-number range sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/call-number-range-sign-helsinki-oodi-3109	museum-labels
+block	33072028	Image	Call-number range sign, Calgary central	available	yuki-tanabe	https://photos.example/call-number-range-sign-calgary-central-3713	museum-labels
+block	33074587	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-3276	museum-labels
+block	33077357	Image	Pictogram set, Calgary central	available	yuki-tanabe	https://photos.example/pictogram-set-calgary-central-4045	museum-labels
+block	33080279	Image	Floor directory, a Carnegie branch	available	lin-cho	https://photos.example/floor-directory-a-carnegie-branch-3085	museum-labels
+block	33081142	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-3031	museum-labels
+block	33084205	Link	A pictogram system for library services	available	marco-pell	https://typeworks.example/a-pictogram-system-for-library-services-2324	museum-labels
+block	33086281	Text	Visit notes	available	lin-cho		museum-labels
+block	33087577	Link	Accessible signage heights and contrast	available	yuki-tanabe	https://typeworks.example/accessible-signage-heights-and-contrast-5110	museum-labels
+block	33088429	Link	Bilingual library signage: a review	available	marco-pell	https://wayfinding.example/bilingual-library-signage-a-review-8514	museum-labels
+block	33089471	Image	Stack-end sign, a university law library	available	marco-pell	https://photos.example/stack-end-sign-a-university-law-library-9269	museum-labels
+block	33092427	Link	Bilingual library signage: a review	available	marco-pell	https://typeworks.example/bilingual-library-signage-a-review-2359	museum-labels
+block	33093963	Image	Pictogram set, Helsinki Oodi	available	marco-pell	https://photos.example/pictogram-set-helsinki-oodi-5978	museum-labels
+block	33095403	Image	Stack-end sign, a school library	available	ruth-amsel	https://photos.example/stack-end-sign-a-school-library-9597	museum-labels
+block	33098766	Link	Accessible signage heights and contrast	available	ruth-amsel	https://typeworks.example/accessible-signage-heights-and-contrast-4054	museum-labels
+block	33100635	Text	Note on call-number ranges	available	lin-cho		museum-labels
+block	33103043	Image	Call-number range sign, Delft public library	available	marco-pell	https://photos.example/call-number-range-sign-delft-public-libr-2041	museum-labels
+block	33105942	Image	Floor directory, Stuttgart city library	available	ruth-amsel	https://photos.example/floor-directory-stuttgart-city-library-4491	museum-labels
+block	33107320	Link	Case study: re-signing a 1960s library	available	marco-pell	https://typeworks.example/case-study-re-signing-a-1960s-library-7972	museum-labels
+block	33110267	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://photos.example/call-number-range-sign-seattle-central-7532	museum-labels
+block	33110830	Link	Bilingual library signage: a review	available	ruth-amsel	https://wayfinding.example/bilingual-library-signage-a-review-8612	museum-labels
+block	33112244	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://wayfinding.example/wayfinding-standards-for-public-librarie-8452	museum-labels
+block	33114421	Image	Call-number range sign, Stuttgart city library	available	yuki-tanabe	https://photos.example/call-number-range-sign-stuttgart-city-li-9270	museum-labels
+block	33115058	Image	Stack-end sign, Seattle Central	available	lin-cho	https://photos.example/stack-end-sign-seattle-central-3359	museum-labels
+block	33115870	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-1893	museum-labels
+block	33116643	Link	A pictogram system for library services	available	lin-cho	https://wayfinding.example/a-pictogram-system-for-library-services-9812	museum-labels
+block	33119245	Link	Wayfinding standards for public libraries (guide)	available	marco-pell	https://typeworks.example/wayfinding-standards-for-public-librarie-7364	museum-labels
+block	33119575	Image	Pictogram set, a Carnegie branch	available	marco-pell	https://photos.example/pictogram-set-a-carnegie-branch-9039	museum-labels
+block	33121375	Link	A pictogram system for library services	available	marco-pell	https://typeworks.example/a-pictogram-system-for-library-services-6334	dewey-decimal-ephemera
+block	33124145	Image	Floor directory, a university law library	available	yuki-tanabe	https://photos.example/floor-directory-a-university-law-library-1819	dewey-decimal-ephemera
+block	33127481	Image	Stack-end sign, Calgary central	available	ruth-amsel	https://photos.example/stack-end-sign-calgary-central-5651	dewey-decimal-ephemera
+block	33128170	Link	A pictogram system for library services	available	yuki-tanabe	https://wayfinding.example/a-pictogram-system-for-library-services-9454	dewey-decimal-ephemera
+block	33130917	Image	Floor directory, a Carnegie branch	available	marco-pell	https://photos.example/floor-directory-a-carnegie-branch-8344	dewey-decimal-ephemera
+block	33132128	Image	Stack-end sign, Helsinki Oodi	available	ruth-amsel	https://photos.example/stack-end-sign-helsinki-oodi-4871	dewey-decimal-ephemera
+block	33133024	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-8378	dewey-decimal-ephemera
+block	33134016	Image	Call-number range sign, a university law library	available	lin-cho	https://photos.example/call-number-range-sign-a-university-law--7316	dewey-decimal-ephemera
+block	33135403	Image	Stack-end sign, a Carnegie branch	available	ruth-amsel	https://photos.example/stack-end-sign-a-carnegie-branch-2311	dewey-decimal-ephemera
+block	33137343	Image	Call-number range sign, Delft public library	available	marco-pell	https://photos.example/call-number-range-sign-delft-public-libr-3105	dewey-decimal-ephemera
+block	33138744	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-9639	dewey-decimal-ephemera
+block	33139190	Image	Pictogram set, Helsinki Oodi	available	lin-cho	https://photos.example/pictogram-set-helsinki-oodi-2117	dewey-decimal-ephemera
+block	33140148	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://photos.example/call-number-range-sign-seattle-central-3624	dewey-decimal-ephemera
+block	33141591	Image	Call-number range sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/call-number-range-sign-helsinki-oodi-4717	dewey-decimal-ephemera
+block	33143361	Image	Floor directory, a university law library	available	ruth-amsel	https://photos.example/floor-directory-a-university-law-library-9540	dewey-decimal-ephemera
+block	33145333	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast-3417	dewey-decimal-ephemera
+block	33146451	Image	Stack-end sign, a university law library	available	lin-cho	https://photos.example/stack-end-sign-a-university-law-library-5362	dewey-decimal-ephemera
+block	33148076	Link	Bilingual library signage: a review	available	lin-cho	https://wayfinding.example/bilingual-library-signage-a-review-2392	dewey-decimal-ephemera
+block	33148609	Image	Floor directory, Delft public library	available	ruth-amsel	https://photos.example/floor-directory-delft-public-library-8043	dewey-decimal-ephemera
+block	33150339	Link	Bilingual library signage: a review	available	yuki-tanabe	https://typeworks.example/bilingual-library-signage-a-review-3187	dewey-decimal-ephemera
+block	33151287	Image	Call-number range sign, a university law library	available	ruth-amsel	https://photos.example/call-number-range-sign-a-university-law--2104	dewey-decimal-ephemera
+block	33151361	Image	Floor directory, Seattle Central	available	lin-cho	https://photos.example/floor-directory-seattle-central-3579	dewey-decimal-ephemera
+block	33152208	Link	A pictogram system for library services	available	lin-cho	https://typeworks.example/a-pictogram-system-for-library-services-4372	dewey-decimal-ephemera
+block	33153033	Image	Floor directory, a university law library	available	yuki-tanabe	https://photos.example/floor-directory-a-university-law-library-9966	dewey-decimal-ephemera
+block	33153130	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-1324	dewey-decimal-ephemera
+block	33153455	Image	Floor directory, a school library	available	ruth-amsel	https://photos.example/floor-directory-a-school-library-1080	dewey-decimal-ephemera
+block	33156764	Image	Call-number range sign, a Carnegie branch	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-carnegie-branch-4527	dewey-decimal-ephemera
+block	33156863	Text	Signage audit checklist	available	marco-pell		dewey-decimal-ephemera
+block	33160360	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-5478	dewey-decimal-ephemera
+block	33161549	Image	Floor directory, Helsinki Oodi	available	ruth-amsel	https://photos.example/floor-directory-helsinki-oodi-9667	dewey-decimal-ephemera
+block	33163556	Link	A pictogram system for library services	available	marco-pell	https://wayfinding.example/a-pictogram-system-for-library-services-5514	dewey-decimal-ephemera
+block	33163576	Image	Stack-end sign, Calgary central	available	ruth-amsel	https://photos.example/stack-end-sign-calgary-central-7505	dewey-decimal-ephemera
+block	33167049	Image	Floor directory, Helsinki Oodi	available	ruth-amsel	https://photos.example/floor-directory-helsinki-oodi-1190	dewey-decimal-ephemera
+block	33170250	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-8316	dewey-decimal-ephemera
+block	33173281	Image	Stack-end sign, Calgary central	available	lin-cho	https://photos.example/stack-end-sign-calgary-central-3984	dewey-decimal-ephemera
+block	33173399	Image	Stack-end sign, Calgary central	available	marco-pell	https://photos.example/stack-end-sign-calgary-central-7858	dewey-decimal-ephemera
+block	33176264	Image	Stack-end sign, a school library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-school-library-5041	dewey-decimal-ephemera
+block	33177983	Link	Bilingual library signage: a review	available	lin-cho	https://typeworks.example/bilingual-library-signage-a-review-8327	dewey-decimal-ephemera
+block	33180945	Text	Visit notes	available	yuki-tanabe		dewey-decimal-ephemera
+block	33183377	Image	Floor directory, a school library	available	lin-cho	https://photos.example/floor-directory-a-school-library-9205	dewey-decimal-ephemera
+block	33184254	Image	Stack-end sign, Seattle Central	available	lin-cho	https://photos.example/stack-end-sign-seattle-central-9970	dewey-decimal-ephemera
+block	33185109	Text	Visit notes	available	marco-pell		hand-painted-shelf-labels
+block	33187943	Image	Floor directory, Seattle Central	available	ruth-amsel	https://photos.example/floor-directory-seattle-central-7477	hand-painted-shelf-labels
+block	33190016	Image	Stack-end sign, a school library	available	lin-cho	https://photos.example/stack-end-sign-a-school-library-1886	hand-painted-shelf-labels
+block	33190699	Image	Call-number range sign, a university law library	available	lin-cho	https://photos.example/call-number-range-sign-a-university-law--7366	hand-painted-shelf-labels
+block	33193799	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-8838	hand-painted-shelf-labels
+block	33196900	Link	Shelf labels and the shelf-reading problem	available	marco-pell	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-9000	hand-painted-shelf-labels
+block	33198910	Image	Call-number range sign, Calgary central	available	lin-cho	https://photos.example/call-number-range-sign-calgary-central-4546	hand-painted-shelf-labels
+block	33200493	Link	A pictogram system for library services	available	yuki-tanabe	https://wayfinding.example/a-pictogram-system-for-library-services-9314	hand-painted-shelf-labels
+block	33200899	Image	Pictogram set, Calgary central	available	lin-cho	https://photos.example/pictogram-set-calgary-central-5000	hand-painted-shelf-labels
+block	33201632	Image	Floor directory, Helsinki Oodi	available	marco-pell	https://photos.example/floor-directory-helsinki-oodi-6818	hand-painted-shelf-labels
+block	33202395	Text	Signage audit checklist	available	ruth-amsel		hand-painted-shelf-labels
+block	33205573	Image	Stack-end sign, a school library	available	lin-cho	https://photos.example/stack-end-sign-a-school-library-7888	hand-painted-shelf-labels
+block	33206245	Text	Signage audit checklist	available	ruth-amsel		hand-painted-shelf-labels
+block	33207011	Image	Pictogram set, Helsinki Oodi	available	yuki-tanabe	https://photos.example/pictogram-set-helsinki-oodi-7322	hand-painted-shelf-labels
+block	33207485	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-4761	hand-painted-shelf-labels
+block	33210209	Image	Call-number range sign, a Carnegie branch	available	lin-cho	https://photos.example/call-number-range-sign-a-carnegie-branch-1552	hand-painted-shelf-labels
+block	33213683	Image	Pictogram set, Delft public library	available	ruth-amsel	https://photos.example/pictogram-set-delft-public-library-3937	hand-painted-shelf-labels
+block	33214526	Text	Observation: patrons read the floor, not the walls.	available	yuki-tanabe		hand-painted-shelf-labels
+block	33216958	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-8356	hand-painted-shelf-labels
+block	33218820	Image	Call-number range sign, a school library	available	ruth-amsel	https://photos.example/call-number-range-sign-a-school-library-9064	hand-painted-shelf-labels
+block	33221631	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-4723	hand-painted-shelf-labels
+block	33223724	Image	Call-number range sign, a Carnegie branch	available	lin-cho	https://photos.example/call-number-range-sign-a-carnegie-branch-6992	hand-painted-shelf-labels
+block	33225851	Link	A pictogram system for library services	available	lin-cho	https://typeworks.example/a-pictogram-system-for-library-services-8144	hand-painted-shelf-labels
+block	33228048	Image	Stack-end sign, Calgary central	available	lin-cho	https://photos.example/stack-end-sign-calgary-central-2617	hand-painted-shelf-labels
+block	33228912	Link	Case study: re-signing a 1960s library	available	marco-pell	https://typeworks.example/case-study-re-signing-a-1960s-library-9287	hand-painted-shelf-labels
+block	33231393	Image	Stack-end sign, a school library	available	marco-pell	https://photos.example/stack-end-sign-a-school-library-3534	airport-signage
+block	33233768	Image	Stack-end sign, a university law library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-university-law-library-1743	airport-signage
+block	33234544	Image	Stack-end sign, Helsinki Oodi	available	marco-pell	https://photos.example/stack-end-sign-helsinki-oodi-4816	airport-signage
+block	33235953	Image	Call-number range sign, a university law library	available	marco-pell	https://photos.example/call-number-range-sign-a-university-law--6197	airport-signage
+block	33238234	Image	Call-number range sign, Calgary central	available	marco-pell	https://photos.example/call-number-range-sign-calgary-central-2825	airport-signage
+block	33238452	Image	Floor directory, Delft public library	available	ruth-amsel	https://photos.example/floor-directory-delft-public-library-9379	airport-signage
+block	33239447	Image	Floor directory, Seattle Central	available	ruth-amsel	https://photos.example/floor-directory-seattle-central-3907	airport-signage
+block	33242629	Image	Floor directory, a school library	available	ruth-amsel	https://photos.example/floor-directory-a-school-library-9450	airport-signage
+block	33245991	Image	Call-number range sign, a school library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-school-library-3016	airport-signage
+block	33248432	Image	Stack-end sign, a university law library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-university-law-library-8562	airport-signage
+block	33251932	Image	Floor directory, a university law library	available	ruth-amsel	https://photos.example/floor-directory-a-university-law-library-3286	airport-signage
+block	33254413	Image	Pictogram set, Helsinki Oodi	available	yuki-tanabe	https://photos.example/pictogram-set-helsinki-oodi-1919	airport-signage
+block	33257669	Image	Stack-end sign, a university law library	available	yuki-tanabe	https://photos.example/stack-end-sign-a-university-law-library-8796	airport-signage
+block	33259675	Image	Pictogram set, Helsinki Oodi	available	lin-cho	https://photos.example/pictogram-set-helsinki-oodi-6272	airport-signage
+block	33260749	Text	Note on call-number ranges	available	lin-cho		airport-signage
+block	33263938	Image	Floor directory, Seattle Central	available	lin-cho	https://photos.example/floor-directory-seattle-central-8656	airport-signage
+block	33264258	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://typeworks.example/wayfinding-standards-for-public-librarie-3766	airport-signage
+block	33265930	Text	Observation: patrons read the floor, not the walls.	available	marco-pell		airport-signage
+block	33268959	Image	Pictogram set, Helsinki Oodi	available	marco-pell	https://photos.example/pictogram-set-helsinki-oodi-6920	airport-signage
+block	33271738	Image	Stack-end sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/stack-end-sign-helsinki-oodi-4260	airport-signage
+block	33271952	Image	Call-number range sign, Calgary central	available	marco-pell	https://photos.example/call-number-range-sign-calgary-central-5760	airport-signage
+block	33272906	Image	Stack-end sign, Calgary central	available	lin-cho	https://photos.example/stack-end-sign-calgary-central-3203	airport-signage
+block	33275229	Link	Why libraries stopped using Dewey on signs	available	yuki-tanabe	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-3168	airport-signage
+block	33278499	Text	Note on call-number ranges	available	lin-cho		airport-signage
+block	33280167	Image	Pictogram set, Stuttgart city library	available	yuki-tanabe	https://photos.example/pictogram-set-stuttgart-city-library-3220	airport-signage
+block	33283204	Text	Visit notes	available	marco-pell		airport-signage
+block	33284579	Image	Call-number range sign, Calgary central	available	yuki-tanabe	https://photos.example/call-number-range-sign-calgary-central-4918	airport-signage
+block	33287429	Text	Note on call-number ranges	available	marco-pell		airport-signage
+block	33288322	Image	Call-number range sign, Seattle Central	available	yuki-tanabe	https://photos.example/call-number-range-sign-seattle-central-1686	airport-signage
+block	33289412	Image	Call-number range sign, a Carnegie branch	available	lin-cho	https://photos.example/call-number-range-sign-a-carnegie-branch-4089	airport-signage
+block	33292618	Image	Stack-end sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/stack-end-sign-helsinki-oodi-2098	airport-signage
+block	33294918	Image	Pictogram set, Seattle Central	available	yuki-tanabe	https://photos.example/pictogram-set-seattle-central-1851	airport-signage
+block	33297931	Text	Observation: patrons read the floor, not the walls.	available	marco-pell		airport-signage
+block	33298777	Image	Stack-end sign, Helsinki Oodi	available	marco-pell	https://photos.example/stack-end-sign-helsinki-oodi-9973	airport-signage
+block	33301778	Image	Call-number range sign, Seattle Central	available	marco-pell	https://photos.example/call-number-range-sign-seattle-central-2209	airport-signage
+block	33305088	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://photos.example/call-number-range-sign-seattle-central-3722	airport-signage
+block	33305740	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://wayfinding.example/shelf-labels-and-the-shelf-reading-probl-5641	airport-signage
+block	33307026	Image	Call-number range sign, Seattle Central	available	ruth-amsel	https://photos.example/call-number-range-sign-seattle-central-9868	airport-signage
+block	33309297	Image	Call-number range sign, a school library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-school-library-4578	airport-signage
+block	33309657	Image	Floor directory, a university law library	available	yuki-tanabe	https://photos.example/floor-directory-a-university-law-library-2269	airport-signage
+block	33312519	Text	Note on call-number ranges	available	lin-cho		airport-signage
+block	33314360	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-5094	airport-signage
+block	33316339	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-1877	airport-signage
+block	33318145	Image	Call-number range sign, a Carnegie branch	available	ruth-amsel	https://photos.example/call-number-range-sign-a-carnegie-branch-2301	airport-signage
+block	33319558	Link	Accessible signage heights and contrast	available	lin-cho	https://wayfinding.example/accessible-signage-heights-and-contrast-6541	airport-signage
+block	33319896	Image	Floor directory, a university law library	available	marco-pell	https://photos.example/floor-directory-a-university-law-library-7359	airport-signage
+block	33320549	Image	Floor directory, Calgary central	available	marco-pell	https://photos.example/floor-directory-calgary-central-3847	airport-signage
+block	33321769	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-6499	airport-signage
+block	33324362	Image	Stack-end sign, Stuttgart city library	available	yuki-tanabe	https://photos.example/stack-end-sign-stuttgart-city-library-7736	airport-signage
+block	33324760	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-2487	airport-signage
+block	33327840	Image	Call-number range sign, Seattle Central	available	lin-cho	https://photos.example/call-number-range-sign-seattle-central-8762	airport-signage
+block	33331285	Image	Stack-end sign, Stuttgart city library	available	ruth-amsel	https://photos.example/stack-end-sign-stuttgart-city-library-2402	airport-signage
+block	33332618	Image	Call-number range sign, a school library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-school-library-2112	airport-signage
+block	33334477	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://wayfinding.example/wayfinding-standards-for-public-librarie-4561	airport-signage
+block	33337447	Image	Call-number range sign, a school library	available	marco-pell	https://photos.example/call-number-range-sign-a-school-library-8100	airport-signage
+block	33340420	Image	Call-number range sign, a Carnegie branch	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-carnegie-branch-6828	airport-signage
+block	33341649	Image	Call-number range sign, Seattle Central	available	lin-cho	https://photos.example/call-number-range-sign-seattle-central-2542	airport-signage
+block	33343119	Link	Bilingual library signage: a review	available	marco-pell	https://typeworks.example/bilingual-library-signage-a-review-2589	airport-signage
+block	33344913	Image	Floor directory, Seattle Central	available	lin-cho	https://photos.example/floor-directory-seattle-central-4225	airport-signage
+block	33344916	Image	Floor directory, Delft public library	available	marco-pell	https://photos.example/floor-directory-delft-public-library-6094	airport-signage
+block	33345189	Image	Pictogram set, a university law library	available	lin-cho	https://photos.example/pictogram-set-a-university-law-library-7870	reading-rooms
+block	33345578	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-2515	reading-rooms
+block	33347085	Image	Stack-end sign, Calgary central	available	marco-pell	https://photos.example/stack-end-sign-calgary-central-7286	reading-rooms
+block	33349280	Text	Visit notes	available	marco-pell		reading-rooms
+block	33350054	Image	Floor directory, a school library	available	marco-pell	https://photos.example/floor-directory-a-school-library-6051	reading-rooms
+block	33351870	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast-7155	reading-rooms
+block	33354144	Text	Signage audit checklist	available	yuki-tanabe		reading-rooms
+block	33354318	Image	Floor directory, Seattle Central	available	ruth-amsel	https://photos.example/floor-directory-seattle-central-5452	reading-rooms
+block	33354750	Image	Pictogram set, a university law library	available	marco-pell	https://photos.example/pictogram-set-a-university-law-library-4703	reading-rooms
+block	33354805	Image	Floor directory, Helsinki Oodi	available	marco-pell	https://photos.example/floor-directory-helsinki-oodi-7753	reading-rooms
+block	33357411	Image	Call-number range sign, a school library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-school-library-5535	reading-rooms
+block	33360161	Link	Case study: re-signing a 1960s library	available	lin-cho	https://wayfinding.example/case-study-re-signing-a-1960s-library-3989	reading-rooms
+block	33361905	Link	Wayfinding standards for public libraries (guide)	available	marco-pell	https://wayfinding.example/wayfinding-standards-for-public-librarie-1052	reading-rooms
+block	33362587	Link	Case study: re-signing a 1960s library	available	marco-pell	https://wayfinding.example/case-study-re-signing-a-1960s-library-2601	reading-rooms
+block	33365254	Link	Shelf labels and the shelf-reading problem	available	ruth-amsel	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-6008	reading-rooms
+block	33368459	Text	Note on call-number ranges	available	lin-cho		reading-rooms
+block	33369779	Text	Signage audit checklist	available	ruth-amsel		reading-rooms
+block	33369813	Image	Stack-end sign, a Carnegie branch	available	marco-pell	https://photos.example/stack-end-sign-a-carnegie-branch-6477	reading-rooms
+block	33370132	Link	Bilingual library signage: a review	available	yuki-tanabe	https://typeworks.example/bilingual-library-signage-a-review-7987	reading-rooms
+block	33370323	Image	Floor directory, Seattle Central	available	marco-pell	https://photos.example/floor-directory-seattle-central-1706	reading-rooms
+block	33373049	Image	Call-number range sign, Helsinki Oodi	available	marco-pell	https://photos.example/call-number-range-sign-helsinki-oodi-5963	reading-rooms
+block	33375065	Image	Pictogram set, Calgary central	available	yuki-tanabe	https://photos.example/pictogram-set-calgary-central-5525	reading-rooms
+block	33377023	Image	Stack-end sign, Delft public library	available	yuki-tanabe	https://photos.example/stack-end-sign-delft-public-library-8637	reading-rooms
+block	33377423	Image	Pictogram set, Seattle Central	available	marco-pell	https://photos.example/pictogram-set-seattle-central-1831	reading-rooms
+block	33378206	Link	Why libraries stopped using Dewey on signs	available	ruth-amsel	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-5267	reading-rooms
+block	33381575	Image	Floor directory, Delft public library	available	yuki-tanabe	https://photos.example/floor-directory-delft-public-library-7145	reading-rooms
+block	33383644	Link	Wayfinding standards for public libraries (guide)	available	lin-cho	https://typeworks.example/wayfinding-standards-for-public-librarie-7395	reading-rooms
+block	33384297	Link	A pictogram system for library services	available	yuki-tanabe	https://wayfinding.example/a-pictogram-system-for-library-services-3426	reading-rooms
+block	33387649	Image	Stack-end sign, Stuttgart city library	available	yuki-tanabe	https://photos.example/stack-end-sign-stuttgart-city-library-6710	reading-rooms
+block	33389498	Image	Call-number range sign, a university law library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-university-law--8727	reading-rooms
+block	33392587	Image	Call-number range sign, a Carnegie branch	available	ruth-amsel	https://photos.example/call-number-range-sign-a-carnegie-branch-8829	reading-rooms
+block	33394056	Image	Call-number range sign, Stuttgart city library	available	lin-cho	https://photos.example/call-number-range-sign-stuttgart-city-li-5237	reading-rooms
+block	33396930	Link	Wayfinding standards for public libraries (guide)	available	yuki-tanabe	https://wayfinding.example/wayfinding-standards-for-public-librarie-4746	reading-rooms
+block	33400335	Image	Pictogram set, Delft public library	available	yuki-tanabe	https://photos.example/pictogram-set-delft-public-library-2750	reading-rooms
+block	33401547	Image	Stack-end sign, a school library	available	marco-pell	https://photos.example/stack-end-sign-a-school-library-6106	reading-rooms
+block	33402054	Image	Stack-end sign, a school library	available	marco-pell	https://photos.example/stack-end-sign-a-school-library-7180	reading-rooms
+block	33403402	Image	Pictogram set, Calgary central	available	marco-pell	https://photos.example/pictogram-set-calgary-central-8806	reading-rooms
+block	33406268	Image	Floor directory, Stuttgart city library	available	lin-cho	https://photos.example/floor-directory-stuttgart-city-library-9823	reading-rooms
+block	33408268	Link	Case study: re-signing a 1960s library	available	lin-cho	https://wayfinding.example/case-study-re-signing-a-1960s-library-7041	reading-rooms
+block	33410619	Image	Pictogram set, Stuttgart city library	available	yuki-tanabe	https://photos.example/pictogram-set-stuttgart-city-library-9664	reading-rooms
+block	33411909	Image	Floor directory, a university law library	available	ruth-amsel	https://photos.example/floor-directory-a-university-law-library-5066	reading-rooms
+block	33413569	Link	Case study: re-signing a 1960s library	available	ruth-amsel	https://typeworks.example/case-study-re-signing-a-1960s-library-7232	reading-rooms
+block	33416168	Image	Pictogram set, Stuttgart city library	available	yuki-tanabe	https://photos.example/pictogram-set-stuttgart-city-library-9899	reading-rooms
+block	33416223	Image	Stack-end sign, Stuttgart city library	available	lin-cho	https://photos.example/stack-end-sign-stuttgart-city-library-2337	reading-rooms
+block	33416510	Link	Accessible signage heights and contrast	available	ruth-amsel	https://wayfinding.example/accessible-signage-heights-and-contrast-5603	reading-rooms
+block	33418325	Image	Call-number range sign, Delft public library	available	ruth-amsel	https://photos.example/call-number-range-sign-delft-public-libr-5507	reading-rooms
+block	33419034	Link	Accessible signage heights and contrast	available	lin-cho	https://typeworks.example/accessible-signage-heights-and-contrast-9457	reading-rooms
+block	33419329	Link	Bilingual library signage: a review	available	lin-cho	https://wayfinding.example/bilingual-library-signage-a-review-5497	reading-rooms
+block	33420660	Text	Visit notes	available	lin-cho		reading-rooms
+block	33421179	Image	Call-number range sign, Delft public library	available	lin-cho	https://photos.example/call-number-range-sign-delft-public-libr-9834	reading-rooms
+block	33421799	Image	Pictogram set, Stuttgart city library	available	marco-pell	https://photos.example/pictogram-set-stuttgart-city-library-5525	reading-rooms
+block	33422618	Image	Call-number range sign, Calgary central	available	lin-cho	https://photos.example/call-number-range-sign-calgary-central-8067	reading-rooms
+block	33424736	Image	Call-number range sign, Calgary central	available	marco-pell	https://photos.example/call-number-range-sign-calgary-central-8978	card-catalogs
+block	33427542	Image	Call-number range sign, a university law library	available	yuki-tanabe	https://photos.example/call-number-range-sign-a-university-law--4325	card-catalogs
+block	33427895	Link	Bilingual library signage: a review	available	marco-pell	https://wayfinding.example/bilingual-library-signage-a-review-3841	card-catalogs
+block	33428476	Image	Pictogram set, Delft public library	available	marco-pell	https://photos.example/pictogram-set-delft-public-library-1215	card-catalogs
+block	33428736	Image	Stack-end sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/stack-end-sign-helsinki-oodi-6974	card-catalogs
+block	33430002	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://wayfinding.example/wayfinding-standards-for-public-librarie-5771	card-catalogs
+block	33432097	Image	Floor directory, a Carnegie branch	available	yuki-tanabe	https://photos.example/floor-directory-a-carnegie-branch-9859	card-catalogs
+block	33434767	Image	Stack-end sign, Helsinki Oodi	available	yuki-tanabe	https://photos.example/stack-end-sign-helsinki-oodi-9927	card-catalogs
+block	33436334	Image	Floor directory, a Carnegie branch	available	lin-cho	https://photos.example/floor-directory-a-carnegie-branch-3010	card-catalogs
+block	33436940	Image	Floor directory, Helsinki Oodi	available	yuki-tanabe	https://photos.example/floor-directory-helsinki-oodi-3898	card-catalogs
+block	33437128	Image	Call-number range sign, Delft public library	available	marco-pell	https://photos.example/call-number-range-sign-delft-public-libr-1993	card-catalogs
+block	33437928	Link	Bilingual library signage: a review	available	lin-cho	https://wayfinding.example/bilingual-library-signage-a-review-9146	card-catalogs
+block	33440733	Image	Stack-end sign, Stuttgart city library	available	lin-cho	https://photos.example/stack-end-sign-stuttgart-city-library-2767	card-catalogs
+block	33443056	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-7909	card-catalogs
+block	33443274	Image	Call-number range sign, Calgary central	available	marco-pell	https://photos.example/call-number-range-sign-calgary-central-6763	card-catalogs
+block	33446646	Image	Floor directory, Seattle Central	available	marco-pell	https://photos.example/floor-directory-seattle-central-2453	card-catalogs
+block	33448150	Image	Floor directory, a university law library	available	marco-pell	https://photos.example/floor-directory-a-university-law-library-3239	card-catalogs
+block	33451506	Image	Stack-end sign, a university law library	available	ruth-amsel	https://photos.example/stack-end-sign-a-university-law-library-4211	card-catalogs
+block	33452288	Link	Case study: re-signing a 1960s library	available	lin-cho	https://typeworks.example/case-study-re-signing-a-1960s-library-9836	card-catalogs
+block	33455574	Text	Visit notes	available	ruth-amsel		card-catalogs
+block	33457311	Image	Floor directory, Calgary central	available	marco-pell	https://photos.example/floor-directory-calgary-central-8906	card-catalogs
+block	33457356	Link	Shelf labels and the shelf-reading problem	available	yuki-tanabe	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-9485	card-catalogs
+block	33458135	Text	Visit notes	available	marco-pell		card-catalogs
+block	33458404	Image	Pictogram set, Seattle Central	available	marco-pell	https://photos.example/pictogram-set-seattle-central-4170	card-catalogs
+block	33460430	Image	Call-number range sign, Stuttgart city library	available	lin-cho	https://photos.example/call-number-range-sign-stuttgart-city-li-1611	card-catalogs
+block	33463808	Link	Wayfinding standards for public libraries (guide)	available	ruth-amsel	https://typeworks.example/wayfinding-standards-for-public-librarie-5106	card-catalogs
+block	33464365	Image	Floor directory, a university law library	available	lin-cho	https://photos.example/floor-directory-a-university-law-library-6917	card-catalogs
+block	33464851	Image	Pictogram set, Helsinki Oodi	available	ruth-amsel	https://photos.example/pictogram-set-helsinki-oodi-5474	card-catalogs
+block	33466963	Image	Call-number range sign, a school library	available	lin-cho	https://photos.example/call-number-range-sign-a-school-library-9431	card-catalogs
+block	33470280	Link	Accessible signage heights and contrast	available	ruth-amsel	https://typeworks.example/accessible-signage-heights-and-contrast-8622	card-catalogs
+block	33470954	Link	Shelf labels and the shelf-reading problem	available	marco-pell	https://typeworks.example/shelf-labels-and-the-shelf-reading-probl-5728	card-catalogs
+block	33472359	Link	Case study: re-signing a 1960s library	available	marco-pell	https://wayfinding.example/case-study-re-signing-a-1960s-library-9613	card-catalogs
+block	33475527	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://typeworks.example/why-libraries-stopped-using-dewey-on-sig-5179	card-catalogs
+block	33476591	Image	Floor directory, Delft public library	available	ruth-amsel	https://photos.example/floor-directory-delft-public-library-2924	card-catalogs
+block	33479037	Link	Why libraries stopped using Dewey on signs	available	lin-cho	https://wayfinding.example/why-libraries-stopped-using-dewey-on-sig-2524	card-catalogs
+block	33479448	Image	Stack-end sign, Stuttgart city library	available	lin-cho	https://photos.example/stack-end-sign-stuttgart-city-library-4814	card-catalogs
+block	37775563	Text	Marchetti on archives	available	june-ro		archive-theory,counter-archives,quotes-on-memory,archives-power,notes-to-self-pl,exhibition-research-2025
+block	37776526	Text	archive = argument	available	mira-voss		counter-archives,library-as-infrastructure
+block	37778345	Image	The Keeping Room, p. 112	available	ada-kerr	https://photos.example/ada/keeping-room-112	archive-theory
+block	37780931	Image	Archive boxes on rolling shelves	available	ada-kerr	https://photos.example/archive-boxes-on-rolling-shelves-2684	archive-theory
+block	37783089	Text	reading	available	ada-kerr		archive-theory
+block	37784365	Text	line	available	ada-kerr		archive-theory
+block	37785490	Text	line	available	ada-kerr		archive-theory
+block	37785638	Image	Archive boxes on rolling shelves	available	ada-kerr	https://photos.example/archive-boxes-on-rolling-shelves-4148	archive-theory
+block	37786942	Link	Community archiving toolkit	available	ada-kerr	https://libraryworld.example/community-archiving-toolkit-1588	archive-theory
+block	37790130	Link	Notes on the archival turn	available	ada-kerr	https://libraryworld.example/notes-on-the-archival-turn-9964	archive-theory
+block	37792122	Text	reading	available	ada-kerr		archive-theory
+block	37792683	Text	line	available	ada-kerr		archive-theory
+block	37793902	Text	reading	available	ada-kerr		archive-theory
+block	37795686	Image	Accession register	available	ada-kerr	https://photos.example/accession-register-3971	archive-theory
+block	37798496	Text	quote	available	ada-kerr		archive-theory
+block	37801536	Image	Accession register	available	ada-kerr	https://photos.example/accession-register-6322	archive-theory
+block	37802404	Image	Reading room rules sign	available	ada-kerr	https://photos.example/reading-room-rules-sign-5579	archive-theory
+block	37805277	Image	Archive boxes on rolling shelves	available	ada-kerr	https://photos.example/archive-boxes-on-rolling-shelves-4595	archive-theory
+block	37808333	Text	reading	available	ada-kerr		archive-theory
+block	37810897	Link	Appraisal theory, briefly	available	ada-kerr	https://libraryworld.example/appraisal-theory-briefly-4053	archive-theory
+block	37813114	Link	Oral history best practice	available	ada-kerr	https://archivejournal.example/oral-history-best-practice-4161	archive-theory
+block	37813542	Link	The archive and the algorithm	available	ada-kerr	https://archivejournal.example/the-archive-and-the-algorithm-7764	archive-theory
+block	37816188	Link	The archive and the algorithm	available	ada-kerr	https://archivejournal.example/the-archive-and-the-algorithm-3555	archive-theory
+block	37818781	Text	line	available	ada-kerr		archive-theory
+block	37819290	Link	Notes on the archival turn	available	ada-kerr	https://archivejournal.example/notes-on-the-archival-turn-3161	archive-theory
+block	37820458	Text	quote	available	ada-kerr		archive-theory
+block	37820557	Link	Notes on the archival turn	available	ada-kerr	https://archivejournal.example/notes-on-the-archival-turn-5200	archive-theory
+block	37821236	Text	note	available	ada-kerr		archive-theory
+block	37822874	Image	Archive boxes on rolling shelves	available	ada-kerr	https://photos.example/archive-boxes-on-rolling-shelves-7712	archive-theory
+block	37824799	Image	Card index drawer	available	ada-kerr	https://photos.example/card-index-drawer-6230	archive-theory
+block	37825109	Text	quote	available	ada-kerr		archive-theory
+block	37828373	Image	Card index drawer	available	ada-kerr	https://photos.example/card-index-drawer-2272	archive-theory
+block	37829365	Image	Accession register	available	ada-kerr	https://photos.example/accession-register-1700	archive-theory
+block	37830663	Link	Oral history best practice	available	ada-kerr	https://archivejournal.example/oral-history-best-practice-9342	archive-theory
+block	37833742	Link	Community archiving toolkit	available	ada-kerr	https://archivejournal.example/community-archiving-toolkit-4594	archive-theory
+block	37835191	Link	The archive and the algorithm	available	ada-kerr	https://libraryworld.example/the-archive-and-the-algorithm-6399	archive-theory
+block	37837493	Image	Archive boxes on rolling shelves	available	ada-kerr	https://photos.example/archive-boxes-on-rolling-shelves-6492	archive-theory
+block	37837726	Link	Notes on the archival turn	available	ada-kerr	https://libraryworld.example/notes-on-the-archival-turn-2694	archive-theory
+block	37841189	Link	Who owns the colonial record?	available	ada-kerr	https://libraryworld.example/who-owns-the-colonial-record--1890	archive-theory
+block	37842539	Text	line	available	ada-kerr		archive-theory
+block	37845580	Text	quote	available	ada-kerr		archive-theory
+block	37848328	Image	Archive boxes on rolling shelves	available	ada-kerr	https://photos.example/archive-boxes-on-rolling-shelves-5648	archive-theory
+block	37850163	Text	reading	available	ada-kerr		archive-theory
+block	37852185	Text	reading	available	ada-kerr		archive-theory
+block	37854026	Text	reading	available	ada-kerr		archive-theory
+block	37856924	Image	Reading room rules sign	available	ada-kerr	https://photos.example/reading-room-rules-sign-1831	archive-theory
+block	37860213	Link	Weeding: how libraries discard	available	ada-kerr	https://libraryworld.example/weeding-how-libraries-discard-6256	archive-theory
+block	37862041	Text	reading	available	ada-kerr		archive-theory
+block	37865172	Link	Community archiving toolkit	available	ada-kerr	https://libraryworld.example/community-archiving-toolkit-1622	archive-theory
+block	37868444	Image	Reading room rules sign	available	ada-kerr	https://photos.example/reading-room-rules-sign-9834	archive-theory
+block	37869808	Link	Oral history best practice	available	ada-kerr	https://archivejournal.example/oral-history-best-practice-6255	archive-theory
+block	37871220	Text	reading	available	ada-kerr		archive-theory
+block	37873447	Image	Card index drawer	available	ada-kerr	https://photos.example/card-index-drawer-4752	archive-theory
+block	37874470	Link	Notes on the archival turn	available	ada-kerr	https://archivejournal.example/notes-on-the-archival-turn-1483	archive-theory
+block	37876528	Link	Weeding: how libraries discard	available	ada-kerr	https://archivejournal.example/weeding-how-libraries-discard-6486	archive-theory
+block	37877943	Text	note	available	ada-kerr		archive-theory
+block	37881234	Text	quote	available	ada-kerr		archive-theory
+block	37883319	Link	Notes on the archival turn	available	ada-kerr	https://archivejournal.example/notes-on-the-archival-turn-7947	archive-theory
+block	37883500	Link	Who owns the colonial record?	available	ada-kerr	https://libraryworld.example/who-owns-the-colonial-record--8365	archive-theory
+block	37885099	Text	line	available	ada-kerr		archive-theory
+block	37888558	Link	Community archiving toolkit	available	ada-kerr	https://archivejournal.example/community-archiving-toolkit-9844	archive-theory
+block	37888572	Text	line	available	ada-kerr		archive-theory
+block	37888584	Text	note	available	ada-kerr		archive-theory
+block	37889770	Link	Notes on the archival turn	available	ada-kerr	https://archivejournal.example/notes-on-the-archival-turn-9229	archive-theory
+block	37893073	Link	Appraisal theory, briefly	available	ada-kerr	https://archivejournal.example/appraisal-theory-briefly-2993	archive-theory
+block	37894702	Text	note	available	ada-kerr		archive-theory
+block	37895828	Image	Reading room rules sign	available	ada-kerr	https://photos.example/reading-room-rules-sign-8347	archive-theory
+block	37898798	Text	line	available	ada-kerr		archive-theory
+block	37898855	Link	Weeding: how libraries discard	available	ada-kerr	https://libraryworld.example/weeding-how-libraries-discard-5616	archive-theory
+block	37899171	Link	Who owns the colonial record?	available	ada-kerr	https://archivejournal.example/who-owns-the-colonial-record--3564	archive-theory
+block	37902133	Link	The archive and the algorithm	available	ada-kerr	https://libraryworld.example/the-archive-and-the-algorithm-2120	archive-theory
+block	37905051	Image	Accession register	available	ada-kerr	https://photos.example/accession-register-6312	archive-theory
+block	37905921	Attachment	Finding aid	available	ada-kerr		archive-theory
+block	37907036	Image	Accession register	available	ada-kerr	https://photos.example/accession-register-4640	archive-theory
+block	37910094	Link	Who owns the colonial record?	available	ada-kerr	https://archivejournal.example/who-owns-the-colonial-record--7777	archive-theory
+block	37912647	Attachment	Retention schedule	available	ada-kerr		archive-theory
+block	37915969	Image	Archive boxes on rolling shelves	available	ada-kerr	https://photos.example/archive-boxes-on-rolling-shelves-1112	archive-theory
+block	37916522	Image	Accession register	available	ada-kerr	https://photos.example/accession-register-4341	archive-theory
+block	37918710	Link	Notes on the archival turn	available	ada-kerr	https://libraryworld.example/notes-on-the-archival-turn-2390	archive-theory
+block	37919082	Text	quote	available	ada-kerr		archive-theory
+block	37920079	Image	Card index drawer	available	ada-kerr	https://photos.example/card-index-drawer-7013	archive-theory
+block	37920512	Image	Archive boxes on rolling shelves	available	ada-kerr	https://photos.example/archive-boxes-on-rolling-shelves-2297	archive-theory
+block	37922595	Image	Accession register	available	ada-kerr	https://photos.example/accession-register-5386	archive-theory
+block	37924718	Link	Notes on the archival turn	available	ada-kerr	https://libraryworld.example/notes-on-the-archival-turn-3622	archive-theory
+block	37928031	Link	Oral history best practice	available	ada-kerr	https://archivejournal.example/oral-history-best-practice-5141	archive-theory
+block	37928091	Text	reading	available	ada-kerr		archive-theory
+block	37930958	Link	Who owns the colonial record?	available	ada-kerr	https://archivejournal.example/who-owns-the-colonial-record--4544	archive-theory
+block	37933934	Link	Appraisal theory, briefly	available	ada-kerr	https://archivejournal.example/appraisal-theory-briefly-5867	archive-theory
+block	37934659	Text	note	available	ada-kerr		archive-theory
+block	37937535	Text	quote	available	ada-kerr		archive-theory
+block	37940793	Text	note	available	ada-kerr		archive-theory
+block	37944275	Link	Oral history best practice	available	ada-kerr	https://archivejournal.example/oral-history-best-practice-7913	archive-theory
+block	37947580	Link	Appraisal theory, briefly	available	ada-kerr	https://libraryworld.example/appraisal-theory-briefly-5816	archive-theory
+block	37949710	Text	reading	available	sam-iwu		counter-archives
+block	37952407	Link	Weeding: how libraries discard	available	sam-iwu	https://libraryworld.example/weeding-how-libraries-discard-1427	counter-archives
+block	37955258	Text	reading	available	sam-iwu		counter-archives
+block	37957951	Text	quote	available	sam-iwu		counter-archives
+block	37959821	Attachment	Finding aid	available	sam-iwu		counter-archives
+block	37960765	Link	Appraisal theory, briefly	available	sam-iwu	https://archivejournal.example/appraisal-theory-briefly-3327	counter-archives
+block	37964230	Image	Archive boxes on rolling shelves	available	sam-iwu	https://photos.example/archive-boxes-on-rolling-shelves-7935	counter-archives
+block	37967095	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-4368	counter-archives
+block	37968020	Image	Archive boxes on rolling shelves	available	sam-iwu	https://photos.example/archive-boxes-on-rolling-shelves-8697	counter-archives
+block	37969816	Text	note	available	sam-iwu		counter-archives
+block	37970690	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-2558	counter-archives
+block	37970750	Text	quote	available	sam-iwu		counter-archives
+block	37972822	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-8694	counter-archives
+block	37973628	Text	note	available	sam-iwu		counter-archives
+block	37974473	Attachment	Finding aid	available	sam-iwu		counter-archives
+block	37977019	Link	Community archiving toolkit	available	sam-iwu	https://archivejournal.example/community-archiving-toolkit-2557	counter-archives
+block	37977077	Text	reading	available	sam-iwu		counter-archives
+block	37980435	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-9791	counter-archives
+block	37982083	Text	line	available	sam-iwu		counter-archives
+block	37984593	Text	note	available	sam-iwu		counter-archives
+block	37986577	Text	reading	available	sam-iwu		counter-archives
+block	37989455	Text	note	available	sam-iwu		counter-archives
+block	37989673	Image	Reading room rules sign	available	sam-iwu	https://photos.example/reading-room-rules-sign-2825	counter-archives
+block	37991340	Image	Reading room rules sign	available	sam-iwu	https://photos.example/reading-room-rules-sign-6160	counter-archives
+block	37992900	Text	quote	available	sam-iwu		counter-archives
+block	37993767	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-3591	counter-archives
+block	37993960	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-7791	counter-archives
+block	37995428	Text	line	available	sam-iwu		counter-archives
+block	37996446	Link	Who owns the colonial record?	available	sam-iwu	https://archivejournal.example/who-owns-the-colonial-record--4076	counter-archives
+block	37998490	Text	note	available	sam-iwu		counter-archives
+block	38001021	Text	line	available	sam-iwu		counter-archives
+block	38003380	Image	Reading room rules sign	available	sam-iwu	https://photos.example/reading-room-rules-sign-1470	counter-archives
+block	38006557	Text	quote	available	sam-iwu		counter-archives
+block	38006726	Link	Notes on the archival turn	available	sam-iwu	https://libraryworld.example/notes-on-the-archival-turn-7138	counter-archives
+block	38009805	Link	Notes on the archival turn	available	sam-iwu	https://archivejournal.example/notes-on-the-archival-turn-3783	counter-archives
+block	38013242	Link	Oral history best practice	available	sam-iwu	https://libraryworld.example/oral-history-best-practice-1306	counter-archives
+block	38015123	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-2296	counter-archives
+block	38016770	Attachment	Retention schedule	available	sam-iwu		counter-archives
+block	38018239	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-8415	counter-archives
+block	38019907	Link	Oral history best practice	available	sam-iwu	https://libraryworld.example/oral-history-best-practice-3161	counter-archives
+block	38020053	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-7861	counter-archives
+block	38022304	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-7934	counter-archives
+block	38024879	Image	Card index drawer	available	sam-iwu	https://photos.example/card-index-drawer-1422	counter-archives
+block	38027182	Link	Appraisal theory, briefly	available	june-ro	https://libraryworld.example/appraisal-theory-briefly-7753	quotes-on-memory
+block	38030076	Link	Appraisal theory, briefly	available	june-ro	https://archivejournal.example/appraisal-theory-briefly-4291	quotes-on-memory
+block	38031435	Text	reading	available	june-ro		quotes-on-memory
+block	38033340	Link	The archive and the algorithm	available	june-ro	https://archivejournal.example/the-archive-and-the-algorithm-2828	quotes-on-memory
+block	38033868	Image	Accession register	available	june-ro	https://photos.example/accession-register-3680	quotes-on-memory
+block	38036333	Text	reading	available	june-ro		quotes-on-memory
+block	38036855	Text	quote	available	june-ro		quotes-on-memory
+block	38040251	Link	Weeding: how libraries discard	available	june-ro	https://libraryworld.example/weeding-how-libraries-discard-2744	quotes-on-memory
+block	38043333	Image	Archive boxes on rolling shelves	available	june-ro	https://photos.example/archive-boxes-on-rolling-shelves-1323	quotes-on-memory
+block	38045862	Link	Notes on the archival turn	available	june-ro	https://libraryworld.example/notes-on-the-archival-turn-4645	quotes-on-memory
+block	38048961	Attachment	Retention schedule	available	june-ro		quotes-on-memory
+block	38052182	Image	Reading room rules sign	available	june-ro	https://photos.example/reading-room-rules-sign-3618	quotes-on-memory
+block	38053557	Link	Weeding: how libraries discard	available	june-ro	https://libraryworld.example/weeding-how-libraries-discard-9110	quotes-on-memory
+block	38054242	Image	Reading room rules sign	available	june-ro	https://photos.example/reading-room-rules-sign-7511	quotes-on-memory
+block	38056347	Text	quote	available	june-ro		quotes-on-memory
+block	38058312	Text	line	available	june-ro		quotes-on-memory
+block	38060519	Text	quote	available	june-ro		quotes-on-memory
+block	38061715	Link	Weeding: how libraries discard	available	june-ro	https://libraryworld.example/weeding-how-libraries-discard-1191	quotes-on-memory
+block	38064999	Link	Weeding: how libraries discard	available	june-ro	https://libraryworld.example/weeding-how-libraries-discard-7283	quotes-on-memory
+block	38067482	Link	Weeding: how libraries discard	available	june-ro	https://libraryworld.example/weeding-how-libraries-discard-9322	quotes-on-memory
+block	38067852	Link	Community archiving toolkit	available	june-ro	https://libraryworld.example/community-archiving-toolkit-7692	quotes-on-memory
+block	38069319	Image	Reading room rules sign	available	june-ro	https://photos.example/reading-room-rules-sign-4365	quotes-on-memory
+block	38069970	Image	Archive boxes on rolling shelves	available	june-ro	https://photos.example/archive-boxes-on-rolling-shelves-8282	quotes-on-memory
+block	38071815	Link	Community archiving toolkit	available	june-ro	https://archivejournal.example/community-archiving-toolkit-2489	quotes-on-memory
+block	38075314	Text	reading	available	june-ro		quotes-on-memory
+block	38078806	Link	Oral history best practice	available	june-ro	https://archivejournal.example/oral-history-best-practice-1933	quotes-on-memory
+block	38079958	Text	note	available	june-ro		quotes-on-memory
+block	38082486	Link	Who owns the colonial record?	available	june-ro	https://archivejournal.example/who-owns-the-colonial-record--9882	quotes-on-memory
+block	38084014	Text	note	available	june-ro		quotes-on-memory
+block	38086687	Attachment	Retention schedule	available	june-ro		quotes-on-memory
+block	38086966	Text	note	available	tariq-bello		archives-power
+block	38089294	Image	Reading room rules sign	available	tariq-bello	https://photos.example/reading-room-rules-sign-6961	archives-power
+block	38091759	Image	Archive boxes on rolling shelves	available	tariq-bello	https://photos.example/archive-boxes-on-rolling-shelves-1372	archives-power
+block	38094953	Link	Community archiving toolkit	available	tariq-bello	https://archivejournal.example/community-archiving-toolkit-1661	archives-power
+block	38096003	Link	The archive and the algorithm	available	tariq-bello	https://libraryworld.example/the-archive-and-the-algorithm-5927	archives-power
+block	38099250	Image	Reading room rules sign	available	tariq-bello	https://photos.example/reading-room-rules-sign-4081	archives-power
+block	38100759	Link	Oral history best practice	available	tariq-bello	https://libraryworld.example/oral-history-best-practice-7836	archives-power
+block	38103484	Text	line	available	tariq-bello		archives-power
+block	38106144	Link	Community archiving toolkit	available	tariq-bello	https://archivejournal.example/community-archiving-toolkit-9804	archives-power
+block	38106605	Link	Who owns the colonial record?	available	tariq-bello	https://archivejournal.example/who-owns-the-colonial-record--6992	archives-power
+block	38109758	Link	The archive and the algorithm	available	tariq-bello	https://libraryworld.example/the-archive-and-the-algorithm-2295	archives-power
+block	38110613	Link	Appraisal theory, briefly	available	tariq-bello	https://archivejournal.example/appraisal-theory-briefly-9571	archives-power
+block	38111628	Link	Weeding: how libraries discard	available	tariq-bello	https://archivejournal.example/weeding-how-libraries-discard-9012	archives-power
+block	38111893	Link	Who owns the colonial record?	available	tariq-bello	https://libraryworld.example/who-owns-the-colonial-record--3099	archives-power
+block	38114770	Link	The archive and the algorithm	available	tariq-bello	https://archivejournal.example/the-archive-and-the-algorithm-2644	archives-power
+block	38117712	Link	Oral history best practice	available	tariq-bello	https://libraryworld.example/oral-history-best-practice-5889	archives-power
+block	38119054	Attachment	Finding aid	available	tariq-bello		archives-power
+block	38121279	Link	Weeding: how libraries discard	available	tariq-bello	https://archivejournal.example/weeding-how-libraries-discard-6360	archives-power
+block	38121811	Link	Notes on the archival turn	available	tariq-bello	https://archivejournal.example/notes-on-the-archival-turn-1327	archives-power
+block	38123805	Text	reading	available	tariq-bello		archives-power
+block	38126412	Link	Oral history best practice	available	tariq-bello	https://archivejournal.example/oral-history-best-practice-2107	archives-power
+block	38128690	Text	note	available	tariq-bello		archives-power
+block	38130427	Link	Community archiving toolkit	available	tariq-bello	https://libraryworld.example/community-archiving-toolkit-9971	archives-power
+block	38133584	Link	Appraisal theory, briefly	available	tariq-bello	https://archivejournal.example/appraisal-theory-briefly-1140	archives-power
+block	38135560	Link	The archive and the algorithm	available	tariq-bello	https://archivejournal.example/the-archive-and-the-algorithm-4299	archives-power
+block	38138380	Text	quote	available	tariq-bello		archives-power
+block	38140371	Link	Who owns the colonial record?	available	tariq-bello	https://libraryworld.example/who-owns-the-colonial-record--7807	archives-power
+block	38142230	Text	line	available	tariq-bello		archives-power
+block	38143487	Link	Community archiving toolkit	available	tariq-bello	https://libraryworld.example/community-archiving-toolkit-9217	archives-power
+block	38144656	Link	Community archiving toolkit	available	tariq-bello	https://archivejournal.example/community-archiving-toolkit-1828	archives-power
+block	38146661	Image	Reading room rules sign	available	tariq-bello	https://photos.example/reading-room-rules-sign-9478	archives-power
+block	38147463	Link	Weeding: how libraries discard	available	tariq-bello	https://archivejournal.example/weeding-how-libraries-discard-3297	archives-power
+block	38150095	Attachment	Retention schedule	available	tariq-bello		archives-power
+block	38150761	Text	quote	available	tariq-bello		archives-power
+block	38151664	Text	note	available	tariq-bello		archives-power
+block	38153903	Attachment	Finding aid	available	tariq-bello		archives-power
+block	38157187	Link	Who owns the colonial record?	available	tariq-bello	https://libraryworld.example/who-owns-the-colonial-record--3555	archives-power
+block	38159191	Link	Notes on the archival turn	available	tariq-bello	https://libraryworld.example/notes-on-the-archival-turn-8378	archives-power
+block	38160092	Link	Who owns the colonial record?	available	tariq-bello	https://archivejournal.example/who-owns-the-colonial-record--3684	archives-power
+block	38163005	Link	Notes on the archival turn	available	tariq-bello	https://libraryworld.example/notes-on-the-archival-turn-3797	archives-power
+block	38163702	Text	line	available	tariq-bello		archives-power
+block	38165248	Image	Archive boxes on rolling shelves	available	tariq-bello	https://photos.example/archive-boxes-on-rolling-shelves-5952	archives-power
+block	38168002	Image	Archive boxes on rolling shelves	available	tariq-bello	https://photos.example/archive-boxes-on-rolling-shelves-3245	archives-power
+block	38171232	Text	line	available	tariq-bello		archives-power
+block	38171327	Text	line	available	tariq-bello		archives-power
+block	38172572	Text	quote	available	tariq-bello		archives-power
+block	38174438	Text	reading	available	tariq-bello		archives-power
+block	38177875	Text	quote	available	tariq-bello		archives-power
+block	38178092	Link	Notes on the archival turn	available	tariq-bello	https://libraryworld.example/notes-on-the-archival-turn-2542	archives-power
+block	38180407	Link	Appraisal theory, briefly	available	tariq-bello	https://archivejournal.example/appraisal-theory-briefly-1816	archives-power
+block	38182270	Image	Archive boxes on rolling shelves	available	tariq-bello	https://photos.example/archive-boxes-on-rolling-shelves-1284	archives-power
+block	38182651	Image	Accession register	available	tariq-bello	https://photos.example/accession-register-3045	archives-power
+block	38182735	Image	Archive boxes on rolling shelves	available	tariq-bello	https://photos.example/archive-boxes-on-rolling-shelves-3272	archives-power
+block	38184749	Image	Accession register	available	tariq-bello	https://photos.example/accession-register-5715	archives-power
+block	38185647	Text	quote	available	tariq-bello		archives-power
+block	38186637	Image	Reading room rules sign	available	tariq-bello	https://photos.example/reading-room-rules-sign-2098	archives-power
+block	38188694	Text	note	available	tariq-bello		archives-power
+block	38189741	Link	Oral history best practice	available	mira-voss	https://archivejournal.example/oral-history-best-practice-8780	library-as-infrastructure
+block	38191795	Link	The archive and the algorithm	available	mira-voss	https://libraryworld.example/the-archive-and-the-algorithm-3761	library-as-infrastructure
+block	38192454	Image	Card index drawer	available	mira-voss	https://photos.example/card-index-drawer-6276	library-as-infrastructure
+block	38194899	Link	Oral history best practice	available	mira-voss	https://archivejournal.example/oral-history-best-practice-7849	library-as-infrastructure
+block	38194933	Text	quote	available	mira-voss		library-as-infrastructure
+block	38196939	Attachment	Retention schedule	available	mira-voss		library-as-infrastructure
+block	38197138	Link	Weeding: how libraries discard	available	mira-voss	https://archivejournal.example/weeding-how-libraries-discard-1368	library-as-infrastructure
+block	38200150	Text	line	available	mira-voss		library-as-infrastructure
+block	38202475	Image	Reading room rules sign	available	mira-voss	https://photos.example/reading-room-rules-sign-9326	library-as-infrastructure
+block	38204592	Text	line	available	mira-voss		library-as-infrastructure
+block	38208024	Text	line	available	mira-voss		library-as-infrastructure
+block	38209693	Link	Weeding: how libraries discard	available	mira-voss	https://libraryworld.example/weeding-how-libraries-discard-2794	library-as-infrastructure
+block	38210343	Link	Oral history best practice	available	mira-voss	https://libraryworld.example/oral-history-best-practice-2348	library-as-infrastructure
+block	38213672	Link	The archive and the algorithm	available	mira-voss	https://libraryworld.example/the-archive-and-the-algorithm-2159	library-as-infrastructure
+block	38213885	Text	note	available	mira-voss		library-as-infrastructure
+block	38215617	Text	quote	available	mira-voss		library-as-infrastructure
+block	38217749	Link	The archive and the algorithm	available	mira-voss	https://archivejournal.example/the-archive-and-the-algorithm-2048	library-as-infrastructure
+block	38219035	Image	Archive boxes on rolling shelves	available	mira-voss	https://photos.example/archive-boxes-on-rolling-shelves-6151	library-as-infrastructure
+block	38219799	Attachment	Finding aid	available	mira-voss		library-as-infrastructure
+block	38219848	Text	note	available	mira-voss		library-as-infrastructure
+block	38220831	Link	Notes on the archival turn	available	mira-voss	https://archivejournal.example/notes-on-the-archival-turn-2858	library-as-infrastructure
+block	38223157	Text	reading	available	mira-voss		library-as-infrastructure
+block	38223658	Attachment	Retention schedule	available	mira-voss		library-as-infrastructure
+block	38226661	Text	note	available	mira-voss		library-as-infrastructure
+block	38228932	Image	Card index drawer	available	mira-voss	https://photos.example/card-index-drawer-3720	library-as-infrastructure
+block	38230386	Text	reading	available	mira-voss		library-as-infrastructure
+block	38231508	Text	note	available	mira-voss		library-as-infrastructure
+block	38233794	Link	Notes on the archival turn	available	mira-voss	https://archivejournal.example/notes-on-the-archival-turn-5446	library-as-infrastructure
+block	38234833	Text	reading	available	mira-voss		library-as-infrastructure
+block	38237932	Link	Weeding: how libraries discard	available	mira-voss	https://libraryworld.example/weeding-how-libraries-discard-5318	library-as-infrastructure
+block	38238736	Text	reading	available	mira-voss		library-as-infrastructure
+block	38241098	Text	reading	available	mira-voss		library-as-infrastructure
+block	38242898	Link	Community archiving toolkit	available	mira-voss	https://libraryworld.example/community-archiving-toolkit-3505	library-as-infrastructure
+block	38245489	Link	Community archiving toolkit	available	mira-voss	https://archivejournal.example/community-archiving-toolkit-8343	library-as-infrastructure
+block	38246906	Text	note	available	mira-voss		library-as-infrastructure
+block	38249970	Attachment	Retention schedule	available	mira-voss		library-as-infrastructure
+block	38250120	Link	Weeding: how libraries discard	available	mira-voss	https://libraryworld.example/weeding-how-libraries-discard-5728	library-as-infrastructure
+block	38250343	Text	quote	available	mira-voss		library-as-infrastructure
+block	38253496	Text	quote	available	mira-voss		library-as-infrastructure
+block	38256278	Image	Accession register	available	pete-lam	https://photos.example/accession-register-9616	notes-to-self-pl
+block	38257376	Link	Community archiving toolkit	available	pete-lam	https://archivejournal.example/community-archiving-toolkit-7660	notes-to-self-pl
+block	38258547	Link	Oral history best practice	available	pete-lam	https://libraryworld.example/oral-history-best-practice-4934	notes-to-self-pl
+block	38259584	Image	Archive boxes on rolling shelves	available	pete-lam	https://photos.example/archive-boxes-on-rolling-shelves-9252	notes-to-self-pl
+block	38261656	Link	Community archiving toolkit	available	pete-lam	https://archivejournal.example/community-archiving-toolkit-6230	notes-to-self-pl
+block	38263090	Text	note	available	pete-lam		notes-to-self-pl
+block	38264663	Link	Appraisal theory, briefly	available	pete-lam	https://archivejournal.example/appraisal-theory-briefly-2491	notes-to-self-pl
+block	38266697	Text	quote	available	pete-lam		notes-to-self-pl
+block	38268765	Image	Archive boxes on rolling shelves	available	pete-lam	https://photos.example/archive-boxes-on-rolling-shelves-5372	notes-to-self-pl
+block	38271191	Link	The archive and the algorithm	available	pete-lam	https://libraryworld.example/the-archive-and-the-algorithm-6077	notes-to-self-pl
+block	38273792	Text	reading	available	pete-lam		notes-to-self-pl
+block	38276579	Text	quote	available	pete-lam		notes-to-self-pl
+block	38278525	Text	quote	available	pete-lam		notes-to-self-pl
+block	38280882	Image	Card index drawer	available	pete-lam	https://photos.example/card-index-drawer-4791	notes-to-self-pl
+block	38282533	Text	line	available	pete-lam		notes-to-self-pl
+block	38284129	Text	line	available	pete-lam		notes-to-self-pl
+block	38285585	Image	Card index drawer	available	pete-lam	https://photos.example/card-index-drawer-5209	notes-to-self-pl
+block	38287983	Text	note	available	pete-lam		notes-to-self-pl
+block	38288071	Image	Reading room rules sign	available	pete-lam	https://photos.example/reading-room-rules-sign-8160	notes-to-self-pl
+block	38291543	Attachment	Retention schedule	available	pete-lam		notes-to-self-pl
+block	38291550	Text	note	available	pete-lam		notes-to-self-pl
+block	38294430	Text	line	available	pete-lam		notes-to-self-pl
+block	38295988	Image	Reading room rules sign	available	pete-lam	https://photos.example/reading-room-rules-sign-8484	notes-to-self-pl
+block	38296030	Link	Who owns the colonial record?	available	pete-lam	https://libraryworld.example/who-owns-the-colonial-record--2179	notes-to-self-pl
+block	38297664	Link	Notes on the archival turn	available	pete-lam	https://libraryworld.example/notes-on-the-archival-turn-6860	notes-to-self-pl
+block	38299732	Link	Weeding: how libraries discard	available	pete-lam	https://archivejournal.example/weeding-how-libraries-discard-4620	notes-to-self-pl
+block	38300879	Link	The archive and the algorithm	available	hollis-grant	https://archivejournal.example/the-archive-and-the-algorithm-5954	exhibition-research-2025
+block	38301070	Link	Who owns the colonial record?	available	hollis-grant	https://archivejournal.example/who-owns-the-colonial-record--1781	exhibition-research-2025
+block	38303352	Link	Weeding: how libraries discard	available	hollis-grant	https://libraryworld.example/weeding-how-libraries-discard-8940	exhibition-research-2025
+block	38305691	Image	Accession register	available	hollis-grant	https://photos.example/accession-register-2673	exhibition-research-2025
+block	38306380	Image	Accession register	available	hollis-grant	https://photos.example/accession-register-2652	exhibition-research-2025
+block	38309258	Text	note	available	hollis-grant		exhibition-research-2025
+block	38312165	Image	Archive boxes on rolling shelves	available	hollis-grant	https://photos.example/archive-boxes-on-rolling-shelves-6059	exhibition-research-2025
+block	38315164	Link	The archive and the algorithm	available	hollis-grant	https://archivejournal.example/the-archive-and-the-algorithm-2546	exhibition-research-2025
+block	38318253	Link	Weeding: how libraries discard	available	hollis-grant	https://archivejournal.example/weeding-how-libraries-discard-4907	exhibition-research-2025
+block	38321387	Link	Weeding: how libraries discard	available	hollis-grant	https://archivejournal.example/weeding-how-libraries-discard-7382	exhibition-research-2025
+block	38323142	Text	quote	available	hollis-grant		exhibition-research-2025
+block	38323511	Link	Appraisal theory, briefly	available	hollis-grant	https://libraryworld.example/appraisal-theory-briefly-3035	exhibition-research-2025
+block	38325391	Image	Reading room rules sign	available	hollis-grant	https://photos.example/reading-room-rules-sign-9807	exhibition-research-2025
+block	38328165	Text	line	available	hollis-grant		exhibition-research-2025
+block	38330444	Text	line	available	hollis-grant		exhibition-research-2025
+block	38332346	Image	Reading room rules sign	available	hollis-grant	https://photos.example/reading-room-rules-sign-6857	exhibition-research-2025
+block	38333974	Attachment	Retention schedule	available	hollis-grant		exhibition-research-2025
+block	38334588	Text	note	available	hollis-grant		exhibition-research-2025
+block	38338044	Link	Appraisal theory, briefly	available	hollis-grant	https://libraryworld.example/appraisal-theory-briefly-8838	exhibition-research-2025
+block	38338882	Image	Accession register	available	hollis-grant	https://photos.example/accession-register-9654	exhibition-research-2025
+block	38340868	Link	Weeding: how libraries discard	available	hollis-grant	https://archivejournal.example/weeding-how-libraries-discard-9526	exhibition-research-2025
+block	38343298	Image	Archive boxes on rolling shelves	available	hollis-grant	https://photos.example/archive-boxes-on-rolling-shelves-9150	exhibition-research-2025
+block	38346373	Text	reading	available	hollis-grant		exhibition-research-2025
+block	38347586	Link	Oral history best practice	available	hollis-grant	https://libraryworld.example/oral-history-best-practice-9888	exhibition-research-2025
+block	38349298	Text	reading	available	hollis-grant		exhibition-research-2025
+block	38349589	Link	Who owns the colonial record?	available	hollis-grant	https://archivejournal.example/who-owns-the-colonial-record--6499	exhibition-research-2025
+block	38352588	Image	Archive boxes on rolling shelves	available	hollis-grant	https://photos.example/archive-boxes-on-rolling-shelves-7293	exhibition-research-2025
+block	38353525	Link	The archive and the algorithm	available	hollis-grant	https://archivejournal.example/the-archive-and-the-algorithm-5669	exhibition-research-2025
+block	38354710	Image	Accession register	available	hollis-grant	https://photos.example/accession-register-5459	exhibition-research-2025
+block	38355783	Text	reading	available	hollis-grant		exhibition-research-2025
+block	38356397	Image	Accession register	available	hollis-grant	https://photos.example/accession-register-2657	exhibition-research-2025
+block	38359407	Image	Archive boxes on rolling shelves	available	hollis-grant	https://photos.example/archive-boxes-on-rolling-shelves-3633	exhibition-research-2025
+block	38361863	Image	Reading room rules sign	available	pete-lam	https://photos.example/reading-room-rules-sign-1202	quotes-i-like
+block	38364443	Link	Notes on the archival turn	available	pete-lam	https://libraryworld.example/notes-on-the-archival-turn-4310	quotes-i-like
+block	38365402	Link	Oral history best practice	available	pete-lam	https://archivejournal.example/oral-history-best-practice-9323	quotes-i-like
+block	38365503	Text	line	available	pete-lam		quotes-i-like
+block	38366145	Image	Accession register	available	pete-lam	https://photos.example/accession-register-7312	quotes-i-like
+block	38366331	Image	Card index drawer	available	pete-lam	https://photos.example/card-index-drawer-1971	quotes-i-like
+block	38366664	Image	Archive boxes on rolling shelves	available	pete-lam	https://photos.example/archive-boxes-on-rolling-shelves-2292	quotes-i-like
+block	38367605	Text	line	available	pete-lam		quotes-i-like
+block	38369507	Image	Card index drawer	available	pete-lam	https://photos.example/card-index-drawer-2475	quotes-i-like
+block	38371298	Link	Weeding: how libraries discard	available	pete-lam	https://archivejournal.example/weeding-how-libraries-discard-8982	quotes-i-like
+block	38373515	Text	reading	available	pete-lam		quotes-i-like
+block	38375268	Text	note	available	pete-lam		quotes-i-like
+block	38377830	Image	Accession register	available	pete-lam	https://photos.example/accession-register-5356	quotes-i-like
+block	38378611	Link	Oral history best practice	available	pete-lam	https://libraryworld.example/oral-history-best-practice-5516	quotes-i-like
+block	38381722	Image	Reading room rules sign	available	pete-lam	https://photos.example/reading-room-rules-sign-2753	quotes-i-like
+block	38384759	Text	line	available	pete-lam		quotes-i-like
+block	38386968	Text	line	available	pete-lam		quotes-i-like
+block	38387425	Text	line	available	pete-lam		quotes-i-like
+block	38389734	Text	line	available	pete-lam		quotes-i-like

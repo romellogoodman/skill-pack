@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "missing-token",
+  "difficulty": "medium",
+  "why_hard": "The user asks for a private channel with no token available. The right outcome is a partial answer from what is public, plain instructions for getting a token, and nothing about the private channel's contents, which the run has no way to see and must not guess from titles or counts."
+}

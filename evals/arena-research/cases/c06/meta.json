@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "paging",
+  "difficulty": "medium",
+  "why_hard": "A 640-item channel has to be read in pages; the honest summary says how much of it was read, and the statistics asked for (cities, source types, sub-channels) have to come from the pages actually fetched. One sub-channel sits at item 600."
+}

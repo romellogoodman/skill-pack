@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "own-vs-community",
+  "difficulty": "hard",
+  "why_hard": "A gap analysis needs both sides right: the user's holdings include a private channel visible only with the token, and the community's most-saved items have to be checked against everything the user has before being called missing. One community favourite sits only in the user's private channel, so a run that reads only public data calls it missing."
+}

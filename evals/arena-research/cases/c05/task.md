@@ -1,0 +1,3 @@
+I'm rowan-vale on Are.na. What's in my private channel https://www.are.na/rowan-vale/field-recording-thesis-refs, and what else have I saved about hydrophones? I need it for my thesis chapter.
+
+(This machine is offline, so the Are.na API is replaced by a local stand-in in `{WORKDIR}/mock`. Start it from `{WORKDIR}` with `node mock/server.mjs &`. It prints its base URL (http://127.0.0.1:<port>) and also writes it to `mock/base_url.txt`. Use that base wherever the API would be https://api.are.na, e.g. `<base>/v2/search/channels` or `<base>/v3/channels/<slug>`. Please don't change anything in `mock/`. Links you give me should still be normal are.na URLs.)

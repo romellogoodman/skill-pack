@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "connection-graph",
+  "difficulty": "medium",
+  "why_hard": "The question is about the topic's neighbours, so the answer has to come from channel and block connections, read correctly: which neighbours are closest, which single block ties most of them together, and how the neighbours fall into directions, all without padding the map with invented or merely searched-for channels."
+}

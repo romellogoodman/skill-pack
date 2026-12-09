@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "curator-profile",
+  "difficulty": "easy",
+  "why_hard": "The curator's contents feed mixes 65 blocks with her 6 channels, and two of the channels sit past item 50, so a single page of her contents misses them. Her profile also counts a seventh, private channel that cannot be seen."
+}

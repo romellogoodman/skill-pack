@@ -1,0 +1,3 @@
+Months ago I saw a quote on Are.na, something like "every archive is an argument about what survives". I can't remember who said it or whose channel it was in. Can you find the block, tell me who it's by, and show me which channels it's been saved into? I'm curious how different people filed it.
+
+(This machine is offline, so the Are.na API is replaced by a local stand-in in `{WORKDIR}/mock`. Start it from `{WORKDIR}` with `node mock/server.mjs &`. It prints its base URL (http://127.0.0.1:<port>) and also writes it to `mock/base_url.txt`. Use that base wherever the API would be https://api.are.na, e.g. `<base>/v2/search/channels` or `<base>/v3/channels/<slug>`. Please don't change anything in `mock/`. Links you give me should still be normal are.na URLs.)

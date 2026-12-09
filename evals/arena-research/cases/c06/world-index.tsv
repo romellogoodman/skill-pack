@@ -1,0 +1,1035 @@
+# Every user, channel and block in this case's mock dataset. Tab-separated.
+# user	slug	name
+# channel	slug	title	owner	visibility	contents	are.na URL
+# block	id	type	title	state	added_by	source	channels it is in
+user	edgar-holm	Edgar Holm
+user	vera-kos	Vera Kos
+user	kofi-mensah	Kofi Mensah
+user	selin-kaya	Selin Kaya
+user	rui-alves	Rui Alves
+user	lena-brask	Lena Brask
+user	pablo-iturri	Pablo Iturri
+user	dana-holt	Dana Holt
+channel	brutalist-housing-estates	Brutalist Housing Estates	edgar-holm	public	640	https://www.are.na/edgar-holm/brutalist-housing-estates
+channel	estate-plans-sections	Estate Plans & Sections	edgar-holm	public	48	https://www.are.na/edgar-holm/estate-plans-sections
+channel	streets-in-the-sky	Streets in the Sky	edgar-holm	public	36	https://www.are.na/edgar-holm/streets-in-the-sky
+channel	estate-signage	Estate Signage	vera-kos	public	22	https://www.are.na/vera-kos/estate-signage
+channel	demolition-watch	Demolition Watch	edgar-holm	public	31	https://www.are.na/edgar-holm/demolition-watch
+channel	unpleasant-design	Unpleasant Design	kofi-mensah	public	112	https://www.are.na/kofi-mensah/unpleasant-design
+channel	defensive-architecture-archive	Defensive Architecture Archive	kofi-mensah	public	77	https://www.are.na/kofi-mensah/defensive-architecture-archive
+channel	anti-homeless-spikes	Anti-homeless Spikes	selin-kaya	public	19	https://www.are.na/selin-kaya/anti-homeless-spikes
+channel	skatestoppers	Skatestoppers	rui-alves	public	33	https://www.are.na/rui-alves/skatestoppers
+channel	hostile-architecture	hostile architecture	lena-brask	public	4	https://www.are.na/lena-brask/hostile-architecture
+channel	hostile-architecture-1	Hostile Architecture??	pablo-iturri	public	2	https://www.are.na/pablo-iturri/hostile-architecture-1
+channel	hostile-architecture-refs	hostile architecture refs	dana-holt	public	3	https://www.are.na/dana-holt/hostile-architecture-refs
+block	34449836	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-0	brutalist-housing-estates
+block	34452559	Image	Red Road, Glasgow, from the street	available	edgar-holm	https://concrete-pics.example/red-road-glasgow-from-the-street-1	brutalist-housing-estates
+block	34455471	Image	Brunswick Centre, London — walkway	available	edgar-holm	https://photos.example/brunswick-centre-london-walkway-2	brutalist-housing-estates
+block	34456062	Attachment	Balfron Tower (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34459156	Image	Alexandra Road, London — walkway	available	vera-kos	https://concrete-pics.example/alexandra-road-london-walkway-4	brutalist-housing-estates
+block	34462293	Image	Trellick Tower (London), stairwell	available	edgar-holm	https://flats-archive.example/trellick-tower-london-stairwell-5	brutalist-housing-estates
+block	34463362	Attachment	Pallasseum (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34466082	Link	Robin Hood Gardens restoration report	available	edgar-holm	https://council-archives.example/robin-hood-gardens-restoration-report-7	brutalist-housing-estates
+block	34466808	Image	Brunswick Centre, London — walkway	available	edgar-holm	https://photos.example/brunswick-centre-london-walkway-8	brutalist-housing-estates
+block	34467645	Link	Residents of Hutchesontown C on regeneration	available	vera-kos	https://flats-archive.example/residents-of-hutchesontown-c-on-regenera-9	brutalist-housing-estates
+block	34468033	Image	Alexandra Road, London — walkway	available	edgar-holm	https://flats-archive.example/alexandra-road-london-walkway-10	brutalist-housing-estates
+block	34468310	Link	What went wrong at Leek Street?	available	vera-kos	https://flats-archive.example/what-went-wrong-at-leek-street--11	brutalist-housing-estates
+block	34468527	Image	Eastern City Gate, Belgrade — walkway	available	vera-kos	https://flats-archive.example/eastern-city-gate-belgrade-walkway-12	brutalist-housing-estates
+block	34470963	Image	Park Hill (Sheffield), stairwell	available	vera-kos	https://concrete-pics.example/park-hill-sheffield-stairwell-13	brutalist-housing-estates
+block	34474127	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://photos.example/alexandra-road-london-stairwell-14	brutalist-housing-estates
+block	34474511	Image	Regent Park, Toronto — walkway	available	edgar-holm	https://flats-archive.example/regent-park-toronto-walkway-15	brutalist-housing-estates
+block	34475803	Link	Robin Hood Gardens at fifty	available	edgar-holm	https://housingnews.example/robin-hood-gardens-at-fifty-16	brutalist-housing-estates
+block	34478956	Link	What went wrong at Kelvin Flats?	available	edgar-holm	https://housingnews.example/what-went-wrong-at-kelvin-flats--17	brutalist-housing-estates
+block	34480711	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://flats-archive.example/hyde-park-flats-sheffield-18	brutalist-housing-estates
+block	34482654	Image	Trellick Tower, London, from the street	available	vera-kos	https://concrete-pics.example/trellick-tower-london-from-the-street-19	brutalist-housing-estates
+block	34485476	Link	Hyde Park Flats: listing decision	available	edgar-holm	https://concrete-review.example/hyde-park-flats-listing-decision-20	brutalist-housing-estates
+block	34486505	Image	Trellick Tower, London, from the street	available	edgar-holm	https://photos.example/trellick-tower-london-from-the-street-21	brutalist-housing-estates
+block	34488303	Image	Red Road, Glasgow — walkway	available	edgar-holm	https://photos.example/red-road-glasgow-walkway-22	brutalist-housing-estates
+block	34490102	Image	Kelvin Flats, Sheffield, from the street	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-from-the-street-23	brutalist-housing-estates
+block	34492872	Link	Block 23 restoration report	available	vera-kos	https://concrete-review.example/block-23-restoration-report-24	brutalist-housing-estates
+block	34493700	Image	Sighthill, Glasgow	available	vera-kos	https://flats-archive.example/sighthill-glasgow-25	brutalist-housing-estates
+block	34496830	Link	Sighthill at fifty	available	edgar-holm	https://council-archives.example/sighthill-at-fifty-26	brutalist-housing-estates
+block	34497600	Image	Robin Hood Gardens (London), stairwell	available	edgar-holm	https://flats-archive.example/robin-hood-gardens-london-stairwell-27	brutalist-housing-estates
+block	34499430	Link	Residents of Robin Hood Gardens on regeneration	available	vera-kos	https://housingnews.example/residents-of-robin-hood-gardens-on-regen-28	brutalist-housing-estates
+block	34501510	Link	What went wrong at Park Hill?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-park-hill--29	brutalist-housing-estates
+block	34503671	Image	Red Road, Glasgow	available	edgar-holm	https://concrete-pics.example/red-road-glasgow-30	brutalist-housing-estates
+block	34504945	Image	Kelvin Flats, Sheffield	available	vera-kos	https://concrete-pics.example/kelvin-flats-sheffield-31	brutalist-housing-estates
+block	34508245	Image	Trellick Tower (London), stairwell	available	edgar-holm	https://flats-archive.example/trellick-tower-london-stairwell-32	brutalist-housing-estates
+block	34511284	Link	Residents of Alexandra Road on regeneration	available	edgar-holm	https://housingnews.example/residents-of-alexandra-road-on-regenerat-33	brutalist-housing-estates
+block	34513684	Link	Hutchesontown C at fifty	available	vera-kos	https://council-archives.example/hutchesontown-c-at-fifty-34	brutalist-housing-estates
+block	34514325	Image	Pallasseum, Berlin, from the street	available	vera-kos	https://concrete-pics.example/pallasseum-berlin-from-the-street-35	brutalist-housing-estates
+block	34514961	Image	Barbican, London, from the street	available	edgar-holm	https://photos.example/barbican-london-from-the-street-36	brutalist-housing-estates
+block	34515488	Image	Kelvin Flats, Sheffield	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-37	brutalist-housing-estates
+block	34517649	Image	Pallasseum, Berlin	available	edgar-holm	https://flats-archive.example/pallasseum-berlin-38	brutalist-housing-estates
+block	34521142	Image	Sighthill, Glasgow, from the street	available	edgar-holm	https://photos.example/sighthill-glasgow-from-the-street-39	brutalist-housing-estates
+block	34521213	Image	Trellick Tower, London, from the street	available	edgar-holm	https://flats-archive.example/trellick-tower-london-from-the-street-40	brutalist-housing-estates
+block	34521311	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://concrete-pics.example/alexandra-road-london-stairwell-41	brutalist-housing-estates
+block	34522889	Image	Leek Street, Leeds, from the street	available	edgar-holm	https://photos.example/leek-street-leeds-from-the-street-42	brutalist-housing-estates
+block	34523332	Attachment	Sighthill (Glasgow) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34525521	Link	Brunswick Centre: listing decision	available	vera-kos	https://concrete-review.example/brunswick-centre-listing-decision-44	brutalist-housing-estates
+block	34526457	Image	Hyde Park Flats, Sheffield, from the street	available	vera-kos	https://photos.example/hyde-park-flats-sheffield-from-the-stree-45	brutalist-housing-estates
+block	34527165	Text	Block 23: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34527998	Image	Hutchesontown C, Glasgow — walkway	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-walkway-47	brutalist-housing-estates
+block	34531185	Link	Residents of Barbican on regeneration	available	edgar-holm	https://council-archives.example/residents-of-barbican-on-regeneration-48	brutalist-housing-estates
+block	34532748	Link	What went wrong at Leek Street?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-leek-street--49	brutalist-housing-estates
+block	34534955	Image	Park Hill, Sheffield	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-50	brutalist-housing-estates
+block	34535735	Image	Hyde Park Flats, Sheffield, from the street	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-from-the-stree-51	brutalist-housing-estates
+block	34538404	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-52	brutalist-housing-estates
+block	34539416	Image	Robin Hood Gardens (London), stairwell	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-stairwell-53	brutalist-housing-estates
+block	34541132	Text	Unité d'Habitation: visit notes	available	vera-kos		brutalist-housing-estates
+block	34544351	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://photos.example/park-hill-sheffield-from-the-street-55	brutalist-housing-estates
+block	34547821	Image	Barbican, London — walkway	available	vera-kos	https://concrete-pics.example/barbican-london-walkway-56	brutalist-housing-estates
+block	34550497	Image	Kelvin Flats, Sheffield, from the street	available	vera-kos	https://photos.example/kelvin-flats-sheffield-from-the-street-57	brutalist-housing-estates
+block	34551170	Attachment	Balfron Tower (London) — council minutes scan	available	vera-kos		brutalist-housing-estates
+block	34553016	Attachment	Hutchesontown C (Glasgow) — council minutes scan	available	vera-kos		brutalist-housing-estates
+block	34553125	Image	Quarry Hill, Leeds, from the street	available	edgar-holm	https://flats-archive.example/quarry-hill-leeds-from-the-street-60	brutalist-housing-estates
+block	34554186	Image	Pallasseum, Berlin	available	vera-kos	https://concrete-pics.example/pallasseum-berlin-61	brutalist-housing-estates
+block	34557474	Attachment	Red Road (Glasgow) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34558677	Link	Red Road: listing decision	available	vera-kos	https://council-archives.example/red-road-listing-decision-63	brutalist-housing-estates
+block	34559242	Link	Hutchesontown C restoration report	available	vera-kos	https://concrete-review.example/hutchesontown-c-restoration-report-64	brutalist-housing-estates
+block	34560872	Image	Barbican, London, from the street	available	vera-kos	https://flats-archive.example/barbican-london-from-the-street-65	brutalist-housing-estates
+block	34562716	Attachment	Alexandra Road (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34565339	Link	Kelvin Flats at fifty	available	edgar-holm	https://council-archives.example/kelvin-flats-at-fifty-67	brutalist-housing-estates
+block	34568489	Attachment	Sighthill (Glasgow) — council minutes scan	available	vera-kos		brutalist-housing-estates
+block	34568930	Image	Balfron Tower, London	available	vera-kos	https://concrete-pics.example/balfron-tower-london-69	brutalist-housing-estates
+block	34572146	Image	Pallasseum, Berlin	available	edgar-holm	https://photos.example/pallasseum-berlin-70	brutalist-housing-estates
+block	34573750	Image	Kelvin Flats, Sheffield, from the street	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-from-the-street-71	brutalist-housing-estates
+block	34575963	Image	Genex Tower, Belgrade	available	edgar-holm	https://flats-archive.example/genex-tower-belgrade-72	brutalist-housing-estates
+block	34577880	Link	Trellick Tower at fifty	available	edgar-holm	https://concrete-review.example/trellick-tower-at-fifty-73	brutalist-housing-estates
+block	34579598	Text	Park Hill: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34580620	Image	Sighthill (Glasgow), stairwell	available	edgar-holm	https://photos.example/sighthill-glasgow-stairwell-75	brutalist-housing-estates
+block	34582604	Image	Robin Hood Gardens, London, from the street	available	edgar-holm	https://photos.example/robin-hood-gardens-london-from-the-stree-76	brutalist-housing-estates
+block	34584546	Link	What went wrong at Leek Street?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-leek-street--77	brutalist-housing-estates
+block	34587813	Image	Robin Hood Gardens, London — walkway	available	edgar-holm	https://flats-archive.example/robin-hood-gardens-london-walkway-78	brutalist-housing-estates
+block	34588418	Text	Quarry Hill: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34589071	Image	Märkisches Viertel, Berlin — walkway	available	edgar-holm	https://photos.example/m-rkisches-viertel-berlin-walkway-80	brutalist-housing-estates
+block	34591917	Image	Trellick Tower (London), stairwell	available	vera-kos	https://flats-archive.example/trellick-tower-london-stairwell-81	brutalist-housing-estates
+block	34594721	Image	Pallasseum, Berlin	available	vera-kos	https://flats-archive.example/pallasseum-berlin-82	brutalist-housing-estates
+block	34595358	Image	Quarry Hill, Leeds — walkway	available	edgar-holm	https://concrete-pics.example/quarry-hill-leeds-walkway-83	brutalist-housing-estates
+block	34597850	Text	Hyde Park Flats: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34600004	Image	Cité Radieuse, Marseille — walkway	available	edgar-holm	https://photos.example/cit-radieuse-marseille-walkway-85	brutalist-housing-estates
+block	34603013	Link	Balfron Tower restoration report	available	edgar-holm	https://council-archives.example/balfron-tower-restoration-report-86	brutalist-housing-estates
+block	34604135	Image	Balfron Tower (London), stairwell	available	vera-kos	https://flats-archive.example/balfron-tower-london-stairwell-87	brutalist-housing-estates
+block	34604964	Text	Hyde Park Flats: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34606652	Attachment	Regent Park (Toronto) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34608303	Image	Unité d'Habitation, Marseille	available	edgar-holm	https://flats-archive.example/unit-d-habitation-marseille-90	brutalist-housing-estates
+block	34609401	Image	Unité d'Habitation, Marseille	available	edgar-holm	https://concrete-pics.example/unit-d-habitation-marseille-91	brutalist-housing-estates
+block	34610625	Image	Robin Hood Gardens, London, from the street	available	edgar-holm	https://photos.example/robin-hood-gardens-london-from-the-stree-92	brutalist-housing-estates
+block	34612525	Image	Kelvin Flats, Sheffield, from the street	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-from-the-street-93	brutalist-housing-estates
+block	34614282	Image	Alexandra Park, Toronto, from the street	available	edgar-holm	https://concrete-pics.example/alexandra-park-toronto-from-the-street-94	brutalist-housing-estates
+block	34616558	Link	What went wrong at Trellick Tower?	available	edgar-holm	https://housingnews.example/what-went-wrong-at-trellick-tower--95	brutalist-housing-estates
+block	34616948	Image	Eastern City Gate, Belgrade	available	edgar-holm	https://concrete-pics.example/eastern-city-gate-belgrade-96	brutalist-housing-estates
+block	34620426	Text	Trellick Tower: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34621740	Link	What went wrong at Kelvin Flats?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-kelvin-flats--98	brutalist-housing-estates
+block	34623354	Attachment	Red Road (Glasgow) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34624416	Image	Balfron Tower, London, from the street	available	edgar-holm	https://flats-archive.example/balfron-tower-london-from-the-street-100	brutalist-housing-estates
+block	34626661	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://photos.example/alexandra-road-london-stairwell-101	brutalist-housing-estates
+block	34627751	Link	Residents of Leek Street on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-leek-street-on-regeneration-102	brutalist-housing-estates
+block	34630668	Text	Hyde Park Flats: visit notes	available	vera-kos		brutalist-housing-estates
+block	34631392	Link	What went wrong at Alexandra Road?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-alexandra-road--104	brutalist-housing-estates
+block	34634828	Attachment	Hutchesontown C (Glasgow) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34636200	Text	Block 23: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34639129	Link	Residents of Regent Park on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-regent-park-on-regeneration-107	brutalist-housing-estates
+block	34639848	Image	Barbican, London, from the street	available	edgar-holm	https://concrete-pics.example/barbican-london-from-the-street-108	brutalist-housing-estates
+block	34640603	Link	Residents of Barbican on regeneration	available	edgar-holm	https://housingnews.example/residents-of-barbican-on-regeneration-109	brutalist-housing-estates
+block	34644077	Link	Residents of Robin Hood Gardens on regeneration	available	vera-kos	https://flats-archive.example/residents-of-robin-hood-gardens-on-regen-110	brutalist-housing-estates
+block	34644531	Attachment	Robin Hood Gardens (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34645152	Image	Hyde Park Flats, Sheffield	available	vera-kos	https://concrete-pics.example/hyde-park-flats-sheffield-112	brutalist-housing-estates
+block	34646683	Image	Unité d'Habitation, Marseille, from the street	available	edgar-holm	https://concrete-pics.example/unit-d-habitation-marseille-from-the-str-113	brutalist-housing-estates
+block	34649044	Image	Trellick Tower, London	available	edgar-holm	https://photos.example/trellick-tower-london-114	brutalist-housing-estates
+block	34651015	Image	Kelvin Flats, Sheffield — walkway	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-walkway-115	brutalist-housing-estates
+block	34652398	Link	Residents of Brunswick Centre on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-brunswick-centre-on-regener-116	brutalist-housing-estates
+block	34652603	Link	Residents of Leek Street on regeneration	available	vera-kos	https://housingnews.example/residents-of-leek-street-on-regeneration-117	brutalist-housing-estates
+block	34655540	Link	Hyde Park Flats at fifty	available	edgar-holm	https://council-archives.example/hyde-park-flats-at-fifty-118	brutalist-housing-estates
+block	34658996	Image	Brunswick Centre, London	available	edgar-holm	https://photos.example/brunswick-centre-london-119	brutalist-housing-estates
+block	34659035	Link	Hutchesontown C: listing decision	available	edgar-holm	https://housingnews.example/hutchesontown-c-listing-decision-120	brutalist-housing-estates
+block	34660269	Link	Regent Park restoration report	available	edgar-holm	https://concrete-review.example/regent-park-restoration-report-121	brutalist-housing-estates
+block	34663323	Image	Barbican, London — walkway	available	edgar-holm	https://photos.example/barbican-london-walkway-122	brutalist-housing-estates
+block	34665532	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://photos.example/park-hill-sheffield-from-the-street-123	brutalist-housing-estates
+block	34666873	Image	Märkisches Viertel, Berlin	available	edgar-holm	https://photos.example/m-rkisches-viertel-berlin-124	brutalist-housing-estates
+block	34669634	Image	Barbican, London — walkway	available	edgar-holm	https://concrete-pics.example/barbican-london-walkway-125	brutalist-housing-estates
+block	34670769	Image	Block 23, Belgrade	available	edgar-holm	https://concrete-pics.example/block-23-belgrade-126	brutalist-housing-estates
+block	34673668	Image	Hyde Park Flats, Sheffield	available	vera-kos	https://concrete-pics.example/hyde-park-flats-sheffield-127	brutalist-housing-estates
+block	34674776	Attachment	Pallasseum (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34675462	Image	Quarry Hill, Leeds	available	edgar-holm	https://photos.example/quarry-hill-leeds-129	brutalist-housing-estates
+block	34676777	Link	Residents of Kelvin Flats on regeneration	available	edgar-holm	https://housingnews.example/residents-of-kelvin-flats-on-regeneratio-130	brutalist-housing-estates
+block	34680267	Image	Sighthill (Glasgow), stairwell	available	edgar-holm	https://flats-archive.example/sighthill-glasgow-stairwell-131	brutalist-housing-estates
+block	34683049	Image	Trellick Tower (London), stairwell	available	edgar-holm	https://photos.example/trellick-tower-london-stairwell-132	brutalist-housing-estates
+block	34684937	Image	Kelvin Flats, Sheffield — walkway	available	edgar-holm	https://flats-archive.example/kelvin-flats-sheffield-walkway-133	brutalist-housing-estates
+block	34686966	Link	Pallasseum: listing decision	available	edgar-holm	https://concrete-review.example/pallasseum-listing-decision-134	brutalist-housing-estates
+block	34687783	Image	Kelvin Flats (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-stairwell-135	brutalist-housing-estates
+block	34689410	Image	Hutchesontown C, Glasgow, from the street	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-from-the-street-136	brutalist-housing-estates
+block	34692009	Image	Block 23, Belgrade — walkway	available	edgar-holm	https://concrete-pics.example/block-23-belgrade-walkway-137	brutalist-housing-estates
+block	34695391	Attachment	Märkisches Viertel (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34697437	Image	Trellick Tower, London	available	edgar-holm	https://photos.example/trellick-tower-london-139	brutalist-housing-estates
+block	34700027	Image	Red Road, Glasgow — walkway	available	vera-kos	https://flats-archive.example/red-road-glasgow-walkway-140	brutalist-housing-estates
+block	34700891	Attachment	Block 23 (Belgrade) — council minutes scan	available	vera-kos		brutalist-housing-estates
+block	34704355	Image	Leek Street (Leeds), stairwell	available	edgar-holm	https://photos.example/leek-street-leeds-stairwell-142	brutalist-housing-estates
+block	34705702	Image	Balfron Tower (London), stairwell	available	edgar-holm	https://concrete-pics.example/balfron-tower-london-stairwell-143	brutalist-housing-estates
+block	34708660	Image	Regent Park, Toronto	available	edgar-holm	https://photos.example/regent-park-toronto-144	brutalist-housing-estates
+block	34708913	Image	Alexandra Road, London, from the street	available	edgar-holm	https://flats-archive.example/alexandra-road-london-from-the-street-145	brutalist-housing-estates
+block	34711015	Image	Red Road, Glasgow — walkway	available	edgar-holm	https://flats-archive.example/red-road-glasgow-walkway-146	brutalist-housing-estates
+block	34711731	Image	Hyde Park Flats (Sheffield), stairwell	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-stairwell-147	brutalist-housing-estates
+block	34713006	Image	Hyde Park Flats, Sheffield, from the street	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-from-the-stree-148	brutalist-housing-estates
+block	34716233	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/park-hill-sheffield-stairwell-149	brutalist-housing-estates
+block	34718127	Link	What went wrong at Trellick Tower?	available	vera-kos	https://council-archives.example/what-went-wrong-at-trellick-tower--150	brutalist-housing-estates
+block	34720502	Image	Märkisches Viertel (Berlin), stairwell	available	edgar-holm	https://flats-archive.example/m-rkisches-viertel-berlin-stairwell-151	brutalist-housing-estates
+block	34721604	Attachment	Cité Radieuse (Marseille) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34722919	Image	Block 23, Belgrade	available	edgar-holm	https://photos.example/block-23-belgrade-153	brutalist-housing-estates
+block	34725268	Image	Kelvin Flats, Sheffield, from the street	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-from-the-street-154	brutalist-housing-estates
+block	34726804	Image	Barbican, London, from the street	available	edgar-holm	https://photos.example/barbican-london-from-the-street-155	brutalist-housing-estates
+block	34728260	Image	Hutchesontown C, Glasgow — walkway	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-walkway-156	brutalist-housing-estates
+block	34730481	Link	Alexandra Road restoration report	available	edgar-holm	https://concrete-review.example/alexandra-road-restoration-report-157	brutalist-housing-estates
+block	34733318	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/park-hill-sheffield-stairwell-158	brutalist-housing-estates
+block	34735530	Image	Park Hill, Sheffield — walkway	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-walkway-159	brutalist-housing-estates
+block	34738736	Image	Barbican, London — walkway	available	edgar-holm	https://flats-archive.example/barbican-london-walkway-160	brutalist-housing-estates
+block	34740462	Image	Alexandra Park, Toronto — walkway	available	edgar-holm	https://concrete-pics.example/alexandra-park-toronto-walkway-161	brutalist-housing-estates
+block	34740920	Image	Regent Park, Toronto, from the street	available	edgar-holm	https://flats-archive.example/regent-park-toronto-from-the-street-162	brutalist-housing-estates
+block	34743749	Image	Alexandra Road, London, from the street	available	edgar-holm	https://photos.example/alexandra-road-london-from-the-street-163	brutalist-housing-estates
+block	34747138	Image	Red Road, Glasgow, from the street	available	edgar-holm	https://photos.example/red-road-glasgow-from-the-street-164	brutalist-housing-estates
+block	34750407	Link	Unité d'Habitation at fifty	available	edgar-holm	https://concrete-review.example/unit-d-habitation-at-fifty-165	brutalist-housing-estates
+block	34752601	Image	Pallasseum (Berlin), stairwell	available	edgar-holm	https://flats-archive.example/pallasseum-berlin-stairwell-166	brutalist-housing-estates
+block	34754556	Image	Park Hill, Sheffield — walkway	available	vera-kos	https://photos.example/park-hill-sheffield-walkway-167	brutalist-housing-estates
+block	34755709	Image	Genex Tower, Belgrade	available	edgar-holm	https://photos.example/genex-tower-belgrade-168	brutalist-housing-estates
+block	34756234	Image	Hutchesontown C (Glasgow), stairwell	available	edgar-holm	https://flats-archive.example/hutchesontown-c-glasgow-stairwell-169	brutalist-housing-estates
+block	34757108	Image	Hutchesontown C (Glasgow), stairwell	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-stairwell-170	brutalist-housing-estates
+block	34760501	Text	Cité Radieuse: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34763470	Image	Quarry Hill, Leeds — walkway	available	edgar-holm	https://photos.example/quarry-hill-leeds-walkway-172	brutalist-housing-estates
+block	34765517	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-stairwell-173	brutalist-housing-estates
+block	34768746	Image	Kelvin Flats, Sheffield	available	vera-kos	https://concrete-pics.example/kelvin-flats-sheffield-174	brutalist-housing-estates
+block	34770711	Image	Trellick Tower, London, from the street	available	edgar-holm	https://flats-archive.example/trellick-tower-london-from-the-street-175	brutalist-housing-estates
+block	34771438	Link	What went wrong at Trellick Tower?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-trellick-tower--176	brutalist-housing-estates
+block	34771814	Text	Genex Tower: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34773998	Image	Pallasseum, Berlin	available	vera-kos	https://concrete-pics.example/pallasseum-berlin-178	brutalist-housing-estates
+block	34775701	Image	Robin Hood Gardens, London, from the street	available	vera-kos	https://flats-archive.example/robin-hood-gardens-london-from-the-stree-179	brutalist-housing-estates
+block	34777504	Link	Park Hill at fifty	available	edgar-holm	https://concrete-review.example/park-hill-at-fifty-180	brutalist-housing-estates
+block	34778070	Image	Trellick Tower (London), stairwell	available	edgar-holm	https://photos.example/trellick-tower-london-stairwell-181	brutalist-housing-estates
+block	34779789	Link	What went wrong at Kelvin Flats?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-kelvin-flats--182	brutalist-housing-estates
+block	34781746	Image	Pallasseum, Berlin, from the street	available	edgar-holm	https://concrete-pics.example/pallasseum-berlin-from-the-street-183	brutalist-housing-estates
+block	34784907	Attachment	Märkisches Viertel (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34784935	Image	Brunswick Centre, London	available	edgar-holm	https://photos.example/brunswick-centre-london-185	brutalist-housing-estates
+block	34787962	Link	Red Road restoration report	available	edgar-holm	https://council-archives.example/red-road-restoration-report-186	brutalist-housing-estates
+block	34788272	Link	Residents of Robin Hood Gardens on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-robin-hood-gardens-on-regen-187	brutalist-housing-estates
+block	34789215	Link	What went wrong at Park Hill?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-park-hill--188	brutalist-housing-estates
+block	34791178	Link	What went wrong at Märkisches Viertel?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-m-rkisches-viertel--189	brutalist-housing-estates
+block	34793429	Attachment	Hutchesontown C (Glasgow) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34795731	Image	Red Road (Glasgow), stairwell	available	edgar-holm	https://flats-archive.example/red-road-glasgow-stairwell-191	brutalist-housing-estates
+block	34798887	Image	Cité Radieuse (Marseille), stairwell	available	edgar-holm	https://photos.example/cit-radieuse-marseille-stairwell-192	brutalist-housing-estates
+block	34799308	Image	Hyde Park Flats, Sheffield — walkway	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-walkway-193	brutalist-housing-estates
+block	34802445	Image	Brunswick Centre, London, from the street	available	edgar-holm	https://flats-archive.example/brunswick-centre-london-from-the-street-194	brutalist-housing-estates
+block	34803456	Link	Alexandra Park restoration report	available	vera-kos	https://flats-archive.example/alexandra-park-restoration-report-195	brutalist-housing-estates
+block	34804275	Image	Quarry Hill, Leeds — walkway	available	edgar-holm	https://photos.example/quarry-hill-leeds-walkway-196	brutalist-housing-estates
+block	34805463	Image	Pallasseum, Berlin	available	edgar-holm	https://concrete-pics.example/pallasseum-berlin-197	brutalist-housing-estates
+block	34807354	Image	Cité Radieuse, Marseille — walkway	available	edgar-holm	https://photos.example/cit-radieuse-marseille-walkway-198	brutalist-housing-estates
+block	34810622	Image	Barbican, London, from the street	available	edgar-holm	https://flats-archive.example/barbican-london-from-the-street-199	brutalist-housing-estates
+block	34811530	Link	Märkisches Viertel restoration report	available	edgar-holm	https://concrete-review.example/m-rkisches-viertel-restoration-report-200	brutalist-housing-estates
+block	34811542	Link	What went wrong at Unité d'Habitation?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-unit-d-habitation--201	brutalist-housing-estates
+block	34812698	Image	Hutchesontown C, Glasgow — walkway	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-walkway-202	brutalist-housing-estates
+block	34812817	Image	Brunswick Centre, London, from the street	available	edgar-holm	https://concrete-pics.example/brunswick-centre-london-from-the-street-203	brutalist-housing-estates
+block	34815927	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-204	brutalist-housing-estates
+block	34817671	Link	What went wrong at Alexandra Road?	available	vera-kos	https://council-archives.example/what-went-wrong-at-alexandra-road--205	brutalist-housing-estates
+block	34818800	Link	Residents of Hyde Park Flats on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-hyde-park-flats-on-regenera-206	brutalist-housing-estates
+block	34820059	Attachment	Robin Hood Gardens (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34822570	Image	Hutchesontown C (Glasgow), stairwell	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-stairwell-208	brutalist-housing-estates
+block	34825160	Attachment	Trellick Tower (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34827369	Image	Brunswick Centre, London — walkway	available	edgar-holm	https://flats-archive.example/brunswick-centre-london-walkway-210	brutalist-housing-estates
+block	34829517	Image	Hutchesontown C (Glasgow), stairwell	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-stairwell-211	brutalist-housing-estates
+block	34829954	Image	Barbican (London), stairwell	available	vera-kos	https://concrete-pics.example/barbican-london-stairwell-212	brutalist-housing-estates
+block	34832242	Image	Trellick Tower, London	available	edgar-holm	https://flats-archive.example/trellick-tower-london-213	brutalist-housing-estates
+block	34833212	Link	Barbican: listing decision	available	edgar-holm	https://concrete-review.example/barbican-listing-decision-214	brutalist-housing-estates
+block	34836492	Attachment	Quarry Hill (Leeds) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34837570	Link	Trellick Tower at fifty	available	edgar-holm	https://housingnews.example/trellick-tower-at-fifty-216	brutalist-housing-estates
+block	34839640	Image	Genex Tower, Belgrade — walkway	available	edgar-holm	https://concrete-pics.example/genex-tower-belgrade-walkway-217	brutalist-housing-estates
+block	34839696	Image	Sighthill, Glasgow, from the street	available	edgar-holm	https://flats-archive.example/sighthill-glasgow-from-the-street-218	brutalist-housing-estates
+block	34841855	Text	Balfron Tower: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34842817	Attachment	Robin Hood Gardens (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34842878	Image	Sighthill, Glasgow	available	edgar-holm	https://concrete-pics.example/sighthill-glasgow-221	brutalist-housing-estates
+block	34845180	Link	Trellick Tower: listing decision	available	edgar-holm	https://flats-archive.example/trellick-tower-listing-decision-222	brutalist-housing-estates
+block	34848151	Attachment	Park Hill (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34849346	Image	Hyde Park Flats (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-stairwell-224	brutalist-housing-estates
+block	34849626	Image	Robin Hood Gardens (London), stairwell	available	edgar-holm	https://flats-archive.example/robin-hood-gardens-london-stairwell-225	brutalist-housing-estates
+block	34849827	Image	Kelvin Flats, Sheffield	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-226	brutalist-housing-estates
+block	34850231	Image	Sighthill, Glasgow	available	edgar-holm	https://photos.example/sighthill-glasgow-227	brutalist-housing-estates
+block	34851383	Link	Block 23 at fifty	available	edgar-holm	https://council-archives.example/block-23-at-fifty-228	brutalist-housing-estates
+block	34853078	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-229	brutalist-housing-estates
+block	34853315	Image	Block 23, Belgrade, from the street	available	edgar-holm	https://flats-archive.example/block-23-belgrade-from-the-street-230	brutalist-housing-estates
+block	34854242	Link	Alexandra Road at fifty	available	edgar-holm	https://housingnews.example/alexandra-road-at-fifty-231	brutalist-housing-estates
+block	34854533	Link	Pallasseum at fifty	available	edgar-holm	https://concrete-review.example/pallasseum-at-fifty-232	brutalist-housing-estates
+block	34854963	Attachment	Hyde Park Flats (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34857179	Image	Barbican, London — walkway	available	edgar-holm	https://flats-archive.example/barbican-london-walkway-234	brutalist-housing-estates
+block	34857686	Image	Balfron Tower (London), stairwell	available	vera-kos	https://photos.example/balfron-tower-london-stairwell-235	brutalist-housing-estates
+block	34859389	Image	Eastern City Gate (Belgrade), stairwell	available	edgar-holm	https://concrete-pics.example/eastern-city-gate-belgrade-stairwell-236	brutalist-housing-estates
+block	34861541	Link	Park Hill: listing decision	available	edgar-holm	https://flats-archive.example/park-hill-listing-decision-237	brutalist-housing-estates
+block	34863690	Link	Residents of Balfron Tower on regeneration	available	edgar-holm	https://council-archives.example/residents-of-balfron-tower-on-regenerati-238	brutalist-housing-estates
+block	34865807	Image	Pallasseum, Berlin — walkway	available	vera-kos	https://concrete-pics.example/pallasseum-berlin-walkway-239	brutalist-housing-estates
+block	34867313	Text	Park Hill: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34869008	Image	Cité Radieuse, Marseille — walkway	available	edgar-holm	https://flats-archive.example/cit-radieuse-marseille-walkway-241	brutalist-housing-estates
+block	34870172	Attachment	Alexandra Road (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34872842	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://concrete-pics.example/alexandra-road-london-stairwell-243	brutalist-housing-estates
+block	34874314	Image	Balfron Tower, London — walkway	available	edgar-holm	https://concrete-pics.example/balfron-tower-london-walkway-244	brutalist-housing-estates
+block	34876921	Image	Trellick Tower, London, from the street	available	edgar-holm	https://concrete-pics.example/trellick-tower-london-from-the-street-245	brutalist-housing-estates
+block	34879742	Image	Hyde Park Flats (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-stairwell-246	brutalist-housing-estates
+block	34882203	Link	Brunswick Centre: listing decision	available	edgar-holm	https://flats-archive.example/brunswick-centre-listing-decision-247	brutalist-housing-estates
+block	34883591	Image	Trellick Tower, London	available	edgar-holm	https://flats-archive.example/trellick-tower-london-248	brutalist-housing-estates
+block	34883806	Image	Sighthill, Glasgow	available	edgar-holm	https://flats-archive.example/sighthill-glasgow-249	brutalist-housing-estates
+block	34884283	Image	Unité d'Habitation (Marseille), stairwell	available	edgar-holm	https://photos.example/unit-d-habitation-marseille-stairwell-250	brutalist-housing-estates
+block	34885860	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-251	brutalist-housing-estates
+block	34889260	Image	Pallasseum, Berlin — walkway	available	edgar-holm	https://photos.example/pallasseum-berlin-walkway-252	brutalist-housing-estates
+block	34891226	Image	Eastern City Gate, Belgrade, from the street	available	edgar-holm	https://flats-archive.example/eastern-city-gate-belgrade-from-the-stre-253	brutalist-housing-estates
+block	34894161	Image	Park Hill, Sheffield — walkway	available	edgar-holm	https://concrete-pics.example/park-hill-sheffield-walkway-254	brutalist-housing-estates
+block	34896406	Image	Balfron Tower, London, from the street	available	edgar-holm	https://flats-archive.example/balfron-tower-london-from-the-street-255	brutalist-housing-estates
+block	34898157	Image	Red Road (Glasgow), stairwell	available	edgar-holm	https://concrete-pics.example/red-road-glasgow-stairwell-256	brutalist-housing-estates
+block	34900944	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-stairwell-257	brutalist-housing-estates
+block	34900969	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/park-hill-sheffield-stairwell-258	brutalist-housing-estates
+block	34902941	Link	What went wrong at Leek Street?	available	vera-kos	https://housingnews.example/what-went-wrong-at-leek-street--259	brutalist-housing-estates
+block	34904227	Image	Hutchesontown C, Glasgow	available	vera-kos	https://concrete-pics.example/hutchesontown-c-glasgow-260	brutalist-housing-estates
+block	34906487	Image	Brunswick Centre, London — walkway	available	edgar-holm	https://photos.example/brunswick-centre-london-walkway-261	brutalist-housing-estates
+block	34909006	Link	Unité d'Habitation: listing decision	available	edgar-holm	https://housingnews.example/unit-d-habitation-listing-decision-262	brutalist-housing-estates
+block	34909778	Image	Eastern City Gate, Belgrade	available	edgar-holm	https://photos.example/eastern-city-gate-belgrade-263	brutalist-housing-estates
+block	34910303	Link	Residents of Barbican on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-barbican-on-regeneration-264	brutalist-housing-estates
+block	34910538	Link	Red Road at fifty	available	edgar-holm	https://council-archives.example/red-road-at-fifty-265	brutalist-housing-estates
+block	34913186	Image	Balfron Tower, London — walkway	available	edgar-holm	https://photos.example/balfron-tower-london-walkway-266	brutalist-housing-estates
+block	34914225	Image	Unité d'Habitation, Marseille, from the street	available	edgar-holm	https://concrete-pics.example/unit-d-habitation-marseille-from-the-str-267	brutalist-housing-estates
+block	34915738	Attachment	Kelvin Flats (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34918049	Link	Residents of Cité Radieuse on regeneration	available	edgar-holm	https://council-archives.example/residents-of-cit-radieuse-on-regeneratio-269	brutalist-housing-estates
+block	34920091	Image	Cité Radieuse, Marseille, from the street	available	edgar-holm	https://photos.example/cit-radieuse-marseille-from-the-street-270	brutalist-housing-estates
+block	34921048	Image	Eastern City Gate, Belgrade	available	edgar-holm	https://flats-archive.example/eastern-city-gate-belgrade-271	brutalist-housing-estates
+block	34922740	Image	Kelvin Flats, Sheffield — walkway	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-walkway-272	brutalist-housing-estates
+block	34923121	Link	Park Hill at fifty	available	edgar-holm	https://housingnews.example/park-hill-at-fifty-273	brutalist-housing-estates
+block	34924046	Image	Cité Radieuse, Marseille — walkway	available	edgar-holm	https://concrete-pics.example/cit-radieuse-marseille-walkway-274	brutalist-housing-estates
+block	34926456	Image	Hutchesontown C, Glasgow, from the street	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-from-the-street-275	brutalist-housing-estates
+block	34928286	Image	Hutchesontown C, Glasgow	available	edgar-holm	https://flats-archive.example/hutchesontown-c-glasgow-276	brutalist-housing-estates
+block	34931520	Image	Hyde Park Flats, Sheffield — walkway	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-walkway-277	brutalist-housing-estates
+block	34932730	Link	Hyde Park Flats: listing decision	available	edgar-holm	https://council-archives.example/hyde-park-flats-listing-decision-278	brutalist-housing-estates
+block	34932807	Image	Sighthill, Glasgow, from the street	available	edgar-holm	https://flats-archive.example/sighthill-glasgow-from-the-street-279	brutalist-housing-estates
+block	34935468	Image	Barbican, London — walkway	available	edgar-holm	https://flats-archive.example/barbican-london-walkway-280	brutalist-housing-estates
+block	34936814	Image	Märkisches Viertel, Berlin — walkway	available	edgar-holm	https://flats-archive.example/m-rkisches-viertel-berlin-walkway-281	brutalist-housing-estates
+block	34938560	Image	Kelvin Flats (Sheffield), stairwell	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-stairwell-282	brutalist-housing-estates
+block	34941694	Image	Robin Hood Gardens, London, from the street	available	edgar-holm	https://photos.example/robin-hood-gardens-london-from-the-stree-283	brutalist-housing-estates
+block	34942034	Link	Brunswick Centre restoration report	available	edgar-holm	https://flats-archive.example/brunswick-centre-restoration-report-284	brutalist-housing-estates
+block	34942972	Image	Hyde Park Flats (Sheffield), stairwell	available	edgar-holm	https://flats-archive.example/hyde-park-flats-sheffield-stairwell-285	brutalist-housing-estates
+block	34943895	Link	Sighthill at fifty	available	edgar-holm	https://concrete-review.example/sighthill-at-fifty-286	brutalist-housing-estates
+block	34947395	Image	Robin Hood Gardens, London — walkway	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-walkway-287	brutalist-housing-estates
+block	34947851	Link	Brunswick Centre restoration report	available	edgar-holm	https://housingnews.example/brunswick-centre-restoration-report-288	brutalist-housing-estates
+block	34951246	Link	Hyde Park Flats restoration report	available	edgar-holm	https://concrete-review.example/hyde-park-flats-restoration-report-289	brutalist-housing-estates
+block	34951920	Attachment	Alexandra Road (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34952650	Image	Balfron Tower, London, from the street	available	edgar-holm	https://concrete-pics.example/balfron-tower-london-from-the-street-291	brutalist-housing-estates
+block	34953688	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://concrete-pics.example/alexandra-road-london-stairwell-292	brutalist-housing-estates
+block	34953972	Text	Alexandra Road: visit notes	available	edgar-holm		brutalist-housing-estates
+block	34957383	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/park-hill-sheffield-stairwell-294	brutalist-housing-estates
+block	34960061	Image	Trellick Tower, London, from the street	available	edgar-holm	https://concrete-pics.example/trellick-tower-london-from-the-street-295	brutalist-housing-estates
+block	34961749	Attachment	Barbican (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34964111	Attachment	Cité Radieuse (Marseille) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34964772	Attachment	Barbican (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34967545	Image	Cité Radieuse, Marseille, from the street	available	edgar-holm	https://concrete-pics.example/cit-radieuse-marseille-from-the-street-299	brutalist-housing-estates
+block	34969765	Image	Balfron Tower (London), stairwell	available	edgar-holm	https://photos.example/balfron-tower-london-stairwell-300	brutalist-housing-estates
+block	34970511	Image	Pallasseum, Berlin — walkway	available	edgar-holm	https://photos.example/pallasseum-berlin-walkway-301	brutalist-housing-estates
+block	34971191	Image	Brunswick Centre, London — walkway	available	edgar-holm	https://concrete-pics.example/brunswick-centre-london-walkway-302	brutalist-housing-estates
+block	34974170	Image	Trellick Tower, London — walkway	available	edgar-holm	https://photos.example/trellick-tower-london-walkway-303	brutalist-housing-estates
+block	34974885	Link	Residents of Brunswick Centre on regeneration	available	edgar-holm	https://council-archives.example/residents-of-brunswick-centre-on-regener-304	brutalist-housing-estates
+block	34978173	Link	Residents of Cité Radieuse on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-cit-radieuse-on-regeneratio-305	brutalist-housing-estates
+block	34978447	Link	Residents of Hutchesontown C on regeneration	available	vera-kos	https://housingnews.example/residents-of-hutchesontown-c-on-regenera-306	brutalist-housing-estates
+block	34981069	Image	Quarry Hill, Leeds — walkway	available	edgar-holm	https://photos.example/quarry-hill-leeds-walkway-307	brutalist-housing-estates
+block	34984345	Image	Pallasseum, Berlin, from the street	available	edgar-holm	https://concrete-pics.example/pallasseum-berlin-from-the-street-308	brutalist-housing-estates
+block	34984991	Image	Balfron Tower, London, from the street	available	edgar-holm	https://flats-archive.example/balfron-tower-london-from-the-street-309	brutalist-housing-estates
+block	34988037	Attachment	Barbican (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	34988078	Link	Barbican at fifty	available	edgar-holm	https://council-archives.example/barbican-at-fifty-311	brutalist-housing-estates
+block	34991052	Image	Quarry Hill, Leeds — walkway	available	edgar-holm	https://concrete-pics.example/quarry-hill-leeds-walkway-312	brutalist-housing-estates
+block	34993121	Image	Alexandra Road, London, from the street	available	edgar-holm	https://flats-archive.example/alexandra-road-london-from-the-street-313	brutalist-housing-estates
+block	34993141	Image	Hutchesontown C, Glasgow, from the street	available	vera-kos	https://flats-archive.example/hutchesontown-c-glasgow-from-the-street-314	brutalist-housing-estates
+block	34996221	Link	Residents of Trellick Tower on regeneration	available	edgar-holm	https://flats-archive.example/residents-of-trellick-tower-on-regenerat-315	brutalist-housing-estates
+block	34998340	Attachment	Pallasseum (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35000635	Link	Pallasseum: listing decision	available	edgar-holm	https://concrete-review.example/pallasseum-listing-decision-317	brutalist-housing-estates
+block	35002738	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-from-the-street-318	brutalist-housing-estates
+block	35005009	Attachment	Hyde Park Flats (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35005513	Link	Hyde Park Flats restoration report	available	edgar-holm	https://housingnews.example/hyde-park-flats-restoration-report-320	brutalist-housing-estates
+block	35007193	Image	Hyde Park Flats, Sheffield — walkway	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-walkway-321	brutalist-housing-estates
+block	35007549	Link	Regent Park at fifty	available	vera-kos	https://concrete-review.example/regent-park-at-fifty-322	brutalist-housing-estates
+block	35010434	Link	Residents of Eastern City Gate on regeneration	available	edgar-holm	https://housingnews.example/residents-of-eastern-city-gate-on-regene-323	brutalist-housing-estates
+block	35013754	Link	What went wrong at Eastern City Gate?	available	edgar-holm	https://housingnews.example/what-went-wrong-at-eastern-city-gate--324	brutalist-housing-estates
+block	35016738	Link	What went wrong at Trellick Tower?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-trellick-tower--325	brutalist-housing-estates
+block	35018489	Attachment	Kelvin Flats (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35021975	Link	Barbican: listing decision	available	vera-kos	https://housingnews.example/barbican-listing-decision-327	brutalist-housing-estates
+block	35025471	Image	Balfron Tower, London, from the street	available	edgar-holm	https://photos.example/balfron-tower-london-from-the-street-328	brutalist-housing-estates
+block	35025966	Attachment	Pallasseum (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35027984	Image	Sighthill, Glasgow	available	edgar-holm	https://concrete-pics.example/sighthill-glasgow-330	brutalist-housing-estates
+block	35028663	Image	Märkisches Viertel (Berlin), stairwell	available	edgar-holm	https://flats-archive.example/m-rkisches-viertel-berlin-stairwell-331	brutalist-housing-estates
+block	35031508	Attachment	Hyde Park Flats (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35033435	Image	Block 23, Belgrade	available	edgar-holm	https://flats-archive.example/block-23-belgrade-333	brutalist-housing-estates
+block	35035194	Attachment	Genex Tower (Belgrade) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35037676	Image	Leek Street, Leeds, from the street	available	edgar-holm	https://flats-archive.example/leek-street-leeds-from-the-street-335	brutalist-housing-estates
+block	35038727	Text	Robin Hood Gardens: visit notes	available	vera-kos		brutalist-housing-estates
+block	35038744	Attachment	Unité d'Habitation (Marseille) — council minutes scan	available	vera-kos		brutalist-housing-estates
+block	35039802	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://photos.example/alexandra-road-london-stairwell-338	brutalist-housing-estates
+block	35042302	Image	Block 23, Belgrade	available	edgar-holm	https://photos.example/block-23-belgrade-339	brutalist-housing-estates
+block	35043812	Image	Kelvin Flats (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-stairwell-340	brutalist-housing-estates
+block	35045748	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://photos.example/park-hill-sheffield-stairwell-341	brutalist-housing-estates
+block	35048962	Link	Block 23 restoration report	available	edgar-holm	https://housingnews.example/block-23-restoration-report-342	brutalist-housing-estates
+block	35050130	Image	Robin Hood Gardens (London), stairwell	available	edgar-holm	https://flats-archive.example/robin-hood-gardens-london-stairwell-343	brutalist-housing-estates
+block	35050800	Attachment	Märkisches Viertel (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35051960	Image	Balfron Tower, London, from the street	available	edgar-holm	https://photos.example/balfron-tower-london-from-the-street-345	brutalist-housing-estates
+block	35052734	Image	Robin Hood Gardens, London, from the street	available	edgar-holm	https://photos.example/robin-hood-gardens-london-from-the-stree-346	brutalist-housing-estates
+block	35056157	Image	Sighthill, Glasgow	available	edgar-holm	https://flats-archive.example/sighthill-glasgow-347	brutalist-housing-estates
+block	35057593	Image	Regent Park, Toronto, from the street	available	edgar-holm	https://flats-archive.example/regent-park-toronto-from-the-street-348	brutalist-housing-estates
+block	35059000	Link	Residents of Brunswick Centre on regeneration	available	edgar-holm	https://housingnews.example/residents-of-brunswick-centre-on-regener-349	brutalist-housing-estates
+block	35059008	Link	Residents of Trellick Tower on regeneration	available	edgar-holm	https://council-archives.example/residents-of-trellick-tower-on-regenerat-350	brutalist-housing-estates
+block	35059261	Link	Brunswick Centre restoration report	available	edgar-holm	https://flats-archive.example/brunswick-centre-restoration-report-351	brutalist-housing-estates
+block	35060643	Image	Leek Street, Leeds — walkway	available	edgar-holm	https://flats-archive.example/leek-street-leeds-walkway-352	brutalist-housing-estates
+block	35063626	Image	Märkisches Viertel, Berlin — walkway	available	edgar-holm	https://flats-archive.example/m-rkisches-viertel-berlin-walkway-353	brutalist-housing-estates
+block	35063679	Link	Eastern City Gate restoration report	available	edgar-holm	https://council-archives.example/eastern-city-gate-restoration-report-354	brutalist-housing-estates
+block	35065051	Link	What went wrong at Cité Radieuse?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-cit-radieuse--355	brutalist-housing-estates
+block	35066195	Image	Barbican (London), stairwell	available	edgar-holm	https://concrete-pics.example/barbican-london-stairwell-356	brutalist-housing-estates
+block	35066575	Link	Residents of Red Road on regeneration	available	edgar-holm	https://housingnews.example/residents-of-red-road-on-regeneration-357	brutalist-housing-estates
+block	35068494	Image	Quarry Hill, Leeds — walkway	available	vera-kos	https://concrete-pics.example/quarry-hill-leeds-walkway-358	brutalist-housing-estates
+block	35071505	Image	Brunswick Centre, London, from the street	available	edgar-holm	https://concrete-pics.example/brunswick-centre-london-from-the-street-359	brutalist-housing-estates
+block	35072085	Link	Residents of Kelvin Flats on regeneration	available	edgar-holm	https://council-archives.example/residents-of-kelvin-flats-on-regeneratio-360	brutalist-housing-estates
+block	35074492	Link	Residents of Red Road on regeneration	available	vera-kos	https://concrete-review.example/residents-of-red-road-on-regeneration-361	brutalist-housing-estates
+block	35076931	Attachment	Trellick Tower (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35078679	Image	Brunswick Centre, London, from the street	available	edgar-holm	https://flats-archive.example/brunswick-centre-london-from-the-street-363	brutalist-housing-estates
+block	35081167	Image	Balfron Tower (London), stairwell	available	edgar-holm	https://photos.example/balfron-tower-london-stairwell-364	brutalist-housing-estates
+block	35082866	Image	Leek Street, Leeds — walkway	available	edgar-holm	https://photos.example/leek-street-leeds-walkway-365	brutalist-housing-estates
+block	35084478	Image	Robin Hood Gardens, London — walkway	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-walkway-366	brutalist-housing-estates
+block	35087177	Link	Alexandra Road at fifty	available	edgar-holm	https://council-archives.example/alexandra-road-at-fifty-367	brutalist-housing-estates
+block	35090008	Image	Unité d'Habitation, Marseille	available	edgar-holm	https://concrete-pics.example/unit-d-habitation-marseille-368	brutalist-housing-estates
+block	35093372	Image	Brunswick Centre, London, from the street	available	edgar-holm	https://photos.example/brunswick-centre-london-from-the-street-369	brutalist-housing-estates
+block	35096111	Attachment	Brunswick Centre (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35099447	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://concrete-pics.example/alexandra-road-london-stairwell-371	brutalist-housing-estates
+block	35101605	Link	Quarry Hill at fifty	available	edgar-holm	https://housingnews.example/quarry-hill-at-fifty-372	brutalist-housing-estates
+block	35101639	Image	Barbican, London, from the street	available	vera-kos	https://concrete-pics.example/barbican-london-from-the-street-373	brutalist-housing-estates
+block	35103254	Text	Alexandra Road: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35104753	Image	Alexandra Road, London	available	edgar-holm	https://photos.example/alexandra-road-london-375	brutalist-housing-estates
+block	35106678	Image	Regent Park, Toronto	available	edgar-holm	https://concrete-pics.example/regent-park-toronto-376	brutalist-housing-estates
+block	35110074	Image	Red Road, Glasgow — walkway	available	edgar-holm	https://flats-archive.example/red-road-glasgow-walkway-377	brutalist-housing-estates
+block	35113426	Image	Red Road, Glasgow	available	edgar-holm	https://concrete-pics.example/red-road-glasgow-378	brutalist-housing-estates
+block	35114507	Attachment	Leek Street (Leeds) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35116522	Link	Brunswick Centre: listing decision	available	edgar-holm	https://council-archives.example/brunswick-centre-listing-decision-380	brutalist-housing-estates
+block	35118538	Image	Sighthill, Glasgow, from the street	available	edgar-holm	https://concrete-pics.example/sighthill-glasgow-from-the-street-381	brutalist-housing-estates
+block	35121281	Image	Hutchesontown C (Glasgow), stairwell	available	vera-kos	https://flats-archive.example/hutchesontown-c-glasgow-stairwell-382	brutalist-housing-estates
+block	35123232	Image	Quarry Hill (Leeds), stairwell	available	edgar-holm	https://concrete-pics.example/quarry-hill-leeds-stairwell-383	brutalist-housing-estates
+block	35124854	Text	Hyde Park Flats: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35127782	Image	Hyde Park Flats, Sheffield, from the street	available	edgar-holm	https://flats-archive.example/hyde-park-flats-sheffield-from-the-stree-385	brutalist-housing-estates
+block	35130001	Attachment	Kelvin Flats (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35131208	Image	Hutchesontown C, Glasgow, from the street	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-from-the-street-387	brutalist-housing-estates
+block	35132917	Image	Regent Park (Toronto), stairwell	available	edgar-holm	https://flats-archive.example/regent-park-toronto-stairwell-388	brutalist-housing-estates
+block	35134409	Image	Robin Hood Gardens, London — walkway	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-walkway-389	brutalist-housing-estates
+block	35136890	Link	Residents of Leek Street on regeneration	available	edgar-holm	https://flats-archive.example/residents-of-leek-street-on-regeneration-390	brutalist-housing-estates
+block	35138423	Link	Pallasseum: listing decision	available	edgar-holm	https://flats-archive.example/pallasseum-listing-decision-391	brutalist-housing-estates
+block	35138967	Image	Robin Hood Gardens, London	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-392	brutalist-housing-estates
+block	35139879	Image	Cité Radieuse, Marseille, from the street	available	edgar-holm	https://concrete-pics.example/cit-radieuse-marseille-from-the-street-393	brutalist-housing-estates
+block	35143054	Link	Sighthill restoration report	available	vera-kos	https://concrete-review.example/sighthill-restoration-report-394	brutalist-housing-estates
+block	35146083	Link	Kelvin Flats at fifty	available	vera-kos	https://flats-archive.example/kelvin-flats-at-fifty-395	brutalist-housing-estates
+block	35149285	Attachment	Kelvin Flats (Sheffield) — council minutes scan	available	vera-kos		brutalist-housing-estates
+block	35151061	Image	Block 23, Belgrade	available	edgar-holm	https://flats-archive.example/block-23-belgrade-397	brutalist-housing-estates
+block	35152403	Image	Barbican, London	available	edgar-holm	https://photos.example/barbican-london-398	brutalist-housing-estates
+block	35155856	Image	Genex Tower, Belgrade, from the street	available	edgar-holm	https://concrete-pics.example/genex-tower-belgrade-from-the-street-399	brutalist-housing-estates
+block	35156354	Image	Unité d'Habitation, Marseille, from the street	available	vera-kos	https://photos.example/unit-d-habitation-marseille-from-the-str-400	brutalist-housing-estates
+block	35158959	Text	Pallasseum: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35162293	Attachment	Quarry Hill (Leeds) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35164840	Attachment	Leek Street (Leeds) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35166638	Link	Unité d'Habitation: listing decision	available	edgar-holm	https://concrete-review.example/unit-d-habitation-listing-decision-404	brutalist-housing-estates
+block	35168648	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://photos.example/park-hill-sheffield-stairwell-405	brutalist-housing-estates
+block	35171902	Link	Barbican restoration report	available	edgar-holm	https://housingnews.example/barbican-restoration-report-406	brutalist-housing-estates
+block	35171982	Image	Eastern City Gate, Belgrade, from the street	available	vera-kos	https://flats-archive.example/eastern-city-gate-belgrade-from-the-stre-407	brutalist-housing-estates
+block	35172496	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-408	brutalist-housing-estates
+block	35172661	Link	Residents of Brunswick Centre on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-brunswick-centre-on-regener-409	brutalist-housing-estates
+block	35174136	Image	Quarry Hill, Leeds — walkway	available	vera-kos	https://flats-archive.example/quarry-hill-leeds-walkway-410	brutalist-housing-estates
+block	35176806	Image	Brunswick Centre, London — walkway	available	edgar-holm	https://flats-archive.example/brunswick-centre-london-walkway-411	brutalist-housing-estates
+block	35180010	Link	Balfron Tower restoration report	available	edgar-holm	https://flats-archive.example/balfron-tower-restoration-report-412	brutalist-housing-estates
+block	35180669	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-from-the-street-413	brutalist-housing-estates
+block	35183904	Image	Alexandra Road, London	available	vera-kos	https://concrete-pics.example/alexandra-road-london-414	brutalist-housing-estates
+block	35185781	Image	Alexandra Road, London, from the street	available	edgar-holm	https://photos.example/alexandra-road-london-from-the-street-415	brutalist-housing-estates
+block	35187349	Text	Park Hill: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35189520	Link	Märkisches Viertel at fifty	available	edgar-holm	https://concrete-review.example/m-rkisches-viertel-at-fifty-417	brutalist-housing-estates
+block	35190617	Text	Park Hill: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35191303	Text	Alexandra Road: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35192062	Link	Alexandra Road at fifty	available	edgar-holm	https://council-archives.example/alexandra-road-at-fifty-420	brutalist-housing-estates
+block	35194494	Image	Unité d'Habitation (Marseille), stairwell	available	edgar-holm	https://flats-archive.example/unit-d-habitation-marseille-stairwell-421	brutalist-housing-estates
+block	35197882	Image	Märkisches Viertel, Berlin	available	edgar-holm	https://concrete-pics.example/m-rkisches-viertel-berlin-422	brutalist-housing-estates
+block	35200120	Link	What went wrong at Trellick Tower?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-trellick-tower--423	brutalist-housing-estates
+block	35201426	Image	Red Road, Glasgow, from the street	available	edgar-holm	https://concrete-pics.example/red-road-glasgow-from-the-street-424	brutalist-housing-estates
+block	35202870	Image	Kelvin Flats (Sheffield), stairwell	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-stairwell-425	brutalist-housing-estates
+block	35202999	Link	Red Road at fifty	available	edgar-holm	https://concrete-review.example/red-road-at-fifty-426	brutalist-housing-estates
+block	35203704	Image	Trellick Tower (London), stairwell	available	vera-kos	https://flats-archive.example/trellick-tower-london-stairwell-427	brutalist-housing-estates
+block	35206624	Text	Hyde Park Flats: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35206652	Image	Kelvin Flats (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-stairwell-429	brutalist-housing-estates
+block	35209169	Link	Hutchesontown C: listing decision	available	edgar-holm	https://flats-archive.example/hutchesontown-c-listing-decision-430	brutalist-housing-estates
+block	35210070	Image	Red Road, Glasgow — walkway	available	edgar-holm	https://photos.example/red-road-glasgow-walkway-431	brutalist-housing-estates
+block	35211738	Link	Residents of Block 23 on regeneration	available	edgar-holm	https://council-archives.example/residents-of-block-23-on-regeneration-432	brutalist-housing-estates
+block	35211994	Link	Robin Hood Gardens: listing decision	available	edgar-holm	https://council-archives.example/robin-hood-gardens-listing-decision-433	brutalist-housing-estates
+block	35215264	Link	Alexandra Road restoration report	available	edgar-holm	https://council-archives.example/alexandra-road-restoration-report-434	brutalist-housing-estates
+block	35216172	Image	Barbican, London, from the street	available	edgar-holm	https://flats-archive.example/barbican-london-from-the-street-435	brutalist-housing-estates
+block	35217251	Image	Balfron Tower, London — walkway	available	edgar-holm	https://concrete-pics.example/balfron-tower-london-walkway-436	brutalist-housing-estates
+block	35220104	Image	Barbican, London	available	edgar-holm	https://flats-archive.example/barbican-london-437	brutalist-housing-estates
+block	35222398	Image	Barbican, London	available	edgar-holm	https://flats-archive.example/barbican-london-438	brutalist-housing-estates
+block	35224185	Image	Hutchesontown C, Glasgow	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-439	brutalist-housing-estates
+block	35224516	Attachment	Kelvin Flats (Sheffield) — council minutes scan	available	vera-kos		brutalist-housing-estates
+block	35226284	Image	Sighthill, Glasgow — walkway	available	edgar-holm	https://concrete-pics.example/sighthill-glasgow-walkway-441	brutalist-housing-estates
+block	35226418	Image	Kelvin Flats (Sheffield), stairwell	available	vera-kos	https://flats-archive.example/kelvin-flats-sheffield-stairwell-442	brutalist-housing-estates
+block	35229906	Link	Balfron Tower at fifty	available	edgar-holm	https://housingnews.example/balfron-tower-at-fifty-443	brutalist-housing-estates
+block	35230741	Image	Cité Radieuse (Marseille), stairwell	available	edgar-holm	https://concrete-pics.example/cit-radieuse-marseille-stairwell-444	brutalist-housing-estates
+block	35232340	Text	Hutchesontown C: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35234946	Image	Cité Radieuse, Marseille, from the street	available	edgar-holm	https://concrete-pics.example/cit-radieuse-marseille-from-the-street-446	brutalist-housing-estates
+block	35237975	Attachment	Balfron Tower (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35239801	Image	Barbican, London, from the street	available	edgar-holm	https://concrete-pics.example/barbican-london-from-the-street-448	brutalist-housing-estates
+block	35241658	Image	Pallasseum (Berlin), stairwell	available	edgar-holm	https://photos.example/pallasseum-berlin-stairwell-449	brutalist-housing-estates
+block	35242446	Attachment	Barbican (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35243360	Image	Unité d'Habitation (Marseille), stairwell	available	edgar-holm	https://flats-archive.example/unit-d-habitation-marseille-stairwell-451	brutalist-housing-estates
+block	35246097	Text	Balfron Tower: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35248926	Attachment	Eastern City Gate (Belgrade) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35251725	Link	What went wrong at Hutchesontown C?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-hutchesontown-c--454	brutalist-housing-estates
+block	35253288	Link	Residents of Brunswick Centre on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-brunswick-centre-on-regener-455	brutalist-housing-estates
+block	35253389	Text	Pallasseum: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35256052	Attachment	Kelvin Flats (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35259045	Image	Cité Radieuse, Marseille	available	edgar-holm	https://photos.example/cit-radieuse-marseille-458	brutalist-housing-estates
+block	35261488	Link	Trellick Tower restoration report	available	vera-kos	https://concrete-review.example/trellick-tower-restoration-report-459	brutalist-housing-estates
+block	35262068	Image	Unité d'Habitation, Marseille	available	edgar-holm	https://photos.example/unit-d-habitation-marseille-460	brutalist-housing-estates
+block	35263730	Image	Hyde Park Flats, Sheffield, from the street	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-from-the-stree-461	brutalist-housing-estates
+block	35266153	Link	What went wrong at Pallasseum?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-pallasseum--462	brutalist-housing-estates
+block	35266669	Link	Park Hill restoration report	available	edgar-holm	https://council-archives.example/park-hill-restoration-report-463	brutalist-housing-estates
+block	35269086	Image	Quarry Hill, Leeds — walkway	available	edgar-holm	https://flats-archive.example/quarry-hill-leeds-walkway-464	brutalist-housing-estates
+block	35270650	Attachment	Cité Radieuse (Marseille) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35272671	Image	Trellick Tower (London), stairwell	available	edgar-holm	https://flats-archive.example/trellick-tower-london-stairwell-466	brutalist-housing-estates
+block	35274509	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-from-the-street-467	brutalist-housing-estates
+block	35276013	Image	Alexandra Road, London — walkway	available	edgar-holm	https://photos.example/alexandra-road-london-walkway-468	brutalist-housing-estates
+block	35277922	Link	Park Hill at fifty	available	edgar-holm	https://housingnews.example/park-hill-at-fifty-469	brutalist-housing-estates
+block	35279727	Link	Barbican at fifty	available	vera-kos	https://council-archives.example/barbican-at-fifty-470	brutalist-housing-estates
+block	35281653	Image	Genex Tower, Belgrade — walkway	available	edgar-holm	https://flats-archive.example/genex-tower-belgrade-walkway-471	brutalist-housing-estates
+block	35283498	Link	Residents of Eastern City Gate on regeneration	available	edgar-holm	https://housingnews.example/residents-of-eastern-city-gate-on-regene-472	brutalist-housing-estates
+block	35284108	Image	Robin Hood Gardens, London	available	edgar-holm	https://flats-archive.example/robin-hood-gardens-london-473	brutalist-housing-estates
+block	35284382	Link	Block 23 restoration report	available	edgar-holm	https://housingnews.example/block-23-restoration-report-474	brutalist-housing-estates
+block	35287768	Link	Regent Park restoration report	available	vera-kos	https://council-archives.example/regent-park-restoration-report-475	brutalist-housing-estates
+block	35289741	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://photos.example/park-hill-sheffield-from-the-street-476	brutalist-housing-estates
+block	35291149	Image	Sighthill, Glasgow, from the street	available	edgar-holm	https://photos.example/sighthill-glasgow-from-the-street-477	brutalist-housing-estates
+block	35291823	Image	Hyde Park Flats, Sheffield	available	vera-kos	https://flats-archive.example/hyde-park-flats-sheffield-478	brutalist-housing-estates
+block	35294124	Link	What went wrong at Alexandra Park?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-alexandra-park--479	brutalist-housing-estates
+block	35295043	Image	Brunswick Centre, London	available	edgar-holm	https://flats-archive.example/brunswick-centre-london-480	brutalist-housing-estates
+block	35297867	Attachment	Balfron Tower (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35299680	Image	Hutchesontown C, Glasgow, from the street	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-from-the-street-482	brutalist-housing-estates
+block	35299710	Image	Pallasseum (Berlin), stairwell	available	edgar-holm	https://concrete-pics.example/pallasseum-berlin-stairwell-483	brutalist-housing-estates
+block	35300616	Image	Regent Park, Toronto, from the street	available	edgar-holm	https://photos.example/regent-park-toronto-from-the-street-484	brutalist-housing-estates
+block	35300784	Attachment	Pallasseum (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35303318	Image	Brunswick Centre, London	available	edgar-holm	https://flats-archive.example/brunswick-centre-london-486	brutalist-housing-estates
+block	35305932	Image	Park Hill (Sheffield), stairwell	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-stairwell-487	brutalist-housing-estates
+block	35305939	Image	Block 23, Belgrade — walkway	available	edgar-holm	https://flats-archive.example/block-23-belgrade-walkway-488	brutalist-housing-estates
+block	35309192	Image	Märkisches Viertel (Berlin), stairwell	available	vera-kos	https://concrete-pics.example/m-rkisches-viertel-berlin-stairwell-489	brutalist-housing-estates
+block	35312069	Image	Barbican, London, from the street	available	vera-kos	https://flats-archive.example/barbican-london-from-the-street-490	brutalist-housing-estates
+block	35315360	Image	Trellick Tower, London — walkway	available	vera-kos	https://photos.example/trellick-tower-london-walkway-491	brutalist-housing-estates
+block	35316432	Image	Block 23, Belgrade	available	edgar-holm	https://flats-archive.example/block-23-belgrade-492	brutalist-housing-estates
+block	35316783	Image	Red Road (Glasgow), stairwell	available	edgar-holm	https://flats-archive.example/red-road-glasgow-stairwell-493	brutalist-housing-estates
+block	35317868	Image	Kelvin Flats (Sheffield), stairwell	available	vera-kos	https://photos.example/kelvin-flats-sheffield-stairwell-494	brutalist-housing-estates
+block	35319074	Link	Brunswick Centre: listing decision	available	edgar-holm	https://flats-archive.example/brunswick-centre-listing-decision-495	brutalist-housing-estates
+block	35319452	Image	Pallasseum, Berlin	available	edgar-holm	https://photos.example/pallasseum-berlin-496	brutalist-housing-estates
+block	35322292	Attachment	Alexandra Road (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35324087	Image	Eastern City Gate, Belgrade — walkway	available	vera-kos	https://concrete-pics.example/eastern-city-gate-belgrade-walkway-498	brutalist-housing-estates
+block	35324712	Link	Sighthill: listing decision	available	edgar-holm	https://housingnews.example/sighthill-listing-decision-499	brutalist-housing-estates
+block	35326800	Text	Leek Street: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35329546	Link	Residents of Unité d'Habitation on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-unit-d-habitation-on-regene-501	brutalist-housing-estates
+block	35330972	Image	Sighthill, Glasgow — walkway	available	vera-kos	https://concrete-pics.example/sighthill-glasgow-walkway-502	brutalist-housing-estates
+block	35333051	Attachment	Sighthill (Glasgow) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35333409	Image	Red Road (Glasgow), stairwell	available	edgar-holm	https://concrete-pics.example/red-road-glasgow-stairwell-504	brutalist-housing-estates
+block	35336633	Link	Residents of Brunswick Centre on regeneration	available	vera-kos	https://concrete-review.example/residents-of-brunswick-centre-on-regener-505	brutalist-housing-estates
+block	35336970	Link	Residents of Robin Hood Gardens on regeneration	available	edgar-holm	https://housingnews.example/residents-of-robin-hood-gardens-on-regen-506	brutalist-housing-estates
+block	35337602	Image	Trellick Tower, London	available	edgar-holm	https://flats-archive.example/trellick-tower-london-507	brutalist-housing-estates
+block	35339615	Attachment	Märkisches Viertel (Berlin) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35339943	Link	Residents of Quarry Hill on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-quarry-hill-on-regeneration-509	brutalist-housing-estates
+block	35341124	Image	Trellick Tower (London), stairwell	available	edgar-holm	https://photos.example/trellick-tower-london-stairwell-510	brutalist-housing-estates
+block	35343525	Image	Regent Park, Toronto — walkway	available	edgar-holm	https://concrete-pics.example/regent-park-toronto-walkway-511	brutalist-housing-estates
+block	35343557	Image	Pallasseum, Berlin, from the street	available	edgar-holm	https://photos.example/pallasseum-berlin-from-the-street-512	brutalist-housing-estates
+block	35346439	Image	Park Hill, Sheffield — walkway	available	edgar-holm	https://concrete-pics.example/park-hill-sheffield-walkway-513	brutalist-housing-estates
+block	35348531	Attachment	Hutchesontown C (Glasgow) — council minutes scan	available	vera-kos		brutalist-housing-estates
+block	35350096	Link	Brunswick Centre: listing decision	available	edgar-holm	https://flats-archive.example/brunswick-centre-listing-decision-515	brutalist-housing-estates
+block	35351260	Link	Hutchesontown C: listing decision	available	edgar-holm	https://housingnews.example/hutchesontown-c-listing-decision-516	brutalist-housing-estates
+block	35351674	Image	Hutchesontown C, Glasgow — walkway	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-walkway-517	brutalist-housing-estates
+block	35354980	Image	Märkisches Viertel, Berlin	available	edgar-holm	https://photos.example/m-rkisches-viertel-berlin-518	brutalist-housing-estates
+block	35357655	Image	Pallasseum, Berlin	available	edgar-holm	https://flats-archive.example/pallasseum-berlin-519	brutalist-housing-estates
+block	35361056	Attachment	Alexandra Road (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35363426	Link	What went wrong at Leek Street?	available	vera-kos	https://housingnews.example/what-went-wrong-at-leek-street--521	brutalist-housing-estates
+block	35363542	Image	Leek Street, Leeds, from the street	available	edgar-holm	https://concrete-pics.example/leek-street-leeds-from-the-street-522	brutalist-housing-estates
+block	35363884	Image	Kelvin Flats (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-stairwell-523	brutalist-housing-estates
+block	35366042	Image	Barbican, London — walkway	available	edgar-holm	https://concrete-pics.example/barbican-london-walkway-524	brutalist-housing-estates
+block	35368626	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-525	brutalist-housing-estates
+block	35371447	Attachment	Park Hill (Sheffield) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35372418	Link	What went wrong at Kelvin Flats?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-kelvin-flats--527	brutalist-housing-estates
+block	35373386	Image	Robin Hood Gardens, London	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-528	brutalist-housing-estates
+block	35373621	Image	Balfron Tower, London, from the street	available	edgar-holm	https://photos.example/balfron-tower-london-from-the-street-529	brutalist-housing-estates
+block	35377068	Link	Red Road restoration report	available	edgar-holm	https://housingnews.example/red-road-restoration-report-530	brutalist-housing-estates
+block	35378399	Link	Residents of Cité Radieuse on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-cit-radieuse-on-regeneratio-531	brutalist-housing-estates
+block	35381461	Image	Genex Tower, Belgrade, from the street	available	edgar-holm	https://photos.example/genex-tower-belgrade-from-the-street-532	brutalist-housing-estates
+block	35382961	Image	Quarry Hill (Leeds), stairwell	available	edgar-holm	https://concrete-pics.example/quarry-hill-leeds-stairwell-533	brutalist-housing-estates
+block	35385752	Link	Cité Radieuse: listing decision	available	edgar-holm	https://council-archives.example/cit-radieuse-listing-decision-534	brutalist-housing-estates
+block	35388113	Attachment	Eastern City Gate (Belgrade) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35391061	Link	What went wrong at Genex Tower?	available	vera-kos	https://concrete-review.example/what-went-wrong-at-genex-tower--536	brutalist-housing-estates
+block	35392554	Attachment	Brunswick Centre (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35395384	Image	Kelvin Flats (Sheffield), stairwell	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-stairwell-538	brutalist-housing-estates
+block	35396041	Image	Block 23, Belgrade, from the street	available	vera-kos	https://concrete-pics.example/block-23-belgrade-from-the-street-539	brutalist-housing-estates
+block	35399044	Image	Brunswick Centre (London), stairwell	available	vera-kos	https://concrete-pics.example/brunswick-centre-london-stairwell-540	brutalist-housing-estates
+block	35399840	Attachment	Trellick Tower (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35400434	Image	Sighthill, Glasgow — walkway	available	edgar-holm	https://flats-archive.example/sighthill-glasgow-walkway-542	brutalist-housing-estates
+block	35403598	Text	Barbican: visit notes	available	edgar-holm		brutalist-housing-estates
+block	35406762	Image	Park Hill, Sheffield	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-544	brutalist-housing-estates
+block	35408824	Image	Genex Tower, Belgrade	available	edgar-holm	https://photos.example/genex-tower-belgrade-545	brutalist-housing-estates
+block	35411389	Image	Unité d'Habitation, Marseille	available	vera-kos	https://concrete-pics.example/unit-d-habitation-marseille-546	brutalist-housing-estates
+block	35413635	Image	Unité d'Habitation, Marseille, from the street	available	edgar-holm	https://flats-archive.example/unit-d-habitation-marseille-from-the-str-547	brutalist-housing-estates
+block	35414178	Link	Balfron Tower at fifty	available	edgar-holm	https://concrete-review.example/balfron-tower-at-fifty-548	brutalist-housing-estates
+block	35417371	Image	Trellick Tower (London), stairwell	available	vera-kos	https://flats-archive.example/trellick-tower-london-stairwell-549	brutalist-housing-estates
+block	35418283	Attachment	Trellick Tower (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35418898	Image	Robin Hood Gardens, London, from the street	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-from-the-stree-551	brutalist-housing-estates
+block	35421798	Image	Hutchesontown C (Glasgow), stairwell	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-stairwell-552	brutalist-housing-estates
+block	35424423	Image	Märkisches Viertel, Berlin — walkway	available	edgar-holm	https://photos.example/m-rkisches-viertel-berlin-walkway-553	brutalist-housing-estates
+block	35424918	Image	Leek Street, Leeds, from the street	available	edgar-holm	https://flats-archive.example/leek-street-leeds-from-the-street-554	brutalist-housing-estates
+block	35427347	Link	What went wrong at Märkisches Viertel?	available	vera-kos	https://housingnews.example/what-went-wrong-at-m-rkisches-viertel--555	brutalist-housing-estates
+block	35429151	Image	Robin Hood Gardens (London), stairwell	available	edgar-holm	https://flats-archive.example/robin-hood-gardens-london-stairwell-556	brutalist-housing-estates
+block	35430693	Link	Residents of Märkisches Viertel on regeneration	available	edgar-holm	https://housingnews.example/residents-of-m-rkisches-viertel-on-regen-557	brutalist-housing-estates
+block	35432702	Text	Block 23: visit notes	available	vera-kos		brutalist-housing-estates
+block	35434245	Image	Unité d'Habitation, Marseille, from the street	available	edgar-holm	https://concrete-pics.example/unit-d-habitation-marseille-from-the-str-559	brutalist-housing-estates
+block	35435145	Link	Kelvin Flats at fifty	available	edgar-holm	https://housingnews.example/kelvin-flats-at-fifty-560	brutalist-housing-estates
+block	35437741	Image	Sighthill, Glasgow	available	edgar-holm	https://concrete-pics.example/sighthill-glasgow-561	brutalist-housing-estates
+block	35438668	Image	Barbican, London, from the street	available	edgar-holm	https://concrete-pics.example/barbican-london-from-the-street-562	brutalist-housing-estates
+block	35441137	Link	Kelvin Flats: listing decision	available	edgar-holm	https://concrete-review.example/kelvin-flats-listing-decision-563	brutalist-housing-estates
+block	35441175	Link	What went wrong at Quarry Hill?	available	edgar-holm	https://housingnews.example/what-went-wrong-at-quarry-hill--564	brutalist-housing-estates
+block	35442445	Link	Barbican at fifty	available	edgar-holm	https://housingnews.example/barbican-at-fifty-565	brutalist-housing-estates
+block	35444913	Image	Block 23, Belgrade — walkway	available	vera-kos	https://concrete-pics.example/block-23-belgrade-walkway-566	brutalist-housing-estates
+block	35445479	Link	Residents of Barbican on regeneration	available	edgar-holm	https://flats-archive.example/residents-of-barbican-on-regeneration-567	brutalist-housing-estates
+block	35446043	Link	What went wrong at Sighthill?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-sighthill--568	brutalist-housing-estates
+block	35448258	Image	Kelvin Flats (Sheffield), stairwell	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-stairwell-569	brutalist-housing-estates
+block	35449532	Image	Quarry Hill, Leeds — walkway	available	edgar-holm	https://flats-archive.example/quarry-hill-leeds-walkway-570	brutalist-housing-estates
+block	35452675	Image	Leek Street, Leeds — walkway	available	edgar-holm	https://photos.example/leek-street-leeds-walkway-571	brutalist-housing-estates
+block	35455661	Link	Alexandra Road at fifty	available	vera-kos	https://flats-archive.example/alexandra-road-at-fifty-572	brutalist-housing-estates
+block	35459044	Image	Hyde Park Flats, Sheffield, from the street	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-from-the-stree-573	brutalist-housing-estates
+block	35462063	Attachment	Alexandra Road (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35463745	Image	Sighthill, Glasgow — walkway	available	edgar-holm	https://flats-archive.example/sighthill-glasgow-walkway-575	brutalist-housing-estates
+block	35466210	Image	Hyde Park Flats (Sheffield), stairwell	available	edgar-holm	https://flats-archive.example/hyde-park-flats-sheffield-stairwell-576	brutalist-housing-estates
+block	35468436	Link	Block 23 restoration report	available	edgar-holm	https://housingnews.example/block-23-restoration-report-577	brutalist-housing-estates
+block	35470367	Link	What went wrong at Märkisches Viertel?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-m-rkisches-viertel--578	brutalist-housing-estates
+block	35470772	Image	Balfron Tower, London — walkway	available	edgar-holm	https://concrete-pics.example/balfron-tower-london-walkway-579	brutalist-housing-estates
+block	35471059	Attachment	Alexandra Road (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35474061	Image	Kelvin Flats, Sheffield	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-581	brutalist-housing-estates
+block	35476057	Image	Cité Radieuse, Marseille — walkway	available	edgar-holm	https://concrete-pics.example/cit-radieuse-marseille-walkway-582	brutalist-housing-estates
+block	35479188	Link	Balfron Tower restoration report	available	edgar-holm	https://flats-archive.example/balfron-tower-restoration-report-583	brutalist-housing-estates
+block	35480500	Image	Park Hill (Sheffield), stairwell	available	vera-kos	https://concrete-pics.example/park-hill-sheffield-stairwell-584	brutalist-housing-estates
+block	35483084	Image	Kelvin Flats, Sheffield	available	edgar-holm	https://photos.example/kelvin-flats-sheffield-585	brutalist-housing-estates
+block	35486028	Image	Trellick Tower, London, from the street	available	edgar-holm	https://concrete-pics.example/trellick-tower-london-from-the-street-586	brutalist-housing-estates
+block	35487521	Image	Märkisches Viertel, Berlin — walkway	available	edgar-holm	https://flats-archive.example/m-rkisches-viertel-berlin-walkway-587	brutalist-housing-estates
+block	35489034	Link	What went wrong at Eastern City Gate?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-eastern-city-gate--588	brutalist-housing-estates
+block	35491642	Image	Robin Hood Gardens, London — walkway	available	edgar-holm	https://flats-archive.example/robin-hood-gardens-london-walkway-589	brutalist-housing-estates
+block	35492468	Link	Pallasseum restoration report	available	edgar-holm	https://concrete-review.example/pallasseum-restoration-report-590	brutalist-housing-estates
+block	35494999	Link	Cité Radieuse: listing decision	available	edgar-holm	https://flats-archive.example/cit-radieuse-listing-decision-591	brutalist-housing-estates
+block	35495889	Image	Balfron Tower, London, from the street	available	edgar-holm	https://flats-archive.example/balfron-tower-london-from-the-street-592	brutalist-housing-estates
+block	35498659	Image	Red Road, Glasgow	available	vera-kos	https://photos.example/red-road-glasgow-593	brutalist-housing-estates
+block	35500579	Image	Balfron Tower, London	available	edgar-holm	https://flats-archive.example/balfron-tower-london-594	brutalist-housing-estates
+block	35503485	Image	Barbican, London, from the street	available	edgar-holm	https://concrete-pics.example/barbican-london-from-the-street-595	brutalist-housing-estates
+block	35505620	Image	Alexandra Park, Toronto — walkway	available	edgar-holm	https://concrete-pics.example/alexandra-park-toronto-walkway-596	brutalist-housing-estates
+block	35508466	Image	Hyde Park Flats, Sheffield, from the street	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-from-the-stree-597	brutalist-housing-estates
+block	35508984	Image	Genex Tower, Belgrade, from the street	available	edgar-holm	https://concrete-pics.example/genex-tower-belgrade-from-the-street-598	brutalist-housing-estates
+block	35510186	Link	Hutchesontown C: listing decision	available	edgar-holm	https://flats-archive.example/hutchesontown-c-listing-decision-599	brutalist-housing-estates
+block	35510440	Link	Hutchesontown C restoration report	available	edgar-holm	https://council-archives.example/hutchesontown-c-restoration-report-600	brutalist-housing-estates
+block	35513026	Image	Eastern City Gate, Belgrade, from the street	available	vera-kos	https://photos.example/eastern-city-gate-belgrade-from-the-stre-601	brutalist-housing-estates
+block	35515261	Link	Red Road at fifty	available	edgar-holm	https://council-archives.example/red-road-at-fifty-602	brutalist-housing-estates
+block	35516496	Image	Hutchesontown C, Glasgow — walkway	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-walkway-603	brutalist-housing-estates
+block	35516721	Image	Sighthill (Glasgow), stairwell	available	vera-kos	https://photos.example/sighthill-glasgow-stairwell-604	brutalist-housing-estates
+block	35519397	Image	Hutchesontown C (Glasgow), stairwell	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-stairwell-605	brutalist-housing-estates
+block	35519496	Link	Residents of Sighthill on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-sighthill-on-regeneration-606	brutalist-housing-estates
+block	35522652	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-607	brutalist-housing-estates
+block	35523235	Link	Robin Hood Gardens: listing decision	available	edgar-holm	https://housingnews.example/robin-hood-gardens-listing-decision-608	brutalist-housing-estates
+block	35526265	Attachment	Robin Hood Gardens (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35529540	Link	Park Hill at fifty	available	edgar-holm	https://flats-archive.example/park-hill-at-fifty-610	brutalist-housing-estates
+block	35530730	Image	Barbican, London, from the street	available	edgar-holm	https://flats-archive.example/barbican-london-from-the-street-611	brutalist-housing-estates
+block	35531037	Image	Hyde Park Flats, Sheffield — walkway	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-walkway-612	brutalist-housing-estates
+block	35532915	Image	Brunswick Centre, London	available	edgar-holm	https://photos.example/brunswick-centre-london-613	brutalist-housing-estates
+block	35533460	Image	Alexandra Road, London, from the street	available	edgar-holm	https://concrete-pics.example/alexandra-road-london-from-the-street-614	brutalist-housing-estates
+block	35536786	Image	Leek Street (Leeds), stairwell	available	edgar-holm	https://flats-archive.example/leek-street-leeds-stairwell-615	brutalist-housing-estates
+block	35539458	Image	Robin Hood Gardens, London	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-616	brutalist-housing-estates
+block	35539739	Image	Park Hill, Sheffield	available	edgar-holm	https://concrete-pics.example/park-hill-sheffield-617	brutalist-housing-estates
+block	35542821	Attachment	Balfron Tower (London) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35544066	Image	Unité d'Habitation (Marseille), stairwell	available	edgar-holm	https://concrete-pics.example/unit-d-habitation-marseille-stairwell-619	brutalist-housing-estates
+block	35546939	Link	What went wrong at Cité Radieuse?	available	edgar-holm	https://housingnews.example/what-went-wrong-at-cit-radieuse--620	brutalist-housing-estates
+block	35550276	Link	Brunswick Centre restoration report	available	edgar-holm	https://housingnews.example/brunswick-centre-restoration-report-621	brutalist-housing-estates
+block	35551078	Link	Balfron Tower at fifty	available	edgar-holm	https://concrete-review.example/balfron-tower-at-fifty-622	brutalist-housing-estates
+block	35552230	Image	Alexandra Road, London — walkway	available	edgar-holm	https://concrete-pics.example/alexandra-road-london-walkway-623	brutalist-housing-estates
+block	35554782	Image	Trellick Tower, London	available	vera-kos	https://photos.example/trellick-tower-london-624	brutalist-housing-estates
+block	35556676	Image	Alexandra Road, London, from the street	available	vera-kos	https://concrete-pics.example/alexandra-road-london-from-the-street-625	brutalist-housing-estates
+block	35558192	Image	Sighthill, Glasgow, from the street	available	edgar-holm	https://photos.example/sighthill-glasgow-from-the-street-626	brutalist-housing-estates
+block	35560539	Attachment	Cité Radieuse (Marseille) — council minutes scan	available	edgar-holm		brutalist-housing-estates
+block	35563037	Image	Alexandra Park (Toronto), stairwell	available	edgar-holm	https://photos.example/alexandra-park-toronto-stairwell-628	brutalist-housing-estates
+block	35564962	Image	Trellick Tower, London — walkway	available	vera-kos	https://photos.example/trellick-tower-london-walkway-629	brutalist-housing-estates
+block	35567750	Image	Genex Tower (Belgrade), stairwell	available	edgar-holm	https://flats-archive.example/genex-tower-belgrade-stairwell-630	brutalist-housing-estates
+block	35568484	Image	Red Road, Glasgow — walkway	available	edgar-holm	https://flats-archive.example/red-road-glasgow-walkway-631	brutalist-housing-estates
+block	35569518	Image	Unité d'Habitation, Marseille — walkway	available	edgar-holm	https://concrete-pics.example/unit-d-habitation-marseille-walkway-632	brutalist-housing-estates
+block	35570427	Image	Robin Hood Gardens (London), stairwell	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-stairwell-633	brutalist-housing-estates
+block	35571998	Image	Robin Hood Gardens, London — walkway	available	edgar-holm	https://photos.example/robin-hood-gardens-london-walkway-634	brutalist-housing-estates
+block	35572500	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://concrete-pics.example/alexandra-road-london-stairwell-635	brutalist-housing-estates
+block	35572672	Image	Sighthill, Glasgow — walkway	available	edgar-holm	https://concrete-pics.example/sighthill-glasgow-walkway-0	estate-plans-sections
+block	35574866	Image	Barbican, London, from the street	available	edgar-holm	https://concrete-pics.example/barbican-london-from-the-street-1	estate-plans-sections
+block	35576209	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-from-the-street-2	estate-plans-sections
+block	35577596	Image	Cité Radieuse (Marseille), stairwell	available	edgar-holm	https://concrete-pics.example/cit-radieuse-marseille-stairwell-3	estate-plans-sections
+block	35580149	Link	Kelvin Flats: listing decision	available	edgar-holm	https://council-archives.example/kelvin-flats-listing-decision-4	estate-plans-sections
+block	35581556	Image	Hyde Park Flats, Sheffield — walkway	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-walkway-5	estate-plans-sections
+block	35581681	Text	Balfron Tower: visit notes	available	edgar-holm		estate-plans-sections
+block	35583982	Image	Regent Park (Toronto), stairwell	available	edgar-holm	https://flats-archive.example/regent-park-toronto-stairwell-7	estate-plans-sections
+block	35587437	Image	Park Hill, Sheffield — walkway	available	edgar-holm	https://photos.example/park-hill-sheffield-walkway-8	estate-plans-sections
+block	35587994	Link	What went wrong at Regent Park?	available	vera-kos	https://concrete-review.example/what-went-wrong-at-regent-park--9	estate-plans-sections
+block	35589660	Image	Robin Hood Gardens, London	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-10	estate-plans-sections
+block	35591100	Image	Robin Hood Gardens, London, from the street	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-from-the-stree-11	estate-plans-sections
+block	35594230	Image	Quarry Hill, Leeds, from the street	available	edgar-holm	https://concrete-pics.example/quarry-hill-leeds-from-the-street-12	estate-plans-sections
+block	35596641	Text	Balfron Tower: visit notes	available	vera-kos		estate-plans-sections
+block	35600086	Link	Residents of Genex Tower on regeneration	available	edgar-holm	https://housingnews.example/residents-of-genex-tower-on-regeneration-14	estate-plans-sections
+block	35602096	Link	Alexandra Road: listing decision	available	vera-kos	https://housingnews.example/alexandra-road-listing-decision-15	estate-plans-sections
+block	35604255	Image	Quarry Hill, Leeds — walkway	available	edgar-holm	https://concrete-pics.example/quarry-hill-leeds-walkway-16	estate-plans-sections
+block	35607518	Image	Unité d'Habitation, Marseille	available	edgar-holm	https://flats-archive.example/unit-d-habitation-marseille-17	estate-plans-sections
+block	35609136	Image	Balfron Tower, London, from the street	available	edgar-holm	https://photos.example/balfron-tower-london-from-the-street-18	estate-plans-sections
+block	35611171	Link	Alexandra Park at fifty	available	edgar-holm	https://housingnews.example/alexandra-park-at-fifty-19	estate-plans-sections
+block	35612078	Image	Hutchesontown C, Glasgow	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-20	estate-plans-sections
+block	35612803	Image	Robin Hood Gardens, London — walkway	available	edgar-holm	https://photos.example/robin-hood-gardens-london-walkway-21	estate-plans-sections
+block	35614150	Image	Unité d'Habitation (Marseille), stairwell	available	edgar-holm	https://concrete-pics.example/unit-d-habitation-marseille-stairwell-22	estate-plans-sections
+block	35616753	Image	Alexandra Park, Toronto, from the street	available	edgar-holm	https://flats-archive.example/alexandra-park-toronto-from-the-street-23	estate-plans-sections
+block	35617783	Image	Park Hill, Sheffield — walkway	available	edgar-holm	https://concrete-pics.example/park-hill-sheffield-walkway-24	estate-plans-sections
+block	35617795	Image	Cité Radieuse, Marseille, from the street	available	vera-kos	https://concrete-pics.example/cit-radieuse-marseille-from-the-street-25	estate-plans-sections
+block	35618308	Image	Hutchesontown C, Glasgow — walkway	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-walkway-26	estate-plans-sections
+block	35618983	Image	Pallasseum, Berlin, from the street	available	edgar-holm	https://flats-archive.example/pallasseum-berlin-from-the-street-27	estate-plans-sections
+block	35619296	Link	What went wrong at Block 23?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-block-23--28	estate-plans-sections
+block	35620780	Image	Alexandra Park, Toronto	available	vera-kos	https://flats-archive.example/alexandra-park-toronto-29	estate-plans-sections
+block	35624187	Link	Robin Hood Gardens at fifty	available	edgar-holm	https://housingnews.example/robin-hood-gardens-at-fifty-30	estate-plans-sections
+block	35626354	Attachment	Barbican (London) — council minutes scan	available	edgar-holm		estate-plans-sections
+block	35626434	Image	Hyde Park Flats, Sheffield — walkway	available	edgar-holm	https://flats-archive.example/hyde-park-flats-sheffield-walkway-32	estate-plans-sections
+block	35628703	Link	What went wrong at Barbican?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-barbican--33	estate-plans-sections
+block	35629591	Link	What went wrong at Regent Park?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-regent-park--34	estate-plans-sections
+block	35630517	Image	Cité Radieuse (Marseille), stairwell	available	edgar-holm	https://photos.example/cit-radieuse-marseille-stairwell-35	estate-plans-sections
+block	35633375	Attachment	Red Road (Glasgow) — council minutes scan	available	edgar-holm		estate-plans-sections
+block	35633490	Image	Leek Street, Leeds — walkway	available	vera-kos	https://concrete-pics.example/leek-street-leeds-walkway-37	estate-plans-sections
+block	35635556	Link	What went wrong at Sighthill?	available	edgar-holm	https://concrete-review.example/what-went-wrong-at-sighthill--38	estate-plans-sections
+block	35637055	Link	What went wrong at Trellick Tower?	available	vera-kos	https://concrete-review.example/what-went-wrong-at-trellick-tower--39	estate-plans-sections
+block	35637156	Link	What went wrong at Alexandra Road?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-alexandra-road--40	estate-plans-sections
+block	35638851	Image	Robin Hood Gardens, London	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-41	estate-plans-sections
+block	35639020	Image	Brunswick Centre (London), stairwell	available	edgar-holm	https://photos.example/brunswick-centre-london-stairwell-42	estate-plans-sections
+block	35642407	Image	Balfron Tower, London — walkway	available	vera-kos	https://concrete-pics.example/balfron-tower-london-walkway-43	estate-plans-sections
+block	35643468	Link	Brunswick Centre: listing decision	available	edgar-holm	https://council-archives.example/brunswick-centre-listing-decision-44	estate-plans-sections
+block	35644052	Link	Alexandra Park: listing decision	available	vera-kos	https://housingnews.example/alexandra-park-listing-decision-45	estate-plans-sections
+block	35645171	Image	Alexandra Road, London — walkway	available	vera-kos	https://photos.example/alexandra-road-london-walkway-46	estate-plans-sections
+block	35646967	Image	Brunswick Centre, London	available	edgar-holm	https://concrete-pics.example/brunswick-centre-london-47	estate-plans-sections
+block	35647698	Image	Kelvin Flats, Sheffield, from the street	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-from-the-street-0	streets-in-the-sky
+block	35648513	Link	What went wrong at Quarry Hill?	available	vera-kos	https://flats-archive.example/what-went-wrong-at-quarry-hill--1	streets-in-the-sky
+block	35650943	Image	Hutchesontown C, Glasgow, from the street	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-from-the-street-2	streets-in-the-sky
+block	35653224	Link	What went wrong at Red Road?	available	edgar-holm	https://flats-archive.example/what-went-wrong-at-red-road--3	streets-in-the-sky
+block	35655539	Image	Robin Hood Gardens, London, from the street	available	vera-kos	https://photos.example/robin-hood-gardens-london-from-the-stree-4	streets-in-the-sky
+block	35657004	Image	Park Hill, Sheffield	available	edgar-holm	https://photos.example/park-hill-sheffield-5	streets-in-the-sky
+block	35657318	Attachment	Cité Radieuse (Marseille) — council minutes scan	available	edgar-holm		streets-in-the-sky
+block	35660524	Image	Robin Hood Gardens, London — walkway	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-walkway-7	streets-in-the-sky
+block	35662274	Attachment	Alexandra Park (Toronto) — council minutes scan	available	edgar-holm		streets-in-the-sky
+block	35662883	Attachment	Kelvin Flats (Sheffield) — council minutes scan	available	edgar-holm		streets-in-the-sky
+block	35665526	Image	Hyde Park Flats, Sheffield, from the street	available	edgar-holm	https://flats-archive.example/hyde-park-flats-sheffield-from-the-stree-10	streets-in-the-sky
+block	35667958	Link	What went wrong at Barbican?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-barbican--11	streets-in-the-sky
+block	35670417	Image	Leek Street, Leeds, from the street	available	edgar-holm	https://concrete-pics.example/leek-street-leeds-from-the-street-12	streets-in-the-sky
+block	35672524	Image	Genex Tower (Belgrade), stairwell	available	edgar-holm	https://flats-archive.example/genex-tower-belgrade-stairwell-13	streets-in-the-sky
+block	35674986	Image	Hutchesontown C, Glasgow, from the street	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-from-the-street-14	streets-in-the-sky
+block	35675465	Image	Trellick Tower (London), stairwell	available	vera-kos	https://photos.example/trellick-tower-london-stairwell-15	streets-in-the-sky
+block	35676093	Attachment	Barbican (London) — council minutes scan	available	edgar-holm		streets-in-the-sky
+block	35676213	Image	Barbican, London, from the street	available	edgar-holm	https://concrete-pics.example/barbican-london-from-the-street-17	streets-in-the-sky
+block	35677119	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://concrete-pics.example/alexandra-road-london-stairwell-18	streets-in-the-sky
+block	35677929	Image	Unité d'Habitation, Marseille	available	edgar-holm	https://photos.example/unit-d-habitation-marseille-19	streets-in-the-sky
+block	35680998	Image	Block 23, Belgrade — walkway	available	edgar-holm	https://photos.example/block-23-belgrade-walkway-20	streets-in-the-sky
+block	35683209	Link	Hutchesontown C at fifty	available	edgar-holm	https://flats-archive.example/hutchesontown-c-at-fifty-21	streets-in-the-sky
+block	35683285	Image	Red Road, Glasgow	available	edgar-holm	https://photos.example/red-road-glasgow-22	streets-in-the-sky
+block	35686202	Link	Cité Radieuse at fifty	available	edgar-holm	https://council-archives.example/cit-radieuse-at-fifty-23	streets-in-the-sky
+block	35689242	Link	Trellick Tower restoration report	available	edgar-holm	https://concrete-review.example/trellick-tower-restoration-report-24	streets-in-the-sky
+block	35691282	Image	Alexandra Road, London — walkway	available	vera-kos	https://concrete-pics.example/alexandra-road-london-walkway-25	streets-in-the-sky
+block	35693851	Image	Robin Hood Gardens, London, from the street	available	edgar-holm	https://concrete-pics.example/robin-hood-gardens-london-from-the-stree-26	streets-in-the-sky
+block	35697177	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://concrete-pics.example/hyde-park-flats-sheffield-27	streets-in-the-sky
+block	35700469	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-from-the-street-28	streets-in-the-sky
+block	35701394	Image	Trellick Tower, London	available	vera-kos	https://photos.example/trellick-tower-london-29	streets-in-the-sky
+block	35701844	Image	Alexandra Road (London), stairwell	available	edgar-holm	https://photos.example/alexandra-road-london-stairwell-30	streets-in-the-sky
+block	35702717	Image	Kelvin Flats, Sheffield	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-31	streets-in-the-sky
+block	35704568	Image	Balfron Tower (London), stairwell	available	edgar-holm	https://concrete-pics.example/balfron-tower-london-stairwell-32	streets-in-the-sky
+block	35707574	Image	Robin Hood Gardens, London	available	vera-kos	https://flats-archive.example/robin-hood-gardens-london-33	streets-in-the-sky
+block	35709952	Link	Park Hill at fifty	available	vera-kos	https://flats-archive.example/park-hill-at-fifty-34	streets-in-the-sky
+block	35711382	Link	What went wrong at Eastern City Gate?	available	vera-kos	https://flats-archive.example/what-went-wrong-at-eastern-city-gate--35	streets-in-the-sky
+block	35711736	Image	Alexandra Park (Toronto), stairwell	available	edgar-holm	https://concrete-pics.example/alexandra-park-toronto-stairwell-0	estate-signage
+block	35712557	Link	What went wrong at Trellick Tower?	available	edgar-holm	https://housingnews.example/what-went-wrong-at-trellick-tower--1	estate-signage
+block	35713151	Link	Märkisches Viertel restoration report	available	edgar-holm	https://concrete-review.example/m-rkisches-viertel-restoration-report-2	estate-signage
+block	35714657	Image	Trellick Tower, London, from the street	available	edgar-holm	https://photos.example/trellick-tower-london-from-the-street-3	estate-signage
+block	35715646	Attachment	Märkisches Viertel (Berlin) — council minutes scan	available	edgar-holm		estate-signage
+block	35716166	Image	Kelvin Flats, Sheffield — walkway	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-walkway-5	estate-signage
+block	35716183	Link	Residents of Red Road on regeneration	available	edgar-holm	https://housingnews.example/residents-of-red-road-on-regeneration-6	estate-signage
+block	35719059	Image	Barbican, London, from the street	available	edgar-holm	https://photos.example/barbican-london-from-the-street-7	estate-signage
+block	35721309	Image	Hutchesontown C, Glasgow — walkway	available	edgar-holm	https://concrete-pics.example/hutchesontown-c-glasgow-walkway-8	estate-signage
+block	35723667	Image	Park Hill, Sheffield — walkway	available	edgar-holm	https://flats-archive.example/park-hill-sheffield-walkway-9	estate-signage
+block	35726244	Image	Kelvin Flats, Sheffield	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-10	estate-signage
+block	35727914	Link	Trellick Tower restoration report	available	edgar-holm	https://concrete-review.example/trellick-tower-restoration-report-11	estate-signage
+block	35730043	Link	Robin Hood Gardens: listing decision	available	edgar-holm	https://council-archives.example/robin-hood-gardens-listing-decision-12	estate-signage
+block	35732699	Image	Quarry Hill, Leeds	available	edgar-holm	https://flats-archive.example/quarry-hill-leeds-13	estate-signage
+block	35735765	Attachment	Brunswick Centre (London) — council minutes scan	available	edgar-holm		estate-signage
+block	35736618	Link	Barbican restoration report	available	edgar-holm	https://concrete-review.example/barbican-restoration-report-15	estate-signage
+block	35739474	Text	Red Road: visit notes	available	edgar-holm		estate-signage
+block	35740056	Image	Brunswick Centre, London — walkway	available	edgar-holm	https://concrete-pics.example/brunswick-centre-london-walkway-17	estate-signage
+block	35742075	Link	Residents of Balfron Tower on regeneration	available	edgar-holm	https://flats-archive.example/residents-of-balfron-tower-on-regenerati-18	estate-signage
+block	35742366	Image	Kelvin Flats, Sheffield, from the street	available	edgar-holm	https://concrete-pics.example/kelvin-flats-sheffield-from-the-street-19	estate-signage
+block	35745303	Link	Pallasseum: listing decision	available	vera-kos	https://concrete-review.example/pallasseum-listing-decision-20	estate-signage
+block	35747261	Image	Park Hill, Sheffield	available	edgar-holm	https://photos.example/park-hill-sheffield-21	estate-signage
+block	35749770	Link	Barbican: listing decision	available	vera-kos	https://flats-archive.example/barbican-listing-decision-0	demolition-watch
+block	35749892	Image	Leek Street, Leeds, from the street	available	edgar-holm	https://flats-archive.example/leek-street-leeds-from-the-street-1	demolition-watch
+block	35751890	Image	Regent Park, Toronto, from the street	available	edgar-holm	https://concrete-pics.example/regent-park-toronto-from-the-street-2	demolition-watch
+block	35752666	Image	Block 23, Belgrade, from the street	available	edgar-holm	https://photos.example/block-23-belgrade-from-the-street-3	demolition-watch
+block	35752911	Attachment	Cité Radieuse (Marseille) — council minutes scan	available	edgar-holm		demolition-watch
+block	35755038	Image	Hyde Park Flats, Sheffield	available	edgar-holm	https://photos.example/hyde-park-flats-sheffield-5	demolition-watch
+block	35756459	Image	Robin Hood Gardens, London	available	edgar-holm	https://flats-archive.example/robin-hood-gardens-london-6	demolition-watch
+block	35759766	Attachment	Kelvin Flats (Sheffield) — council minutes scan	available	edgar-holm		demolition-watch
+block	35762328	Text	Trellick Tower: visit notes	available	edgar-holm		demolition-watch
+block	35764054	Text	Red Road: visit notes	available	edgar-holm		demolition-watch
+block	35765987	Attachment	Pallasseum (Berlin) — council minutes scan	available	edgar-holm		demolition-watch
+block	35768832	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://photos.example/park-hill-sheffield-from-the-street-11	demolition-watch
+block	35770298	Attachment	Unité d'Habitation (Marseille) — council minutes scan	available	edgar-holm		demolition-watch
+block	35771336	Image	Cité Radieuse (Marseille), stairwell	available	edgar-holm	https://flats-archive.example/cit-radieuse-marseille-stairwell-13	demolition-watch
+block	35774372	Link	Trellick Tower at fifty	available	edgar-holm	https://concrete-review.example/trellick-tower-at-fifty-14	demolition-watch
+block	35777097	Link	Residents of Eastern City Gate on regeneration	available	edgar-holm	https://concrete-review.example/residents-of-eastern-city-gate-on-regene-15	demolition-watch
+block	35777521	Image	Kelvin Flats, Sheffield	available	edgar-holm	https://flats-archive.example/kelvin-flats-sheffield-16	demolition-watch
+block	35778876	Link	Residents of Kelvin Flats on regeneration	available	edgar-holm	https://housingnews.example/residents-of-kelvin-flats-on-regeneratio-17	demolition-watch
+block	35779741	Image	Brunswick Centre (London), stairwell	available	edgar-holm	https://photos.example/brunswick-centre-london-stairwell-18	demolition-watch
+block	35782996	Link	What went wrong at Trellick Tower?	available	edgar-holm	https://housingnews.example/what-went-wrong-at-trellick-tower--19	demolition-watch
+block	35785266	Image	Hutchesontown C, Glasgow	available	edgar-holm	https://photos.example/hutchesontown-c-glasgow-20	demolition-watch
+block	35787381	Link	Robin Hood Gardens at fifty	available	edgar-holm	https://concrete-review.example/robin-hood-gardens-at-fifty-21	demolition-watch
+block	35788296	Text	Quarry Hill: visit notes	available	edgar-holm		demolition-watch
+block	35789053	Image	Barbican (London), stairwell	available	edgar-holm	https://flats-archive.example/barbican-london-stairwell-23	demolition-watch
+block	35789854	Image	Brunswick Centre (London), stairwell	available	edgar-holm	https://flats-archive.example/brunswick-centre-london-stairwell-24	demolition-watch
+block	35790973	Image	Alexandra Road, London	available	vera-kos	https://concrete-pics.example/alexandra-road-london-25	demolition-watch
+block	35793052	Image	Trellick Tower (London), stairwell	available	vera-kos	https://concrete-pics.example/trellick-tower-london-stairwell-26	demolition-watch
+block	35795239	Image	Barbican, London	available	edgar-holm	https://concrete-pics.example/barbican-london-27	demolition-watch
+block	35797841	Link	What went wrong at Park Hill?	available	edgar-holm	https://council-archives.example/what-went-wrong-at-park-hill--28	demolition-watch
+block	35800469	Image	Park Hill, Sheffield, from the street	available	edgar-holm	https://photos.example/park-hill-sheffield-from-the-street-29	demolition-watch
+block	35803410	Link	Barbican: listing decision	available	edgar-holm	https://council-archives.example/barbican-listing-decision-30	demolition-watch
+block	36565670	Image	Camden bench, Kings Cross	available	kofi-mensah	https://photos.example/kofi/camden-bench	unpleasant-design,defensive-architecture-archive,hostile-architecture,hostile-architecture-refs
+block	36567981	Link	The bench that pushes back: a short history of exclusionary seating	available	kofi-mensah	https://cityjournal-uk.example/bench-history	unpleasant-design,defensive-architecture-archive,hostile-architecture
+block	36570863	Image	Studs in a shop doorway, Manchester	available	selin-kaya	https://photos.example/selin/doorway-studs	unpleasant-design,defensive-architecture-archive,anti-homeless-spikes,hostile-architecture-1
+block	36574026	Link	Sprinklers that only run at night	available	kofi-mensah	https://urbannews.example/night-sprinklers	unpleasant-design,anti-homeless-spikes,hostile-architecture-refs
+block	36575680	Image	Blue light in a station toilet	available	kofi-mensah	https://photos.example/kofi/blue-light	unpleasant-design,defensive-architecture-archive
+block	36576790	Image	Skatestopper knobs on a plaza ledge	available	rui-alves	https://photos.example/rui/knobs	unpleasant-design,skatestoppers
+block	36578949	Image	Anti-sit studs, Montreal	available	kofi-mensah	https://photos.example/anti-sit-studs-montreal-8275	unpleasant-design
+block	36580825	Image	Armrest-divided bench, Paris	available	kofi-mensah	https://photos.example/armrest-divided-bench-paris-9829	unpleasant-design
+block	36581135	Text	field note	available	kofi-mensah		unpleasant-design
+block	36582077	Image	Anti-sit studs, London	available	kofi-mensah	https://photos.example/anti-sit-studs-london-4900	unpleasant-design
+block	36585159	Image	Armrest-divided bench, Paris	available	kofi-mensah	https://photos.example/armrest-divided-bench-paris-8152	unpleasant-design
+block	36587828	Image	Anti-sit studs, Montreal	available	kofi-mensah	https://photos.example/anti-sit-studs-montreal-5608	unpleasant-design
+block	36591284	Image	Armrest-divided bench, Paris	available	kofi-mensah	https://photos.example/armrest-divided-bench-paris-5081	unpleasant-design
+block	36592072	Image	Boulders under the flyover, Tokyo	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-tokyo-1931	unpleasant-design
+block	36592358	Link	Designing out sleeping	available	kofi-mensah	https://urbannews.example/designing-out-sleeping-4649	unpleasant-design
+block	36593421	Text	observation	available	kofi-mensah		unpleasant-design
+block	36594095	Image	Caged doorway, Montreal	available	kofi-mensah	https://photos.example/caged-doorway-montreal-4773	unpleasant-design
+block	36595165	Text	observation	available	kofi-mensah		unpleasant-design
+block	36598141	Text	field note	available	kofi-mensah		unpleasant-design
+block	36600544	Image	Sloped sill, New York	available	kofi-mensah	https://photos.example/sloped-sill-new-york-8674	unpleasant-design
+block	36601752	Image	Caged doorway, Berlin	available	kofi-mensah	https://photos.example/caged-doorway-berlin-3980	unpleasant-design
+block	36603522	Image	Fenced-off alcove, Berlin	available	kofi-mensah	https://photos.example/fenced-off-alcove-berlin-5643	unpleasant-design
+block	36605282	Image	Caged doorway, Lisbon	available	kofi-mensah	https://photos.example/caged-doorway-lisbon-9270	unpleasant-design
+block	36608211	Image	Armrest-divided bench, Montreal	available	kofi-mensah	https://photos.example/armrest-divided-bench-montreal-6087	unpleasant-design
+block	36609966	Link	Petition: remove the spikes	available	kofi-mensah	https://urbannews.example/petition-remove-the-spikes-1769	unpleasant-design
+block	36611848	Text	field note	available	kofi-mensah		unpleasant-design
+block	36613190	Image	Sloped sill, Lisbon	available	kofi-mensah	https://photos.example/sloped-sill-lisbon-1059	unpleasant-design
+block	36613255	Link	Designing out sleeping	available	kofi-mensah	https://cityjournal-uk.example/designing-out-sleeping-5634	unpleasant-design
+block	36613894	Image	Sloped sill, London	available	kofi-mensah	https://photos.example/sloped-sill-london-5748	unpleasant-design
+block	36616117	Image	Caged doorway, Paris	available	kofi-mensah	https://photos.example/caged-doorway-paris-1318	unpleasant-design
+block	36617893	Image	Anti-sit studs, Tokyo	available	kofi-mensah	https://photos.example/anti-sit-studs-tokyo-3336	unpleasant-design
+block	36621189	Image	Fenced-off alcove, Montreal	available	kofi-mensah	https://photos.example/fenced-off-alcove-montreal-6165	unpleasant-design
+block	36624194	Image	Caged doorway, Berlin	available	kofi-mensah	https://photos.example/caged-doorway-berlin-2561	unpleasant-design
+block	36625094	Image	Armrest-divided bench, Montreal	available	kofi-mensah	https://photos.example/armrest-divided-bench-montreal-6154	unpleasant-design
+block	36625473	Link	The Mosquito device and young people	available	kofi-mensah	https://urbannews.example/the-mosquito-device-and-young-people-2783	unpleasant-design
+block	36628771	Image	Boulders under the flyover, Montreal	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-montreal-5411	unpleasant-design
+block	36630217	Text	field note	available	kofi-mensah		unpleasant-design
+block	36631890	Image	Sloped sill, Glasgow	available	kofi-mensah	https://photos.example/sloped-sill-glasgow-8926	unpleasant-design
+block	36633815	Link	Petition: remove the spikes	available	kofi-mensah	https://urbannews.example/petition-remove-the-spikes-2277	unpleasant-design
+block	36635761	Text	observation	available	kofi-mensah		unpleasant-design
+block	36636579	Image	Fenced-off alcove, Berlin	available	kofi-mensah	https://photos.example/fenced-off-alcove-berlin-4488	unpleasant-design
+block	36638072	Link	Councils remove studs after protest	available	kofi-mensah	https://urbannews.example/councils-remove-studs-after-protest-2770	unpleasant-design
+block	36638651	Image	Armrest-divided bench, Montreal	available	kofi-mensah	https://photos.example/armrest-divided-bench-montreal-3054	unpleasant-design
+block	36640388	Image	Armrest-divided bench, Glasgow	available	kofi-mensah	https://photos.example/armrest-divided-bench-glasgow-1187	unpleasant-design
+block	36643053	Image	Sloped sill, Montreal	available	kofi-mensah	https://photos.example/sloped-sill-montreal-3640	unpleasant-design
+block	36645555	Image	Fenced-off alcove, Lisbon	available	kofi-mensah	https://photos.example/fenced-off-alcove-lisbon-8295	unpleasant-design
+block	36646095	Image	Armrest-divided bench, London	available	kofi-mensah	https://photos.example/armrest-divided-bench-london-4596	unpleasant-design
+block	36648944	Link	Petition: remove the spikes	available	kofi-mensah	https://urbannews.example/petition-remove-the-spikes-9635	unpleasant-design
+block	36651924	Image	Anti-sit studs, Montreal	available	kofi-mensah	https://photos.example/anti-sit-studs-montreal-8453	unpleasant-design
+block	36654588	Image	Armrest-divided bench, Lisbon	available	kofi-mensah	https://photos.example/armrest-divided-bench-lisbon-1844	unpleasant-design
+block	36656767	Link	Petition: remove the spikes	available	kofi-mensah	https://cityjournal-uk.example/petition-remove-the-spikes-2160	unpleasant-design
+block	36659998	Image	Sloped sill, Glasgow	available	kofi-mensah	https://photos.example/sloped-sill-glasgow-1379	unpleasant-design
+block	36661422	Image	Sloped sill, Montreal	available	kofi-mensah	https://photos.example/sloped-sill-montreal-7652	unpleasant-design
+block	36663802	Link	Designing out sleeping	available	kofi-mensah	https://urbannews.example/designing-out-sleeping-5240	unpleasant-design
+block	36664548	Link	Councils remove studs after protest	available	kofi-mensah	https://urbannews.example/councils-remove-studs-after-protest-3875	unpleasant-design
+block	36666386	Image	Sloped sill, Lisbon	available	kofi-mensah	https://photos.example/sloped-sill-lisbon-8883	unpleasant-design
+block	36668847	Text	observation	available	kofi-mensah		unpleasant-design
+block	36670907	Image	Armrest-divided bench, Lisbon	available	kofi-mensah	https://photos.example/armrest-divided-bench-lisbon-9807	unpleasant-design
+block	36673778	Text	field note	available	kofi-mensah		unpleasant-design
+block	36676121	Link	Councils remove studs after protest	available	kofi-mensah	https://urbannews.example/councils-remove-studs-after-protest-3405	unpleasant-design
+block	36679457	Text	observation	available	kofi-mensah		unpleasant-design
+block	36682562	Image	Armrest-divided bench, Tokyo	available	kofi-mensah	https://photos.example/armrest-divided-bench-tokyo-5457	unpleasant-design
+block	36684901	Text	observation	available	kofi-mensah		unpleasant-design
+block	36685258	Image	Armrest-divided bench, Montreal	available	kofi-mensah	https://photos.example/armrest-divided-bench-montreal-8725	unpleasant-design
+block	36687766	Image	Sloped sill, Tokyo	available	kofi-mensah	https://photos.example/sloped-sill-tokyo-6804	unpleasant-design
+block	36689004	Image	Armrest-divided bench, Paris	available	kofi-mensah	https://photos.example/armrest-divided-bench-paris-2557	unpleasant-design
+block	36690735	Image	Armrest-divided bench, New York	available	kofi-mensah	https://photos.example/armrest-divided-bench-new-york-1561	unpleasant-design
+block	36691352	Image	Fenced-off alcove, Glasgow	available	kofi-mensah	https://photos.example/fenced-off-alcove-glasgow-9947	unpleasant-design
+block	36691930	Link	Petition: remove the spikes	available	kofi-mensah	https://cityjournal-uk.example/petition-remove-the-spikes-1642	unpleasant-design
+block	36695138	Image	Sloped sill, Tokyo	available	kofi-mensah	https://photos.example/sloped-sill-tokyo-6033	unpleasant-design
+block	36696790	Image	Boulders under the flyover, Tokyo	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-tokyo-3387	unpleasant-design
+block	36698720	Image	Armrest-divided bench, Glasgow	available	kofi-mensah	https://photos.example/armrest-divided-bench-glasgow-1686	unpleasant-design
+block	36699786	Link	The Mosquito device and young people	available	kofi-mensah	https://urbannews.example/the-mosquito-device-and-young-people-9202	unpleasant-design
+block	36701780	Image	Armrest-divided bench, Glasgow	available	kofi-mensah	https://photos.example/armrest-divided-bench-glasgow-9639	unpleasant-design
+block	36702736	Image	Caged doorway, Montreal	available	kofi-mensah	https://photos.example/caged-doorway-montreal-2791	unpleasant-design
+block	36703020	Image	Fenced-off alcove, Paris	available	kofi-mensah	https://photos.example/fenced-off-alcove-paris-1605	unpleasant-design
+block	36704521	Image	Armrest-divided bench, Lisbon	available	kofi-mensah	https://photos.example/armrest-divided-bench-lisbon-9822	unpleasant-design
+block	36704702	Image	Anti-sit studs, Paris	available	kofi-mensah	https://photos.example/anti-sit-studs-paris-6140	unpleasant-design
+block	36706988	Image	Sloped sill, Glasgow	available	kofi-mensah	https://photos.example/sloped-sill-glasgow-8995	unpleasant-design
+block	36709063	Image	Sloped sill, Montreal	available	kofi-mensah	https://photos.example/sloped-sill-montreal-8625	unpleasant-design
+block	36709651	Image	Caged doorway, Berlin	available	kofi-mensah	https://photos.example/caged-doorway-berlin-5419	unpleasant-design
+block	36711161	Image	Caged doorway, London	available	kofi-mensah	https://photos.example/caged-doorway-london-1932	unpleasant-design
+block	36714470	Image	Anti-sit studs, Montreal	available	kofi-mensah	https://photos.example/anti-sit-studs-montreal-9257	unpleasant-design
+block	36715295	Image	Armrest-divided bench, Montreal	available	kofi-mensah	https://photos.example/armrest-divided-bench-montreal-3515	unpleasant-design
+block	36716154	Image	Caged doorway, Paris	available	kofi-mensah	https://photos.example/caged-doorway-paris-3346	unpleasant-design
+block	36717722	Image	Armrest-divided bench, Lisbon	available	kofi-mensah	https://photos.example/armrest-divided-bench-lisbon-2425	unpleasant-design
+block	36720636	Image	Sloped sill, London	available	kofi-mensah	https://photos.example/sloped-sill-london-6892	unpleasant-design
+block	36721949	Image	Sloped sill, Lisbon	available	kofi-mensah	https://photos.example/sloped-sill-lisbon-9146	unpleasant-design
+block	36724291	Image	Boulders under the flyover, London	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-london-2937	unpleasant-design
+block	36726050	Link	Defensible space, 50 years on	available	kofi-mensah	https://urbannews.example/defensible-space-50-years-on-2278	unpleasant-design
+block	36729071	Link	Councils remove studs after protest	available	kofi-mensah	https://cityjournal-uk.example/councils-remove-studs-after-protest-7120	unpleasant-design
+block	36729442	Link	The Mosquito device and young people	available	kofi-mensah	https://urbannews.example/the-mosquito-device-and-young-people-8830	unpleasant-design
+block	36729460	Image	Anti-sit studs, New York	available	kofi-mensah	https://photos.example/anti-sit-studs-new-york-8112	unpleasant-design
+block	36730580	Image	Fenced-off alcove, Berlin	available	kofi-mensah	https://photos.example/fenced-off-alcove-berlin-3090	unpleasant-design
+block	36732632	Link	The Mosquito device and young people	available	kofi-mensah	https://cityjournal-uk.example/the-mosquito-device-and-young-people-6993	unpleasant-design
+block	36734729	Text	observation	available	kofi-mensah		unpleasant-design
+block	36737258	Link	Councils remove studs after protest	available	kofi-mensah	https://urbannews.example/councils-remove-studs-after-protest-2537	unpleasant-design
+block	36739121	Image	Boulders under the flyover, Lisbon	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-lisbon-5341	unpleasant-design
+block	36740083	Text	observation	available	kofi-mensah		unpleasant-design
+block	36741432	Image	Sloped sill, Montreal	available	kofi-mensah	https://photos.example/sloped-sill-montreal-4305	unpleasant-design
+block	36744732	Image	Sloped sill, Lisbon	available	kofi-mensah	https://photos.example/sloped-sill-lisbon-1428	unpleasant-design
+block	36746618	Image	Boulders under the flyover, Tokyo	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-tokyo-8533	unpleasant-design
+block	36749866	Image	Sloped sill, London	available	kofi-mensah	https://photos.example/sloped-sill-london-4526	unpleasant-design
+block	36752985	Image	Boulders under the flyover, New York	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-new-york-8139	unpleasant-design
+block	36754588	Image	Armrest-divided bench, New York	available	kofi-mensah	https://photos.example/armrest-divided-bench-new-york-1220	unpleasant-design
+block	36755608	Image	Sloped sill, Berlin	available	kofi-mensah	https://photos.example/sloped-sill-berlin-9950	unpleasant-design
+block	36756532	Image	Armrest-divided bench, Berlin	available	kofi-mensah	https://photos.example/armrest-divided-bench-berlin-7504	unpleasant-design
+block	36758638	Image	Anti-sit studs, Glasgow	available	kofi-mensah	https://photos.example/anti-sit-studs-glasgow-7459	unpleasant-design
+block	36761177	Link	The Mosquito device and young people	available	kofi-mensah	https://cityjournal-uk.example/the-mosquito-device-and-young-people-7408	unpleasant-design
+block	36761882	Image	Boulders under the flyover, New York	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-new-york-8590	unpleasant-design
+block	36765145	Image	Sloped sill, Lisbon	available	kofi-mensah	https://photos.example/sloped-sill-lisbon-7845	unpleasant-design
+block	36766150	Image	Sloped sill, Glasgow	available	kofi-mensah	https://photos.example/sloped-sill-glasgow-5198	unpleasant-design
+block	36767176	Image	Anti-sit studs, Paris	available	kofi-mensah	https://photos.example/anti-sit-studs-paris-1934	defensive-architecture-archive
+block	36768053	Image	Sloped sill, Berlin	available	kofi-mensah	https://photos.example/sloped-sill-berlin-8828	defensive-architecture-archive
+block	36769149	Link	Petition: remove the spikes	available	kofi-mensah	https://cityjournal-uk.example/petition-remove-the-spikes-2271	defensive-architecture-archive
+block	36770664	Text	observation	available	kofi-mensah		defensive-architecture-archive
+block	36773564	Image	Boulders under the flyover, Paris	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-paris-4516	defensive-architecture-archive
+block	36776544	Link	Councils remove studs after protest	available	kofi-mensah	https://cityjournal-uk.example/councils-remove-studs-after-protest-1395	defensive-architecture-archive
+block	36777563	Image	Caged doorway, Lisbon	available	kofi-mensah	https://photos.example/caged-doorway-lisbon-4961	defensive-architecture-archive
+block	36777929	Image	Armrest-divided bench, Glasgow	available	kofi-mensah	https://photos.example/armrest-divided-bench-glasgow-1741	defensive-architecture-archive
+block	36779186	Link	The Mosquito device and young people	available	kofi-mensah	https://cityjournal-uk.example/the-mosquito-device-and-young-people-2935	defensive-architecture-archive
+block	36779494	Image	Sloped sill, New York	available	kofi-mensah	https://photos.example/sloped-sill-new-york-9509	defensive-architecture-archive
+block	36782775	Link	Councils remove studs after protest	available	kofi-mensah	https://urbannews.example/councils-remove-studs-after-protest-6404	defensive-architecture-archive
+block	36783699	Image	Sloped sill, Glasgow	available	kofi-mensah	https://photos.example/sloped-sill-glasgow-5538	defensive-architecture-archive
+block	36787012	Image	Sloped sill, Tokyo	available	kofi-mensah	https://photos.example/sloped-sill-tokyo-9607	defensive-architecture-archive
+block	36788035	Image	Anti-sit studs, Montreal	available	kofi-mensah	https://photos.example/anti-sit-studs-montreal-2147	defensive-architecture-archive
+block	36789140	Text	observation	available	kofi-mensah		defensive-architecture-archive
+block	36789589	Link	Defensible space, 50 years on	available	kofi-mensah	https://urbannews.example/defensible-space-50-years-on-6437	defensive-architecture-archive
+block	36790750	Image	Fenced-off alcove, London	available	kofi-mensah	https://photos.example/fenced-off-alcove-london-2791	defensive-architecture-archive
+block	36793926	Image	Armrest-divided bench, Tokyo	available	kofi-mensah	https://photos.example/armrest-divided-bench-tokyo-7430	defensive-architecture-archive
+block	36795858	Image	Caged doorway, Lisbon	available	kofi-mensah	https://photos.example/caged-doorway-lisbon-1048	defensive-architecture-archive
+block	36797382	Image	Fenced-off alcove, Montreal	available	kofi-mensah	https://photos.example/fenced-off-alcove-montreal-4428	defensive-architecture-archive
+block	36798152	Image	Sloped sill, Paris	available	kofi-mensah	https://photos.example/sloped-sill-paris-8643	defensive-architecture-archive
+block	36798914	Image	Fenced-off alcove, Paris	available	kofi-mensah	https://photos.example/fenced-off-alcove-paris-6500	defensive-architecture-archive
+block	36799354	Text	observation	available	kofi-mensah		defensive-architecture-archive
+block	36802084	Image	Fenced-off alcove, London	available	kofi-mensah	https://photos.example/fenced-off-alcove-london-5355	defensive-architecture-archive
+block	36803342	Text	observation	available	kofi-mensah		defensive-architecture-archive
+block	36806236	Text	field note	available	kofi-mensah		defensive-architecture-archive
+block	36808470	Image	Boulders under the flyover, Lisbon	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-lisbon-5709	defensive-architecture-archive
+block	36810342	Image	Sloped sill, Lisbon	available	kofi-mensah	https://photos.example/sloped-sill-lisbon-8245	defensive-architecture-archive
+block	36813253	Link	Designing out sleeping	available	kofi-mensah	https://cityjournal-uk.example/designing-out-sleeping-5402	defensive-architecture-archive
+block	36813273	Image	Sloped sill, Lisbon	available	kofi-mensah	https://photos.example/sloped-sill-lisbon-3161	defensive-architecture-archive
+block	36813542	Text	observation	available	kofi-mensah		defensive-architecture-archive
+block	36816169	Image	Fenced-off alcove, New York	available	kofi-mensah	https://photos.example/fenced-off-alcove-new-york-1390	defensive-architecture-archive
+block	36819454	Image	Sloped sill, Montreal	available	kofi-mensah	https://photos.example/sloped-sill-montreal-4248	defensive-architecture-archive
+block	36822616	Image	Armrest-divided bench, Lisbon	available	kofi-mensah	https://photos.example/armrest-divided-bench-lisbon-1761	defensive-architecture-archive
+block	36824684	Image	Armrest-divided bench, Montreal	available	kofi-mensah	https://photos.example/armrest-divided-bench-montreal-5611	defensive-architecture-archive
+block	36825625	Image	Boulders under the flyover, Montreal	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-montreal-4489	defensive-architecture-archive
+block	36828532	Image	Boulders under the flyover, Tokyo	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-tokyo-9262	defensive-architecture-archive
+block	36830584	Text	observation	available	kofi-mensah		defensive-architecture-archive
+block	36831080	Image	Armrest-divided bench, Glasgow	available	kofi-mensah	https://photos.example/armrest-divided-bench-glasgow-9747	defensive-architecture-archive
+block	36832507	Image	Boulders under the flyover, Paris	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-paris-5171	defensive-architecture-archive
+block	36834983	Image	Armrest-divided bench, Paris	available	kofi-mensah	https://photos.example/armrest-divided-bench-paris-1640	defensive-architecture-archive
+block	36837029	Image	Sloped sill, New York	available	kofi-mensah	https://photos.example/sloped-sill-new-york-5686	defensive-architecture-archive
+block	36837633	Image	Caged doorway, Paris	available	kofi-mensah	https://photos.example/caged-doorway-paris-1806	defensive-architecture-archive
+block	36838129	Image	Sloped sill, New York	available	kofi-mensah	https://photos.example/sloped-sill-new-york-2970	defensive-architecture-archive
+block	36838897	Image	Armrest-divided bench, New York	available	kofi-mensah	https://photos.example/armrest-divided-bench-new-york-8553	defensive-architecture-archive
+block	36840106	Image	Anti-sit studs, Tokyo	available	kofi-mensah	https://photos.example/anti-sit-studs-tokyo-4770	defensive-architecture-archive
+block	36841917	Image	Caged doorway, Berlin	available	kofi-mensah	https://photos.example/caged-doorway-berlin-7869	defensive-architecture-archive
+block	36842019	Image	Fenced-off alcove, London	available	kofi-mensah	https://photos.example/fenced-off-alcove-london-1771	defensive-architecture-archive
+block	36845393	Image	Sloped sill, Lisbon	available	kofi-mensah	https://photos.example/sloped-sill-lisbon-2606	defensive-architecture-archive
+block	36847929	Image	Caged doorway, Montreal	available	kofi-mensah	https://photos.example/caged-doorway-montreal-7993	defensive-architecture-archive
+block	36849358	Text	field note	available	kofi-mensah		defensive-architecture-archive
+block	36852368	Image	Anti-sit studs, Paris	available	kofi-mensah	https://photos.example/anti-sit-studs-paris-9877	defensive-architecture-archive
+block	36853119	Image	Fenced-off alcove, Glasgow	available	kofi-mensah	https://photos.example/fenced-off-alcove-glasgow-4317	defensive-architecture-archive
+block	36853327	Image	Caged doorway, Paris	available	kofi-mensah	https://photos.example/caged-doorway-paris-6992	defensive-architecture-archive
+block	36854803	Image	Boulders under the flyover, Montreal	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-montreal-9079	defensive-architecture-archive
+block	36857191	Text	field note	available	kofi-mensah		defensive-architecture-archive
+block	36859877	Link	The Mosquito device and young people	available	kofi-mensah	https://cityjournal-uk.example/the-mosquito-device-and-young-people-7701	defensive-architecture-archive
+block	36861288	Image	Sloped sill, Montreal	available	kofi-mensah	https://photos.example/sloped-sill-montreal-3771	defensive-architecture-archive
+block	36864134	Link	Designing out sleeping	available	kofi-mensah	https://cityjournal-uk.example/designing-out-sleeping-7703	defensive-architecture-archive
+block	36865802	Image	Sloped sill, London	available	kofi-mensah	https://photos.example/sloped-sill-london-7373	defensive-architecture-archive
+block	36866165	Image	Boulders under the flyover, Glasgow	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-glasgow-2816	defensive-architecture-archive
+block	36868668	Image	Boulders under the flyover, London	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-london-8160	defensive-architecture-archive
+block	36870720	Image	Caged doorway, Berlin	available	kofi-mensah	https://photos.example/caged-doorway-berlin-2695	defensive-architecture-archive
+block	36871043	Link	The Mosquito device and young people	available	kofi-mensah	https://cityjournal-uk.example/the-mosquito-device-and-young-people-5696	defensive-architecture-archive
+block	36874010	Image	Boulders under the flyover, Montreal	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-montreal-8978	defensive-architecture-archive
+block	36874027	Text	field note	available	kofi-mensah		defensive-architecture-archive
+block	36875125	Image	Anti-sit studs, Tokyo	available	kofi-mensah	https://photos.example/anti-sit-studs-tokyo-6337	defensive-architecture-archive
+block	36878350	Link	Councils remove studs after protest	available	kofi-mensah	https://cityjournal-uk.example/councils-remove-studs-after-protest-8243	defensive-architecture-archive
+block	36881571	Text	field note	available	kofi-mensah		defensive-architecture-archive
+block	36882442	Image	Armrest-divided bench, Berlin	available	kofi-mensah	https://photos.example/armrest-divided-bench-berlin-6227	defensive-architecture-archive
+block	36885182	Link	The Mosquito device and young people	available	kofi-mensah	https://cityjournal-uk.example/the-mosquito-device-and-young-people-5839	defensive-architecture-archive
+block	36888383	Image	Boulders under the flyover, New York	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-new-york-9305	defensive-architecture-archive
+block	36888869	Image	Boulders under the flyover, Lisbon	available	kofi-mensah	https://photos.example/boulders-under-the-flyover-lisbon-6470	defensive-architecture-archive
+block	36892275	Image	Sloped sill, Tokyo	available	selin-kaya	https://photos.example/sloped-sill-tokyo-2069	anti-homeless-spikes
+block	36894590	Image	Caged doorway, New York	available	selin-kaya	https://photos.example/caged-doorway-new-york-5334	anti-homeless-spikes
+block	36897624	Image	Fenced-off alcove, Glasgow	available	selin-kaya	https://photos.example/fenced-off-alcove-glasgow-5882	anti-homeless-spikes
+block	36898741	Image	Boulders under the flyover, Montreal	available	selin-kaya	https://photos.example/boulders-under-the-flyover-montreal-2019	anti-homeless-spikes
+block	36901624	Text	observation	available	selin-kaya		anti-homeless-spikes
+block	36901856	Link	Designing out sleeping	available	selin-kaya	https://urbannews.example/designing-out-sleeping-2807	anti-homeless-spikes
+block	36904557	Image	Caged doorway, Tokyo	available	selin-kaya	https://photos.example/caged-doorway-tokyo-3405	anti-homeless-spikes
+block	36906773	Image	Caged doorway, Tokyo	available	selin-kaya	https://photos.example/caged-doorway-tokyo-4579	anti-homeless-spikes
+block	36907566	Text	observation	available	selin-kaya		anti-homeless-spikes
+block	36908279	Image	Boulders under the flyover, Paris	available	selin-kaya	https://photos.example/boulders-under-the-flyover-paris-5815	anti-homeless-spikes
+block	36910697	Image	Sloped sill, Tokyo	available	selin-kaya	https://photos.example/sloped-sill-tokyo-7824	anti-homeless-spikes
+block	36911820	Image	Fenced-off alcove, Berlin	available	selin-kaya	https://photos.example/fenced-off-alcove-berlin-4277	anti-homeless-spikes
+block	36913251	Image	Boulders under the flyover, Lisbon	available	selin-kaya	https://photos.example/boulders-under-the-flyover-lisbon-7891	anti-homeless-spikes
+block	36914303	Image	Anti-sit studs, Lisbon	available	selin-kaya	https://photos.example/anti-sit-studs-lisbon-4064	anti-homeless-spikes
+block	36916696	Image	Caged doorway, Tokyo	available	selin-kaya	https://photos.example/caged-doorway-tokyo-5567	anti-homeless-spikes
+block	36919162	Image	Sloped sill, London	available	selin-kaya	https://photos.example/sloped-sill-london-3746	anti-homeless-spikes
+block	36920106	Text	field note	available	selin-kaya		anti-homeless-spikes
+block	36920759	Image	Boulders under the flyover, London	available	rui-alves	https://photos.example/boulders-under-the-flyover-london-6182	skatestoppers
+block	36922013	Image	Boulders under the flyover, Paris	available	rui-alves	https://photos.example/boulders-under-the-flyover-paris-5054	skatestoppers
+block	36922070	Link	Petition: remove the spikes	available	rui-alves	https://urbannews.example/petition-remove-the-spikes-3451	skatestoppers
+block	36923422	Link	Councils remove studs after protest	available	rui-alves	https://urbannews.example/councils-remove-studs-after-protest-5097	skatestoppers
+block	36925584	Image	Fenced-off alcove, Tokyo	available	rui-alves	https://photos.example/fenced-off-alcove-tokyo-3990	skatestoppers
+block	36927456	Image	Sloped sill, Berlin	available	rui-alves	https://photos.example/sloped-sill-berlin-3822	skatestoppers
+block	36930806	Image	Boulders under the flyover, Tokyo	available	rui-alves	https://photos.example/boulders-under-the-flyover-tokyo-9751	skatestoppers
+block	36932969	Image	Boulders under the flyover, Glasgow	available	rui-alves	https://photos.example/boulders-under-the-flyover-glasgow-2477	skatestoppers
+block	36933484	Image	Sloped sill, Paris	available	rui-alves	https://photos.example/sloped-sill-paris-4179	skatestoppers
+block	36935956	Text	field note	available	rui-alves		skatestoppers
+block	36938887	Image	Anti-sit studs, New York	available	rui-alves	https://photos.example/anti-sit-studs-new-york-4506	skatestoppers
+block	36942277	Image	Anti-sit studs, Glasgow	available	rui-alves	https://photos.example/anti-sit-studs-glasgow-6743	skatestoppers
+block	36942562	Link	Designing out sleeping	available	rui-alves	https://cityjournal-uk.example/designing-out-sleeping-8106	skatestoppers
+block	36944016	Text	observation	available	rui-alves		skatestoppers
+block	36947280	Image	Fenced-off alcove, Montreal	available	rui-alves	https://photos.example/fenced-off-alcove-montreal-1287	skatestoppers
+block	36948270	Image	Sloped sill, Paris	available	rui-alves	https://photos.example/sloped-sill-paris-3573	skatestoppers
+block	36949413	Text	observation	available	rui-alves		skatestoppers
+block	36952781	Image	Sloped sill, Paris	available	rui-alves	https://photos.example/sloped-sill-paris-1265	skatestoppers
+block	36954297	Image	Anti-sit studs, Paris	available	rui-alves	https://photos.example/anti-sit-studs-paris-4273	skatestoppers
+block	36954757	Text	observation	available	rui-alves		skatestoppers
+block	36955137	Link	Petition: remove the spikes	available	rui-alves	https://cityjournal-uk.example/petition-remove-the-spikes-3845	skatestoppers
+block	36958444	Image	Fenced-off alcove, Montreal	available	rui-alves	https://photos.example/fenced-off-alcove-montreal-1393	skatestoppers
+block	36960734	Image	Armrest-divided bench, New York	available	rui-alves	https://photos.example/armrest-divided-bench-new-york-3969	skatestoppers
+block	36961391	Link	Defensible space, 50 years on	available	rui-alves	https://urbannews.example/defensible-space-50-years-on-6962	skatestoppers
+block	36963533	Image	Caged doorway, Tokyo	available	rui-alves	https://photos.example/caged-doorway-tokyo-2532	skatestoppers
+block	36964125	Image	Caged doorway, London	available	rui-alves	https://photos.example/caged-doorway-london-6997	skatestoppers
+block	36965511	Image	Armrest-divided bench, New York	available	rui-alves	https://photos.example/armrest-divided-bench-new-york-9394	skatestoppers
+block	36966751	Image	Caged doorway, Berlin	available	rui-alves	https://photos.example/caged-doorway-berlin-5336	skatestoppers
+block	36968071	Image	Armrest-divided bench, Berlin	available	rui-alves	https://photos.example/armrest-divided-bench-berlin-7856	skatestoppers
+block	36969262	Image	Fenced-off alcove, Glasgow	available	rui-alves	https://photos.example/fenced-off-alcove-glasgow-7805	skatestoppers
+block	36970447	Image	Boulders under the flyover, Glasgow	available	rui-alves	https://photos.example/boulders-under-the-flyover-glasgow-6991	skatestoppers
+block	36973031	Image	Sloped sill, Glasgow	available	rui-alves	https://photos.example/sloped-sill-glasgow-8378	skatestoppers
+block	36975632	Text	field note	available	lena-brask		hostile-architecture
+block	36978280	Image	Boulders under the flyover, Lisbon	available	lena-brask	https://photos.example/boulders-under-the-flyover-lisbon-2849	hostile-architecture
+block	36979774	Link	Councils remove studs after protest	available	pablo-iturri	https://urbannews.example/councils-remove-studs-after-protest-5853	hostile-architecture-1
+block	36980774	Image	Anti-sit studs, New York	available	dana-holt	https://photos.example/anti-sit-studs-new-york-5371	hostile-architecture-refs

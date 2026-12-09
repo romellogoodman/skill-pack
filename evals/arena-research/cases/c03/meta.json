@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "single-channel",
+  "difficulty": "easy",
+  "why_hard": "One channel to read, but the user wants both what is inside it (types, sub-channels, themes) and where to go next, which needs the channel's connections and its owner's other channels, without inventing neighbours."
+}

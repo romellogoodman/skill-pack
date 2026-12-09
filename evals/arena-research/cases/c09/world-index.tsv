@@ -1,0 +1,545 @@
+# Every user, channel and block in this case's mock dataset. Tab-separated.
+# user	slug	name
+# channel	slug	title	owner	visibility	contents	are.na URL
+# block	id	type	title	state	added_by	source	channels it is in
+user	oda-lindqvist	Oda Lindqvist
+user	felix-arnaud	Felix Arnaud
+user	priya-nand	Priya Nand
+user	sigrid-nyx	Sigrid Nyx
+user	wren-abbot	Wren Abbot
+user	iris-cole	Iris Cole
+user	max-fen	Max Fen
+channel	urban-foraging	Urban Foraging	oda-lindqvist	public	71	https://www.are.na/oda-lindqvist/urban-foraging
+channel	edible-weeds-field-guides	Edible Weeds — Field Guides	oda-lindqvist	public	46	https://www.are.na/oda-lindqvist/edible-weeds-field-guides
+channel	seed-libraries	Seed Libraries	oda-lindqvist	public	39	https://www.are.na/oda-lindqvist/seed-libraries
+channel	commons-mutual-aid	Commons & Mutual Aid	oda-lindqvist	public	33	https://www.are.na/oda-lindqvist/commons-mutual-aid
+channel	herbal-preparations	Herbal Preparations	oda-lindqvist	closed	26	https://www.are.na/oda-lindqvist/herbal-preparations
+channel	plant-walk-handouts	Plant Walk Handouts	oda-lindqvist	public	18	https://www.are.na/oda-lindqvist/plant-walk-handouts
+channel	oda-drafts	drafts	oda-lindqvist	private	12	https://www.are.na/oda-lindqvist/oda-drafts
+channel	community-gardens-atlas	Community Gardens Atlas	felix-arnaud	public	54	https://www.are.na/felix-arnaud/community-gardens-atlas
+channel	foraging-finds	foraging finds	priya-nand	public	3	https://www.are.na/priya-nand/foraging-finds
+channel	herbarium-botanical-plates	Herbarium & Botanical Plates	sigrid-nyx	public	88	https://www.are.na/sigrid-nyx/herbarium-botanical-plates
+channel	nature-printing	Nature Printing	sigrid-nyx	public	35	https://www.are.na/sigrid-nyx/nature-printing
+channel	pressed-flowers	Pressed Flowers	wren-abbot	public	47	https://www.are.na/wren-abbot/pressed-flowers
+channel	botanical-illustration	Botanical Illustration	iris-cole	public	62	https://www.are.na/iris-cole/botanical-illustration
+channel	botanical	botanical	max-fen	public	3	https://www.are.na/max-fen/botanical
+block	32328228	Text	Plantain: the bandage in the pavement crack	available	oda-lindqvist		urban-foraging,edible-weeds-field-guides,plant-walk-handouts
+block	32329175	Link	Seed library starter kit	available	oda-lindqvist	https://seedlibraries.example/starter-kit	seed-libraries,commons-mutual-aid,community-gardens-atlas
+block	32331446	Image	Plate 14: Chenopodium album (fat hen)	available	oda-lindqvist	https://botanicalscans.example/plate-14	urban-foraging,edible-weeds-field-guides
+block	32333218	Link	Foraging law: what you may pick in public parks	available	felix-arnaud	https://commonslaw.example/foraging-in-parks	urban-foraging,commons-mutual-aid,community-gardens-atlas
+block	32336208	Image	Plate: Nettle	available	oda-lindqvist	https://photos.example/plate-nettle-2535	urban-foraging
+block	32338997	Image	Plate: Elder	available	oda-lindqvist	https://botanicalscans.example/plate-elder-8745	urban-foraging
+block	32341976	Link	Community fridge network	available	oda-lindqvist	https://commonslaw.example/community-fridge-network-5416	urban-foraging
+block	32342584	Image	Yarrow seedlings	available	oda-lindqvist	https://botanicalscans.example/yarrow-seedlings-9703	urban-foraging
+block	32345934	Link	How to run a seed library at a branch library	available	oda-lindqvist	https://forage-notes.example/how-to-run-a-seed-library-at-a-branch-li-3348	urban-foraging
+block	32348007	Link	Community fridge network	available	oda-lindqvist	https://forage-notes.example/community-fridge-network-1962	urban-foraging
+block	32348169	Text	seed packet template	available	oda-lindqvist		urban-foraging
+block	32351089	Image	Plate: Mallow	available	oda-lindqvist	https://botanicalscans.example/plate-mallow-5381	urban-foraging
+block	32351392	Link	Community fridge network	available	oda-lindqvist	https://seedlibraries.example/community-fridge-network-1183	urban-foraging
+block	32351829	Image	Ground elder, verge near the station	available	oda-lindqvist	https://botanicalscans.example/ground-elder-verge-near-the-station-5262	urban-foraging
+block	32353955	Text	seed packet template	available	oda-lindqvist		urban-foraging
+block	32357254	Image	Garlic mustard in flower	available	oda-lindqvist	https://photos.example/garlic-mustard-in-flower-4322	urban-foraging
+block	32358017	Link	Community fridge network	available	oda-lindqvist	https://seedlibraries.example/community-fridge-network-7249	urban-foraging
+block	32359465	Image	Wild garlic seedlings	available	oda-lindqvist	https://botanicalscans.example/wild-garlic-seedlings-6736	urban-foraging
+block	32362764	Image	Dandelion, verge near the station	available	oda-lindqvist	https://botanicalscans.example/dandelion-verge-near-the-station-6602	urban-foraging
+block	32363459	Image	Plate: Ground elder	available	oda-lindqvist	https://botanicalscans.example/plate-ground-elder-3971	urban-foraging
+block	32366707	Image	Elder in flower	available	oda-lindqvist	https://photos.example/elder-in-flower-5938	urban-foraging
+block	32369645	Link	How to run a seed library at a branch library	available	oda-lindqvist	https://forage-notes.example/how-to-run-a-seed-library-at-a-branch-li-9636	urban-foraging
+block	32371946	Image	Chickweed seedlings	available	oda-lindqvist	https://botanicalscans.example/chickweed-seedlings-2195	urban-foraging
+block	32373549	Link	Seed swap calendar	available	oda-lindqvist	https://seedlibraries.example/seed-swap-calendar-5105	urban-foraging
+block	32374520	Link	Tool library opening	available	oda-lindqvist	https://seedlibraries.example/tool-library-opening-9564	urban-foraging
+block	32377128	Image	Plate: Elder	available	oda-lindqvist	https://photos.example/plate-elder-4095	urban-foraging
+block	32377681	Image	Hawthorn seedlings	available	oda-lindqvist	https://photos.example/hawthorn-seedlings-2280	urban-foraging
+block	32380341	Image	Sorrel seedlings	available	oda-lindqvist	https://botanicalscans.example/sorrel-seedlings-5160	urban-foraging
+block	32380834	Attachment	Seed catalogue scan	available	oda-lindqvist		urban-foraging
+block	32381037	Image	Plate: Chickweed	available	oda-lindqvist	https://photos.example/plate-chickweed-5866	urban-foraging
+block	32381389	Attachment	Seed catalogue scan	available	oda-lindqvist		urban-foraging
+block	32383913	Link	Community fridge network	available	oda-lindqvist	https://commonslaw.example/community-fridge-network-2737	urban-foraging
+block	32386233	Link	The commons, explained for city councils	available	oda-lindqvist	https://citygreen.example/the-commons-explained-for-city-councils-3539	urban-foraging
+block	32388495	Image	Mallow, verge near the station	available	oda-lindqvist	https://botanicalscans.example/mallow-verge-near-the-station-7066	urban-foraging
+block	32389447	Image	Ground elder, verge near the station	available	oda-lindqvist	https://photos.example/ground-elder-verge-near-the-station-9476	urban-foraging
+block	32391694	Link	Pesticide spraying schedules for city verges	available	oda-lindqvist	https://forage-notes.example/pesticide-spraying-schedules-for-city-ve-9383	urban-foraging
+block	32393796	Image	Chickweed seedlings	available	oda-lindqvist	https://botanicalscans.example/chickweed-seedlings-3900	urban-foraging
+block	32396394	Attachment	Walk map	available	oda-lindqvist		urban-foraging
+block	32397231	Link	Seed swap calendar	available	oda-lindqvist	https://citygreen.example/seed-swap-calendar-5512	urban-foraging
+block	32399954	Image	Chickweed, verge near the station	available	oda-lindqvist	https://botanicalscans.example/chickweed-verge-near-the-station-8046	urban-foraging
+block	32402891	Text	seed packet template	available	oda-lindqvist		urban-foraging
+block	32406112	Image	Chickweed seedlings	available	oda-lindqvist	https://botanicalscans.example/chickweed-seedlings-8641	urban-foraging
+block	32406612	Link	Tool library opening	available	oda-lindqvist	https://citygreen.example/tool-library-opening-3172	urban-foraging
+block	32408215	Image	Ground elder, verge near the station	available	oda-lindqvist	https://photos.example/ground-elder-verge-near-the-station-2947	urban-foraging
+block	32410042	Attachment	Walk map	available	priya-nand		urban-foraging
+block	32412818	Text	recipe card	available	felix-arnaud		urban-foraging
+block	32415624	Text	seed packet template	available	priya-nand		urban-foraging
+block	32419100	Text	identification note	available	felix-arnaud		urban-foraging
+block	32421518	Text	seed packet template	available	felix-arnaud		urban-foraging
+block	32424490	Image	Chickweed seedlings	available	priya-nand	https://botanicalscans.example/chickweed-seedlings-5164	urban-foraging
+block	32426907	Text	seed packet template	available	felix-arnaud		urban-foraging
+block	32427290	Image	Burdock in flower	available	priya-nand	https://botanicalscans.example/burdock-in-flower-9835	urban-foraging
+block	32427400	Link	Allotment waiting lists, mapped	available	felix-arnaud	https://commonslaw.example/allotment-waiting-lists-mapped-1356	urban-foraging
+block	32429846	Image	Plate: Hawthorn	available	felix-arnaud	https://photos.example/plate-hawthorn-2711	urban-foraging
+block	32432491	Text	walk route	available	felix-arnaud		urban-foraging
+block	32435695	Image	Plate: Garlic mustard	available	felix-arnaud	https://photos.example/plate-garlic-mustard-1809	urban-foraging
+block	32436871	Image	Yarrow seedlings	available	felix-arnaud	https://photos.example/yarrow-seedlings-5100	urban-foraging
+block	32439820	Image	Mallow, verge near the station	available	felix-arnaud	https://photos.example/mallow-verge-near-the-station-3560	urban-foraging
+block	32439991	Image	Elder seedlings	available	priya-nand	https://botanicalscans.example/elder-seedlings-1112	urban-foraging
+block	32442679	Image	Burdock in flower	available	felix-arnaud	https://photos.example/burdock-in-flower-3099	urban-foraging
+block	32445709	Image	Elder in flower	available	priya-nand	https://photos.example/elder-in-flower-1736	urban-foraging
+block	32447110	Image	Ground elder, verge near the station	available	priya-nand	https://photos.example/ground-elder-verge-near-the-station-9524	urban-foraging
+block	32450388	Image	Plate: Mallow	available	felix-arnaud	https://photos.example/plate-mallow-1089	urban-foraging
+block	32453427	Image	Yarrow seedlings	available	priya-nand	https://botanicalscans.example/yarrow-seedlings-8497	urban-foraging
+block	32455402	Text	identification note	available	priya-nand		urban-foraging
+block	32458291	Image	Garlic mustard seedlings	available	priya-nand	https://photos.example/garlic-mustard-seedlings-8078	urban-foraging
+block	32461672	Link	Seed swap calendar	available	felix-arnaud	https://citygreen.example/seed-swap-calendar-7059	urban-foraging
+block	32463220	Image	Plate: Sorrel	available	felix-arnaud	https://botanicalscans.example/plate-sorrel-1661	urban-foraging
+block	32464171	Image	Plate: Dandelion	available	priya-nand	https://botanicalscans.example/plate-dandelion-1100	urban-foraging
+block	32465398	Image	Elder in flower	available	felix-arnaud	https://botanicalscans.example/elder-in-flower-5949	urban-foraging
+block	32467368	Image	Chickweed, verge near the station	available	priya-nand	https://botanicalscans.example/chickweed-verge-near-the-station-1964	urban-foraging
+block	32470500	Image	Garlic mustard seedlings	available	felix-arnaud	https://photos.example/garlic-mustard-seedlings-4682	edible-weeds-field-guides
+block	32472185	Image	Hawthorn in flower	available	priya-nand	https://photos.example/hawthorn-in-flower-1487	edible-weeds-field-guides
+block	32475318	Image	Chickweed in flower	available	felix-arnaud	https://photos.example/chickweed-in-flower-8376	edible-weeds-field-guides
+block	32478250	Image	Ground elder in flower	available	felix-arnaud	https://botanicalscans.example/ground-elder-in-flower-4705	edible-weeds-field-guides
+block	32481114	Image	Dandelion, verge near the station	available	felix-arnaud	https://photos.example/dandelion-verge-near-the-station-6827	edible-weeds-field-guides
+block	32482289	Image	Yarrow, verge near the station	available	felix-arnaud	https://photos.example/yarrow-verge-near-the-station-3967	edible-weeds-field-guides
+block	32485161	Text	recipe card	available	felix-arnaud		edible-weeds-field-guides
+block	32486597	Text	seed packet template	available	priya-nand		edible-weeds-field-guides
+block	32489341	Image	Sorrel in flower	available	felix-arnaud	https://botanicalscans.example/sorrel-in-flower-9087	edible-weeds-field-guides
+block	32490158	Image	Yarrow seedlings	available	priya-nand	https://botanicalscans.example/yarrow-seedlings-2607	edible-weeds-field-guides
+block	32492440	Image	Wild garlic in flower	available	felix-arnaud	https://photos.example/wild-garlic-in-flower-9624	edible-weeds-field-guides
+block	32493402	Image	Plate: Chickweed	available	felix-arnaud	https://photos.example/plate-chickweed-4888	edible-weeds-field-guides
+block	32494549	Image	Plate: Dandelion	available	felix-arnaud	https://botanicalscans.example/plate-dandelion-9830	edible-weeds-field-guides
+block	32495848	Image	Nettle in flower	available	priya-nand	https://botanicalscans.example/nettle-in-flower-1297	edible-weeds-field-guides
+block	32496665	Link	How to run a seed library at a branch library	available	priya-nand	https://forage-notes.example/how-to-run-a-seed-library-at-a-branch-li-1221	edible-weeds-field-guides
+block	32498765	Image	Chickweed in flower	available	priya-nand	https://botanicalscans.example/chickweed-in-flower-4609	edible-weeds-field-guides
+block	32500351	Link	How to run a seed library at a branch library	available	felix-arnaud	https://forage-notes.example/how-to-run-a-seed-library-at-a-branch-li-1921	edible-weeds-field-guides
+block	32501302	Link	The commons, explained for city councils	available	felix-arnaud	https://seedlibraries.example/the-commons-explained-for-city-councils-3322	edible-weeds-field-guides
+block	32501949	Text	identification note	available	felix-arnaud		edible-weeds-field-guides
+block	32504633	Image	Sorrel in flower	available	felix-arnaud	https://photos.example/sorrel-in-flower-7998	edible-weeds-field-guides
+block	32506603	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://citygreen.example/pesticide-spraying-schedules-for-city-ve-1412	edible-weeds-field-guides
+block	32506923	Image	Garlic mustard seedlings	available	priya-nand	https://photos.example/garlic-mustard-seedlings-5424	edible-weeds-field-guides
+block	32510041	Link	Seed swap calendar	available	priya-nand	https://citygreen.example/seed-swap-calendar-2866	edible-weeds-field-guides
+block	32512744	Link	Seed swap calendar	available	priya-nand	https://citygreen.example/seed-swap-calendar-6237	edible-weeds-field-guides
+block	32514217	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://citygreen.example/pesticide-spraying-schedules-for-city-ve-6608	edible-weeds-field-guides
+block	32515495	Link	The commons, explained for city councils	available	priya-nand	https://seedlibraries.example/the-commons-explained-for-city-councils-2744	edible-weeds-field-guides
+block	32517399	Link	Tool library opening	available	priya-nand	https://seedlibraries.example/tool-library-opening-2531	edible-weeds-field-guides
+block	32518563	Image	Plate: Nettle	available	priya-nand	https://botanicalscans.example/plate-nettle-8817	edible-weeds-field-guides
+block	32521091	Attachment	Walk map	available	priya-nand		edible-weeds-field-guides
+block	32522554	Image	Ground elder, verge near the station	available	felix-arnaud	https://photos.example/ground-elder-verge-near-the-station-5555	edible-weeds-field-guides
+block	32524031	Image	Sorrel seedlings	available	felix-arnaud	https://photos.example/sorrel-seedlings-4101	edible-weeds-field-guides
+block	32525257	Image	Nettle, verge near the station	available	priya-nand	https://photos.example/nettle-verge-near-the-station-2814	edible-weeds-field-guides
+block	32527874	Text	seed packet template	available	priya-nand		edible-weeds-field-guides
+block	32530811	Text	recipe card	available	priya-nand		edible-weeds-field-guides
+block	32531299	Image	Chickweed in flower	available	felix-arnaud	https://botanicalscans.example/chickweed-in-flower-8920	edible-weeds-field-guides
+block	32533699	Link	Allotment waiting lists, mapped	available	priya-nand	https://forage-notes.example/allotment-waiting-lists-mapped-3770	edible-weeds-field-guides
+block	32535399	Image	Nettle seedlings	available	felix-arnaud	https://photos.example/nettle-seedlings-8318	edible-weeds-field-guides
+block	32538079	Image	Sorrel in flower	available	priya-nand	https://photos.example/sorrel-in-flower-1103	edible-weeds-field-guides
+block	32539854	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://commonslaw.example/toxic-look-alikes-every-forager-should-k-4000	edible-weeds-field-guides
+block	32540045	Text	identification note	available	felix-arnaud		edible-weeds-field-guides
+block	32542700	Text	identification note	available	priya-nand		edible-weeds-field-guides
+block	32543545	Image	Nettle in flower	available	priya-nand	https://botanicalscans.example/nettle-in-flower-1875	edible-weeds-field-guides
+block	32545219	Link	Allotment waiting lists, mapped	available	priya-nand	https://seedlibraries.example/allotment-waiting-lists-mapped-5639	edible-weeds-field-guides
+block	32545522	Image	Elder, verge near the station	available	priya-nand	https://photos.example/elder-verge-near-the-station-8857	edible-weeds-field-guides
+block	32547471	Image	Ground elder in flower	available	oda-lindqvist	https://photos.example/ground-elder-in-flower-9243	seed-libraries
+block	32548348	Image	Elder in flower	available	oda-lindqvist	https://photos.example/elder-in-flower-3733	seed-libraries
+block	32550780	Image	Mallow seedlings	available	oda-lindqvist	https://botanicalscans.example/mallow-seedlings-6329	seed-libraries
+block	32551826	Image	Plate: Wild garlic	available	oda-lindqvist	https://photos.example/plate-wild-garlic-2076	seed-libraries
+block	32553336	Image	Dandelion in flower	available	oda-lindqvist	https://botanicalscans.example/dandelion-in-flower-1818	seed-libraries
+block	32554964	Attachment	Seed catalogue scan	available	oda-lindqvist		seed-libraries
+block	32556398	Image	Plate: Ground elder	available	oda-lindqvist	https://botanicalscans.example/plate-ground-elder-9683	seed-libraries
+block	32557270	Text	walk route	available	oda-lindqvist		seed-libraries
+block	32558198	Image	Plate: Sorrel	available	oda-lindqvist	https://botanicalscans.example/plate-sorrel-7478	seed-libraries
+block	32559432	Image	Ground elder seedlings	available	oda-lindqvist	https://botanicalscans.example/ground-elder-seedlings-4421	seed-libraries
+block	32562223	Text	recipe card	available	oda-lindqvist		seed-libraries
+block	32562658	Attachment	Seed catalogue scan	available	oda-lindqvist		seed-libraries
+block	32563279	Link	The commons, explained for city councils	available	oda-lindqvist	https://forage-notes.example/the-commons-explained-for-city-councils-8149	seed-libraries
+block	32565790	Image	Garlic mustard seedlings	available	oda-lindqvist	https://photos.example/garlic-mustard-seedlings-9750	seed-libraries
+block	32566474	Text	seed packet template	available	oda-lindqvist		seed-libraries
+block	32567855	Image	Dandelion, verge near the station	available	oda-lindqvist	https://photos.example/dandelion-verge-near-the-station-8407	seed-libraries
+block	32570695	Link	Seed swap calendar	available	oda-lindqvist	https://forage-notes.example/seed-swap-calendar-1546	seed-libraries
+block	32571061	Image	Plate: Hawthorn	available	oda-lindqvist	https://photos.example/plate-hawthorn-2184	seed-libraries
+block	32573102	Link	Seed swap calendar	available	oda-lindqvist	https://commonslaw.example/seed-swap-calendar-1099	seed-libraries
+block	32573579	Image	Plate: Elder	available	oda-lindqvist	https://photos.example/plate-elder-1302	seed-libraries
+block	32575974	Link	Toxic look-alikes every forager should know	available	oda-lindqvist	https://seedlibraries.example/toxic-look-alikes-every-forager-should-k-9941	seed-libraries
+block	32578464	Image	Elder seedlings	available	oda-lindqvist	https://photos.example/elder-seedlings-7798	seed-libraries
+block	32580946	Text	seed packet template	available	felix-arnaud		seed-libraries
+block	32583043	Text	recipe card	available	felix-arnaud		seed-libraries
+block	32585423	Image	Mallow, verge near the station	available	felix-arnaud	https://photos.example/mallow-verge-near-the-station-9417	seed-libraries
+block	32587504	Link	Community fridge network	available	priya-nand	https://commonslaw.example/community-fridge-network-2285	seed-libraries
+block	32589990	Link	The commons, explained for city councils	available	priya-nand	https://citygreen.example/the-commons-explained-for-city-councils-8608	seed-libraries
+block	32592817	Image	Plate: Burdock	available	felix-arnaud	https://botanicalscans.example/plate-burdock-3899	seed-libraries
+block	32595999	Image	Nettle seedlings	available	priya-nand	https://photos.example/nettle-seedlings-6770	seed-libraries
+block	32596212	Image	Elder seedlings	available	priya-nand	https://botanicalscans.example/elder-seedlings-5481	seed-libraries
+block	32599164	Attachment	Walk map	available	priya-nand		seed-libraries
+block	32602296	Text	walk route	available	felix-arnaud		seed-libraries
+block	32605452	Image	Hawthorn in flower	available	felix-arnaud	https://photos.example/hawthorn-in-flower-9431	seed-libraries
+block	32606575	Link	Seed swap calendar	available	priya-nand	https://commonslaw.example/seed-swap-calendar-2788	seed-libraries
+block	32608759	Link	How to run a seed library at a branch library	available	priya-nand	https://citygreen.example/how-to-run-a-seed-library-at-a-branch-li-6719	seed-libraries
+block	32609670	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://commonslaw.example/pesticide-spraying-schedules-for-city-ve-8550	seed-libraries
+block	32612627	Image	Elder in flower	available	priya-nand	https://botanicalscans.example/elder-in-flower-1103	seed-libraries
+block	32614543	Image	Plate: Elder	available	felix-arnaud	https://botanicalscans.example/plate-elder-5426	commons-mutual-aid
+block	32614559	Image	Nettle in flower	available	priya-nand	https://photos.example/nettle-in-flower-5036	commons-mutual-aid
+block	32616265	Image	Burdock, verge near the station	available	priya-nand	https://botanicalscans.example/burdock-verge-near-the-station-2392	commons-mutual-aid
+block	32618118	Image	Plate: Garlic mustard	available	felix-arnaud	https://botanicalscans.example/plate-garlic-mustard-3743	commons-mutual-aid
+block	32619355	Image	Mallow in flower	available	felix-arnaud	https://botanicalscans.example/mallow-in-flower-6540	commons-mutual-aid
+block	32621147	Image	Wild garlic in flower	available	priya-nand	https://photos.example/wild-garlic-in-flower-6774	commons-mutual-aid
+block	32623567	Image	Chickweed, verge near the station	available	priya-nand	https://botanicalscans.example/chickweed-verge-near-the-station-4204	commons-mutual-aid
+block	32626486	Image	Elder in flower	available	priya-nand	https://photos.example/elder-in-flower-1548	commons-mutual-aid
+block	32629525	Image	Hawthorn seedlings	available	priya-nand	https://botanicalscans.example/hawthorn-seedlings-6108	commons-mutual-aid
+block	32629815	Link	Allotment waiting lists, mapped	available	priya-nand	https://commonslaw.example/allotment-waiting-lists-mapped-3781	commons-mutual-aid
+block	32633055	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://forage-notes.example/pesticide-spraying-schedules-for-city-ve-2785	commons-mutual-aid
+block	32635583	Image	Garlic mustard seedlings	available	felix-arnaud	https://botanicalscans.example/garlic-mustard-seedlings-1589	commons-mutual-aid
+block	32636030	Link	Toxic look-alikes every forager should know	available	priya-nand	https://seedlibraries.example/toxic-look-alikes-every-forager-should-k-5648	commons-mutual-aid
+block	32637048	Text	seed packet template	available	priya-nand		commons-mutual-aid
+block	32638292	Link	Tool library opening	available	felix-arnaud	https://seedlibraries.example/tool-library-opening-9707	commons-mutual-aid
+block	32641740	Link	Toxic look-alikes every forager should know	available	priya-nand	https://seedlibraries.example/toxic-look-alikes-every-forager-should-k-4276	commons-mutual-aid
+block	32642849	Link	Tool library opening	available	felix-arnaud	https://commonslaw.example/tool-library-opening-4298	commons-mutual-aid
+block	32646335	Image	Chickweed seedlings	available	priya-nand	https://photos.example/chickweed-seedlings-4429	commons-mutual-aid
+block	32646955	Text	seed packet template	available	priya-nand		commons-mutual-aid
+block	32647663	Image	Plate: Elder	available	priya-nand	https://botanicalscans.example/plate-elder-4224	commons-mutual-aid
+block	32650184	Image	Dandelion seedlings	available	felix-arnaud	https://botanicalscans.example/dandelion-seedlings-9250	commons-mutual-aid
+block	32652455	Image	Wild garlic in flower	available	felix-arnaud	https://photos.example/wild-garlic-in-flower-3679	commons-mutual-aid
+block	32654187	Link	Tool library opening	available	priya-nand	https://citygreen.example/tool-library-opening-7018	commons-mutual-aid
+block	32657626	Link	Community fridge network	available	felix-arnaud	https://citygreen.example/community-fridge-network-2995	commons-mutual-aid
+block	32657722	Image	Garlic mustard seedlings	available	priya-nand	https://photos.example/garlic-mustard-seedlings-7200	commons-mutual-aid
+block	32657928	Text	seed packet template	available	felix-arnaud		commons-mutual-aid
+block	32659276	Image	Ground elder in flower	available	priya-nand	https://botanicalscans.example/ground-elder-in-flower-2540	commons-mutual-aid
+block	32662602	Text	recipe card	available	felix-arnaud		commons-mutual-aid
+block	32664608	Image	Nettle, verge near the station	available	priya-nand	https://photos.example/nettle-verge-near-the-station-6899	commons-mutual-aid
+block	32667375	Image	Plate: Yarrow	available	priya-nand	https://photos.example/plate-yarrow-7615	commons-mutual-aid
+block	32668718	Image	Ground elder in flower	available	felix-arnaud	https://photos.example/ground-elder-in-flower-1450	commons-mutual-aid
+block	32670331	Image	Plate: Burdock	available	priya-nand	https://botanicalscans.example/plate-burdock-4811	herbal-preparations
+block	32673342	Image	Plate: Hawthorn	available	felix-arnaud	https://botanicalscans.example/plate-hawthorn-6351	herbal-preparations
+block	32675671	Image	Yarrow seedlings	available	felix-arnaud	https://photos.example/yarrow-seedlings-3500	herbal-preparations
+block	32677325	Image	Plate: Elder	available	felix-arnaud	https://botanicalscans.example/plate-elder-4275	herbal-preparations
+block	32679090	Link	Community fridge network	available	priya-nand	https://citygreen.example/community-fridge-network-7180	herbal-preparations
+block	32682229	Image	Burdock seedlings	available	priya-nand	https://photos.example/burdock-seedlings-2554	herbal-preparations
+block	32684534	Image	Dandelion, verge near the station	available	felix-arnaud	https://photos.example/dandelion-verge-near-the-station-1073	herbal-preparations
+block	32687610	Image	Garlic mustard in flower	available	felix-arnaud	https://photos.example/garlic-mustard-in-flower-7639	herbal-preparations
+block	32689613	Image	Hawthorn seedlings	available	felix-arnaud	https://botanicalscans.example/hawthorn-seedlings-1968	herbal-preparations
+block	32693023	Image	Plate: Sorrel	available	felix-arnaud	https://botanicalscans.example/plate-sorrel-2229	herbal-preparations
+block	32694129	Text	walk route	available	felix-arnaud		herbal-preparations
+block	32695013	Text	identification note	available	priya-nand		herbal-preparations
+block	32696013	Link	Allotment waiting lists, mapped	available	priya-nand	https://forage-notes.example/allotment-waiting-lists-mapped-6164	herbal-preparations
+block	32698979	Image	Plate: Wild garlic	available	felix-arnaud	https://botanicalscans.example/plate-wild-garlic-1758	herbal-preparations
+block	32702109	Image	Yarrow, verge near the station	available	priya-nand	https://photos.example/yarrow-verge-near-the-station-8064	herbal-preparations
+block	32704766	Link	Tool library opening	available	priya-nand	https://seedlibraries.example/tool-library-opening-8724	herbal-preparations
+block	32705667	Link	Allotment waiting lists, mapped	available	felix-arnaud	https://commonslaw.example/allotment-waiting-lists-mapped-6793	herbal-preparations
+block	32706649	Link	Toxic look-alikes every forager should know	available	priya-nand	https://citygreen.example/toxic-look-alikes-every-forager-should-k-4032	herbal-preparations
+block	32708088	Image	Plate: Burdock	available	priya-nand	https://botanicalscans.example/plate-burdock-3168	herbal-preparations
+block	32709125	Link	Seed swap calendar	available	felix-arnaud	https://forage-notes.example/seed-swap-calendar-5463	herbal-preparations
+block	32711085	Link	The commons, explained for city councils	available	felix-arnaud	https://seedlibraries.example/the-commons-explained-for-city-councils-3448	herbal-preparations
+block	32712587	Image	Plate: Nettle	available	priya-nand	https://photos.example/plate-nettle-4009	herbal-preparations
+block	32714682	Text	seed packet template	available	priya-nand		herbal-preparations
+block	32718097	Image	Mallow in flower	available	felix-arnaud	https://photos.example/mallow-in-flower-6480	herbal-preparations
+block	32721331	Image	Ground elder, verge near the station	available	priya-nand	https://botanicalscans.example/ground-elder-verge-near-the-station-4491	herbal-preparations
+block	32723929	Image	Burdock, verge near the station	available	felix-arnaud	https://botanicalscans.example/burdock-verge-near-the-station-4384	herbal-preparations
+block	32725966	Text	seed packet template	available	felix-arnaud		plant-walk-handouts
+block	32728655	Image	Plate: Nettle	available	felix-arnaud	https://botanicalscans.example/plate-nettle-5317	plant-walk-handouts
+block	32731737	Image	Ground elder seedlings	available	priya-nand	https://botanicalscans.example/ground-elder-seedlings-8411	plant-walk-handouts
+block	32733370	Image	Hawthorn, verge near the station	available	felix-arnaud	https://photos.example/hawthorn-verge-near-the-station-2354	plant-walk-handouts
+block	32735656	Image	Chickweed, verge near the station	available	felix-arnaud	https://photos.example/chickweed-verge-near-the-station-3077	plant-walk-handouts
+block	32736562	Text	recipe card	available	priya-nand		plant-walk-handouts
+block	32739089	Image	Plate: Dandelion	available	felix-arnaud	https://botanicalscans.example/plate-dandelion-1360	plant-walk-handouts
+block	32741419	Link	Community fridge network	available	felix-arnaud	https://commonslaw.example/community-fridge-network-7267	plant-walk-handouts
+block	32743921	Text	seed packet template	available	priya-nand		plant-walk-handouts
+block	32745379	Link	Community fridge network	available	felix-arnaud	https://forage-notes.example/community-fridge-network-7670	plant-walk-handouts
+block	32745956	Image	Mallow, verge near the station	available	felix-arnaud	https://photos.example/mallow-verge-near-the-station-2260	plant-walk-handouts
+block	32748634	Text	recipe card	available	felix-arnaud		plant-walk-handouts
+block	32752015	Image	Plate: Hawthorn	available	felix-arnaud	https://botanicalscans.example/plate-hawthorn-2387	plant-walk-handouts
+block	32752218	Image	Mallow, verge near the station	available	priya-nand	https://botanicalscans.example/mallow-verge-near-the-station-2629	plant-walk-handouts
+block	32753337	Link	How to run a seed library at a branch library	available	priya-nand	https://citygreen.example/how-to-run-a-seed-library-at-a-branch-li-6078	plant-walk-handouts
+block	32755545	Link	Tool library opening	available	priya-nand	https://commonslaw.example/tool-library-opening-3403	plant-walk-handouts
+block	32758992	Text	walk route	available	priya-nand		plant-walk-handouts
+block	32760949	Text	recipe card	available	oda-lindqvist		oda-drafts
+block	32764123	Image	Hawthorn, verge near the station	available	oda-lindqvist	https://botanicalscans.example/hawthorn-verge-near-the-station-4047	oda-drafts
+block	32766960	Image	Hawthorn in flower	available	oda-lindqvist	https://botanicalscans.example/hawthorn-in-flower-6757	oda-drafts
+block	32767612	Text	seed packet template	available	oda-lindqvist		oda-drafts
+block	32770155	Link	Pesticide spraying schedules for city verges	available	oda-lindqvist	https://forage-notes.example/pesticide-spraying-schedules-for-city-ve-1517	oda-drafts
+block	32772065	Link	Community fridge network	available	oda-lindqvist	https://commonslaw.example/community-fridge-network-3337	oda-drafts
+block	32772781	Text	identification note	available	oda-lindqvist		oda-drafts
+block	32773608	Image	Chickweed seedlings	available	oda-lindqvist	https://photos.example/chickweed-seedlings-1455	oda-drafts
+block	32773783	Link	Toxic look-alikes every forager should know	available	oda-lindqvist	https://commonslaw.example/toxic-look-alikes-every-forager-should-k-1034	oda-drafts
+block	32775459	Image	Mallow seedlings	available	oda-lindqvist	https://botanicalscans.example/mallow-seedlings-8370	oda-drafts
+block	32776420	Link	The commons, explained for city councils	available	oda-lindqvist	https://seedlibraries.example/the-commons-explained-for-city-councils-4018	oda-drafts
+block	32779673	Link	Allotment waiting lists, mapped	available	oda-lindqvist	https://forage-notes.example/allotment-waiting-lists-mapped-7028	oda-drafts
+block	32783016	Image	Plate: Burdock	available	priya-nand	https://photos.example/plate-burdock-5756	community-gardens-atlas
+block	32784749	Text	identification note	available	priya-nand		community-gardens-atlas
+block	32787326	Image	Sorrel, verge near the station	available	priya-nand	https://photos.example/sorrel-verge-near-the-station-6728	community-gardens-atlas
+block	32789083	Text	identification note	available	priya-nand		community-gardens-atlas
+block	32790781	Image	Dandelion, verge near the station	available	felix-arnaud	https://botanicalscans.example/dandelion-verge-near-the-station-5596	community-gardens-atlas
+block	32791070	Text	identification note	available	felix-arnaud		community-gardens-atlas
+block	32791521	Image	Sorrel, verge near the station	available	felix-arnaud	https://photos.example/sorrel-verge-near-the-station-6380	community-gardens-atlas
+block	32792824	Image	Burdock in flower	available	felix-arnaud	https://photos.example/burdock-in-flower-2084	community-gardens-atlas
+block	32795034	Image	Elder, verge near the station	available	priya-nand	https://photos.example/elder-verge-near-the-station-6535	community-gardens-atlas
+block	32795450	Image	Yarrow in flower	available	felix-arnaud	https://botanicalscans.example/yarrow-in-flower-1642	community-gardens-atlas
+block	32796755	Link	Allotment waiting lists, mapped	available	priya-nand	https://forage-notes.example/allotment-waiting-lists-mapped-3294	community-gardens-atlas
+block	32798066	Link	The commons, explained for city councils	available	felix-arnaud	https://forage-notes.example/the-commons-explained-for-city-councils-6245	community-gardens-atlas
+block	32799550	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://seedlibraries.example/toxic-look-alikes-every-forager-should-k-9425	community-gardens-atlas
+block	32799777	Link	Community fridge network	available	priya-nand	https://commonslaw.example/community-fridge-network-8446	community-gardens-atlas
+block	32800533	Image	Burdock, verge near the station	available	priya-nand	https://photos.example/burdock-verge-near-the-station-6921	community-gardens-atlas
+block	32802509	Image	Plate: Elder	available	felix-arnaud	https://photos.example/plate-elder-7839	community-gardens-atlas
+block	32803720	Text	seed packet template	available	felix-arnaud		community-gardens-atlas
+block	32805236	Image	Plate: Sorrel	available	priya-nand	https://botanicalscans.example/plate-sorrel-8871	community-gardens-atlas
+block	32807228	Text	recipe card	available	priya-nand		community-gardens-atlas
+block	32807974	Image	Sorrel in flower	available	priya-nand	https://photos.example/sorrel-in-flower-9616	community-gardens-atlas
+block	32809341	Text	walk route	available	felix-arnaud		community-gardens-atlas
+block	32811786	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://forage-notes.example/toxic-look-alikes-every-forager-should-k-2447	community-gardens-atlas
+block	32813253	Link	Tool library opening	available	felix-arnaud	https://forage-notes.example/tool-library-opening-9148	community-gardens-atlas
+block	32815495	Text	identification note	available	priya-nand		community-gardens-atlas
+block	32815771	Image	Mallow seedlings	available	priya-nand	https://botanicalscans.example/mallow-seedlings-2259	community-gardens-atlas
+block	32818433	Image	Sorrel seedlings	available	priya-nand	https://photos.example/sorrel-seedlings-7682	community-gardens-atlas
+block	32819534	Image	Chickweed, verge near the station	available	priya-nand	https://photos.example/chickweed-verge-near-the-station-5419	community-gardens-atlas
+block	32819644	Image	Garlic mustard in flower	available	priya-nand	https://photos.example/garlic-mustard-in-flower-4867	community-gardens-atlas
+block	32822855	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://citygreen.example/toxic-look-alikes-every-forager-should-k-1643	community-gardens-atlas
+block	32824689	Image	Chickweed seedlings	available	felix-arnaud	https://botanicalscans.example/chickweed-seedlings-1061	community-gardens-atlas
+block	32827873	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://commonslaw.example/pesticide-spraying-schedules-for-city-ve-6247	community-gardens-atlas
+block	32829801	Image	Plate: Sorrel	available	felix-arnaud	https://photos.example/plate-sorrel-2548	community-gardens-atlas
+block	32832486	Image	Yarrow in flower	available	felix-arnaud	https://photos.example/yarrow-in-flower-4029	community-gardens-atlas
+block	32835374	Image	Yarrow in flower	available	felix-arnaud	https://photos.example/yarrow-in-flower-6645	community-gardens-atlas
+block	32836376	Image	Elder, verge near the station	available	felix-arnaud	https://photos.example/elder-verge-near-the-station-8382	community-gardens-atlas
+block	32836700	Link	The commons, explained for city councils	available	priya-nand	https://commonslaw.example/the-commons-explained-for-city-councils-8072	community-gardens-atlas
+block	32837003	Link	Tool library opening	available	priya-nand	https://seedlibraries.example/tool-library-opening-5603	community-gardens-atlas
+block	32838286	Image	Hawthorn, verge near the station	available	felix-arnaud	https://photos.example/hawthorn-verge-near-the-station-1992	community-gardens-atlas
+block	32841550	Attachment	Seed catalogue scan	available	felix-arnaud		community-gardens-atlas
+block	32842863	Image	Dandelion in flower	available	priya-nand	https://photos.example/dandelion-in-flower-9111	community-gardens-atlas
+block	32845114	Image	Dandelion, verge near the station	available	felix-arnaud	https://botanicalscans.example/dandelion-verge-near-the-station-2389	community-gardens-atlas
+block	32846998	Text	identification note	available	priya-nand		community-gardens-atlas
+block	32847100	Attachment	Seed catalogue scan	available	priya-nand		community-gardens-atlas
+block	32850430	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://commonslaw.example/toxic-look-alikes-every-forager-should-k-9070	community-gardens-atlas
+block	32852795	Image	Yarrow, verge near the station	available	felix-arnaud	https://botanicalscans.example/yarrow-verge-near-the-station-8788	community-gardens-atlas
+block	32853391	Text	walk route	available	priya-nand		community-gardens-atlas
+block	32854734	Attachment	Walk map	available	priya-nand		community-gardens-atlas
+block	32855387	Text	recipe card	available	felix-arnaud		community-gardens-atlas
+block	32855752	Image	Elder seedlings	available	felix-arnaud	https://photos.example/elder-seedlings-7293	community-gardens-atlas
+block	32856597	Image	Plate: Sorrel	available	felix-arnaud	https://botanicalscans.example/plate-sorrel-1682	community-gardens-atlas
+block	32857334	Attachment	Seed catalogue scan	available	priya-nand		community-gardens-atlas
+block	32858313	Image	Burdock in flower	available	felix-arnaud	https://botanicalscans.example/burdock-in-flower-2590	community-gardens-atlas
+block	32858583	Image	Plate: Elder	available	priya-nand	https://botanicalscans.example/plate-elder-9089	foraging-finds
+block	32861850	Link	How to run a seed library at a branch library	available	priya-nand	https://commonslaw.example/how-to-run-a-seed-library-at-a-branch-li-1380	foraging-finds
+block	32861903	Image	Nettle in flower	available	priya-nand	https://photos.example/nettle-in-flower-5903	foraging-finds
+block	36982300	Image	Plate 112: Digitalis purpurea, hand-coloured engraving (1790)	available	sigrid-nyx	https://plates-archive.example/digitalis-112	herbarium-botanical-plates,pressed-flowers,botanical-illustration,botanical
+block	36983341	Link	How 18th-century botanical plates were coloured	available	sigrid-nyx	https://printhistory.example/hand-colouring	herbarium-botanical-plates,nature-printing,botanical-illustration
+block	36983512	Image	Herbarium sheet with specimen label, Kew-style	available	wren-abbot	https://plates-archive.example/herbarium-sheet	herbarium-botanical-plates,pressed-flowers
+block	36986398	Link	Nature printing: Bradbury's fern plates	available	sigrid-nyx	https://printhistory.example/nature-printed-ferns	herbarium-botanical-plates,nature-printing
+block	36987895	Image	Botanical book cover, cloth with gilt fern	available	iris-cole	https://bookcovers.example/gilt-fern	herbarium-botanical-plates,botanical-illustration
+block	36991384	Text	colour note	available	sigrid-nyx		herbarium-botanical-plates
+block	36992564	Image	Helleborus study, watercolour	available	sigrid-nyx	https://photos.example/helleborus-study-watercolour-7461	herbarium-botanical-plates
+block	36995448	Image	Herbarium sheet: Papaver rhoeas	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-papaver-rhoeas-9961	herbarium-botanical-plates
+block	36997395	Image	Quercus robur study, watercolour	available	sigrid-nyx	https://plates-archive.example/quercus-robur-study-watercolour-9035	herbarium-botanical-plates
+block	36999120	Link	Copperplate engraving explained	available	sigrid-nyx	https://printhistory.example/copperplate-engraving-explained-9757	herbarium-botanical-plates
+block	36999606	Image	Herbarium sheet: Papaver rhoeas	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-papaver-rhoeas-8713	herbarium-botanical-plates
+block	37002261	Image	Plate: Rosa canina	available	sigrid-nyx	https://plates-archive.example/plate-rosa-canina-4480	herbarium-botanical-plates
+block	37003707	Image	Adiantum — pressed specimen	available	sigrid-nyx	https://photos.example/adiantum-pressed-specimen-7437	herbarium-botanical-plates
+block	37006683	Link	Pressing flowers without a press	available	sigrid-nyx	https://plates-archive.example/pressing-flowers-without-a-press-7781	herbarium-botanical-plates
+block	37006878	Link	Contemporary botanical artists to follow	available	sigrid-nyx	https://printhistory.example/contemporary-botanical-artists-to-follow-9585	herbarium-botanical-plates
+block	37008211	Image	Helleborus study, watercolour	available	sigrid-nyx	https://photos.example/helleborus-study-watercolour-8336	herbarium-botanical-plates
+block	37009137	Image	Herbarium sheet: Adiantum	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-adiantum-7455	herbarium-botanical-plates
+block	37012488	Image	Plate: Adiantum	available	sigrid-nyx	https://photos.example/plate-adiantum-8906	herbarium-botanical-plates
+block	37013098	Image	Iris germanica study, watercolour	available	sigrid-nyx	https://photos.example/iris-germanica-study-watercolour-8127	herbarium-botanical-plates
+block	37016264	Image	Tulipa — pressed specimen	available	sigrid-nyx	https://photos.example/tulipa-pressed-specimen-2107	herbarium-botanical-plates
+block	37018305	Image	Quercus robur — pressed specimen	available	sigrid-nyx	https://plates-archive.example/quercus-robur-pressed-specimen-4902	herbarium-botanical-plates
+block	37021193	Text	colour note	available	sigrid-nyx		herbarium-botanical-plates
+block	37023977	Link	Biodiversity library scans	available	sigrid-nyx	https://plates-archive.example/biodiversity-library-scans-2025	herbarium-botanical-plates
+block	37026361	Text	layout idea	available	sigrid-nyx		herbarium-botanical-plates
+block	37028603	Link	Copperplate engraving explained	available	sigrid-nyx	https://plates-archive.example/copperplate-engraving-explained-7594	herbarium-botanical-plates
+block	37029898	Image	Adiantum — pressed specimen	available	sigrid-nyx	https://plates-archive.example/adiantum-pressed-specimen-1418	herbarium-botanical-plates
+block	37032746	Image	Bellis perennis study, watercolour	available	sigrid-nyx	https://plates-archive.example/bellis-perennis-study-watercolour-3325	herbarium-botanical-plates
+block	37033423	Image	Herbarium sheet: Quercus robur	available	sigrid-nyx	https://photos.example/herbarium-sheet-quercus-robur-6924	herbarium-botanical-plates
+block	37036893	Image	Herbarium sheet: Tulipa	available	sigrid-nyx	https://photos.example/herbarium-sheet-tulipa-7286	herbarium-botanical-plates
+block	37040118	Image	Herbarium sheet: Helleborus	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-helleborus-2670	herbarium-botanical-plates
+block	37043353	Link	Copperplate engraving explained	available	sigrid-nyx	https://printhistory.example/copperplate-engraving-explained-6008	herbarium-botanical-plates
+block	37044405	Link	Specimen label typography	available	sigrid-nyx	https://printhistory.example/specimen-label-typography-8693	herbarium-botanical-plates
+block	37044663	Text	layout idea	available	sigrid-nyx		herbarium-botanical-plates
+block	37047500	Image	Herbarium sheet: Nymphaea alba	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-nymphaea-alba-1869	herbarium-botanical-plates
+block	37049464	Link	Specimen label typography	available	sigrid-nyx	https://printhistory.example/specimen-label-typography-8895	herbarium-botanical-plates
+block	37052732	Link	Copperplate engraving explained	available	sigrid-nyx	https://plates-archive.example/copperplate-engraving-explained-7607	herbarium-botanical-plates
+block	37053228	Text	layout idea	available	sigrid-nyx		herbarium-botanical-plates
+block	37055320	Link	Copperplate engraving explained	available	sigrid-nyx	https://plates-archive.example/copperplate-engraving-explained-9289	herbarium-botanical-plates
+block	37058071	Link	Biodiversity library scans	available	sigrid-nyx	https://plates-archive.example/biodiversity-library-scans-5091	herbarium-botanical-plates
+block	37061022	Image	Plate: Rosa canina	available	sigrid-nyx	https://photos.example/plate-rosa-canina-4240	herbarium-botanical-plates
+block	37063915	Image	Herbarium sheet: Tulipa	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-tulipa-9258	herbarium-botanical-plates
+block	37065375	Image	Rosa canina study, watercolour	available	sigrid-nyx	https://plates-archive.example/rosa-canina-study-watercolour-1174	herbarium-botanical-plates
+block	37065669	Image	Plate: Adiantum	available	sigrid-nyx	https://plates-archive.example/plate-adiantum-8745	herbarium-botanical-plates
+block	37066951	Link	Pressing flowers without a press	available	sigrid-nyx	https://printhistory.example/pressing-flowers-without-a-press-8726	herbarium-botanical-plates
+block	37067412	Image	Herbarium sheet: Quercus robur	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-quercus-robur-3800	herbarium-botanical-plates
+block	37067721	Image	Helleborus study, watercolour	available	sigrid-nyx	https://plates-archive.example/helleborus-study-watercolour-3886	herbarium-botanical-plates
+block	37068340	Image	Herbarium sheet: Iris germanica	available	sigrid-nyx	https://photos.example/herbarium-sheet-iris-germanica-8555	herbarium-botanical-plates
+block	37069773	Image	Herbarium sheet: Rosa canina	available	sigrid-nyx	https://photos.example/herbarium-sheet-rosa-canina-9624	herbarium-botanical-plates
+block	37070554	Text	layout idea	available	sigrid-nyx		herbarium-botanical-plates
+block	37070807	Image	Helleborus study, watercolour	available	sigrid-nyx	https://plates-archive.example/helleborus-study-watercolour-9673	herbarium-botanical-plates
+block	37071551	Image	Iris germanica — pressed specimen	available	sigrid-nyx	https://plates-archive.example/iris-germanica-pressed-specimen-9106	herbarium-botanical-plates
+block	37072753	Image	Nymphaea alba — pressed specimen	available	sigrid-nyx	https://photos.example/nymphaea-alba-pressed-specimen-5210	herbarium-botanical-plates
+block	37074316	Link	Pressing flowers without a press	available	sigrid-nyx	https://plates-archive.example/pressing-flowers-without-a-press-7470	herbarium-botanical-plates
+block	37076739	Image	Tulipa — pressed specimen	available	sigrid-nyx	https://photos.example/tulipa-pressed-specimen-4989	herbarium-botanical-plates
+block	37078755	Image	Herbarium sheet: Rosa canina	available	sigrid-nyx	https://photos.example/herbarium-sheet-rosa-canina-3260	herbarium-botanical-plates
+block	37079958	Image	Plate: Nymphaea alba	available	sigrid-nyx	https://plates-archive.example/plate-nymphaea-alba-3254	herbarium-botanical-plates
+block	37080130	Image	Herbarium sheet: Malus sylvestris	available	sigrid-nyx	https://photos.example/herbarium-sheet-malus-sylvestris-2983	herbarium-botanical-plates
+block	37080926	Link	Biodiversity library scans	available	sigrid-nyx	https://plates-archive.example/biodiversity-library-scans-4621	herbarium-botanical-plates
+block	37082062	Image	Herbarium sheet: Iris germanica	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-iris-germanica-5804	herbarium-botanical-plates
+block	37083127	Image	Herbarium sheet: Malus sylvestris	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-malus-sylvestris-2468	herbarium-botanical-plates
+block	37083412	Image	Plate: Quercus robur	available	sigrid-nyx	https://plates-archive.example/plate-quercus-robur-1942	herbarium-botanical-plates
+block	37084538	Image	Herbarium sheet: Adiantum	available	sigrid-nyx	https://photos.example/herbarium-sheet-adiantum-1833	herbarium-botanical-plates
+block	37085132	Image	Iris germanica — pressed specimen	available	sigrid-nyx	https://plates-archive.example/iris-germanica-pressed-specimen-4459	herbarium-botanical-plates
+block	37086170	Link	Pressing flowers without a press	available	sigrid-nyx	https://printhistory.example/pressing-flowers-without-a-press-8244	herbarium-botanical-plates
+block	37087250	Image	Herbarium sheet: Tulipa	available	sigrid-nyx	https://photos.example/herbarium-sheet-tulipa-7861	herbarium-botanical-plates
+block	37089256	Image	Iris germanica — pressed specimen	available	sigrid-nyx	https://photos.example/iris-germanica-pressed-specimen-2525	herbarium-botanical-plates
+block	37090304	Image	Plate: Bellis perennis	available	sigrid-nyx	https://photos.example/plate-bellis-perennis-4948	herbarium-botanical-plates
+block	37093742	Image	Nymphaea alba — pressed specimen	available	sigrid-nyx	https://photos.example/nymphaea-alba-pressed-specimen-9127	herbarium-botanical-plates
+block	37094990	Image	Plate: Nymphaea alba	available	sigrid-nyx	https://photos.example/plate-nymphaea-alba-2053	herbarium-botanical-plates
+block	37095329	Image	Papaver rhoeas study, watercolour	available	sigrid-nyx	https://plates-archive.example/papaver-rhoeas-study-watercolour-7936	herbarium-botanical-plates
+block	37097311	Image	Plate: Helleborus	available	sigrid-nyx	https://photos.example/plate-helleborus-3213	herbarium-botanical-plates
+block	37100074	Image	Iris germanica — pressed specimen	available	sigrid-nyx	https://plates-archive.example/iris-germanica-pressed-specimen-5660	herbarium-botanical-plates
+block	37101152	Link	Contemporary botanical artists to follow	available	sigrid-nyx	https://printhistory.example/contemporary-botanical-artists-to-follow-8170	herbarium-botanical-plates
+block	37101929	Image	Nymphaea alba — pressed specimen	available	sigrid-nyx	https://plates-archive.example/nymphaea-alba-pressed-specimen-3840	herbarium-botanical-plates
+block	37102596	Image	Plate: Tulipa	available	sigrid-nyx	https://plates-archive.example/plate-tulipa-6572	herbarium-botanical-plates
+block	37105519	Image	Adiantum study, watercolour	available	sigrid-nyx	https://photos.example/adiantum-study-watercolour-7998	herbarium-botanical-plates
+block	37107629	Image	Rosa canina — pressed specimen	available	sigrid-nyx	https://plates-archive.example/rosa-canina-pressed-specimen-3093	herbarium-botanical-plates
+block	37109833	Image	Tulipa study, watercolour	available	sigrid-nyx	https://photos.example/tulipa-study-watercolour-9226	herbarium-botanical-plates
+block	37111599	Image	Quercus robur — pressed specimen	available	sigrid-nyx	https://plates-archive.example/quercus-robur-pressed-specimen-6159	herbarium-botanical-plates
+block	37113288	Image	Plate: Tulipa	available	sigrid-nyx	https://plates-archive.example/plate-tulipa-9354	herbarium-botanical-plates
+block	37115290	Link	Biodiversity library scans	available	sigrid-nyx	https://printhistory.example/biodiversity-library-scans-2417	herbarium-botanical-plates
+block	37118388	Image	Rosa canina — pressed specimen	available	sigrid-nyx	https://plates-archive.example/rosa-canina-pressed-specimen-1129	herbarium-botanical-plates
+block	37118721	Link	Contemporary botanical artists to follow	available	sigrid-nyx	https://plates-archive.example/contemporary-botanical-artists-to-follow-9275	herbarium-botanical-plates
+block	37121231	Link	Contemporary botanical artists to follow	available	sigrid-nyx	https://printhistory.example/contemporary-botanical-artists-to-follow-9084	herbarium-botanical-plates
+block	37124650	Image	Bellis perennis study, watercolour	available	sigrid-nyx	https://plates-archive.example/bellis-perennis-study-watercolour-9544	herbarium-botanical-plates
+block	37127233	Image	Herbarium sheet: Tulipa	available	sigrid-nyx	https://photos.example/herbarium-sheet-tulipa-8523	herbarium-botanical-plates
+block	37129053	Link	Contemporary botanical artists to follow	available	sigrid-nyx	https://printhistory.example/contemporary-botanical-artists-to-follow-6424	herbarium-botanical-plates
+block	37130695	Image	Herbarium sheet: Rosa canina	available	sigrid-nyx	https://photos.example/herbarium-sheet-rosa-canina-2209	herbarium-botanical-plates
+block	37133801	Image	Herbarium sheet: Malus sylvestris	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-malus-sylvestris-9965	nature-printing
+block	37134554	Image	Malus sylvestris — pressed specimen	available	sigrid-nyx	https://plates-archive.example/malus-sylvestris-pressed-specimen-2725	nature-printing
+block	37136807	Image	Plate: Nymphaea alba	available	sigrid-nyx	https://photos.example/plate-nymphaea-alba-3878	nature-printing
+block	37137025	Image	Herbarium sheet: Bellis perennis	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-bellis-perennis-2099	nature-printing
+block	37139608	Image	Rosa canina study, watercolour	available	sigrid-nyx	https://photos.example/rosa-canina-study-watercolour-8570	nature-printing
+block	37142712	Image	Herbarium sheet: Quercus robur	available	sigrid-nyx	https://photos.example/herbarium-sheet-quercus-robur-6233	nature-printing
+block	37144386	Image	Quercus robur — pressed specimen	available	sigrid-nyx	https://photos.example/quercus-robur-pressed-specimen-9954	nature-printing
+block	37144577	Image	Herbarium sheet: Quercus robur	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-quercus-robur-8634	nature-printing
+block	37145655	Image	Quercus robur study, watercolour	available	sigrid-nyx	https://plates-archive.example/quercus-robur-study-watercolour-7956	nature-printing
+block	37147787	Image	Papaver rhoeas — pressed specimen	available	sigrid-nyx	https://photos.example/papaver-rhoeas-pressed-specimen-9724	nature-printing
+block	37149441	Text	layout idea	available	sigrid-nyx		nature-printing
+block	37151568	Link	Copperplate engraving explained	available	sigrid-nyx	https://printhistory.example/copperplate-engraving-explained-3224	nature-printing
+block	37154778	Text	layout idea	available	sigrid-nyx		nature-printing
+block	37154921	Text	colour note	available	sigrid-nyx		nature-printing
+block	37156060	Image	Adiantum study, watercolour	available	sigrid-nyx	https://plates-archive.example/adiantum-study-watercolour-2079	nature-printing
+block	37159241	Image	Nymphaea alba — pressed specimen	available	sigrid-nyx	https://photos.example/nymphaea-alba-pressed-specimen-8707	nature-printing
+block	37160373	Image	Nymphaea alba study, watercolour	available	sigrid-nyx	https://photos.example/nymphaea-alba-study-watercolour-7982	nature-printing
+block	37162573	Image	Papaver rhoeas — pressed specimen	available	sigrid-nyx	https://photos.example/papaver-rhoeas-pressed-specimen-1096	nature-printing
+block	37163988	Image	Adiantum study, watercolour	available	sigrid-nyx	https://plates-archive.example/adiantum-study-watercolour-3097	nature-printing
+block	37166629	Image	Herbarium sheet: Papaver rhoeas	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-papaver-rhoeas-2890	nature-printing
+block	37167649	Image	Herbarium sheet: Bellis perennis	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-bellis-perennis-1382	nature-printing
+block	37170455	Image	Nymphaea alba — pressed specimen	available	sigrid-nyx	https://plates-archive.example/nymphaea-alba-pressed-specimen-6202	nature-printing
+block	37172709	Image	Plate: Helleborus	available	sigrid-nyx	https://plates-archive.example/plate-helleborus-1994	nature-printing
+block	37176090	Image	Iris germanica — pressed specimen	available	sigrid-nyx	https://plates-archive.example/iris-germanica-pressed-specimen-3333	nature-printing
+block	37178119	Image	Plate: Quercus robur	available	sigrid-nyx	https://photos.example/plate-quercus-robur-2681	nature-printing
+block	37179484	Image	Plate: Iris germanica	available	sigrid-nyx	https://plates-archive.example/plate-iris-germanica-5763	nature-printing
+block	37182798	Image	Plate: Rosa canina	available	sigrid-nyx	https://plates-archive.example/plate-rosa-canina-7426	nature-printing
+block	37182946	Image	Herbarium sheet: Tulipa	available	sigrid-nyx	https://photos.example/herbarium-sheet-tulipa-3087	nature-printing
+block	37186288	Image	Plate: Papaver rhoeas	available	sigrid-nyx	https://plates-archive.example/plate-papaver-rhoeas-5758	nature-printing
+block	37186767	Image	Helleborus — pressed specimen	available	sigrid-nyx	https://photos.example/helleborus-pressed-specimen-3831	nature-printing
+block	37190265	Link	Contemporary botanical artists to follow	available	sigrid-nyx	https://printhistory.example/contemporary-botanical-artists-to-follow-4301	nature-printing
+block	37191246	Image	Herbarium sheet: Quercus robur	available	sigrid-nyx	https://plates-archive.example/herbarium-sheet-quercus-robur-1116	nature-printing
+block	37192556	Link	Contemporary botanical artists to follow	available	sigrid-nyx	https://printhistory.example/contemporary-botanical-artists-to-follow-8391	nature-printing
+block	37194914	Image	Nymphaea alba study, watercolour	available	wren-abbot	https://plates-archive.example/nymphaea-alba-study-watercolour-9446	pressed-flowers
+block	37196168	Image	Bellis perennis — pressed specimen	available	wren-abbot	https://photos.example/bellis-perennis-pressed-specimen-5213	pressed-flowers
+block	37198906	Image	Papaver rhoeas — pressed specimen	available	wren-abbot	https://plates-archive.example/papaver-rhoeas-pressed-specimen-5182	pressed-flowers
+block	37199738	Image	Adiantum study, watercolour	available	wren-abbot	https://photos.example/adiantum-study-watercolour-7303	pressed-flowers
+block	37201829	Image	Plate: Rosa canina	available	wren-abbot	https://plates-archive.example/plate-rosa-canina-4954	pressed-flowers
+block	37202158	Image	Herbarium sheet: Bellis perennis	available	wren-abbot	https://plates-archive.example/herbarium-sheet-bellis-perennis-4833	pressed-flowers
+block	37204832	Link	Biodiversity library scans	available	wren-abbot	https://plates-archive.example/biodiversity-library-scans-9333	pressed-flowers
+block	37205854	Image	Nymphaea alba — pressed specimen	available	wren-abbot	https://photos.example/nymphaea-alba-pressed-specimen-7746	pressed-flowers
+block	37207117	Image	Rosa canina study, watercolour	available	wren-abbot	https://photos.example/rosa-canina-study-watercolour-6555	pressed-flowers
+block	37207716	Link	Contemporary botanical artists to follow	available	wren-abbot	https://printhistory.example/contemporary-botanical-artists-to-follow-4937	pressed-flowers
+block	37209501	Image	Herbarium sheet: Nymphaea alba	available	wren-abbot	https://photos.example/herbarium-sheet-nymphaea-alba-4562	pressed-flowers
+block	37211032	Link	Copperplate engraving explained	available	wren-abbot	https://plates-archive.example/copperplate-engraving-explained-8314	pressed-flowers
+block	37211689	Image	Plate: Malus sylvestris	available	wren-abbot	https://plates-archive.example/plate-malus-sylvestris-4881	pressed-flowers
+block	37214260	Image	Herbarium sheet: Nymphaea alba	available	wren-abbot	https://photos.example/herbarium-sheet-nymphaea-alba-3211	pressed-flowers
+block	37215617	Image	Tulipa — pressed specimen	available	wren-abbot	https://photos.example/tulipa-pressed-specimen-7828	pressed-flowers
+block	37216250	Text	layout idea	available	wren-abbot		pressed-flowers
+block	37216345	Link	Biodiversity library scans	available	wren-abbot	https://printhistory.example/biodiversity-library-scans-9434	pressed-flowers
+block	37218200	Link	Specimen label typography	available	wren-abbot	https://printhistory.example/specimen-label-typography-1607	pressed-flowers
+block	37219844	Link	Contemporary botanical artists to follow	available	wren-abbot	https://plates-archive.example/contemporary-botanical-artists-to-follow-3935	pressed-flowers
+block	37221632	Image	Adiantum — pressed specimen	available	wren-abbot	https://plates-archive.example/adiantum-pressed-specimen-4132	pressed-flowers
+block	37223341	Image	Plate: Iris germanica	available	wren-abbot	https://photos.example/plate-iris-germanica-9680	pressed-flowers
+block	37225052	Image	Adiantum study, watercolour	available	wren-abbot	https://photos.example/adiantum-study-watercolour-5159	pressed-flowers
+block	37227523	Link	Copperplate engraving explained	available	wren-abbot	https://plates-archive.example/copperplate-engraving-explained-9153	pressed-flowers
+block	37230282	Image	Malus sylvestris study, watercolour	available	wren-abbot	https://plates-archive.example/malus-sylvestris-study-watercolour-4330	pressed-flowers
+block	37231079	Image	Rosa canina — pressed specimen	available	wren-abbot	https://plates-archive.example/rosa-canina-pressed-specimen-5026	pressed-flowers
+block	37234122	Link	Copperplate engraving explained	available	wren-abbot	https://plates-archive.example/copperplate-engraving-explained-8817	pressed-flowers
+block	37236164	Image	Herbarium sheet: Quercus robur	available	wren-abbot	https://photos.example/herbarium-sheet-quercus-robur-5778	pressed-flowers
+block	37237372	Image	Quercus robur — pressed specimen	available	wren-abbot	https://photos.example/quercus-robur-pressed-specimen-7445	pressed-flowers
+block	37240368	Image	Herbarium sheet: Rosa canina	available	wren-abbot	https://photos.example/herbarium-sheet-rosa-canina-7686	pressed-flowers
+block	37241927	Image	Tulipa study, watercolour	available	wren-abbot	https://plates-archive.example/tulipa-study-watercolour-3704	pressed-flowers
+block	37244513	Link	Biodiversity library scans	available	wren-abbot	https://printhistory.example/biodiversity-library-scans-1209	pressed-flowers
+block	37247947	Image	Herbarium sheet: Bellis perennis	available	wren-abbot	https://photos.example/herbarium-sheet-bellis-perennis-4864	pressed-flowers
+block	37250711	Image	Helleborus study, watercolour	available	wren-abbot	https://plates-archive.example/helleborus-study-watercolour-9003	pressed-flowers
+block	37251866	Image	Adiantum — pressed specimen	available	wren-abbot	https://plates-archive.example/adiantum-pressed-specimen-3503	pressed-flowers
+block	37252400	Link	Contemporary botanical artists to follow	available	wren-abbot	https://printhistory.example/contemporary-botanical-artists-to-follow-6412	pressed-flowers
+block	37253119	Image	Quercus robur study, watercolour	available	wren-abbot	https://photos.example/quercus-robur-study-watercolour-5402	pressed-flowers
+block	37255160	Image	Bellis perennis study, watercolour	available	wren-abbot	https://photos.example/bellis-perennis-study-watercolour-7260	pressed-flowers
+block	37257766	Image	Plate: Papaver rhoeas	available	wren-abbot	https://photos.example/plate-papaver-rhoeas-9116	pressed-flowers
+block	37257802	Image	Malus sylvestris study, watercolour	available	wren-abbot	https://photos.example/malus-sylvestris-study-watercolour-5028	pressed-flowers
+block	37257820	Text	colour note	available	wren-abbot		pressed-flowers
+block	37259011	Image	Bellis perennis — pressed specimen	available	wren-abbot	https://plates-archive.example/bellis-perennis-pressed-specimen-6261	pressed-flowers
+block	37262214	Image	Plate: Iris germanica	available	wren-abbot	https://plates-archive.example/plate-iris-germanica-2499	pressed-flowers
+block	37264311	Image	Herbarium sheet: Tulipa	available	wren-abbot	https://plates-archive.example/herbarium-sheet-tulipa-9303	pressed-flowers
+block	37265598	Image	Herbarium sheet: Papaver rhoeas	available	wren-abbot	https://plates-archive.example/herbarium-sheet-papaver-rhoeas-1037	pressed-flowers
+block	37268106	Image	Malus sylvestris study, watercolour	available	wren-abbot	https://photos.example/malus-sylvestris-study-watercolour-4328	pressed-flowers
+block	37268570	Image	Herbarium sheet: Adiantum	available	iris-cole	https://plates-archive.example/herbarium-sheet-adiantum-4489	botanical-illustration
+block	37270996	Text	layout idea	available	iris-cole		botanical-illustration
+block	37273721	Link	Biodiversity library scans	available	iris-cole	https://printhistory.example/biodiversity-library-scans-7677	botanical-illustration
+block	37276887	Link	Contemporary botanical artists to follow	available	iris-cole	https://printhistory.example/contemporary-botanical-artists-to-follow-1926	botanical-illustration
+block	37280070	Image	Herbarium sheet: Tulipa	available	iris-cole	https://plates-archive.example/herbarium-sheet-tulipa-2379	botanical-illustration
+block	37282231	Image	Plate: Iris germanica	available	iris-cole	https://plates-archive.example/plate-iris-germanica-8488	botanical-illustration
+block	37284654	Link	Copperplate engraving explained	available	iris-cole	https://printhistory.example/copperplate-engraving-explained-2927	botanical-illustration
+block	37286359	Image	Herbarium sheet: Bellis perennis	available	iris-cole	https://photos.example/herbarium-sheet-bellis-perennis-7742	botanical-illustration
+block	37287498	Image	Adiantum — pressed specimen	available	iris-cole	https://photos.example/adiantum-pressed-specimen-9245	botanical-illustration
+block	37288055	Image	Herbarium sheet: Rosa canina	available	iris-cole	https://photos.example/herbarium-sheet-rosa-canina-3709	botanical-illustration
+block	37288441	Image	Iris germanica — pressed specimen	available	iris-cole	https://photos.example/iris-germanica-pressed-specimen-2654	botanical-illustration
+block	37290324	Image	Papaver rhoeas — pressed specimen	available	iris-cole	https://plates-archive.example/papaver-rhoeas-pressed-specimen-2128	botanical-illustration
+block	37293320	Image	Papaver rhoeas — pressed specimen	available	iris-cole	https://plates-archive.example/papaver-rhoeas-pressed-specimen-8673	botanical-illustration
+block	37294634	Link	Pressing flowers without a press	available	iris-cole	https://printhistory.example/pressing-flowers-without-a-press-9550	botanical-illustration
+block	37296122	Image	Bellis perennis — pressed specimen	available	iris-cole	https://plates-archive.example/bellis-perennis-pressed-specimen-5589	botanical-illustration
+block	37297658	Text	layout idea	available	iris-cole		botanical-illustration
+block	37299877	Text	layout idea	available	iris-cole		botanical-illustration
+block	37301961	Image	Iris germanica study, watercolour	available	iris-cole	https://photos.example/iris-germanica-study-watercolour-2008	botanical-illustration
+block	37303048	Image	Herbarium sheet: Rosa canina	available	iris-cole	https://plates-archive.example/herbarium-sheet-rosa-canina-3839	botanical-illustration
+block	37304901	Text	layout idea	available	iris-cole		botanical-illustration
+block	37305007	Image	Nymphaea alba study, watercolour	available	iris-cole	https://photos.example/nymphaea-alba-study-watercolour-3070	botanical-illustration
+block	37308081	Image	Herbarium sheet: Rosa canina	available	iris-cole	https://photos.example/herbarium-sheet-rosa-canina-2929	botanical-illustration
+block	37311431	Image	Herbarium sheet: Malus sylvestris	available	iris-cole	https://plates-archive.example/herbarium-sheet-malus-sylvestris-5614	botanical-illustration
+block	37313932	Image	Plate: Tulipa	available	iris-cole	https://plates-archive.example/plate-tulipa-8437	botanical-illustration
+block	37315364	Text	colour note	available	iris-cole		botanical-illustration
+block	37318068	Link	Contemporary botanical artists to follow	available	iris-cole	https://plates-archive.example/contemporary-botanical-artists-to-follow-1385	botanical-illustration
+block	37319922	Image	Plate: Helleborus	available	iris-cole	https://plates-archive.example/plate-helleborus-4059	botanical-illustration
+block	37320226	Image	Adiantum study, watercolour	available	iris-cole	https://plates-archive.example/adiantum-study-watercolour-6357	botanical-illustration
+block	37323674	Image	Plate: Bellis perennis	available	iris-cole	https://photos.example/plate-bellis-perennis-9294	botanical-illustration
+block	37324046	Image	Herbarium sheet: Adiantum	available	iris-cole	https://plates-archive.example/herbarium-sheet-adiantum-3182	botanical-illustration
+block	37326469	Image	Herbarium sheet: Tulipa	available	iris-cole	https://plates-archive.example/herbarium-sheet-tulipa-2800	botanical-illustration
+block	37328969	Image	Plate: Helleborus	available	iris-cole	https://photos.example/plate-helleborus-6990	botanical-illustration
+block	37332112	Image	Herbarium sheet: Helleborus	available	iris-cole	https://photos.example/herbarium-sheet-helleborus-2898	botanical-illustration
+block	37334873	Image	Iris germanica — pressed specimen	available	iris-cole	https://plates-archive.example/iris-germanica-pressed-specimen-1177	botanical-illustration
+block	37335201	Image	Herbarium sheet: Helleborus	available	iris-cole	https://plates-archive.example/herbarium-sheet-helleborus-1781	botanical-illustration
+block	37335251	Image	Plate: Tulipa	available	iris-cole	https://photos.example/plate-tulipa-1234	botanical-illustration
+block	37338572	Image	Nymphaea alba — pressed specimen	available	iris-cole	https://photos.example/nymphaea-alba-pressed-specimen-7157	botanical-illustration
+block	37340175	Image	Herbarium sheet: Papaver rhoeas	available	iris-cole	https://photos.example/herbarium-sheet-papaver-rhoeas-9356	botanical-illustration
+block	37341471	Link	Pressing flowers without a press	available	iris-cole	https://plates-archive.example/pressing-flowers-without-a-press-6008	botanical-illustration
+block	37344348	Text	colour note	available	iris-cole		botanical-illustration
+block	37346450	Link	Pressing flowers without a press	available	iris-cole	https://printhistory.example/pressing-flowers-without-a-press-8221	botanical-illustration
+block	37346470	Image	Iris germanica — pressed specimen	available	iris-cole	https://plates-archive.example/iris-germanica-pressed-specimen-3141	botanical-illustration
+block	37347580	Link	Biodiversity library scans	available	iris-cole	https://printhistory.example/biodiversity-library-scans-6233	botanical-illustration
+block	37348593	Text	colour note	available	iris-cole		botanical-illustration
+block	37349699	Image	Plate: Tulipa	available	iris-cole	https://plates-archive.example/plate-tulipa-5200	botanical-illustration
+block	37352757	Link	Biodiversity library scans	available	iris-cole	https://printhistory.example/biodiversity-library-scans-6566	botanical-illustration
+block	37353273	Image	Nymphaea alba study, watercolour	available	iris-cole	https://photos.example/nymphaea-alba-study-watercolour-3597	botanical-illustration
+block	37356643	Image	Plate: Papaver rhoeas	available	iris-cole	https://photos.example/plate-papaver-rhoeas-4368	botanical-illustration
+block	37358498	Image	Rosa canina — pressed specimen	available	iris-cole	https://plates-archive.example/rosa-canina-pressed-specimen-9197	botanical-illustration
+block	37361696	Link	Biodiversity library scans	available	iris-cole	https://printhistory.example/biodiversity-library-scans-3067	botanical-illustration
+block	37362927	Image	Adiantum — pressed specimen	available	iris-cole	https://photos.example/adiantum-pressed-specimen-9541	botanical-illustration
+block	37363618	Text	colour note	available	iris-cole		botanical-illustration
+block	37364067	Link	Biodiversity library scans	available	iris-cole	https://printhistory.example/biodiversity-library-scans-1877	botanical-illustration
+block	37364359	Image	Helleborus — pressed specimen	available	iris-cole	https://photos.example/helleborus-pressed-specimen-2769	botanical-illustration
+block	37365321	Link	Biodiversity library scans	available	iris-cole	https://printhistory.example/biodiversity-library-scans-6811	botanical-illustration
+block	37365862	Image	Quercus robur — pressed specimen	available	iris-cole	https://photos.example/quercus-robur-pressed-specimen-6551	botanical-illustration
+block	37368536	Image	Herbarium sheet: Tulipa	available	iris-cole	https://plates-archive.example/herbarium-sheet-tulipa-1974	botanical-illustration
+block	37369351	Image	Herbarium sheet: Papaver rhoeas	available	iris-cole	https://photos.example/herbarium-sheet-papaver-rhoeas-1999	botanical-illustration
+block	37372210	Image	Iris germanica — pressed specimen	available	iris-cole	https://plates-archive.example/iris-germanica-pressed-specimen-1044	botanical-illustration
+block	37372468	Image	Herbarium sheet: Adiantum	available	max-fen	https://photos.example/herbarium-sheet-adiantum-4153	botanical
+block	37374212	Text	layout idea	available	max-fen		botanical

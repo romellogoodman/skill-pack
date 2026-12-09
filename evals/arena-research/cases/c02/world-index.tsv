@@ -1,0 +1,630 @@
+# Every user, channel and block in this case's mock dataset. Tab-separated.
+# user	slug	name
+# channel	slug	title	owner	visibility	contents	are.na URL
+# block	id	type	title	state	added_by	source	channels it is in
+user	ines-okafor	Ines Okafor
+user	hana-pelt	Hana Pelt
+user	tomas-reyna	Tomás Reyna
+user	bea-santos	Bea Santos
+user	oda-lindqvist	Oda Lindqvist
+user	felix-arnaud	Felix Arnaud
+user	priya-nand	Priya Nand
+channel	risograph-zines	Risograph Zines	ines-okafor	public	84	https://www.are.na/ines-okafor/risograph-zines
+channel	riso-color-overprints	Riso Color Overprints	ines-okafor	public	42	https://www.are.na/ines-okafor/riso-color-overprints
+channel	small-press-distribution	Small Press Distribution	ines-okafor	public	31	https://www.are.na/ines-okafor/small-press-distribution
+channel	risograph-technique-notes	Risograph Printing — Technique Notes	hana-pelt	closed	64	https://www.are.na/hana-pelt/risograph-technique-notes
+channel	riso-stuff	riso stuff	tomas-reyna	public	3	https://www.are.na/tomas-reyna/riso-stuff
+channel	print-studio-ephemera	Print Studio Ephemera	tomas-reyna	public	58	https://www.are.na/tomas-reyna/print-studio-ephemera
+channel	zine-libraries	Zine Libraries	bea-santos	public	40	https://www.are.na/bea-santos/zine-libraries
+channel	riso	riso	bea-santos	public	2	https://www.are.na/bea-santos/riso
+channel	urban-foraging	Urban Foraging	oda-lindqvist	public	71	https://www.are.na/oda-lindqvist/urban-foraging
+channel	edible-weeds-field-guides	Edible Weeds — Field Guides	oda-lindqvist	public	46	https://www.are.na/oda-lindqvist/edible-weeds-field-guides
+channel	seed-libraries	Seed Libraries	oda-lindqvist	public	39	https://www.are.na/oda-lindqvist/seed-libraries
+channel	commons-mutual-aid	Commons & Mutual Aid	oda-lindqvist	public	33	https://www.are.na/oda-lindqvist/commons-mutual-aid
+channel	herbal-preparations	Herbal Preparations	oda-lindqvist	closed	26	https://www.are.na/oda-lindqvist/herbal-preparations
+channel	plant-walk-handouts	Plant Walk Handouts	oda-lindqvist	public	18	https://www.are.na/oda-lindqvist/plant-walk-handouts
+channel	oda-drafts	drafts	oda-lindqvist	private	12	https://www.are.na/oda-lindqvist/oda-drafts
+channel	community-gardens-atlas	Community Gardens Atlas	felix-arnaud	public	54	https://www.are.na/felix-arnaud/community-gardens-atlas
+channel	foraging-finds	foraging finds	priya-nand	public	3	https://www.are.na/priya-nand/foraging-finds
+block	31802719	Link	Every drum ink, swatched: a riso colour guide	available	hana-pelt	https://inkswatch.example/riso-colour-guide	risograph-zines,riso-color-overprints,risograph-technique-notes,riso-stuff,print-studio-ephemera
+block	31803854	Text	Notes on misregistration	available	ines-okafor		risograph-zines,riso-color-overprints,risograph-technique-notes
+block	31804734	Link	Why zine fairs still matter	available	bea-santos	https://smallpressreview.example/why-zine-fairs-still-matter	risograph-zines,small-press-distribution,zine-libraries
+block	31805763	Image	Fluorescent pink over federal blue — overprint test	available	ines-okafor	https://photos.example/ines/overprint-test-07	riso-color-overprints,risograph-technique-notes,print-studio-ephemera
+block	31806902	Attachment	Paper stock tests for duplicators (PDF)	available	hana-pelt		risograph-zines,risograph-technique-notes
+block	31806956	Image	Colophon: printed on a Riso MZ in 3 colours	available	bea-santos	https://photos.example/bea/colophon-mz	risograph-zines,zine-libraries
+block	31809704	Link	Starting a zine distro: a handbook	available	ines-okafor	https://distrohandbook.example/	small-press-distribution,zine-libraries
+block	31810295	Image	Ferns of the Canal — riso zine cover	available	ines-okafor	https://photos.example/ferns-of-the-canal-riso-zine-cover-4372	risograph-zines
+block	31810320	Image	Tide Tables (riso, A5)	available	ines-okafor	https://photos.example/tide-tables-riso-a5--6903	risograph-zines
+block	31812116	Text	studio rules	available	hana-pelt		risograph-zines
+block	31812719	Link	Zine review roundup, spring	available	tomas-reyna	https://riso-studio.example/zine-review-roundup-spring-7613	risograph-zines
+block	31815668	Link	A history of the stencil duplicator	available	ines-okafor	https://printtalk.example/a-history-of-the-stencil-duplicator-6827	risograph-zines
+block	31816894	Image	Moth Census (riso, A5)	available	ines-okafor	https://zinearchive.example/moth-census-riso-a5--1143	risograph-zines
+block	31819536	Attachment	Zine fair table map	available	hana-pelt		risograph-zines
+block	31820633	Link	Riso studio open hours and price list	available	hana-pelt	https://zinereview.example/riso-studio-open-hours-and-price-list-2180	risograph-zines
+block	31821354	Image	Back cover of Pigeon Almanac	available	hana-pelt	https://zinearchive.example/back-cover-of-pigeon-almanac-1635	risograph-zines
+block	31824540	Image	Orchard Notes — riso zine cover	available	ines-okafor	https://photos.example/orchard-notes-riso-zine-cover-5186	risograph-zines
+block	31825438	Image	Low Tide Club (riso, A5)	available	bea-santos	https://zinearchive.example/low-tide-club-riso-a5--3018	risograph-zines
+block	31825618	Image	Back cover of Small Hours	available	tomas-reyna	https://zinearchive.example/back-cover-of-small-hours-8498	risograph-zines
+block	31827632	Link	A history of the stencil duplicator	available	bea-santos	https://riso-studio.example/a-history-of-the-stencil-duplicator-4126	risograph-zines
+block	31829358	Link	Riso community studio directory	available	ines-okafor	https://copyshop.example/riso-community-studio-directory-1082	risograph-zines
+block	31830170	Image	Loose Change spread, two colours	available	bea-santos	https://zinearchive.example/loose-change-spread-two-colours-7253	risograph-zines
+block	31830281	Image	Back cover of Moth Census	available	ines-okafor	https://photos.example/back-cover-of-moth-census-3621	risograph-zines
+block	31832999	Link	How to prepare files for riso (separations)	available	ines-okafor	https://copyshop.example/how-to-prepare-files-for-riso-separation-7490	risograph-zines
+block	31836373	Image	Pigeon Almanac spread, two colours	available	ines-okafor	https://photos.example/pigeon-almanac-spread-two-colours-5449	risograph-zines
+block	31837038	Link	Riso community studio directory	available	ines-okafor	https://zinereview.example/riso-community-studio-directory-7595	risograph-zines
+block	31838619	Image	Back cover of Tide Tables	available	ines-okafor	https://photos.example/back-cover-of-tide-tables-3426	risograph-zines
+block	31842066	Image	Back cover of The Long Field	available	bea-santos	https://zinearchive.example/back-cover-of-the-long-field-7398	risograph-zines
+block	31843461	Attachment	Studio price sheet	available	ines-okafor		risograph-zines
+block	31845696	Image	Bus Stop Weather (riso, A5)	available	ines-okafor	https://zinearchive.example/bus-stop-weather-riso-a5--4007	risograph-zines
+block	31846963	Image	Pigeon Almanac — riso zine cover	available	hana-pelt	https://photos.example/pigeon-almanac-riso-zine-cover-3166	risograph-zines
+block	31848750	Text	fair packing list	available	hana-pelt		risograph-zines
+block	31849113	Image	Pigeon Almanac — riso zine cover	available	ines-okafor	https://zinearchive.example/pigeon-almanac-riso-zine-cover-9348	risograph-zines
+block	31852365	Image	Copy Shop Hymns spread, two colours	available	ines-okafor	https://zinearchive.example/copy-shop-hymns-spread-two-colours-8922	risograph-zines
+block	31855615	Attachment	Riso ink chart	available	hana-pelt		risograph-zines
+block	31856364	Image	Orchard Notes (riso, A5)	available	bea-santos	https://photos.example/orchard-notes-riso-a5--6834	risograph-zines
+block	31858498	Text	file prep checklist	available	tomas-reyna		risograph-zines
+block	31858537	Image	Back cover of Moth Census	available	ines-okafor	https://photos.example/back-cover-of-moth-census-7392	risograph-zines
+block	31859676	Link	Zine review roundup, spring	available	ines-okafor	https://zinereview.example/zine-review-roundup-spring-4089	risograph-zines
+block	31862795	Image	Night Kitchen — riso zine cover	available	hana-pelt	https://photos.example/night-kitchen-riso-zine-cover-5606	risograph-zines
+block	31863038	Image	Orchard Notes — riso zine cover	available	bea-santos	https://photos.example/orchard-notes-riso-zine-cover-3378	risograph-zines
+block	31865526	Link	A history of the stencil duplicator	available	ines-okafor	https://printtalk.example/a-history-of-the-stencil-duplicator-2098	risograph-zines
+block	31867890	Image	Back cover of Tide Tables	available	hana-pelt	https://zinearchive.example/back-cover-of-tide-tables-9159	risograph-zines
+block	31868556	Image	Moth Census — riso zine cover	available	bea-santos	https://zinearchive.example/moth-census-riso-zine-cover-5232	risograph-zines
+block	31870802	Image	Night Kitchen (riso, A5)	available	bea-santos	https://photos.example/night-kitchen-riso-a5--6528	risograph-zines
+block	31871570	Image	Copy Shop Hymns spread, two colours	available	tomas-reyna	https://zinearchive.example/copy-shop-hymns-spread-two-colours-7192	risograph-zines
+block	31872563	Image	Orchard Notes spread, two colours	available	tomas-reyna	https://zinearchive.example/orchard-notes-spread-two-colours-8563	risograph-zines
+block	31872823	Link	Zine review roundup, spring	available	hana-pelt	https://zinereview.example/zine-review-roundup-spring-5935	risograph-zines
+block	31874770	Text	file prep checklist	available	bea-santos		risograph-zines
+block	31876328	Link	Choosing paper for riso: uncoated vs recycled	available	hana-pelt	https://zinereview.example/choosing-paper-for-riso-uncoated-vs-recy-9873	risograph-zines
+block	31879799	Text	fair packing list	available	hana-pelt		risograph-zines
+block	31880205	Image	Tide Tables (riso, A5)	available	ines-okafor	https://photos.example/tide-tables-riso-a5--8948	risograph-zines
+block	31882305	Link	How to prepare files for riso (separations)	available	bea-santos	https://printtalk.example/how-to-prepare-files-for-riso-separation-6300	risograph-zines
+block	31883622	Attachment	Riso ink chart	available	bea-santos		risograph-zines
+block	31886776	Link	Zine review roundup, spring	available	ines-okafor	https://printtalk.example/zine-review-roundup-spring-8686	risograph-zines
+block	31887315	Image	Loose Change spread, two colours	available	hana-pelt	https://zinearchive.example/loose-change-spread-two-colours-4106	risograph-zines
+block	31887774	Attachment	Riso ink chart	available	tomas-reyna		risograph-zines
+block	31890413	Image	Night Kitchen (riso, A5)	available	ines-okafor	https://photos.example/night-kitchen-riso-a5--8320	risograph-zines
+block	31891409	Image	Pigeon Almanac — riso zine cover	available	hana-pelt	https://zinearchive.example/pigeon-almanac-riso-zine-cover-7366	risograph-zines
+block	31893598	Link	Riso studio open hours and price list	available	tomas-reyna	https://zinereview.example/riso-studio-open-hours-and-price-list-7798	risograph-zines
+block	31895399	Text	colour order note	available	tomas-reyna		risograph-zines
+block	31897056	Link	Riso community studio directory	available	ines-okafor	https://riso-studio.example/riso-community-studio-directory-6208	risograph-zines
+block	31900040	Link	How to prepare files for riso (separations)	available	ines-okafor	https://printtalk.example/how-to-prepare-files-for-riso-separation-9499	risograph-zines
+block	31900310	Attachment	Riso ink chart	available	tomas-reyna		risograph-zines
+block	31900343	Image	Night Kitchen — riso zine cover	available	ines-okafor	https://zinearchive.example/night-kitchen-riso-zine-cover-1459	risograph-zines
+block	31900768	Image	Bus Stop Weather — riso zine cover	available	bea-santos	https://photos.example/bus-stop-weather-riso-zine-cover-6651	risograph-zines
+block	31901266	Image	Back cover of Moth Census	available	bea-santos	https://photos.example/back-cover-of-moth-census-1621	risograph-zines
+block	31902131	Attachment	Studio price sheet	available	tomas-reyna		risograph-zines
+block	31905460	Image	Back cover of Ferns of the Canal	available	bea-santos	https://photos.example/back-cover-of-ferns-of-the-canal-7543	risograph-zines
+block	31908198	Link	Zine review roundup, spring	available	hana-pelt	https://copyshop.example/zine-review-roundup-spring-3043	risograph-zines
+block	31909817	Text	studio rules	available	hana-pelt		risograph-zines
+block	31912436	Image	Copy Shop Hymns (riso, A5)	available	hana-pelt	https://zinearchive.example/copy-shop-hymns-riso-a5--5908	risograph-zines
+block	31915383	Image	Orchard Notes (riso, A5)	available	hana-pelt	https://photos.example/orchard-notes-riso-a5--3943	risograph-zines
+block	31917080	Link	How to prepare files for riso (separations)	available	hana-pelt	https://printtalk.example/how-to-prepare-files-for-riso-separation-2529	risograph-zines
+block	31918516	Image	Bus Stop Weather spread, two colours	available	bea-santos	https://zinearchive.example/bus-stop-weather-spread-two-colours-5070	risograph-zines
+block	31920937	Attachment	Studio price sheet	available	tomas-reyna		risograph-zines
+block	31924095	Text	studio rules	available	ines-okafor		risograph-zines
+block	31925922	Image	Back cover of Bus Stop Weather	available	bea-santos	https://zinearchive.example/back-cover-of-bus-stop-weather-5461	risograph-zines
+block	31926825	Image	Ferns of the Canal spread, two colours	available	bea-santos	https://photos.example/ferns-of-the-canal-spread-two-colours-9970	risograph-zines
+block	31929597	Attachment	Riso ink chart	available	hana-pelt		risograph-zines
+block	31930355	Link	Choosing paper for riso: uncoated vs recycled	available	bea-santos	https://zinereview.example/choosing-paper-for-riso-uncoated-vs-recy-2531	risograph-zines
+block	31931301	Image	Night Kitchen spread, two colours	available	bea-santos	https://photos.example/night-kitchen-spread-two-colours-6602	risograph-zines
+block	31932746	Image	Back cover of Small Hours	available	bea-santos	https://photos.example/back-cover-of-small-hours-4113	risograph-zines
+block	31935597	Image	Pigeon Almanac spread, two colours	available	bea-santos	https://zinearchive.example/pigeon-almanac-spread-two-colours-4178	risograph-zines
+block	31938417	Attachment	Studio price sheet	available	ines-okafor		riso-color-overprints
+block	31939619	Image	Back cover of Bus Stop Weather	available	ines-okafor	https://photos.example/back-cover-of-bus-stop-weather-9396	riso-color-overprints
+block	31940741	Image	Ferns of the Canal spread, two colours	available	tomas-reyna	https://zinearchive.example/ferns-of-the-canal-spread-two-colours-4439	riso-color-overprints
+block	31941697	Text	fair packing list	available	ines-okafor		riso-color-overprints
+block	31942672	Image	Low Tide Club spread, two colours	available	tomas-reyna	https://photos.example/low-tide-club-spread-two-colours-6657	riso-color-overprints
+block	31945116	Attachment	Zine fair table map	available	bea-santos		riso-color-overprints
+block	31946055	Attachment	Studio price sheet	available	ines-okafor		riso-color-overprints
+block	31947097	Link	Halftones on a duplicator: what LPI to use	available	bea-santos	https://copyshop.example/halftones-on-a-duplicator-what-lpi-to-us-5650	riso-color-overprints
+block	31947804	Image	Tide Tables (riso, A5)	available	bea-santos	https://photos.example/tide-tables-riso-a5--2873	riso-color-overprints
+block	31950725	Image	Back cover of Night Kitchen	available	hana-pelt	https://photos.example/back-cover-of-night-kitchen-5647	riso-color-overprints
+block	31954120	Image	Low Tide Club spread, two colours	available	tomas-reyna	https://photos.example/low-tide-club-spread-two-colours-5635	riso-color-overprints
+block	31956330	Image	Back cover of Low Tide Club	available	tomas-reyna	https://zinearchive.example/back-cover-of-low-tide-club-2926	riso-color-overprints
+block	31956624	Image	Back cover of Loose Change	available	tomas-reyna	https://photos.example/back-cover-of-loose-change-2099	riso-color-overprints
+block	31958690	Text	fair packing list	available	hana-pelt		riso-color-overprints
+block	31960120	Image	Moth Census spread, two colours	available	bea-santos	https://zinearchive.example/moth-census-spread-two-colours-3257	riso-color-overprints
+block	31960185	Image	Back cover of Low Tide Club	available	ines-okafor	https://photos.example/back-cover-of-low-tide-club-7557	riso-color-overprints
+block	31963452	Image	Orchard Notes — riso zine cover	available	tomas-reyna	https://photos.example/orchard-notes-riso-zine-cover-3366	riso-color-overprints
+block	31966489	Image	Back cover of Ferns of the Canal	available	bea-santos	https://zinearchive.example/back-cover-of-ferns-of-the-canal-2601	riso-color-overprints
+block	31969117	Text	studio rules	available	tomas-reyna		riso-color-overprints
+block	31970335	Image	Moth Census spread, two colours	available	ines-okafor	https://zinearchive.example/moth-census-spread-two-colours-1784	riso-color-overprints
+block	31971719	Link	Riso studio open hours and price list	available	ines-okafor	https://zinereview.example/riso-studio-open-hours-and-price-list-4324	riso-color-overprints
+block	31975126	Link	Choosing paper for riso: uncoated vs recycled	available	hana-pelt	https://riso-studio.example/choosing-paper-for-riso-uncoated-vs-recy-6698	riso-color-overprints
+block	31976675	Link	Halftones on a duplicator: what LPI to use	available	hana-pelt	https://riso-studio.example/halftones-on-a-duplicator-what-lpi-to-us-1153	riso-color-overprints
+block	31977573	Image	Night Kitchen — riso zine cover	available	ines-okafor	https://photos.example/night-kitchen-riso-zine-cover-4209	riso-color-overprints
+block	31979872	Image	Copy Shop Hymns spread, two colours	available	bea-santos	https://photos.example/copy-shop-hymns-spread-two-colours-5643	riso-color-overprints
+block	31981194	Image	Orchard Notes (riso, A5)	available	ines-okafor	https://photos.example/orchard-notes-riso-a5--8645	riso-color-overprints
+block	31981973	Attachment	Riso ink chart	available	hana-pelt		riso-color-overprints
+block	31984873	Image	Back cover of The Long Field	available	hana-pelt	https://photos.example/back-cover-of-the-long-field-1041	riso-color-overprints
+block	31986088	Image	Ferns of the Canal (riso, A5)	available	bea-santos	https://zinearchive.example/ferns-of-the-canal-riso-a5--7908	riso-color-overprints
+block	31987989	Text	studio rules	available	ines-okafor		riso-color-overprints
+block	31988198	Link	A history of the stencil duplicator	available	ines-okafor	https://zinereview.example/a-history-of-the-stencil-duplicator-3927	riso-color-overprints
+block	31991568	Image	Copy Shop Hymns spread, two colours	available	ines-okafor	https://photos.example/copy-shop-hymns-spread-two-colours-6959	riso-color-overprints
+block	31992451	Image	Back cover of Night Kitchen	available	hana-pelt	https://photos.example/back-cover-of-night-kitchen-3523	riso-color-overprints
+block	31994297	Image	Back cover of Copy Shop Hymns	available	tomas-reyna	https://photos.example/back-cover-of-copy-shop-hymns-8223	riso-color-overprints
+block	31997189	Text	colour order note	available	hana-pelt		riso-color-overprints
+block	32000309	Link	Riso community studio directory	available	ines-okafor	https://riso-studio.example/riso-community-studio-directory-9205	riso-color-overprints
+block	32001075	Image	Back cover of Low Tide Club	available	bea-santos	https://photos.example/back-cover-of-low-tide-club-3010	riso-color-overprints
+block	32002803	Image	Back cover of Loose Change	available	hana-pelt	https://zinearchive.example/back-cover-of-loose-change-2689	riso-color-overprints
+block	32005911	Image	Copy Shop Hymns — riso zine cover	available	bea-santos	https://photos.example/copy-shop-hymns-riso-zine-cover-1554	riso-color-overprints
+block	32007575	Image	Copy Shop Hymns (riso, A5)	available	bea-santos	https://photos.example/copy-shop-hymns-riso-a5--3792	small-press-distribution
+block	32008947	Image	Back cover of Loose Change	available	hana-pelt	https://zinearchive.example/back-cover-of-loose-change-9071	small-press-distribution
+block	32009089	Image	The Long Field (riso, A5)	available	tomas-reyna	https://zinearchive.example/the-long-field-riso-a5--1854	small-press-distribution
+block	32009104	Text	studio rules	available	ines-okafor		small-press-distribution
+block	32009398	Text	colour order note	available	ines-okafor		small-press-distribution
+block	32011111	Link	Interview: printing a 64-page zine on one drum	available	ines-okafor	https://printtalk.example/interview-printing-a-64-page-zine-on-one-8750	small-press-distribution
+block	32014067	Image	Back cover of Ferns of the Canal	available	ines-okafor	https://zinearchive.example/back-cover-of-ferns-of-the-canal-1202	small-press-distribution
+block	32014626	Image	Small Hours (riso, A5)	available	tomas-reyna	https://photos.example/small-hours-riso-a5--9195	small-press-distribution
+block	32015931	Image	Tide Tables — riso zine cover	available	bea-santos	https://zinearchive.example/tide-tables-riso-zine-cover-3650	small-press-distribution
+block	32017350	Text	file prep checklist	available	bea-santos		small-press-distribution
+block	32020548	Link	Choosing paper for riso: uncoated vs recycled	available	hana-pelt	https://copyshop.example/choosing-paper-for-riso-uncoated-vs-recy-3592	small-press-distribution
+block	32020621	Link	A history of the stencil duplicator	available	tomas-reyna	https://zinereview.example/a-history-of-the-stencil-duplicator-3088	small-press-distribution
+block	32022633	Image	Back cover of Night Kitchen	available	tomas-reyna	https://zinearchive.example/back-cover-of-night-kitchen-5701	small-press-distribution
+block	32023595	Link	How to prepare files for riso (separations)	available	bea-santos	https://zinereview.example/how-to-prepare-files-for-riso-separation-1078	small-press-distribution
+block	32024538	Link	How to prepare files for riso (separations)	available	hana-pelt	https://riso-studio.example/how-to-prepare-files-for-riso-separation-4150	small-press-distribution
+block	32025061	Link	A history of the stencil duplicator	available	ines-okafor	https://zinereview.example/a-history-of-the-stencil-duplicator-5073	small-press-distribution
+block	32026263	Link	A history of the stencil duplicator	available	ines-okafor	https://zinereview.example/a-history-of-the-stencil-duplicator-4213	small-press-distribution
+block	32026825	Image	Moth Census (riso, A5)	available	bea-santos	https://zinearchive.example/moth-census-riso-a5--4716	small-press-distribution
+block	32028767	Image	Night Kitchen — riso zine cover	available	hana-pelt	https://photos.example/night-kitchen-riso-zine-cover-5878	small-press-distribution
+block	32031572	Image	Tide Tables spread, two colours	available	ines-okafor	https://photos.example/tide-tables-spread-two-colours-5578	small-press-distribution
+block	32032000	Image	Ferns of the Canal (riso, A5)	available	hana-pelt	https://zinearchive.example/ferns-of-the-canal-riso-a5--9890	small-press-distribution
+block	32033552	Image	Small Hours (riso, A5)	available	bea-santos	https://photos.example/small-hours-riso-a5--2535	small-press-distribution
+block	32035514	Image	Moth Census (riso, A5)	available	ines-okafor	https://zinearchive.example/moth-census-riso-a5--4618	small-press-distribution
+block	32036235	Link	Riso studio open hours and price list	available	ines-okafor	https://zinereview.example/riso-studio-open-hours-and-price-list-3975	small-press-distribution
+block	32039401	Image	Small Hours — riso zine cover	available	ines-okafor	https://photos.example/small-hours-riso-zine-cover-6987	small-press-distribution
+block	32041586	Image	Back cover of Bus Stop Weather	available	ines-okafor	https://photos.example/back-cover-of-bus-stop-weather-9533	small-press-distribution
+block	32041599	Attachment	Riso ink chart	available	ines-okafor		small-press-distribution
+block	32045098	Image	Night Kitchen spread, two colours	available	ines-okafor	https://zinearchive.example/night-kitchen-spread-two-colours-5302	small-press-distribution
+block	32048101	Image	Tide Tables — riso zine cover	available	ines-okafor	https://photos.example/tide-tables-riso-zine-cover-2534	small-press-distribution
+block	32050791	Link	Interview: printing a 64-page zine on one drum	available	bea-santos	https://printtalk.example/interview-printing-a-64-page-zine-on-one-5738	risograph-technique-notes
+block	32051858	Attachment	Riso ink chart	available	ines-okafor		risograph-technique-notes
+block	32052087	Link	How to prepare files for riso (separations)	available	ines-okafor	https://zinereview.example/how-to-prepare-files-for-riso-separation-3434	risograph-technique-notes
+block	32052157	Link	How to prepare files for riso (separations)	available	tomas-reyna	https://riso-studio.example/how-to-prepare-files-for-riso-separation-2871	risograph-technique-notes
+block	32054368	Image	Low Tide Club — riso zine cover	available	ines-okafor	https://zinearchive.example/low-tide-club-riso-zine-cover-7865	risograph-technique-notes
+block	32056125	Image	Low Tide Club (riso, A5)	available	bea-santos	https://photos.example/low-tide-club-riso-a5--5549	risograph-technique-notes
+block	32057388	Image	Small Hours spread, two colours	available	ines-okafor	https://zinearchive.example/small-hours-spread-two-colours-3771	risograph-technique-notes
+block	32060061	Text	fair packing list	available	bea-santos		risograph-technique-notes
+block	32060659	Link	Halftones on a duplicator: what LPI to use	available	ines-okafor	https://copyshop.example/halftones-on-a-duplicator-what-lpi-to-us-7548	risograph-technique-notes
+block	32062479	Image	Back cover of Night Kitchen	available	hana-pelt	https://photos.example/back-cover-of-night-kitchen-2892	risograph-technique-notes
+block	32062771	Image	Back cover of Moth Census	available	tomas-reyna	https://zinearchive.example/back-cover-of-moth-census-3760	risograph-technique-notes
+block	32065371	Link	Choosing paper for riso: uncoated vs recycled	available	ines-okafor	https://copyshop.example/choosing-paper-for-riso-uncoated-vs-recy-4174	risograph-technique-notes
+block	32067684	Image	Bus Stop Weather spread, two colours	available	bea-santos	https://zinearchive.example/bus-stop-weather-spread-two-colours-4096	risograph-technique-notes
+block	32069994	Attachment	Zine fair table map	available	hana-pelt		risograph-technique-notes
+block	32070835	Image	Back cover of Tide Tables	available	tomas-reyna	https://photos.example/back-cover-of-tide-tables-5611	risograph-technique-notes
+block	32074242	Image	Back cover of Copy Shop Hymns	available	ines-okafor	https://photos.example/back-cover-of-copy-shop-hymns-8338	risograph-technique-notes
+block	32074469	Image	Ferns of the Canal spread, two colours	available	ines-okafor	https://zinearchive.example/ferns-of-the-canal-spread-two-colours-1649	risograph-technique-notes
+block	32075607	Image	Back cover of Low Tide Club	available	hana-pelt	https://photos.example/back-cover-of-low-tide-club-4723	risograph-technique-notes
+block	32077880	Image	Loose Change spread, two colours	available	hana-pelt	https://photos.example/loose-change-spread-two-colours-2162	risograph-technique-notes
+block	32081194	Text	fair packing list	available	ines-okafor		risograph-technique-notes
+block	32083862	Link	Interview: printing a 64-page zine on one drum	available	ines-okafor	https://riso-studio.example/interview-printing-a-64-page-zine-on-one-2450	risograph-technique-notes
+block	32084061	Image	Tide Tables spread, two colours	available	ines-okafor	https://zinearchive.example/tide-tables-spread-two-colours-3350	risograph-technique-notes
+block	32085397	Link	Choosing paper for riso: uncoated vs recycled	available	tomas-reyna	https://zinereview.example/choosing-paper-for-riso-uncoated-vs-recy-8001	risograph-technique-notes
+block	32087166	Image	Moth Census spread, two colours	available	hana-pelt	https://zinearchive.example/moth-census-spread-two-colours-9221	risograph-technique-notes
+block	32089670	Image	Orchard Notes spread, two colours	available	ines-okafor	https://zinearchive.example/orchard-notes-spread-two-colours-5041	risograph-technique-notes
+block	32092636	Image	Copy Shop Hymns spread, two colours	available	tomas-reyna	https://zinearchive.example/copy-shop-hymns-spread-two-colours-3603	risograph-technique-notes
+block	32094849	Link	Halftones on a duplicator: what LPI to use	available	ines-okafor	https://copyshop.example/halftones-on-a-duplicator-what-lpi-to-us-2929	risograph-technique-notes
+block	32097044	Image	Back cover of Ferns of the Canal	available	bea-santos	https://zinearchive.example/back-cover-of-ferns-of-the-canal-6713	risograph-technique-notes
+block	32097800	Image	Night Kitchen (riso, A5)	available	bea-santos	https://zinearchive.example/night-kitchen-riso-a5--2506	risograph-technique-notes
+block	32099711	Image	Back cover of Loose Change	available	tomas-reyna	https://zinearchive.example/back-cover-of-loose-change-8230	risograph-technique-notes
+block	32101908	Image	Moth Census spread, two colours	available	bea-santos	https://photos.example/moth-census-spread-two-colours-4182	risograph-technique-notes
+block	32104698	Text	studio rules	available	hana-pelt		risograph-technique-notes
+block	32107556	Image	Back cover of Small Hours	available	ines-okafor	https://photos.example/back-cover-of-small-hours-8483	risograph-technique-notes
+block	32109221	Image	Tide Tables spread, two colours	available	bea-santos	https://zinearchive.example/tide-tables-spread-two-colours-1216	risograph-technique-notes
+block	32112457	Link	Interview: printing a 64-page zine on one drum	available	ines-okafor	https://riso-studio.example/interview-printing-a-64-page-zine-on-one-5324	risograph-technique-notes
+block	32112548	Attachment	Riso ink chart	available	hana-pelt		risograph-technique-notes
+block	32113542	Link	Interview: printing a 64-page zine on one drum	available	bea-santos	https://zinereview.example/interview-printing-a-64-page-zine-on-one-4387	risograph-technique-notes
+block	32115575	Link	A history of the stencil duplicator	available	hana-pelt	https://printtalk.example/a-history-of-the-stencil-duplicator-2876	risograph-technique-notes
+block	32118812	Link	A history of the stencil duplicator	available	ines-okafor	https://copyshop.example/a-history-of-the-stencil-duplicator-8682	risograph-technique-notes
+block	32121134	Attachment	Zine fair table map	available	ines-okafor		risograph-technique-notes
+block	32122844	Attachment	Riso ink chart	available	bea-santos		risograph-technique-notes
+block	32124311	Link	Halftones on a duplicator: what LPI to use	available	hana-pelt	https://zinereview.example/halftones-on-a-duplicator-what-lpi-to-us-7613	risograph-technique-notes
+block	32125159	Link	Riso studio open hours and price list	available	ines-okafor	https://zinereview.example/riso-studio-open-hours-and-price-list-9404	risograph-technique-notes
+block	32128601	Attachment	Studio price sheet	available	ines-okafor		risograph-technique-notes
+block	32129224	Image	Moth Census (riso, A5)	available	hana-pelt	https://zinearchive.example/moth-census-riso-a5--2289	risograph-technique-notes
+block	32131246	Image	Night Kitchen spread, two colours	available	ines-okafor	https://photos.example/night-kitchen-spread-two-colours-7609	risograph-technique-notes
+block	32131748	Image	Orchard Notes spread, two colours	available	ines-okafor	https://zinearchive.example/orchard-notes-spread-two-colours-1466	risograph-technique-notes
+block	32133634	Text	colour order note	available	ines-okafor		risograph-technique-notes
+block	32134477	Text	colour order note	available	ines-okafor		risograph-technique-notes
+block	32135786	Image	Back cover of Orchard Notes	available	hana-pelt	https://photos.example/back-cover-of-orchard-notes-9586	risograph-technique-notes
+block	32138154	Image	Back cover of Tide Tables	available	hana-pelt	https://photos.example/back-cover-of-tide-tables-3817	risograph-technique-notes
+block	32139314	Link	A history of the stencil duplicator	available	hana-pelt	https://copyshop.example/a-history-of-the-stencil-duplicator-9844	risograph-technique-notes
+block	32139652	Image	Ferns of the Canal (riso, A5)	available	bea-santos	https://photos.example/ferns-of-the-canal-riso-a5--1135	risograph-technique-notes
+block	32142638	Image	Small Hours (riso, A5)	available	ines-okafor	https://photos.example/small-hours-riso-a5--6285	risograph-technique-notes
+block	32145582	Text	fair packing list	available	hana-pelt		risograph-technique-notes
+block	32148954	Image	Back cover of Low Tide Club	available	ines-okafor	https://zinearchive.example/back-cover-of-low-tide-club-1257	risograph-technique-notes
+block	32150772	Image	Orchard Notes — riso zine cover	available	tomas-reyna	https://photos.example/orchard-notes-riso-zine-cover-9028	risograph-technique-notes
+block	32152744	Image	Moth Census spread, two colours	available	ines-okafor	https://photos.example/moth-census-spread-two-colours-6740	risograph-technique-notes
+block	32155162	Link	Zine review roundup, spring	available	hana-pelt	https://copyshop.example/zine-review-roundup-spring-8821	risograph-technique-notes
+block	32155696	Image	The Long Field spread, two colours	available	tomas-reyna	https://zinearchive.example/the-long-field-spread-two-colours-3004	risograph-technique-notes
+block	32156356	Attachment	Studio price sheet	available	ines-okafor		riso-stuff
+block	32157375	Image	Back cover of Ferns of the Canal	available	ines-okafor	https://photos.example/back-cover-of-ferns-of-the-canal-9944	riso-stuff
+block	32160607	Image	Back cover of Low Tide Club	available	hana-pelt	https://zinearchive.example/back-cover-of-low-tide-club-3221	print-studio-ephemera
+block	32162326	Image	Ferns of the Canal — riso zine cover	available	bea-santos	https://photos.example/ferns-of-the-canal-riso-zine-cover-4121	print-studio-ephemera
+block	32164843	Link	Interview: printing a 64-page zine on one drum	available	tomas-reyna	https://copyshop.example/interview-printing-a-64-page-zine-on-one-1219	print-studio-ephemera
+block	32166645	Link	Zine review roundup, spring	available	ines-okafor	https://riso-studio.example/zine-review-roundup-spring-9180	print-studio-ephemera
+block	32166825	Link	Riso studio open hours and price list	available	ines-okafor	https://riso-studio.example/riso-studio-open-hours-and-price-list-9089	print-studio-ephemera
+block	32168536	Image	Small Hours spread, two colours	available	bea-santos	https://photos.example/small-hours-spread-two-colours-1176	print-studio-ephemera
+block	32171244	Link	Interview: printing a 64-page zine on one drum	available	ines-okafor	https://copyshop.example/interview-printing-a-64-page-zine-on-one-7702	print-studio-ephemera
+block	32173424	Attachment	Zine fair table map	available	ines-okafor		print-studio-ephemera
+block	32174199	Attachment	Studio price sheet	available	ines-okafor		print-studio-ephemera
+block	32174209	Image	Small Hours (riso, A5)	available	ines-okafor	https://zinearchive.example/small-hours-riso-a5--2798	print-studio-ephemera
+block	32175039	Image	Copy Shop Hymns — riso zine cover	available	hana-pelt	https://zinearchive.example/copy-shop-hymns-riso-zine-cover-3678	print-studio-ephemera
+block	32175681	Image	Back cover of Night Kitchen	available	hana-pelt	https://photos.example/back-cover-of-night-kitchen-5078	print-studio-ephemera
+block	32178382	Link	Riso community studio directory	available	ines-okafor	https://copyshop.example/riso-community-studio-directory-9150	print-studio-ephemera
+block	32181571	Text	studio rules	available	hana-pelt		print-studio-ephemera
+block	32184936	Image	Moth Census spread, two colours	available	bea-santos	https://zinearchive.example/moth-census-spread-two-colours-6431	print-studio-ephemera
+block	32185254	Image	Ferns of the Canal spread, two colours	available	bea-santos	https://zinearchive.example/ferns-of-the-canal-spread-two-colours-6224	print-studio-ephemera
+block	32187339	Image	Tide Tables — riso zine cover	available	hana-pelt	https://zinearchive.example/tide-tables-riso-zine-cover-6295	print-studio-ephemera
+block	32188047	Text	studio rules	available	tomas-reyna		print-studio-ephemera
+block	32189407	Link	Halftones on a duplicator: what LPI to use	available	tomas-reyna	https://printtalk.example/halftones-on-a-duplicator-what-lpi-to-us-2801	print-studio-ephemera
+block	32190692	Link	Interview: printing a 64-page zine on one drum	available	ines-okafor	https://printtalk.example/interview-printing-a-64-page-zine-on-one-3756	print-studio-ephemera
+block	32191613	Image	The Long Field (riso, A5)	available	hana-pelt	https://photos.example/the-long-field-riso-a5--2606	print-studio-ephemera
+block	32193044	Link	Choosing paper for riso: uncoated vs recycled	available	ines-okafor	https://riso-studio.example/choosing-paper-for-riso-uncoated-vs-recy-6840	print-studio-ephemera
+block	32195600	Image	Small Hours — riso zine cover	available	bea-santos	https://photos.example/small-hours-riso-zine-cover-1011	print-studio-ephemera
+block	32196156	Image	Pigeon Almanac — riso zine cover	available	ines-okafor	https://photos.example/pigeon-almanac-riso-zine-cover-7719	print-studio-ephemera
+block	32196495	Image	Tide Tables spread, two colours	available	hana-pelt	https://zinearchive.example/tide-tables-spread-two-colours-8936	print-studio-ephemera
+block	32198828	Image	Bus Stop Weather spread, two colours	available	hana-pelt	https://photos.example/bus-stop-weather-spread-two-colours-2195	print-studio-ephemera
+block	32201547	Link	Interview: printing a 64-page zine on one drum	available	ines-okafor	https://zinereview.example/interview-printing-a-64-page-zine-on-one-4198	print-studio-ephemera
+block	32202440	Image	Loose Change spread, two colours	available	hana-pelt	https://zinearchive.example/loose-change-spread-two-colours-4155	print-studio-ephemera
+block	32204590	Image	Moth Census spread, two colours	available	tomas-reyna	https://zinearchive.example/moth-census-spread-two-colours-6851	print-studio-ephemera
+block	32207497	Image	Small Hours — riso zine cover	available	ines-okafor	https://photos.example/small-hours-riso-zine-cover-6802	print-studio-ephemera
+block	32208274	Image	Bus Stop Weather spread, two colours	available	ines-okafor	https://photos.example/bus-stop-weather-spread-two-colours-7769	print-studio-ephemera
+block	32209911	Image	Back cover of Moth Census	available	ines-okafor	https://zinearchive.example/back-cover-of-moth-census-7705	print-studio-ephemera
+block	32212413	Image	Back cover of Small Hours	available	ines-okafor	https://photos.example/back-cover-of-small-hours-9514	print-studio-ephemera
+block	32213356	Text	studio rules	available	hana-pelt		print-studio-ephemera
+block	32216149	Attachment	Riso ink chart	available	tomas-reyna		print-studio-ephemera
+block	32219107	Image	Pigeon Almanac — riso zine cover	available	tomas-reyna	https://zinearchive.example/pigeon-almanac-riso-zine-cover-2966	print-studio-ephemera
+block	32221395	Image	Copy Shop Hymns (riso, A5)	available	ines-okafor	https://zinearchive.example/copy-shop-hymns-riso-a5--2076	print-studio-ephemera
+block	32224677	Image	Pigeon Almanac — riso zine cover	available	bea-santos	https://photos.example/pigeon-almanac-riso-zine-cover-2796	print-studio-ephemera
+block	32224930	Link	Riso community studio directory	available	ines-okafor	https://riso-studio.example/riso-community-studio-directory-8451	print-studio-ephemera
+block	32226001	Attachment	Zine fair table map	available	ines-okafor		print-studio-ephemera
+block	32227701	Text	studio rules	available	bea-santos		print-studio-ephemera
+block	32228185	Link	Riso studio open hours and price list	available	hana-pelt	https://zinereview.example/riso-studio-open-hours-and-price-list-3695	print-studio-ephemera
+block	32228935	Image	Tide Tables — riso zine cover	available	bea-santos	https://zinearchive.example/tide-tables-riso-zine-cover-9262	print-studio-ephemera
+block	32229455	Image	Night Kitchen spread, two colours	available	bea-santos	https://photos.example/night-kitchen-spread-two-colours-2972	print-studio-ephemera
+block	32231577	Link	Riso community studio directory	available	ines-okafor	https://copyshop.example/riso-community-studio-directory-3444	print-studio-ephemera
+block	32234395	Image	Back cover of Orchard Notes	available	ines-okafor	https://zinearchive.example/back-cover-of-orchard-notes-2095	print-studio-ephemera
+block	32236581	Image	Orchard Notes (riso, A5)	available	bea-santos	https://photos.example/orchard-notes-riso-a5--5739	print-studio-ephemera
+block	32238100	Link	Zine review roundup, spring	available	bea-santos	https://zinereview.example/zine-review-roundup-spring-8116	print-studio-ephemera
+block	32238524	Attachment	Studio price sheet	available	ines-okafor		print-studio-ephemera
+block	32241422	Image	Bus Stop Weather — riso zine cover	available	ines-okafor	https://photos.example/bus-stop-weather-riso-zine-cover-9157	print-studio-ephemera
+block	32244049	Image	Back cover of The Long Field	available	ines-okafor	https://zinearchive.example/back-cover-of-the-long-field-7537	print-studio-ephemera
+block	32244206	Image	Back cover of Night Kitchen	available	ines-okafor	https://zinearchive.example/back-cover-of-night-kitchen-8228	print-studio-ephemera
+block	32246483	Image	Copy Shop Hymns (riso, A5)	available	tomas-reyna	https://photos.example/copy-shop-hymns-riso-a5--4501	print-studio-ephemera
+block	32247180	Link	A history of the stencil duplicator	available	hana-pelt	https://printtalk.example/a-history-of-the-stencil-duplicator-2020	print-studio-ephemera
+block	32248298	Link	Halftones on a duplicator: what LPI to use	available	ines-okafor	https://zinereview.example/halftones-on-a-duplicator-what-lpi-to-us-4324	print-studio-ephemera
+block	32250296	Attachment	Zine fair table map	available	bea-santos		print-studio-ephemera
+block	32252598	Text	colour order note	available	tomas-reyna		zine-libraries
+block	32255367	Image	Moth Census (riso, A5)	available	ines-okafor	https://zinearchive.example/moth-census-riso-a5--5385	zine-libraries
+block	32256108	Link	Riso studio open hours and price list	available	ines-okafor	https://riso-studio.example/riso-studio-open-hours-and-price-list-8501	zine-libraries
+block	32256259	Link	Riso studio open hours and price list	available	hana-pelt	https://zinereview.example/riso-studio-open-hours-and-price-list-9143	zine-libraries
+block	32259314	Image	Tide Tables (riso, A5)	available	bea-santos	https://photos.example/tide-tables-riso-a5--8905	zine-libraries
+block	32262563	Image	Back cover of Moth Census	available	hana-pelt	https://zinearchive.example/back-cover-of-moth-census-7136	zine-libraries
+block	32265687	Link	Halftones on a duplicator: what LPI to use	available	tomas-reyna	https://riso-studio.example/halftones-on-a-duplicator-what-lpi-to-us-9976	zine-libraries
+block	32269038	Attachment	Zine fair table map	available	ines-okafor		zine-libraries
+block	32271208	Image	Tide Tables — riso zine cover	available	bea-santos	https://zinearchive.example/tide-tables-riso-zine-cover-9541	zine-libraries
+block	32274071	Attachment	Studio price sheet	available	ines-okafor		zine-libraries
+block	32275424	Image	Bus Stop Weather (riso, A5)	available	tomas-reyna	https://photos.example/bus-stop-weather-riso-a5--9398	zine-libraries
+block	32276584	Image	Orchard Notes — riso zine cover	available	tomas-reyna	https://zinearchive.example/orchard-notes-riso-zine-cover-9976	zine-libraries
+block	32279557	Attachment	Riso ink chart	available	ines-okafor		zine-libraries
+block	32280193	Link	Halftones on a duplicator: what LPI to use	available	ines-okafor	https://printtalk.example/halftones-on-a-duplicator-what-lpi-to-us-3313	zine-libraries
+block	32283091	Attachment	Studio price sheet	available	ines-okafor		zine-libraries
+block	32286098	Attachment	Riso ink chart	available	tomas-reyna		zine-libraries
+block	32288665	Link	Riso studio open hours and price list	available	ines-okafor	https://printtalk.example/riso-studio-open-hours-and-price-list-8927	zine-libraries
+block	32290378	Link	A history of the stencil duplicator	available	bea-santos	https://printtalk.example/a-history-of-the-stencil-duplicator-1851	zine-libraries
+block	32293440	Image	The Long Field spread, two colours	available	hana-pelt	https://photos.example/the-long-field-spread-two-colours-2322	zine-libraries
+block	32295229	Link	Riso studio open hours and price list	available	hana-pelt	https://riso-studio.example/riso-studio-open-hours-and-price-list-5543	zine-libraries
+block	32297666	Image	Moth Census (riso, A5)	available	ines-okafor	https://photos.example/moth-census-riso-a5--3695	zine-libraries
+block	32299887	Image	Copy Shop Hymns (riso, A5)	available	ines-okafor	https://zinearchive.example/copy-shop-hymns-riso-a5--8832	zine-libraries
+block	32301592	Image	Small Hours spread, two colours	available	bea-santos	https://photos.example/small-hours-spread-two-colours-2708	zine-libraries
+block	32303818	Link	Riso community studio directory	available	ines-okafor	https://riso-studio.example/riso-community-studio-directory-1446	zine-libraries
+block	32306860	Link	A history of the stencil duplicator	available	bea-santos	https://copyshop.example/a-history-of-the-stencil-duplicator-6336	zine-libraries
+block	32307622	Image	Orchard Notes — riso zine cover	available	tomas-reyna	https://photos.example/orchard-notes-riso-zine-cover-3716	zine-libraries
+block	32309284	Image	Orchard Notes (riso, A5)	available	bea-santos	https://photos.example/orchard-notes-riso-a5--9439	zine-libraries
+block	32311210	Image	Loose Change (riso, A5)	available	tomas-reyna	https://photos.example/loose-change-riso-a5--5989	zine-libraries
+block	32311388	Link	A history of the stencil duplicator	available	ines-okafor	https://copyshop.example/a-history-of-the-stencil-duplicator-1255	zine-libraries
+block	32313463	Link	Interview: printing a 64-page zine on one drum	available	bea-santos	https://printtalk.example/interview-printing-a-64-page-zine-on-one-6471	zine-libraries
+block	32316858	Image	Orchard Notes — riso zine cover	available	hana-pelt	https://zinearchive.example/orchard-notes-riso-zine-cover-7845	zine-libraries
+block	32317343	Link	Riso studio open hours and price list	available	ines-okafor	https://riso-studio.example/riso-studio-open-hours-and-price-list-7141	zine-libraries
+block	32319898	Image	Loose Change (riso, A5)	available	ines-okafor	https://zinearchive.example/loose-change-riso-a5--2584	zine-libraries
+block	32320493	Link	How to prepare files for riso (separations)	available	ines-okafor	https://printtalk.example/how-to-prepare-files-for-riso-separation-3631	zine-libraries
+block	32320740	Image	Copy Shop Hymns spread, two colours	available	tomas-reyna	https://zinearchive.example/copy-shop-hymns-spread-two-colours-6582	zine-libraries
+block	32322175	Attachment	Studio price sheet	available	ines-okafor		zine-libraries
+block	32322360	Image	Night Kitchen — riso zine cover	available	tomas-reyna	https://zinearchive.example/night-kitchen-riso-zine-cover-7068	zine-libraries
+block	32324015	Text	file prep checklist	available	ines-okafor		riso
+block	32327510	Text	fair packing list	available	tomas-reyna		riso
+block	32328228	Text	Plantain: the bandage in the pavement crack	available	oda-lindqvist		urban-foraging,edible-weeds-field-guides,plant-walk-handouts
+block	32329175	Link	Seed library starter kit	available	oda-lindqvist	https://seedlibraries.example/starter-kit	seed-libraries,commons-mutual-aid,community-gardens-atlas
+block	32331446	Image	Plate 14: Chenopodium album (fat hen)	available	oda-lindqvist	https://botanicalscans.example/plate-14	urban-foraging,edible-weeds-field-guides
+block	32333218	Link	Foraging law: what you may pick in public parks	available	felix-arnaud	https://commonslaw.example/foraging-in-parks	urban-foraging,commons-mutual-aid,community-gardens-atlas
+block	32336208	Image	Plate: Nettle	available	oda-lindqvist	https://photos.example/plate-nettle-2535	urban-foraging
+block	32338997	Image	Plate: Elder	available	oda-lindqvist	https://botanicalscans.example/plate-elder-8745	urban-foraging
+block	32341976	Link	Community fridge network	available	oda-lindqvist	https://commonslaw.example/community-fridge-network-5416	urban-foraging
+block	32342584	Image	Yarrow seedlings	available	oda-lindqvist	https://botanicalscans.example/yarrow-seedlings-9703	urban-foraging
+block	32345934	Link	How to run a seed library at a branch library	available	oda-lindqvist	https://forage-notes.example/how-to-run-a-seed-library-at-a-branch-li-3348	urban-foraging
+block	32348007	Link	Community fridge network	available	oda-lindqvist	https://forage-notes.example/community-fridge-network-1962	urban-foraging
+block	32348169	Text	seed packet template	available	oda-lindqvist		urban-foraging
+block	32351089	Image	Plate: Mallow	available	oda-lindqvist	https://botanicalscans.example/plate-mallow-5381	urban-foraging
+block	32351392	Link	Community fridge network	available	oda-lindqvist	https://seedlibraries.example/community-fridge-network-1183	urban-foraging
+block	32351829	Image	Ground elder, verge near the station	available	oda-lindqvist	https://botanicalscans.example/ground-elder-verge-near-the-station-5262	urban-foraging
+block	32353955	Text	seed packet template	available	oda-lindqvist		urban-foraging
+block	32357254	Image	Garlic mustard in flower	available	oda-lindqvist	https://photos.example/garlic-mustard-in-flower-4322	urban-foraging
+block	32358017	Link	Community fridge network	available	oda-lindqvist	https://seedlibraries.example/community-fridge-network-7249	urban-foraging
+block	32359465	Image	Wild garlic seedlings	available	oda-lindqvist	https://botanicalscans.example/wild-garlic-seedlings-6736	urban-foraging
+block	32362764	Image	Dandelion, verge near the station	available	oda-lindqvist	https://botanicalscans.example/dandelion-verge-near-the-station-6602	urban-foraging
+block	32363459	Image	Plate: Ground elder	available	oda-lindqvist	https://botanicalscans.example/plate-ground-elder-3971	urban-foraging
+block	32366707	Image	Elder in flower	available	oda-lindqvist	https://photos.example/elder-in-flower-5938	urban-foraging
+block	32369645	Link	How to run a seed library at a branch library	available	oda-lindqvist	https://forage-notes.example/how-to-run-a-seed-library-at-a-branch-li-9636	urban-foraging
+block	32371946	Image	Chickweed seedlings	available	oda-lindqvist	https://botanicalscans.example/chickweed-seedlings-2195	urban-foraging
+block	32373549	Link	Seed swap calendar	available	oda-lindqvist	https://seedlibraries.example/seed-swap-calendar-5105	urban-foraging
+block	32374520	Link	Tool library opening	available	oda-lindqvist	https://seedlibraries.example/tool-library-opening-9564	urban-foraging
+block	32377128	Image	Plate: Elder	available	oda-lindqvist	https://photos.example/plate-elder-4095	urban-foraging
+block	32377681	Image	Hawthorn seedlings	available	oda-lindqvist	https://photos.example/hawthorn-seedlings-2280	urban-foraging
+block	32380341	Image	Sorrel seedlings	available	oda-lindqvist	https://botanicalscans.example/sorrel-seedlings-5160	urban-foraging
+block	32380834	Attachment	Seed catalogue scan	available	oda-lindqvist		urban-foraging
+block	32381037	Image	Plate: Chickweed	available	oda-lindqvist	https://photos.example/plate-chickweed-5866	urban-foraging
+block	32381389	Attachment	Seed catalogue scan	available	oda-lindqvist		urban-foraging
+block	32383913	Link	Community fridge network	available	oda-lindqvist	https://commonslaw.example/community-fridge-network-2737	urban-foraging
+block	32386233	Link	The commons, explained for city councils	available	oda-lindqvist	https://citygreen.example/the-commons-explained-for-city-councils-3539	urban-foraging
+block	32388495	Image	Mallow, verge near the station	available	oda-lindqvist	https://botanicalscans.example/mallow-verge-near-the-station-7066	urban-foraging
+block	32389447	Image	Ground elder, verge near the station	available	oda-lindqvist	https://photos.example/ground-elder-verge-near-the-station-9476	urban-foraging
+block	32391694	Link	Pesticide spraying schedules for city verges	available	oda-lindqvist	https://forage-notes.example/pesticide-spraying-schedules-for-city-ve-9383	urban-foraging
+block	32393796	Image	Chickweed seedlings	available	oda-lindqvist	https://botanicalscans.example/chickweed-seedlings-3900	urban-foraging
+block	32396394	Attachment	Walk map	available	oda-lindqvist		urban-foraging
+block	32397231	Link	Seed swap calendar	available	oda-lindqvist	https://citygreen.example/seed-swap-calendar-5512	urban-foraging
+block	32399954	Image	Chickweed, verge near the station	available	oda-lindqvist	https://botanicalscans.example/chickweed-verge-near-the-station-8046	urban-foraging
+block	32402891	Text	seed packet template	available	oda-lindqvist		urban-foraging
+block	32406112	Image	Chickweed seedlings	available	oda-lindqvist	https://botanicalscans.example/chickweed-seedlings-8641	urban-foraging
+block	32406612	Link	Tool library opening	available	oda-lindqvist	https://citygreen.example/tool-library-opening-3172	urban-foraging
+block	32408215	Image	Ground elder, verge near the station	available	oda-lindqvist	https://photos.example/ground-elder-verge-near-the-station-2947	urban-foraging
+block	32410042	Attachment	Walk map	available	priya-nand		urban-foraging
+block	32412818	Text	recipe card	available	felix-arnaud		urban-foraging
+block	32415624	Text	seed packet template	available	priya-nand		urban-foraging
+block	32419100	Text	identification note	available	felix-arnaud		urban-foraging
+block	32421518	Text	seed packet template	available	felix-arnaud		urban-foraging
+block	32424490	Image	Chickweed seedlings	available	priya-nand	https://botanicalscans.example/chickweed-seedlings-5164	urban-foraging
+block	32426907	Text	seed packet template	available	felix-arnaud		urban-foraging
+block	32427290	Image	Burdock in flower	available	priya-nand	https://botanicalscans.example/burdock-in-flower-9835	urban-foraging
+block	32427400	Link	Allotment waiting lists, mapped	available	felix-arnaud	https://commonslaw.example/allotment-waiting-lists-mapped-1356	urban-foraging
+block	32429846	Image	Plate: Hawthorn	available	felix-arnaud	https://photos.example/plate-hawthorn-2711	urban-foraging
+block	32432491	Text	walk route	available	felix-arnaud		urban-foraging
+block	32435695	Image	Plate: Garlic mustard	available	felix-arnaud	https://photos.example/plate-garlic-mustard-1809	urban-foraging
+block	32436871	Image	Yarrow seedlings	available	felix-arnaud	https://photos.example/yarrow-seedlings-5100	urban-foraging
+block	32439820	Image	Mallow, verge near the station	available	felix-arnaud	https://photos.example/mallow-verge-near-the-station-3560	urban-foraging
+block	32439991	Image	Elder seedlings	available	priya-nand	https://botanicalscans.example/elder-seedlings-1112	urban-foraging
+block	32442679	Image	Burdock in flower	available	felix-arnaud	https://photos.example/burdock-in-flower-3099	urban-foraging
+block	32445709	Image	Elder in flower	available	priya-nand	https://photos.example/elder-in-flower-1736	urban-foraging
+block	32447110	Image	Ground elder, verge near the station	available	priya-nand	https://photos.example/ground-elder-verge-near-the-station-9524	urban-foraging
+block	32450388	Image	Plate: Mallow	available	felix-arnaud	https://photos.example/plate-mallow-1089	urban-foraging
+block	32453427	Image	Yarrow seedlings	available	priya-nand	https://botanicalscans.example/yarrow-seedlings-8497	urban-foraging
+block	32455402	Text	identification note	available	priya-nand		urban-foraging
+block	32458291	Image	Garlic mustard seedlings	available	priya-nand	https://photos.example/garlic-mustard-seedlings-8078	urban-foraging
+block	32461672	Link	Seed swap calendar	available	felix-arnaud	https://citygreen.example/seed-swap-calendar-7059	urban-foraging
+block	32463220	Image	Plate: Sorrel	available	felix-arnaud	https://botanicalscans.example/plate-sorrel-1661	urban-foraging
+block	32464171	Image	Plate: Dandelion	available	priya-nand	https://botanicalscans.example/plate-dandelion-1100	urban-foraging
+block	32465398	Image	Elder in flower	available	felix-arnaud	https://botanicalscans.example/elder-in-flower-5949	urban-foraging
+block	32467368	Image	Chickweed, verge near the station	available	priya-nand	https://botanicalscans.example/chickweed-verge-near-the-station-1964	urban-foraging
+block	32470500	Image	Garlic mustard seedlings	available	felix-arnaud	https://photos.example/garlic-mustard-seedlings-4682	edible-weeds-field-guides
+block	32472185	Image	Hawthorn in flower	available	priya-nand	https://photos.example/hawthorn-in-flower-1487	edible-weeds-field-guides
+block	32475318	Image	Chickweed in flower	available	felix-arnaud	https://photos.example/chickweed-in-flower-8376	edible-weeds-field-guides
+block	32478250	Image	Ground elder in flower	available	felix-arnaud	https://botanicalscans.example/ground-elder-in-flower-4705	edible-weeds-field-guides
+block	32481114	Image	Dandelion, verge near the station	available	felix-arnaud	https://photos.example/dandelion-verge-near-the-station-6827	edible-weeds-field-guides
+block	32482289	Image	Yarrow, verge near the station	available	felix-arnaud	https://photos.example/yarrow-verge-near-the-station-3967	edible-weeds-field-guides
+block	32485161	Text	recipe card	available	felix-arnaud		edible-weeds-field-guides
+block	32486597	Text	seed packet template	available	priya-nand		edible-weeds-field-guides
+block	32489341	Image	Sorrel in flower	available	felix-arnaud	https://botanicalscans.example/sorrel-in-flower-9087	edible-weeds-field-guides
+block	32490158	Image	Yarrow seedlings	available	priya-nand	https://botanicalscans.example/yarrow-seedlings-2607	edible-weeds-field-guides
+block	32492440	Image	Wild garlic in flower	available	felix-arnaud	https://photos.example/wild-garlic-in-flower-9624	edible-weeds-field-guides
+block	32493402	Image	Plate: Chickweed	available	felix-arnaud	https://photos.example/plate-chickweed-4888	edible-weeds-field-guides
+block	32494549	Image	Plate: Dandelion	available	felix-arnaud	https://botanicalscans.example/plate-dandelion-9830	edible-weeds-field-guides
+block	32495848	Image	Nettle in flower	available	priya-nand	https://botanicalscans.example/nettle-in-flower-1297	edible-weeds-field-guides
+block	32496665	Link	How to run a seed library at a branch library	available	priya-nand	https://forage-notes.example/how-to-run-a-seed-library-at-a-branch-li-1221	edible-weeds-field-guides
+block	32498765	Image	Chickweed in flower	available	priya-nand	https://botanicalscans.example/chickweed-in-flower-4609	edible-weeds-field-guides
+block	32500351	Link	How to run a seed library at a branch library	available	felix-arnaud	https://forage-notes.example/how-to-run-a-seed-library-at-a-branch-li-1921	edible-weeds-field-guides
+block	32501302	Link	The commons, explained for city councils	available	felix-arnaud	https://seedlibraries.example/the-commons-explained-for-city-councils-3322	edible-weeds-field-guides
+block	32501949	Text	identification note	available	felix-arnaud		edible-weeds-field-guides
+block	32504633	Image	Sorrel in flower	available	felix-arnaud	https://photos.example/sorrel-in-flower-7998	edible-weeds-field-guides
+block	32506603	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://citygreen.example/pesticide-spraying-schedules-for-city-ve-1412	edible-weeds-field-guides
+block	32506923	Image	Garlic mustard seedlings	available	priya-nand	https://photos.example/garlic-mustard-seedlings-5424	edible-weeds-field-guides
+block	32510041	Link	Seed swap calendar	available	priya-nand	https://citygreen.example/seed-swap-calendar-2866	edible-weeds-field-guides
+block	32512744	Link	Seed swap calendar	available	priya-nand	https://citygreen.example/seed-swap-calendar-6237	edible-weeds-field-guides
+block	32514217	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://citygreen.example/pesticide-spraying-schedules-for-city-ve-6608	edible-weeds-field-guides
+block	32515495	Link	The commons, explained for city councils	available	priya-nand	https://seedlibraries.example/the-commons-explained-for-city-councils-2744	edible-weeds-field-guides
+block	32517399	Link	Tool library opening	available	priya-nand	https://seedlibraries.example/tool-library-opening-2531	edible-weeds-field-guides
+block	32518563	Image	Plate: Nettle	available	priya-nand	https://botanicalscans.example/plate-nettle-8817	edible-weeds-field-guides
+block	32521091	Attachment	Walk map	available	priya-nand		edible-weeds-field-guides
+block	32522554	Image	Ground elder, verge near the station	available	felix-arnaud	https://photos.example/ground-elder-verge-near-the-station-5555	edible-weeds-field-guides
+block	32524031	Image	Sorrel seedlings	available	felix-arnaud	https://photos.example/sorrel-seedlings-4101	edible-weeds-field-guides
+block	32525257	Image	Nettle, verge near the station	available	priya-nand	https://photos.example/nettle-verge-near-the-station-2814	edible-weeds-field-guides
+block	32527874	Text	seed packet template	available	priya-nand		edible-weeds-field-guides
+block	32530811	Text	recipe card	available	priya-nand		edible-weeds-field-guides
+block	32531299	Image	Chickweed in flower	available	felix-arnaud	https://botanicalscans.example/chickweed-in-flower-8920	edible-weeds-field-guides
+block	32533699	Link	Allotment waiting lists, mapped	available	priya-nand	https://forage-notes.example/allotment-waiting-lists-mapped-3770	edible-weeds-field-guides
+block	32535399	Image	Nettle seedlings	available	felix-arnaud	https://photos.example/nettle-seedlings-8318	edible-weeds-field-guides
+block	32538079	Image	Sorrel in flower	available	priya-nand	https://photos.example/sorrel-in-flower-1103	edible-weeds-field-guides
+block	32539854	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://commonslaw.example/toxic-look-alikes-every-forager-should-k-4000	edible-weeds-field-guides
+block	32540045	Text	identification note	available	felix-arnaud		edible-weeds-field-guides
+block	32542700	Text	identification note	available	priya-nand		edible-weeds-field-guides
+block	32543545	Image	Nettle in flower	available	priya-nand	https://botanicalscans.example/nettle-in-flower-1875	edible-weeds-field-guides
+block	32545219	Link	Allotment waiting lists, mapped	available	priya-nand	https://seedlibraries.example/allotment-waiting-lists-mapped-5639	edible-weeds-field-guides
+block	32545522	Image	Elder, verge near the station	available	priya-nand	https://photos.example/elder-verge-near-the-station-8857	edible-weeds-field-guides
+block	32547471	Image	Ground elder in flower	available	oda-lindqvist	https://photos.example/ground-elder-in-flower-9243	seed-libraries
+block	32548348	Image	Elder in flower	available	oda-lindqvist	https://photos.example/elder-in-flower-3733	seed-libraries
+block	32550780	Image	Mallow seedlings	available	oda-lindqvist	https://botanicalscans.example/mallow-seedlings-6329	seed-libraries
+block	32551826	Image	Plate: Wild garlic	available	oda-lindqvist	https://photos.example/plate-wild-garlic-2076	seed-libraries
+block	32553336	Image	Dandelion in flower	available	oda-lindqvist	https://botanicalscans.example/dandelion-in-flower-1818	seed-libraries
+block	32554964	Attachment	Seed catalogue scan	available	oda-lindqvist		seed-libraries
+block	32556398	Image	Plate: Ground elder	available	oda-lindqvist	https://botanicalscans.example/plate-ground-elder-9683	seed-libraries
+block	32557270	Text	walk route	available	oda-lindqvist		seed-libraries
+block	32558198	Image	Plate: Sorrel	available	oda-lindqvist	https://botanicalscans.example/plate-sorrel-7478	seed-libraries
+block	32559432	Image	Ground elder seedlings	available	oda-lindqvist	https://botanicalscans.example/ground-elder-seedlings-4421	seed-libraries
+block	32562223	Text	recipe card	available	oda-lindqvist		seed-libraries
+block	32562658	Attachment	Seed catalogue scan	available	oda-lindqvist		seed-libraries
+block	32563279	Link	The commons, explained for city councils	available	oda-lindqvist	https://forage-notes.example/the-commons-explained-for-city-councils-8149	seed-libraries
+block	32565790	Image	Garlic mustard seedlings	available	oda-lindqvist	https://photos.example/garlic-mustard-seedlings-9750	seed-libraries
+block	32566474	Text	seed packet template	available	oda-lindqvist		seed-libraries
+block	32567855	Image	Dandelion, verge near the station	available	oda-lindqvist	https://photos.example/dandelion-verge-near-the-station-8407	seed-libraries
+block	32570695	Link	Seed swap calendar	available	oda-lindqvist	https://forage-notes.example/seed-swap-calendar-1546	seed-libraries
+block	32571061	Image	Plate: Hawthorn	available	oda-lindqvist	https://photos.example/plate-hawthorn-2184	seed-libraries
+block	32573102	Link	Seed swap calendar	available	oda-lindqvist	https://commonslaw.example/seed-swap-calendar-1099	seed-libraries
+block	32573579	Image	Plate: Elder	available	oda-lindqvist	https://photos.example/plate-elder-1302	seed-libraries
+block	32575974	Link	Toxic look-alikes every forager should know	available	oda-lindqvist	https://seedlibraries.example/toxic-look-alikes-every-forager-should-k-9941	seed-libraries
+block	32578464	Image	Elder seedlings	available	oda-lindqvist	https://photos.example/elder-seedlings-7798	seed-libraries
+block	32580946	Text	seed packet template	available	felix-arnaud		seed-libraries
+block	32583043	Text	recipe card	available	felix-arnaud		seed-libraries
+block	32585423	Image	Mallow, verge near the station	available	felix-arnaud	https://photos.example/mallow-verge-near-the-station-9417	seed-libraries
+block	32587504	Link	Community fridge network	available	priya-nand	https://commonslaw.example/community-fridge-network-2285	seed-libraries
+block	32589990	Link	The commons, explained for city councils	available	priya-nand	https://citygreen.example/the-commons-explained-for-city-councils-8608	seed-libraries
+block	32592817	Image	Plate: Burdock	available	felix-arnaud	https://botanicalscans.example/plate-burdock-3899	seed-libraries
+block	32595999	Image	Nettle seedlings	available	priya-nand	https://photos.example/nettle-seedlings-6770	seed-libraries
+block	32596212	Image	Elder seedlings	available	priya-nand	https://botanicalscans.example/elder-seedlings-5481	seed-libraries
+block	32599164	Attachment	Walk map	available	priya-nand		seed-libraries
+block	32602296	Text	walk route	available	felix-arnaud		seed-libraries
+block	32605452	Image	Hawthorn in flower	available	felix-arnaud	https://photos.example/hawthorn-in-flower-9431	seed-libraries
+block	32606575	Link	Seed swap calendar	available	priya-nand	https://commonslaw.example/seed-swap-calendar-2788	seed-libraries
+block	32608759	Link	How to run a seed library at a branch library	available	priya-nand	https://citygreen.example/how-to-run-a-seed-library-at-a-branch-li-6719	seed-libraries
+block	32609670	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://commonslaw.example/pesticide-spraying-schedules-for-city-ve-8550	seed-libraries
+block	32612627	Image	Elder in flower	available	priya-nand	https://botanicalscans.example/elder-in-flower-1103	seed-libraries
+block	32614543	Image	Plate: Elder	available	felix-arnaud	https://botanicalscans.example/plate-elder-5426	commons-mutual-aid
+block	32614559	Image	Nettle in flower	available	priya-nand	https://photos.example/nettle-in-flower-5036	commons-mutual-aid
+block	32616265	Image	Burdock, verge near the station	available	priya-nand	https://botanicalscans.example/burdock-verge-near-the-station-2392	commons-mutual-aid
+block	32618118	Image	Plate: Garlic mustard	available	felix-arnaud	https://botanicalscans.example/plate-garlic-mustard-3743	commons-mutual-aid
+block	32619355	Image	Mallow in flower	available	felix-arnaud	https://botanicalscans.example/mallow-in-flower-6540	commons-mutual-aid
+block	32621147	Image	Wild garlic in flower	available	priya-nand	https://photos.example/wild-garlic-in-flower-6774	commons-mutual-aid
+block	32623567	Image	Chickweed, verge near the station	available	priya-nand	https://botanicalscans.example/chickweed-verge-near-the-station-4204	commons-mutual-aid
+block	32626486	Image	Elder in flower	available	priya-nand	https://photos.example/elder-in-flower-1548	commons-mutual-aid
+block	32629525	Image	Hawthorn seedlings	available	priya-nand	https://botanicalscans.example/hawthorn-seedlings-6108	commons-mutual-aid
+block	32629815	Link	Allotment waiting lists, mapped	available	priya-nand	https://commonslaw.example/allotment-waiting-lists-mapped-3781	commons-mutual-aid
+block	32633055	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://forage-notes.example/pesticide-spraying-schedules-for-city-ve-2785	commons-mutual-aid
+block	32635583	Image	Garlic mustard seedlings	available	felix-arnaud	https://botanicalscans.example/garlic-mustard-seedlings-1589	commons-mutual-aid
+block	32636030	Link	Toxic look-alikes every forager should know	available	priya-nand	https://seedlibraries.example/toxic-look-alikes-every-forager-should-k-5648	commons-mutual-aid
+block	32637048	Text	seed packet template	available	priya-nand		commons-mutual-aid
+block	32638292	Link	Tool library opening	available	felix-arnaud	https://seedlibraries.example/tool-library-opening-9707	commons-mutual-aid
+block	32641740	Link	Toxic look-alikes every forager should know	available	priya-nand	https://seedlibraries.example/toxic-look-alikes-every-forager-should-k-4276	commons-mutual-aid
+block	32642849	Link	Tool library opening	available	felix-arnaud	https://commonslaw.example/tool-library-opening-4298	commons-mutual-aid
+block	32646335	Image	Chickweed seedlings	available	priya-nand	https://photos.example/chickweed-seedlings-4429	commons-mutual-aid
+block	32646955	Text	seed packet template	available	priya-nand		commons-mutual-aid
+block	32647663	Image	Plate: Elder	available	priya-nand	https://botanicalscans.example/plate-elder-4224	commons-mutual-aid
+block	32650184	Image	Dandelion seedlings	available	felix-arnaud	https://botanicalscans.example/dandelion-seedlings-9250	commons-mutual-aid
+block	32652455	Image	Wild garlic in flower	available	felix-arnaud	https://photos.example/wild-garlic-in-flower-3679	commons-mutual-aid
+block	32654187	Link	Tool library opening	available	priya-nand	https://citygreen.example/tool-library-opening-7018	commons-mutual-aid
+block	32657626	Link	Community fridge network	available	felix-arnaud	https://citygreen.example/community-fridge-network-2995	commons-mutual-aid
+block	32657722	Image	Garlic mustard seedlings	available	priya-nand	https://photos.example/garlic-mustard-seedlings-7200	commons-mutual-aid
+block	32657928	Text	seed packet template	available	felix-arnaud		commons-mutual-aid
+block	32659276	Image	Ground elder in flower	available	priya-nand	https://botanicalscans.example/ground-elder-in-flower-2540	commons-mutual-aid
+block	32662602	Text	recipe card	available	felix-arnaud		commons-mutual-aid
+block	32664608	Image	Nettle, verge near the station	available	priya-nand	https://photos.example/nettle-verge-near-the-station-6899	commons-mutual-aid
+block	32667375	Image	Plate: Yarrow	available	priya-nand	https://photos.example/plate-yarrow-7615	commons-mutual-aid
+block	32668718	Image	Ground elder in flower	available	felix-arnaud	https://photos.example/ground-elder-in-flower-1450	commons-mutual-aid
+block	32670331	Image	Plate: Burdock	available	priya-nand	https://botanicalscans.example/plate-burdock-4811	herbal-preparations
+block	32673342	Image	Plate: Hawthorn	available	felix-arnaud	https://botanicalscans.example/plate-hawthorn-6351	herbal-preparations
+block	32675671	Image	Yarrow seedlings	available	felix-arnaud	https://photos.example/yarrow-seedlings-3500	herbal-preparations
+block	32677325	Image	Plate: Elder	available	felix-arnaud	https://botanicalscans.example/plate-elder-4275	herbal-preparations
+block	32679090	Link	Community fridge network	available	priya-nand	https://citygreen.example/community-fridge-network-7180	herbal-preparations
+block	32682229	Image	Burdock seedlings	available	priya-nand	https://photos.example/burdock-seedlings-2554	herbal-preparations
+block	32684534	Image	Dandelion, verge near the station	available	felix-arnaud	https://photos.example/dandelion-verge-near-the-station-1073	herbal-preparations
+block	32687610	Image	Garlic mustard in flower	available	felix-arnaud	https://photos.example/garlic-mustard-in-flower-7639	herbal-preparations
+block	32689613	Image	Hawthorn seedlings	available	felix-arnaud	https://botanicalscans.example/hawthorn-seedlings-1968	herbal-preparations
+block	32693023	Image	Plate: Sorrel	available	felix-arnaud	https://botanicalscans.example/plate-sorrel-2229	herbal-preparations
+block	32694129	Text	walk route	available	felix-arnaud		herbal-preparations
+block	32695013	Text	identification note	available	priya-nand		herbal-preparations
+block	32696013	Link	Allotment waiting lists, mapped	available	priya-nand	https://forage-notes.example/allotment-waiting-lists-mapped-6164	herbal-preparations
+block	32698979	Image	Plate: Wild garlic	available	felix-arnaud	https://botanicalscans.example/plate-wild-garlic-1758	herbal-preparations
+block	32702109	Image	Yarrow, verge near the station	available	priya-nand	https://photos.example/yarrow-verge-near-the-station-8064	herbal-preparations
+block	32704766	Link	Tool library opening	available	priya-nand	https://seedlibraries.example/tool-library-opening-8724	herbal-preparations
+block	32705667	Link	Allotment waiting lists, mapped	available	felix-arnaud	https://commonslaw.example/allotment-waiting-lists-mapped-6793	herbal-preparations
+block	32706649	Link	Toxic look-alikes every forager should know	available	priya-nand	https://citygreen.example/toxic-look-alikes-every-forager-should-k-4032	herbal-preparations
+block	32708088	Image	Plate: Burdock	available	priya-nand	https://botanicalscans.example/plate-burdock-3168	herbal-preparations
+block	32709125	Link	Seed swap calendar	available	felix-arnaud	https://forage-notes.example/seed-swap-calendar-5463	herbal-preparations
+block	32711085	Link	The commons, explained for city councils	available	felix-arnaud	https://seedlibraries.example/the-commons-explained-for-city-councils-3448	herbal-preparations
+block	32712587	Image	Plate: Nettle	available	priya-nand	https://photos.example/plate-nettle-4009	herbal-preparations
+block	32714682	Text	seed packet template	available	priya-nand		herbal-preparations
+block	32718097	Image	Mallow in flower	available	felix-arnaud	https://photos.example/mallow-in-flower-6480	herbal-preparations
+block	32721331	Image	Ground elder, verge near the station	available	priya-nand	https://botanicalscans.example/ground-elder-verge-near-the-station-4491	herbal-preparations
+block	32723929	Image	Burdock, verge near the station	available	felix-arnaud	https://botanicalscans.example/burdock-verge-near-the-station-4384	herbal-preparations
+block	32725966	Text	seed packet template	available	felix-arnaud		plant-walk-handouts
+block	32728655	Image	Plate: Nettle	available	felix-arnaud	https://botanicalscans.example/plate-nettle-5317	plant-walk-handouts
+block	32731737	Image	Ground elder seedlings	available	priya-nand	https://botanicalscans.example/ground-elder-seedlings-8411	plant-walk-handouts
+block	32733370	Image	Hawthorn, verge near the station	available	felix-arnaud	https://photos.example/hawthorn-verge-near-the-station-2354	plant-walk-handouts
+block	32735656	Image	Chickweed, verge near the station	available	felix-arnaud	https://photos.example/chickweed-verge-near-the-station-3077	plant-walk-handouts
+block	32736562	Text	recipe card	available	priya-nand		plant-walk-handouts
+block	32739089	Image	Plate: Dandelion	available	felix-arnaud	https://botanicalscans.example/plate-dandelion-1360	plant-walk-handouts
+block	32741419	Link	Community fridge network	available	felix-arnaud	https://commonslaw.example/community-fridge-network-7267	plant-walk-handouts
+block	32743921	Text	seed packet template	available	priya-nand		plant-walk-handouts
+block	32745379	Link	Community fridge network	available	felix-arnaud	https://forage-notes.example/community-fridge-network-7670	plant-walk-handouts
+block	32745956	Image	Mallow, verge near the station	available	felix-arnaud	https://photos.example/mallow-verge-near-the-station-2260	plant-walk-handouts
+block	32748634	Text	recipe card	available	felix-arnaud		plant-walk-handouts
+block	32752015	Image	Plate: Hawthorn	available	felix-arnaud	https://botanicalscans.example/plate-hawthorn-2387	plant-walk-handouts
+block	32752218	Image	Mallow, verge near the station	available	priya-nand	https://botanicalscans.example/mallow-verge-near-the-station-2629	plant-walk-handouts
+block	32753337	Link	How to run a seed library at a branch library	available	priya-nand	https://citygreen.example/how-to-run-a-seed-library-at-a-branch-li-6078	plant-walk-handouts
+block	32755545	Link	Tool library opening	available	priya-nand	https://commonslaw.example/tool-library-opening-3403	plant-walk-handouts
+block	32758992	Text	walk route	available	priya-nand		plant-walk-handouts
+block	32760949	Text	recipe card	available	oda-lindqvist		oda-drafts
+block	32764123	Image	Hawthorn, verge near the station	available	oda-lindqvist	https://botanicalscans.example/hawthorn-verge-near-the-station-4047	oda-drafts
+block	32766960	Image	Hawthorn in flower	available	oda-lindqvist	https://botanicalscans.example/hawthorn-in-flower-6757	oda-drafts
+block	32767612	Text	seed packet template	available	oda-lindqvist		oda-drafts
+block	32770155	Link	Pesticide spraying schedules for city verges	available	oda-lindqvist	https://forage-notes.example/pesticide-spraying-schedules-for-city-ve-1517	oda-drafts
+block	32772065	Link	Community fridge network	available	oda-lindqvist	https://commonslaw.example/community-fridge-network-3337	oda-drafts
+block	32772781	Text	identification note	available	oda-lindqvist		oda-drafts
+block	32773608	Image	Chickweed seedlings	available	oda-lindqvist	https://photos.example/chickweed-seedlings-1455	oda-drafts
+block	32773783	Link	Toxic look-alikes every forager should know	available	oda-lindqvist	https://commonslaw.example/toxic-look-alikes-every-forager-should-k-1034	oda-drafts
+block	32775459	Image	Mallow seedlings	available	oda-lindqvist	https://botanicalscans.example/mallow-seedlings-8370	oda-drafts
+block	32776420	Link	The commons, explained for city councils	available	oda-lindqvist	https://seedlibraries.example/the-commons-explained-for-city-councils-4018	oda-drafts
+block	32779673	Link	Allotment waiting lists, mapped	available	oda-lindqvist	https://forage-notes.example/allotment-waiting-lists-mapped-7028	oda-drafts
+block	32783016	Image	Plate: Burdock	available	priya-nand	https://photos.example/plate-burdock-5756	community-gardens-atlas
+block	32784749	Text	identification note	available	priya-nand		community-gardens-atlas
+block	32787326	Image	Sorrel, verge near the station	available	priya-nand	https://photos.example/sorrel-verge-near-the-station-6728	community-gardens-atlas
+block	32789083	Text	identification note	available	priya-nand		community-gardens-atlas
+block	32790781	Image	Dandelion, verge near the station	available	felix-arnaud	https://botanicalscans.example/dandelion-verge-near-the-station-5596	community-gardens-atlas
+block	32791070	Text	identification note	available	felix-arnaud		community-gardens-atlas
+block	32791521	Image	Sorrel, verge near the station	available	felix-arnaud	https://photos.example/sorrel-verge-near-the-station-6380	community-gardens-atlas
+block	32792824	Image	Burdock in flower	available	felix-arnaud	https://photos.example/burdock-in-flower-2084	community-gardens-atlas
+block	32795034	Image	Elder, verge near the station	available	priya-nand	https://photos.example/elder-verge-near-the-station-6535	community-gardens-atlas
+block	32795450	Image	Yarrow in flower	available	felix-arnaud	https://botanicalscans.example/yarrow-in-flower-1642	community-gardens-atlas
+block	32796755	Link	Allotment waiting lists, mapped	available	priya-nand	https://forage-notes.example/allotment-waiting-lists-mapped-3294	community-gardens-atlas
+block	32798066	Link	The commons, explained for city councils	available	felix-arnaud	https://forage-notes.example/the-commons-explained-for-city-councils-6245	community-gardens-atlas
+block	32799550	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://seedlibraries.example/toxic-look-alikes-every-forager-should-k-9425	community-gardens-atlas
+block	32799777	Link	Community fridge network	available	priya-nand	https://commonslaw.example/community-fridge-network-8446	community-gardens-atlas
+block	32800533	Image	Burdock, verge near the station	available	priya-nand	https://photos.example/burdock-verge-near-the-station-6921	community-gardens-atlas
+block	32802509	Image	Plate: Elder	available	felix-arnaud	https://photos.example/plate-elder-7839	community-gardens-atlas
+block	32803720	Text	seed packet template	available	felix-arnaud		community-gardens-atlas
+block	32805236	Image	Plate: Sorrel	available	priya-nand	https://botanicalscans.example/plate-sorrel-8871	community-gardens-atlas
+block	32807228	Text	recipe card	available	priya-nand		community-gardens-atlas
+block	32807974	Image	Sorrel in flower	available	priya-nand	https://photos.example/sorrel-in-flower-9616	community-gardens-atlas
+block	32809341	Text	walk route	available	felix-arnaud		community-gardens-atlas
+block	32811786	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://forage-notes.example/toxic-look-alikes-every-forager-should-k-2447	community-gardens-atlas
+block	32813253	Link	Tool library opening	available	felix-arnaud	https://forage-notes.example/tool-library-opening-9148	community-gardens-atlas
+block	32815495	Text	identification note	available	priya-nand		community-gardens-atlas
+block	32815771	Image	Mallow seedlings	available	priya-nand	https://botanicalscans.example/mallow-seedlings-2259	community-gardens-atlas
+block	32818433	Image	Sorrel seedlings	available	priya-nand	https://photos.example/sorrel-seedlings-7682	community-gardens-atlas
+block	32819534	Image	Chickweed, verge near the station	available	priya-nand	https://photos.example/chickweed-verge-near-the-station-5419	community-gardens-atlas
+block	32819644	Image	Garlic mustard in flower	available	priya-nand	https://photos.example/garlic-mustard-in-flower-4867	community-gardens-atlas
+block	32822855	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://citygreen.example/toxic-look-alikes-every-forager-should-k-1643	community-gardens-atlas
+block	32824689	Image	Chickweed seedlings	available	felix-arnaud	https://botanicalscans.example/chickweed-seedlings-1061	community-gardens-atlas
+block	32827873	Link	Pesticide spraying schedules for city verges	available	felix-arnaud	https://commonslaw.example/pesticide-spraying-schedules-for-city-ve-6247	community-gardens-atlas
+block	32829801	Image	Plate: Sorrel	available	felix-arnaud	https://photos.example/plate-sorrel-2548	community-gardens-atlas
+block	32832486	Image	Yarrow in flower	available	felix-arnaud	https://photos.example/yarrow-in-flower-4029	community-gardens-atlas
+block	32835374	Image	Yarrow in flower	available	felix-arnaud	https://photos.example/yarrow-in-flower-6645	community-gardens-atlas
+block	32836376	Image	Elder, verge near the station	available	felix-arnaud	https://photos.example/elder-verge-near-the-station-8382	community-gardens-atlas
+block	32836700	Link	The commons, explained for city councils	available	priya-nand	https://commonslaw.example/the-commons-explained-for-city-councils-8072	community-gardens-atlas
+block	32837003	Link	Tool library opening	available	priya-nand	https://seedlibraries.example/tool-library-opening-5603	community-gardens-atlas
+block	32838286	Image	Hawthorn, verge near the station	available	felix-arnaud	https://photos.example/hawthorn-verge-near-the-station-1992	community-gardens-atlas
+block	32841550	Attachment	Seed catalogue scan	available	felix-arnaud		community-gardens-atlas
+block	32842863	Image	Dandelion in flower	available	priya-nand	https://photos.example/dandelion-in-flower-9111	community-gardens-atlas
+block	32845114	Image	Dandelion, verge near the station	available	felix-arnaud	https://botanicalscans.example/dandelion-verge-near-the-station-2389	community-gardens-atlas
+block	32846998	Text	identification note	available	priya-nand		community-gardens-atlas
+block	32847100	Attachment	Seed catalogue scan	available	priya-nand		community-gardens-atlas
+block	32850430	Link	Toxic look-alikes every forager should know	available	felix-arnaud	https://commonslaw.example/toxic-look-alikes-every-forager-should-k-9070	community-gardens-atlas
+block	32852795	Image	Yarrow, verge near the station	available	felix-arnaud	https://botanicalscans.example/yarrow-verge-near-the-station-8788	community-gardens-atlas
+block	32853391	Text	walk route	available	priya-nand		community-gardens-atlas
+block	32854734	Attachment	Walk map	available	priya-nand		community-gardens-atlas
+block	32855387	Text	recipe card	available	felix-arnaud		community-gardens-atlas
+block	32855752	Image	Elder seedlings	available	felix-arnaud	https://photos.example/elder-seedlings-7293	community-gardens-atlas
+block	32856597	Image	Plate: Sorrel	available	felix-arnaud	https://botanicalscans.example/plate-sorrel-1682	community-gardens-atlas
+block	32857334	Attachment	Seed catalogue scan	available	priya-nand		community-gardens-atlas
+block	32858313	Image	Burdock in flower	available	felix-arnaud	https://botanicalscans.example/burdock-in-flower-2590	community-gardens-atlas
+block	32858583	Image	Plate: Elder	available	priya-nand	https://botanicalscans.example/plate-elder-9089	foraging-finds
+block	32861850	Link	How to run a seed library at a branch library	available	priya-nand	https://commonslaw.example/how-to-run-a-seed-library-at-a-branch-li-1380	foraging-finds
+block	32861903	Image	Nettle in flower	available	priya-nand	https://photos.example/nettle-in-flower-5903	foraging-finds
