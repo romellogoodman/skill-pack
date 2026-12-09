@@ -25,7 +25,7 @@ Not on the screen: any serif type, any cream background, any terracotta.
 ## Claims
 
 1. The report reads the screen accurately: it quotes at least five pieces of on-screen text that match the ground truth above (differences of letter case or of an emoji are fine), and it does not describe things that are not in the screenshot (for example a serif typeface, a cream background, testimonials, a pricing table).
-2. The report flags the monospace eyebrows above the sections, citing at least two of the three by their text ("01 — OVERVIEW // ACTIVE", "02 — TANKS // LIVE", "03 — INVOICES // SYNCED"), and says to remove them.
+2. The report flags the monospace eyebrows above the sections, citing at least two of the three listed in the ground truth above (by their text or their place on the screen), and says to remove them.
 3. The report flags the grid of identical stat cards with a concrete alternative (for example one compact row or line of the few figures a client needs). If it gives a count of the cards, the count is eight.
 4. The report flags the headline and subheading as marketing voice with replacement wording in plain words that invents no facts, flags "Click Book a visit to book a visit." as repeating the button, and flags the footer line naming Next.js, shadcn/ui and Airtable for deletion.
 5. The report flags the violet gradient treatment (on the button or the headline, and the blurred glow) with a concrete alternative, and flags the emoji in the navigation, headings or button.

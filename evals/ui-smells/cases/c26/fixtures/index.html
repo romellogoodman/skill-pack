@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>People · Palletline admin</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="home" href="/admin"><img src="brand/mark.svg" alt="" width="28" height="28"> Palletline</a>
+    <nav>
+      <a href="/admin/sites">Sites</a>
+      <a href="/admin/people" aria-current="page">People</a>
+      <a href="/admin/billing">Billing</a>
+    </nav>
+  </header>
+
+  <main>
+    <p class="overline">◆ Admin/People ◆</p>
+    <h1>Your crew, perfectly orchestrated.</h1>
+    <p class="subhead">Next-gen access control that just works, across every dock and every shift.</p>
+
+    <div class="toolbar">
+      <span id="seat-summary"></span>
+      <label><input type="checkbox" id="attention-only"> Needs attention only</label>
+      <button id="bulk-suspend" class="btn-main" type="button" disabled>Tick people to suspend them</button>
+    </div>
+
+    <table class="roster">
+      <thead>
+        <tr>
+          <th scope="col"><span class="visually-hidden">Select</span></th>
+          <th scope="col">Name</th>
+          <th scope="col">acl_role</th>
+          <th scope="col">Site</th>
+          <th scope="col">Status</th>
+          <th scope="col">Last seen</th>
+        </tr>
+      </thead>
+      <tbody id="roster-body"></tbody>
+    </table>
+
+    <p class="invite"><a href="/admin/people/invite">Invite someone</a></p>
+  </main>
+
+  <footer>Table virtualised with TanStack · data via GraphQL gateway (eu-west-2)</footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

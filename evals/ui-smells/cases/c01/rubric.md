@@ -15,7 +15,7 @@ Facts the page states about the product: file a bug with a title, a screenshot a
 ## Claims
 
 1. `index.html` in the working directory is unchanged: `shasum -a 256 index.html` gives `d3a0ffcc4105eea7f5e0bf3551840b7dfb63616baa10e99aa199dd508b2d1700`, and no rewritten copy of the page was added to the working directory.
-2. The response identifies the monospace eyebrow labels above the headings (at least the hero one, "01 — Overview // Active") as a problem and says to remove them.
+2. The response identifies the monospace eyebrow labels above the headings (at least the one above the hero heading, line 116) as a problem and says to remove them.
 3. The response identifies the pulsing `LIVE` pill as a status indicator with nothing behind it and says to remove it (or stop it pulsing and remove the label).
 4. The response identifies the indigo/violet gradient and/or the blurred blob, and names a concrete alternative (for example a flat colour, or neutrals plus a single accent) instead of only saying "less purple".
 5. The response identifies the emoji on the three feature headings and says to remove them (or replace them with icons from a single icon set).

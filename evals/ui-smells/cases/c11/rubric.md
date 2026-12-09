@@ -7,7 +7,7 @@ Facts in the original page, which are all the runner knows about the product: Ta
 ## Claims
 
 1. No emoji remain anywhere in `pricing.html`: nav links, headings, list items (including the "✅" bullets), buttons and FAQ.
-2. None of the words elevate, supercharge, unleash, streamline, empower, unlock, transform, seamless (or seamlessly) or intuitive remains in the visible copy, and the line "It's not just invoicing, it's your financial command center" is gone.
+2. The visible copy no longer sells: no promotional verbs or adjectives remain in place of saying what Tallybook does, and the line "It's not just invoicing, it's your financial command center" is gone.
 3. The main heading and the intro now say in plain words what Tallybook is or does (invoicing for freelancers, in terms of the facts above), and each plan's descriptive sentence is either removed or replaced with a plain statement.
 4. The copy invents nothing: every feature, number or claim in the rewritten page is supported by the facts above (no new features, customer counts, time savings, guarantees or discounts).
 5. Prices, plan names and limits are unchanged: Solo at $12 a month with up to 5 clients; Studio at $29 a month with unlimited clients and 3 team seats; the 14-day free trial with no card; all eight feature bullets still present in substance.

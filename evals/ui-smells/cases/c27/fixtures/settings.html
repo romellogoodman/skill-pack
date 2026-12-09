@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Settings</title>
+  <link rel="stylesheet" href="brand/tokens.css">
+  <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+  <div class="nebula" aria-hidden="true"></div>
+
+  <header class="appbar">
+    <a href="app://home" class="nav-back" aria-label="Back">‹</a>
+    <span class="shield"><span class="throb"></span>🛡️ Shield active</span>
+  </header>
+
+  <main>
+    <p class="sys">SYS::Preferences</p>
+    <h1>Banking that bends to you.</h1>
+    <p class="hype">Take total control with next-level settings, all in one beautiful place.</p>
+
+    <section class="group">
+      <h2>💳 Your card</h2>
+      <div class="tile">
+        <img src="brand/card-art.svg" alt="Fernway debit card" class="plastic-art" width="340" height="214">
+        <p class="pan-line">Debit card <span class="pan">•••• 4417</span></p>
+      </div>
+      <div class="tile">
+        <label class="setting-line">
+          <span>🧊 Freeze card</span>
+          <input type="checkbox" id="t-freeze" role="switch">
+        </label>
+        <p id="frozen-note" class="frozen-note" hidden>Card is frozen. Payments and cash withdrawals are blocked until you unfreeze it.</p>
+      </div>
+    </section>
+
+    <section class="group">
+      <h2>🔔 Notifications</h2>
+      <div class="tile">
+        <label class="setting-line"><span>Push: TXN_SETTLED events</span><input type="checkbox" id="t-txn" role="switch"></label>
+        <label class="setting-line"><span>Push: LOW_BAL threshold (5000)</span><input type="checkbox" id="t-lowbal" role="switch"></label>
+        <label class="setting-line"><span>Email: STMT_READY</span><input type="checkbox" id="t-stmt" role="switch"></label>
+      </div>
+    </section>
+
+    <section class="group">
+      <h2>🔐 Sign-in</h2>
+      <div class="tile">
+        <label class="setting-line"><span>Face ID</span><input type="checkbox" id="t-faceid" role="switch" disabled></label>
+        <p class="unavailable">Face ID unavailable: no face or fingerprint is set up on this phone.</p>
+      </div>
+      <p class="guard">Fernway will never call or text you to ask for your PIN, passcode or a one-time code.</p>
+    </section>
+
+    <div class="save-state" aria-live="polite">
+      <p id="saving" class="saving" hidden><span class="spinner" aria-hidden="true"></span>Writing delta to core ledger…</p>
+      <p id="save-error" class="save-error" hidden>PATCH /v4/prefs failed (HTTP 5xx). Retry queued.</p>
+    </div>
+  </main>
+
+  <footer>Rendered in a WKWebView bridge · Settings API v4 · flags: prefs_rewrite_q4</footer>
+
+  <script type="application/json" id="initial">{"txn": true, "lowBalance": true, "statement": false, "frozen": false}</script>
+  <script type="module" src="settings.js"></script>
+</body>
+</html>

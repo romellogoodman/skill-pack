@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 32" role="img" aria-label="Lanternhouse Tickets">
+  <rect width="168" height="32" rx="4" fill="#14213d"/>
+  <path d="M14 6h8l2 4v14l-2 2h-8l-2-2V10z" fill="#fca311"/>
+  <text x="32" y="21" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#ffffff">Lanternhouse</text>
+</svg>

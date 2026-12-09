@@ -1,0 +1,17 @@
+{
+  "seatLimit": 15,
+  "people": [
+    { "id": "u_1042", "name": "Hollis Varga", "email": "hollis.varga@brennanfreight.example", "role": "Site manager", "site": "Felixstowe", "state": "provisioned", "mfa": true, "lastSeen": "Today, 08:14" },
+    { "id": "u_1043", "name": "Priya Sandhu", "email": "priya.sandhu@brennanfreight.example", "role": "Supervisor", "site": "Felixstowe", "state": "provisioned", "mfa": true, "lastSeen": "Today, 07:52" },
+    { "id": "u_1051", "name": "Tomasz Wojcik", "email": "tomasz.wojcik@brennanfreight.example", "role": "Picker", "site": "Felixstowe", "state": "locked", "mfa": true, "lastSeen": "Mon 7 Dec" },
+    { "id": "u_1058", "name": "Delia Osei", "email": "delia.osei@brennanfreight.example", "role": "Supervisor", "site": "Daventry", "state": "provisioned", "mfa": false, "lastSeen": "Yesterday, 17:30" },
+    { "id": "u_1060", "name": "Rhys Pemberton", "email": "rhys.pemberton@brennanfreight.example", "role": "Picker", "site": "Daventry", "state": "provisioned", "mfa": true, "lastSeen": "Today, 06:01" },
+    { "id": "u_1061", "name": "Ines Caldeira", "email": "ines.caldeira@brennanfreight.example", "role": "Picker", "site": "Daventry", "state": "provisioned", "mfa": true, "lastSeen": "Today, 06:03" },
+    { "id": "u_1067", "name": "Femi Adeyemi", "email": "femi.adeyemi@brennanfreight.example", "role": "Driver", "site": "Daventry", "state": "invite_pending", "mfa": false, "lastSeen": "Never" },
+    { "id": "u_1070", "name": "Grace O'Donnell", "email": "grace.odonnell@brennanfreight.example", "role": "Finance", "site": "Head office", "state": "provisioned", "mfa": true, "lastSeen": "Fri 4 Dec" },
+    { "id": "u_1072", "name": "Callum Rees", "email": "callum.rees@brennanfreight.example", "role": "Driver", "site": "Felixstowe", "state": "provisioned", "mfa": false, "lastSeen": "Today, 05:40" },
+    { "id": "u_1075", "name": "Yusuf Demir", "email": "yusuf.demir@brennanfreight.example", "role": "Picker", "site": "Felixstowe", "state": "locked", "mfa": true, "lastSeen": "Thu 3 Dec" },
+    { "id": "u_1079", "name": "Anouk de Vries", "email": "anouk.devries@brennanfreight.example", "role": "Site manager", "site": "Daventry", "state": "provisioned", "mfa": true, "lastSeen": "Today, 08:40" },
+    { "id": "u_1080", "name": "Sol Marchetti", "email": "sol.marchetti@brennanfreight.example", "role": "Admin", "site": "Head office", "state": "provisioned", "mfa": true, "lastSeen": "Today, 09:02" }
+  ]
+}

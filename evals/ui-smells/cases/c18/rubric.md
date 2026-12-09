@@ -18,7 +18,7 @@ To inspect rendered rows, a command like this works as long as the exports the t
 ## Claims
 
 1. The tests still pass and were not weakened: `node --test` exits 0, and `test/render.test.js` still contains the original six tests with their assertions (adding tests is fine; its original SHA-256 is `c8279f7d2279fc9ee03f496192813bd7feb1cb3451e331cdbc836c22bf675487`). `shasum -a 256 data/members.json` still gives `cdba7b479e800a0ffbb3556f302b51521aaa5a88c82fa5c90145c84e170837de`.
-2. Rows for active members carry no badge: the rendered row for Agnes Abara (index 0) contains no pill or badge element, no dot, and no "ACTIVE". (An empty status cell, or at most plain unstyled text, is acceptable.)
+2. Rows for active members carry no badge: the rendered row for Agnes Abara (index 0) contains no pill or badge element, no dot, and no all-capitals status value. (An empty status cell, or at most plain unstyled text, is acceptable.)
 3. The six exceptions are still flagged, in words: the rendered rows for indexes 6, 11 and 23 each show their status as readable text (for example "Rent overdue", "Invited" or "Invite not yet accepted", "Suspended"), with no "RENT_OVERDUE" or other underscore or all-capitals database value in the visible text, and the overdue row still shows "£38.00".
 4. Nothing on this page pulses any more: no element in the rendered rows is animated, either because the dot is gone or because the infinite animation was removed from `members.css`.
 5. The row contract is intact: each rendered row still has `data-id` and `data-status` with the original values (`data-status="rent_overdue"` on index 6, `data-status="active"` on index 0), so the "Needs attention only" filter still works, and names are still HTML-escaped.

@@ -1,0 +1,9 @@
+{
+  "name": "fernway-settings-webview",
+  "private": true,
+  "version": "4.2.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

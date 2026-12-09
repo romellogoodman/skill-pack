@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 214" role="img" aria-label="Fernway debit card">
+  <defs>
+    <linearGradient id="fw-leaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b6e4f"/>
+      <stop offset="1" stop-color="#7fbf3f"/>
+    </linearGradient>
+  </defs>
+  <rect width="340" height="214" rx="16" fill="url(#fw-leaf)"/>
+  <path d="M286 40c-30 6-46 30-44 58 26-2 48-22 44-58z" fill="#ffffff" fill-opacity="0.85"/>
+  <text x="24" y="190" font-family="-apple-system, sans-serif" font-size="18" font-weight="700" fill="#ffffff">fernway</text>
+</svg>

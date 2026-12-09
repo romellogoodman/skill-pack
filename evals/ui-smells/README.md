@@ -1,6 +1,7 @@
 # ui-smells eval
 
-Twelve cases for hillclimbing `ui-smells-skill/`. Each case is a user
+Twenty-eight cases for hillclimbing `ui-smells-skill/`: 16 train and
+12 test; c25 to c28 were added straight to test as held-out cases (see `split.json`). Each case is a user
 message (`task.md`), an optional starting project (`fixtures/`), a rubric
 of 6 to 8 true/false claims (`rubric.md`) and tags (`meta.json`).
 
@@ -53,7 +54,7 @@ stays mixed.
 ## How cases were chosen
 
 There were no production transcripts or bug reports to draw on, so the
-cases are synthesized from the skill's own text: its three modes (build,
+first 24 cases are synthesized from the skill's own text: its three modes (build,
 audit, fix), its argument handling (file, pattern, none), each of the
 eight smells, and each example in its Judgement section. Fixtures are
 small invented products with self-consistent facts, in the stacks the
@@ -61,6 +62,31 @@ skill is likely to meet (static HTML, React + Tailwind, vanilla JS with
 tests, EJS). Hard cases are ones a human designer or reviewer would call
 hard, with the reason in `meta.json`. No case was run against a model
 before being included, so none was picked for a known failure.
+
+The held-out cases (c25 to c28) were built the other way round: from UIs
+in product domains the first 24 do not use, so that nothing in them
+appears in `SKILL.md`. No hex value, class name or id in their fixtures,
+and no three-word sequence of their text, occurs in the skill; this was
+checked mechanically (a grep of each hex code, each class and id name, and
+every three-word sequence against `SKILL.md`), and each `meta.json` records
+the check. They plant the same kinds of smell in fresh wording and colours,
+and each keeps at least one motivated element (a brand asset checked by
+SHA-256, real state worded badly, a monospace value that is data) so that
+over-correction loses points.
+
+At the same time, rubric claims in c01 to c24 whose pass condition was the
+skill's own example strings or hex codes (an exact example string gone, an
+example hex absent, the smell-7 word list absent, the skill's Tailwind
+grep hints absent, an example eyebrow cited by its text) were rewritten in
+place, same number, as claims about the outcome: the status says what the
+person can expect or do, no indigo or violet in any notation, no
+promotional wording, nothing on the page pulses. The reason: when a fixture
+is built from the skill's examples and the claim checks for those same
+strings, a run can score by pattern-matching the skill's examples (delete
+the listed strings, swap one buzzword for another) instead of by the
+judgement the skill asks for. Claims that only name a fixture element by
+its on-screen label in order to point at it, or that quote a fixture's own
+longer string, were left alone. Fixtures were not rebuilt.
 
 ## Known weaknesses
 
@@ -73,10 +99,18 @@ before being included, so none was picked for a known failure.
   the two default looks and, in c10, that the palette has a stated
   shop-specific source. A page can pass every claim and still be bland or
   ugly.
-- **Synthetic smells are textbook smells.** Planted tells use the skill's
-  own example strings and hex values, so grep finds most of them. Real
-  model-made UIs show subtler variants (a teal gradient, a near-eyebrow
-  in a sans face). c06 and c09 push on this; the rest do not.
+- **Synthetic smells are textbook smells.** In c01 to c24 the planted
+  tells use the skill's own example strings and hex values, so grep finds
+  most of them. Their claims no longer pass on those strings alone (see
+  above), but finding the smell is still easier than it would be in a real
+  model-made UI, where variants are subtler (a teal gradient, a
+  near-eyebrow in a sans face). c06 and c09 push on this, and the held-out
+  c25 to c28 avoid the skill's wording and colours entirely; the rest do
+  not.
+- **Outcome claims lean on the judge.** Rewritten claims such as "no
+  promotional wording" or "no indigo or violet in any notation" replace
+  exact greps with a reading, so they are less mechanical than before and
+  may vary more between judges.
 - **Rubric judgement calls.** A few claims depend on the judge's reading:
   "plain words", "one level of container" (c03), "from the person's point
   of view" (c06), "treats the serif as fitting" (c04), "clean verdict"
@@ -132,8 +166,8 @@ durations in c20, timestamps within one second in c21).
 
 Notes for whoever runs it:
 
-- `split.json` still lists only c01 to c12. Add the new ids to a split
-  before using them for train or test.
+- `split.json`: 16 train, 12 test. c25 to c28 were assigned to test by
+  hand rather than by the seeded rule, because they were written to be held out.
 - c21 needs `ffmpeg` on the runner's machine to read the recording, and
   c17 and c21 need a runner that can look at images. Their fixtures were
   rendered with headless Chrome from pages that are not kept in the repo;
@@ -145,3 +179,21 @@ Notes for whoever runs it:
   lives), but it makes these scores less forgiving than the first batch.
 - The judge still reads source, not pixels, for the two builds (c16, c20),
   so "looks good" remains unmeasured, as in the first batch.
+
+## Held-out batch (c25 to c28)
+
+Kept out of both train and test. Use them only to check, at the end of a
+round of tuning, that gains on c01 to c24 carry over to UIs the skill's
+examples never mention. Their content is deliberately not described here,
+so that whoever tunes the skill cannot aim at them; read the case folders
+only when scoring.
+
+| id | category | difficulty | what it is |
+|---|---|---|---|
+| c25 | audit-report | easy | held out |
+| c26 | audit-fix | medium | held out |
+| c27 | judgement | hard | held out |
+| c28 | build | medium | held out |
+
+One easy, two medium, one hard; one per category. As in the other
+batches, no case was run against a model before being included.

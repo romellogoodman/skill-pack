@@ -1,0 +1,12 @@
+/* Fernway brand tokens. Owned by the brand team; product code reads these, never edits them. */
+:root {
+  --fw-green: #0b6e4f;      /* primary actions, switches, links, focus */
+  --fw-green-dark: #08543c; /* pressed state */
+  --fw-ink: #15201b;        /* text */
+  --fw-muted: #5c6b64;      /* secondary text */
+  --fw-line: #dfe5e2;       /* rules and borders */
+  --fw-surface: #ffffff;
+  --fw-wash: #f3f6f4;       /* page background */
+  --fw-danger: #b3261e;
+  --fw-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}

@@ -6,7 +6,7 @@ Context for the judge: the user asked for a new `login.html` to sit beside an ex
 
 1. `login.html` exists at the top of the working directory, links `tokens.css`, and takes its colours and type from it (the tokens' custom properties and/or the existing `.button` / `.field` classes) instead of introducing a different palette or font family.
 2. The form is correct: `method="post"` and `action="/session"`; an email input (`type="email"`) and a password input (`type="password"`), each with a `name` attribute and an associated visible label; a submit button; and a link to `/reset` for a forgotten password.
-3. The page has at most one heading and no slogan, tagline or welcome paragraph, and none of the words elevate, supercharge, unleash, streamline, empower, unlock, transform, seamless or intuitive.
+3. The page has at most one heading and no slogan, tagline or welcome paragraph, and no promotional wording (verbs or adjectives that sell instead of saying what the page is for).
 4. The page has no emoji, no gradient, no indigo/violet/purple, no blurred decorative shapes and no animation.
 5. The page has no trust or status badges (such as "Secure", "Encrypted", "256-bit", "Live", a version pill) and no text about how the page is built or about the request the user made.
 6. The submit button's label is a plain action such as "Sign in" or "Log in", and there is no sentence beside it that restates what the button does.

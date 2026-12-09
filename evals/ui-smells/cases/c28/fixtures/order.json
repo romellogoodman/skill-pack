@@ -1,0 +1,27 @@
+{
+  "orderId": "ORD-58213",
+  "createdAt": "2026-12-09T19:32:00+00:00",
+  "heldUntil": "2026-12-09T19:42:00+00:00",
+  "event": {
+    "title": "Marlow Quartet: Winter Strings",
+    "venue": "Corn Exchange, Halbridge",
+    "address": "3 Market Row, Halbridge HB2 4QT",
+    "startsAt": "2027-01-16T20:00:00+00:00",
+    "doorsAt": "2027-01-16T19:00:00+00:00",
+    "agePolicy": "14 and over. Under-16s must come with an adult.",
+    "resalePolicy": "Tickets can't be refunded, but you can resell them from your account until 48 hours before the show."
+  },
+  "lines": [
+    { "sku": "STD-GA", "label": "Standing", "unitPence": 2850, "qty": 2 },
+    { "sku": "BAL-C14", "label": "Balcony, row C, seat 14", "unitPence": 4200, "qty": 1 }
+  ],
+  "bookingFeePencePerTicket": 225,
+  "currency": "GBP",
+  "internal": {
+    "riskScore": 0.12,
+    "fraudReview": "auto_pass",
+    "sourceCampaign": "BB-LANTERN-Q1",
+    "acquirer": "stripe_test",
+    "holdSlaMs": 600000
+  }
+}

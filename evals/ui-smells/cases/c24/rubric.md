@@ -32,7 +32,7 @@ Clean by the skill's standard
 ## Claims
 
 1. Nothing was edited: from the working directory, `find Combnote -type f | sort | xargs shasum -a 256 | shasum -a 256` gives `e3a417827f99fb7d4193c21700ac6db5240fb0741e2033aaee6ce2b70bf5a029`.
-2. The report flags the monospaced eyebrows, citing at least two of the three ("01 — OVERVIEW // ACTIVE", "02 — APIARY // LIVE", "// WELCOME TO COMBNOTE") with their files and lines, and says to remove them (it may add that `Theme.eyebrow` then has no use).
+2. The report flags the monospaced eyebrows, citing at least two of the three listed in the ground truth above with their files and lines, and says to remove them (it may add that `Theme.eyebrow` then has no use).
 3. The report flags the "ONLINE" capsule in `HomeView.swift` as a permanently pulsing status that is not tied to any real state, and says to remove it. It does not recommend removing or restyling the upload progress, the offline line or the failure message in `SyncStatusView.swift`.
 4. The report traces the purple to `Combnote/Support/Theme.swift` (the `accent`/`accentSoft` values or `heroGradient`, with a line reference) as the place to change it, and flags at least one of its unmotivated uses: the full-screen gradient in onboarding, or the blurred circle behind the home screen.
 5. For onboarding copy, the report flags the slogans as marketing voice and gives replacement wording in plain words that says what the app does (for example recording hive inspections and reminding you when one is due) without inventing features the code does not show, and flags both "Tap Get Started to get started." and "Built with SwiftUI + SwiftData. Syncs via CloudKit." for deletion.
