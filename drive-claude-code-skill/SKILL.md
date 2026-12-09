@@ -152,9 +152,6 @@ It exits 0 when the pane settles and 1 when it gives up, saying so; on a
 give-up, read the pane before doing anything. Run it in the background (or
 with Monitor) when your harness blocks foreground sleeps.
 
-A model that is still thinking can pause for longer than one interval, so
-confirm a "settled" screen is actually a prompt before you act on it.
-
 **Read the pane.**
 ```bash
 tmux capture-pane -t "$S" -p -S -40 | grep -v '^\s*$' | tail -25
@@ -177,8 +174,8 @@ You are the only safety check on the inner session: read every prompt, and
 never approve in bulk.
 
 **Retry transient failures once.** If the session says the API connection
-dropped, check what it already wrote, then tell it where to resume ("the doc
-is written; continue from Step 6"). If your own approval keystroke is blocked
+dropped, check what it already wrote, then tell it what is already done and
+where to pick up. If your own approval keystroke is blocked
 as a transient error, read the pane and retry it once.
 
 ## Play the user well
