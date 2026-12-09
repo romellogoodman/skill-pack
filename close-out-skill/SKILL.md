@@ -33,15 +33,9 @@ committing it anyway, and never `git stash` or discard it.
      identifies *it*: its background task (TaskStop), its PID, or the port
      it listens on (`lsof -ti tcp:<port> -sTCP:LISTEN`). Never kill by name
      or pattern (`pkill -f "next dev"`, `killall node`): that also stops
-     other projects' servers, including orcc's shared one.
-   - **orcc:** if this session used orcc (it ran `orcc serve` or
-     `orcc listen`), first stop its listener (TaskStop the `orcc listen`
-     monitor), since a running listener marks the
-     project live again within seconds. Then run
-     `~/code/orcc/bin/orcc disconnect` instead of stopping orcc's server. It
-     stops the server only when no other project's session is still
-     connected, and prints what it did. Never kill orcc's server
-     (port 4747) yourself.
+     other projects' servers, including shared ones. When a tool the
+     session used documents its own disconnect or shutdown command, use
+     that rather than stopping its server.
    - Run the project's checks, if it defines any: scripts named `typecheck`,
      `lint`, `test`, `build`, `smoke` in `package.json`, a `Makefile`,
      `pyproject.toml`, or whatever CLAUDE.md names. Run what exists; do not
