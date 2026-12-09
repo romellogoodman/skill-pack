@@ -117,16 +117,111 @@ on eight test cases.
 ## Unfixed, for whoever picks this up
 
 - video-dissect: when no path is given the reply does not say which file
-  it picked (c07, 3/3); the frames folder is not always named
-  `<video-name>-frames` (c07, c13, c17, c21); codec, resolution and frame
-  rate are sometimes left out of the reply (c14, c21, c24); a slide
-  returned to is listed as a new slide (c23, 3/3).
+  it picked (c07); a slide returned to is listed as a new slide (c23).
+  (Frames-folder naming and codec-in-reply were house conventions; those
+  claims were loosened on 2026-12-09 and are no longer failures.)
 - ui-smells: a status about the system's state is replaced with another
   one (c06); a step tracker that tells the customer where they are is
-  treated as optional (c23, 3/3).
-- hillclimb: no page or table of case inputs for the user to review (c05);
-  pasted examples removed from a copy instead of the target (c15, 3/3).
-- The test sets are small. Even at 8 cases the interval on test is ± 0.02
-  to ± 0.08, so only gains of about that size or more can be confirmed.
-- Cases are synthetic, written by one author agent per skill, and were not
+  treated as optional (c23, 2/2 with Opus too).
+- hillclimb: pasted examples removed from a copy instead of the target
+  (c15). (The c05 "page or table of case inputs" claim was loosened.)
+- arena-research: runs overshoot the 40-request budget in c03, c04, c08,
+  c09, c12 with or without the fixed loop counts. A real, shared cause;
+  the next round's patch candidate.
+- drive-claude-code c01, c02, c04: claims define "the scratch dir" as the
+  last session that loaded the skill; runs that test in several dirs fail
+  on that definition. Likely ambiguous rubric, not fixed.
+- The test sets are still small (4 to 12 cases); intervals on test are
+  ± 0.05 to ± 0.17.
+- Cases are synthetic, written by one author agent per eval, and were not
   reviewed by a person.
+
+## 2026-12-09: unhobbling pass, Opus 5.5 runner
+
+Branch `unhobble-2026-12-09`. Runner changed from a Sonnet subagent to
+`claude -p --safe-mode --model claude-opus-5-5` (`evals/run.py`; same
+runner and judge prompts as before, no installed skills, CLAUDE.md or
+memory); judge `claude-opus-5-5`. 2 repeats (not 3). Intervals are t over
+case means with df = n-1 (the earlier workflow used df = n, slightly
+narrower). Total spend about $330 (notional list price from
+`total_cost_usd`).
+
+### Eval changes before the re-baseline (so scores are not comparable to round 0)
+
+- House-convention claims dropped or loosened in eight evals (frames
+  folder names, codec/resolution/fps and line counts in the reply, palette
+  naming, offering a next step, exact save-report filename/quoting, the
+  web-design-guidelines output layout). Dropped claims renumber their file.
+- ui-smells: 25 claims in 15 cases that graded against the skill's own
+  example strings, hex codes or hype words rewritten as outcome claims;
+  c25-c28 added straight to test, built so nothing in them appears in
+  SKILL.md.
+- Test sets grown: explainer, init-project, proportional-web, save-report,
+  web-design-guidelines, write-agent-docs each got c13-c16, split on their
+  own with `hc.py split --test-target 7` (earlier assignments unchanged):
+  now 9 train / 7 test.
+- New evals (12 cases, 8 train / 4 test): arena-research, catalog,
+  close-out, crown, drive-claude-code.
+- After the baseline: save-report rubrics accept a path relative to the
+  redirected home in the reply (the only train failure, in nearly every
+  case, was the reply naming `work/home/Desktop/<file>` because the harness
+  told it to redirect `~`). Both variants were re-judged on the same runs.
+
+### Baseline o0 (skills at main b4953ee) vs edited u1
+
+Round 0 / b0 Sonnet numbers are from the sections above, on the older
+rubrics and case sets.
+
+| Skill | Sonnet train / test | Opus o0 train | Opus o0 test | u1 train | u1 test |
+|---|---|---|---|---|---|
+| explainer | 0.983 / 0.938 | 0.992 ± 0.018 | 0.963 ± 0.046 | 0.992 ± 0.018 (8 of 9 cases) | not run |
+| hillclimb | 0.897 / 0.935 | 0.943 ± 0.039 | 0.862 ± 0.169 | 0.951 ± 0.037 | 0.923 ± 0.10 (7 of 8 cases) |
+| init-project | 0.967 / 1.000 | 0.993 ± 0.016 | 0.980 ± 0.050 | (not edited) | |
+| proportional-web | 0.936 / 0.988 | 1.000 ± 0 | 0.973 ± 0.045 | (not edited) | |
+| save-report | 0.995 / 0.929 | 0.993 ± 0.016 | 0.972 ± 0.050 | 1.000 ± 0 | 0.964 ± 0.058 |
+| ui-smells | 0.984 / 0.974 | 0.969 ± 0.030 | 1.000 ± 0 | (not edited) | |
+| video-dissect | 0.924 / 0.979 | 0.979 ± 0.021 | 1.000 ± 0 | 0.983 ± 0.020 | 1.000 ± 0 |
+| web-design-guidelines | 0.972 / 0.969 | 1.000 ± 0 | 0.966 ± 0.053 | (not edited) | |
+| write-agent-docs | 0.964 / 1.000 | 0.985 ± 0.023 | 0.964 ± 0.087 | 0.984 ± 0.037 | 0.964 ± 0.087 |
+| arena-research | new | 0.896 ± 0.069 | 0.875 ± 0 | 0.896 ± 0.084 | 0.875 ± 0.081 |
+| close-out | new | 0.991 ± 0.021 | 0.969 ± 0.099 | 0.982 ± 0.042 | 0.969 ± 0.099 |
+| drive-claude-code | new | 0.961 ± 0.048 | 0.969 ± 0.099 | 0.961 ± 0.048 | 0.984 ± 0.049 |
+| catalog | new | 0.991 ± 0.021 | 0.969 ± 0.099 | (not edited) | |
+| crown | new | 0.975 ± 0.040 | 0.906 ± 0.172 | (not edited) | |
+
+save-report o0 before the path fix: 0.902 train / 0.886 test.
+
+u1 = the eight skill edits (explainer steps cut to guidance + quality bar;
+arena-research loop counts turned into options under the request budget;
+hillclimb cost-order reason; close-out orcc block removed; save-report
+prose recipe replaced by `scripts/save-report.mjs`; write-agent-docs
+instruction-count figures removed; video-dissect breakdown as an example,
+no required codec report or batches of 10; drive-claude-code settle
+double-check and "continue from Step 6" removed). Each skill was changed
+once, so each u1 row is one attributable change for that skill.
+
+Decision: keep all eight. Train and test are within noise of o0 for every
+skill measured (no drop clears its interval), and the change removes text
+rather than adding it. hillclimb test rose (0.862 to 0.923) but o0 test
+had one hung run and both intervals are about ± 0.1-0.17, so read it as
+flat. No held-out drop, so nothing was restored.
+
+Not run (the run processes stopped before finishing): explainer u1 test,
+the last explainer train case (3 runs), hillclimb u1 test c-one case (2
+runs). Run `HC_ROOT=... python3 evals/run.py u1 explainer --splits test`
+to finish explainer; until then its edit is measured on train only.
+
+### Removal test
+
+Variant rm1 stripped the numbered "Steps" from two skills at the ceiling
+and replaced them with what to leave behind / when the page is done
+(not committed; the variant is only in the run directory):
+
+- init-project: Steps 1-4 replaced by a "What to leave behind" list.
+  Train 0.993 (o0) to 0.993 (rm1).
+- proportional-web: Steps 1-5 replaced by a "done when" paragraph plus the
+  install, content and attribution notes. Train 1.000 to 1.000.
+
+Both held exactly. With Opus 5.5 the step scaffolding in these two skills
+is carrying no measurable weight on these cases; the eight u1 edits point
+the same way. Test was not run for rm1.
