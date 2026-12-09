@@ -13,7 +13,7 @@ Write or update CLAUDE.md (and any supporting agent-facing docs) for the current
 Summarized from the post (published 2025-11-25, last checked 2026-09-22). This summary is the working copy — no fetch needed. If the user asks for the latest guidance, fetch the post and note anything that changed.
 
 - Cover WHAT (stack, structure, a map of the codebase), WHY (what the project is for), HOW (tooling and how to verify a change — tests, typecheck, build).
-- Keep `CLAUDE.md` short: under 300 lines, under 60 when you can. Frontier models follow ~150–200 instructions reliably and the harness already spends ~50; every added line dilutes the rest.
+- Keep `CLAUDE.md` short: under 300 lines, under 60 when you can, because every line costs attention on every task.
 - Every line must apply to every task. Task-specific guidance goes in `agent_docs/<topic>.md`, listed in `CLAUDE.md` with a one-line description so the agent decides what to read (progressive disclosure).
 - Prefer pointers to copies: `file:line` references over pasted snippets, which go stale.
 - No style rules (indent width, quote style, trailing commas) — that's a linter's or a hook's job.
