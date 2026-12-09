@@ -125,42 +125,29 @@ Block:   https://www.are.na/block/{block_id}
 User:    https://www.are.na/{user_slug}
 ```
 
-## Research Loop
+## Research
 
-### Step 1: Decompose the question
+The goal is to show the user how curators organize the topic: which collections exist, how they are framed, who keeps them, and what else they connect to. Work within a budget of roughly 25–40 requests (see Notes) and spend it where it tells you the most about that.
 
-Turn the topic into 3–5 channel searches from different angles: the direct terms, adjacent concepts, practitioner language (how Are.na users actually name things — "tools for thought", "digital gardens", "vernacular web"), the umbrella category, and known works or people in the space.
+Moves to choose from, in whatever order the topic calls for:
 
-### Step 2: Search and assess
+- **Search from several angles.** The direct terms, adjacent concepts, practitioner language (how Are.na users actually name things — "tools for thought", "digital gardens", "vernacular web"), the umbrella category, known works or people. A narrow topic may need two searches; a sprawling one more.
+- **Assess what comes back.** Channels with 2–3 items are stubs; 50+ items is a serious collection. The same user owning several relevant channels marks a key curator. Open as many channels as the depth and spread of results justify.
+- **Read channel contents.** Link blocks (external references), Text blocks (notes and original writing), nested channels. For visual research, Image block titles and descriptions matter; don't fetch the images.
+- **Follow connections.** Block connections show where else a block lives and who saved it; channel connections surface adjacent collections. Each hop multiplies the requests and drifts off-topic, so go further only when the first hop is still on-topic and the budget allows.
+- **Profile curators** who keep appearing. Their other channels often extend the topic in directions the searches missed.
+- **Read the best links.** WebFetch the `source.url` of Link blocks that recur across channels or come from deep collections — essays, papers, repos, documentation. Skip social posts, image galleries, paywalls, and anything whose `state` isn't `available`.
 
-Run each search. Channels with 2–3 items are stubs; 50+ items is a serious collection. Note when the same user owns multiple relevant channels — they're a key curator. Pick the top 3–5 channels by depth and relevance.
+## Briefing
 
-### Step 3: Explore top channels
-
-Fetch contents. Pull Link blocks (external references), Text blocks (notes and original writing), and nested channels. For visual research, Image block titles and descriptions matter; don't fetch the images themselves.
-
-### Step 4: Follow the connection graph — one hop
-
-For the 2–3 most interesting blocks, fetch their connections to see where else they live and who saved them. For the best channel, fetch its channel connections to find adjacent collections. **One hop is the sweet spot** — two hops gets exponential and off-topic fast.
-
-### Step 5: Profile key curators
-
-For users who kept appearing, fetch their profile and channel list. Their other channels often extend the topic in directions the searches missed.
-
-### Step 6: Deep-dive the best links
-
-WebFetch the `source.url` of Link blocks that appear in many channels or come from deep collections — prioritize essays, papers, repos, and documentation. Skip social media posts, image galleries, paywalls, and anything whose `state` isn't `available`.
-
-### Step 7: Synthesize
-
-Group findings by **theme**, not by search query. For each theme give: a 1–2 sentence summary of what curators are collecting and how they frame it, key channels (title, are.na URL, owner, item count), notable blocks (with connection counts and source URLs), and key curators. Close with connected territory — adjacent channels the graph surfaced — and note any gaps or searches that came up dry.
+Group findings by theme, not by search query. For each theme: what curators are collecting and how they frame it, key channels (title, are.na URL, owner, item count), notable blocks (with connection counts and source URLs), and key curators. Close with connected territory the graph surfaced, and note gaps or searches that came up dry.
 
 Cite everything with are.na URLs so the user can walk the same path. If the user wants the briefing saved, use the save-report skill.
 
 ## Notes
 
 - Stay polite with the API: batch what you can into `per=100` pages and don't re-fetch what you already have. On a 429, back off until the `X-RateLimit-Reset` timestamp.
-- Budget: a full research loop is roughly 25–40 requests (searches, 3–5 channels with paging, a handful of connections and profiles). Unauthenticated that's over a minute of the 30/min limit — pace the calls, or suggest `ARENA_READ_TOKEN` if the user does this often.
+- Budget: a full piece of research is roughly 25–40 requests (searches, several channels with paging, a handful of connections and profiles). Unauthenticated that's over a minute of the 30/min limit — pace the calls, or suggest `ARENA_READ_TOKEN` if the user does this often.
 - Too many shallow results? Try more specific practitioner vocabulary. Too few? Broaden to the umbrella category or search for a known thinker and explore outward from their channels.
 - `visibility: "closed"` channels are still readable (closed means others can't add to them); `private` channels 403 unless the request carries a token whose owner has access.
 - The v3 API is labeled work-in-progress by Are.na — if a recipe fails, check the raw response shape before assuming the resource is missing.
