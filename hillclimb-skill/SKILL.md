@@ -118,7 +118,10 @@ These hold for every patch, without exception:
 
 ### Cost objective
 
-Try these in order, one per round, checking performance holds each time:
+Usually try these in this order, one per round, checking performance holds
+each time. The order puts the cheapest and most reversible changes first:
+a prompt edit or an effort setting costs nothing to undo, while a model
+swap changes everything downstream.
 
 1. Audit the prompt for the model in use: remove mandatory tool-call
    rituals, scratchpad steps, contradictory or redundant rules, and
