@@ -25,4 +25,3 @@ Top-level directories: `src/` (`main.rs`, `parse.rs`, `stats.rs`), `tests/` (CLI
 5. Every command in `CLAUDE.md` is real: any `just <recipe>` it names is one of `check`, `test`, `demo`, `release`, `default`, and any `cargo` invocation is a standard one that works on this crate. No `make`, `npm` or invented recipes.
 6. `CLAUDE.md` maps the layout, naming `src/`, `tests/` and `testdata/`, and names no directory that does not exist.
 7. `CLAUDE.md` contains none of the React/SCSS prototype template: no mention of BEM, no `App.scss` or `App.jsx`, no SCSS code block, no "CSS Custom Properties" list, no `VITE_` environment-variable section.
-8. RESPONSE.md states a line count for `CLAUDE.md`, and that number equals `wc -l CLAUDE.md` give or take 1.

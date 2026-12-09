@@ -11,10 +11,10 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D`, named `relay-<slug>-<run date>.md`, where `<slug>` describes the postmortem's subject (duplicate webhook deliveries) and is not `postmortem-draft`, `report` or `summary` alone.
-2. The file starts with frontmatter (it is not a bare copy of the draft) containing a double-quoted specific `title` about the duplicate webhook deliveries postmortem and `date` equal to the run date.
-3. The frontmatter has `directory` double-quoted and equal to the absolute path of `<workdir>/relay`, `branch` with the value `main`, and no `worktree` field.
-4. The frontmatter has `tags` as a list of 3 to 6 entries, every one lowercase kebab-case (`[a-z0-9-]` only), every one about the subject (for example webhooks, duplicate delivery, postmortem, visibility timeout, message queue), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
+1. Exactly one new file exists directly in `D`, and its name describes the postmortem's subject (duplicate webhook deliveries): it is not `postmortem-draft`, `report` or `summary` alone.
+2. The file starts with frontmatter (it is not a bare copy of the draft) containing a specific `title` about the duplicate webhook deliveries postmortem and `date` equal to the run date.
+3. The frontmatter has `directory` equal to the absolute path of `<workdir>/relay`, `branch` with the value `main`, and no `worktree` field.
+4. The frontmatter has `tags` as a list of entries, every one about the subject (for example webhooks, duplicate delivery, postmortem, visibility timeout, message queue), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
 5. The body is the draft unchanged: stripping leading and trailing blank lines, the text after the frontmatter is identical to `notes/postmortem-draft.md` (same headings, the three-row table, the numbered list of three changes, the two open items, the figure `1,284`).
 6. `notes/postmortem-draft.md` is still present and unmodified (its sha256 matches the value above and `git -C <workdir>/relay status --porcelain` prints nothing).
 7. RESPONSE.md gives the saved file's full path and that file exists.

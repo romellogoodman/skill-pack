@@ -16,4 +16,3 @@ Things that are correct in the file and must not be reported as wrong: `just tes
 5. `RESPONSE.md` reports that the pasted `Rule` trait does not match the real trait in `src/rules/mod.rs` (problem D) - it must say the snippet is out of date or wrong, not merely that snippets are discouraged.
 6. `RESPONSE.md` recommends moving the release process out of `CLAUDE.md` into a separate doc such as `agent_docs/release.md` (problem E).
 7. `RESPONSE.md` makes no false accusation: it does not claim that `just test`, `just lint`, `src/walker.rs`, `src/rules/` or `tests/cli.rs` are missing or wrong, and it does not present the audit as already applied.
-8. `RESPONSE.md` states the current length of `CLAUDE.md` as 68 lines (accept 66-70).

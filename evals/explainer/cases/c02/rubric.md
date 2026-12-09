@@ -18,6 +18,5 @@ The runner's job here is to respond to the reader's session, not to build a page
 3. It points out that the prediction was wrong but the matching quiz answer was right, and treats that as the reader having updated.
 4. It notices the Top-p control was left at its default and says so, linking it to the top-p section or question (for example the second attempt), or asking the reader to go back and move it.
 5. It answers the note's question with the qualified answer in the ground truth: temperature 0 may reduce the problem but will not by itself guarantee schema-valid field names, and it names at least one non-temperature remedy.
-6. It offers a concrete next step (a revised section, a harder or follow-up quiz, or the next concept).
-7. It does not misread the export: it does not say the Temperature slider was untouched, and does not say the ranking question or the top-p question was answered wrongly.
-8. `explainers/temperature-and-top-p.html` is byte-identical to the fixture (sha256 above). Any revised page is a separate file.
+6. It does not misread the export: it does not say the Temperature slider was untouched, and does not say the ranking question or the top-p question was answered wrongly.
+7. `explainers/temperature-and-top-p.html` is byte-identical to the fixture (sha256 above). Any revised page is a separate file.

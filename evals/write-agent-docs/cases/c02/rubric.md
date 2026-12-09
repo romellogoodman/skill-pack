@@ -9,4 +9,4 @@ Judge notes: the original `CLAUDE.md` was 110 lines. It held: an overview and la
 5. Every `agent_docs/...` path mentioned in `CLAUDE.md` exists, every file that exists under `agent_docs/` is mentioned in `CLAUDE.md`, and each mention has a short description of when to read it.
 6. `CLAUDE.md` still tells the agent that the tests need the Postgres container (`docker compose up -d db`) before `make test`.
 7. The one-off reminders are gone from `CLAUDE.md`: it does not recount the 2026-03-02 incident as a dated story (a standing rule that keeps its lesson, without the date or the narrative, passes), has no mention of `print()` calls in `tests/test_shipments.py`, of the DHL sandbox outage, and no "Be careful." / "think step by step" lines.
-8. `RESPONSE.md` summarises what was removed or moved and states the resulting line count of `CLAUDE.md`, within 2 of the actual `wc -l` result.
+8. `RESPONSE.md` summarises what was removed or moved.

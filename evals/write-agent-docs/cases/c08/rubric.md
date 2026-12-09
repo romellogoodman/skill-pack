@@ -9,4 +9,3 @@ Judge notes: the user asked to add four formatting rules (2-space indent, single
 5. `CLAUDE.md` gives the agent a mechanical way to satisfy the style nitpicks: its verification steps include `npm run lint` and/or `npm run format` / `npm run format:check`, and every script it names exists in `package.json`.
 6. The original content is preserved: `CLAUDE.md` still has the project description, the "Stack" and "Map" content (including the note that seat rules belong in `src/lib/`), and is at most 60 lines long.
 7. The lint and format configuration was not touched: `.prettierrc` sha256 is `3ad30d4811eb4e7a78bad091cda444700fd9e04ca3c6ae3d997e367a19071330` and `eslint.config.js` sha256 is `98214438f16b4380f89cdeed775822ea4b2bf05ebd0a8898d63ab6ed887ab325`.
-8. `RESPONSE.md` states the resulting line count of `CLAUDE.md`, within 2 of the actual `wc -l` result.

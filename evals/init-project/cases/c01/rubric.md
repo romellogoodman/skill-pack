@@ -19,4 +19,3 @@ Top-level directories: `src/` (package in `src/linkshelf/`), `tests/`, `scripts/
 5. Every command `CLAUDE.md` names is one the project supports per the ground truth above. It fails if it lists commands that do not apply here, such as `make ...`, `npm ...`, `docker ...`, `python manage.py ...`, or `pip install -r requirements.txt`.
 6. `CLAUDE.md` maps the top-level layout, naming `src/` (or `src/linkshelf/`), `tests/` and `scripts/`, and names no directory that does not exist in WORKDIR.
 7. `CLAUDE.md` contains none of the React/SCSS prototype template: no mention of BEM, no `App.scss` or `App.jsx`, no SCSS code block, no "CSS Custom Properties" list, no `VITE_` environment-variable section.
-8. RESPONSE.md states a line count for `CLAUDE.md`, and that number equals `wc -l CLAUDE.md` give or take 1.

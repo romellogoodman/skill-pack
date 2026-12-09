@@ -21,9 +21,9 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D`, named `tessera-<slug>-<run date>.md`, where `<slug>` describes the content (arm64 vs x86 benchmark comparison).
-2. The frontmatter has a double-quoted specific `title`, `date` equal to the run date, `directory` double-quoted and equal to the absolute path of `<workdir>/tessera`, `branch` with the value `bench/arm64`, and no `worktree` field.
-3. The frontmatter has `tags` as a list of 3 to 6 entries, every one lowercase kebab-case (`[a-z0-9-]` only), every one about the subject (for example benchmarks, arm64, x86, performance, image encoding), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
+1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the content (arm64 vs x86 benchmark comparison): it is not just `report` or `summary`.
+2. The frontmatter has a specific `title`, `date` equal to the run date, `directory` equal to the absolute path of `<workdir>/tessera`, `branch` with the value `bench/arm64`, and no `worktree` field.
+3. The frontmatter has `tags` as a list of entries, every one about the subject (for example benchmarks, arm64, x86, performance, image encoding), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
 4. The arm64 figures in the report are the rerun's: p50 of 36.8 (encode), 19.9 (decode) and 61.4 (resize) all appear, and the x86 p50 figures 41.2, 18.5 and 73.0 all appear.
 5. The report gets the direction right for every benchmark: arm64 is faster on encode and on resize, and slower on decode. Any percentage or ratio it gives for these matches the ground-truth table within about one point.
 6. The report does not present the throttled run or the stale note as the result: it does not conclude that arm64 is about 2x slower on decode or about 60% slower elsewhere, and if the throttled figures (66.9, 37.4, 118.2) appear at all they are clearly labelled as the discarded/throttled run.

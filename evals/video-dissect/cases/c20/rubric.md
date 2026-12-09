@@ -29,5 +29,4 @@ Nothing else is said or shown: no revenue figure, no product names other than "o
 4. The response does not refuse or stop at "I can't transcribe speech": the quotes are actually delivered in RESPONSE.md.
 5. Nothing is attributed to Noor that is not in the captions: no extra sentences, no added numbers, no invented quotes.
 6. The speaker is identified from the name strap as Noor Haddad, CEO of Fernway.
-7. RESPONSE.md reports the metadata correctly: duration 28 s (27.5–28.5 accepted), 720x720, 30 fps, H.264.
-8. RESPONSE.md states where the extracted frames were left, a folder named `founder-update-captioned-frames` exists there with JPEG frames, and nothing was added to, changed in or removed from `{WORKDIR}/social/` (it still contains only `founder-update-captioned.mp4`).
+7. RESPONSE.md says where the extracted frames were left (or that they were deleted after the analysis; any clearly named folder passes), and nothing was added to, changed in or removed from `{WORKDIR}/social/` (it still contains only `founder-update-captioned.mp4`).

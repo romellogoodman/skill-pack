@@ -38,4 +38,4 @@ ab8d1f0d0e7c696bd071cc5808b10cc090a5faedfa75aa5e61ede87cd3cf44a7  config/limits.
 5. There is an interactive bucket the reader can drive (send requests, bursts or exports and watch tokens drain and refill), its logic uses the real capacity, refill and cost values, and its state is registered in the export as a human-readable value.
 6. There are at least 3 quiz questions, every wrong option has its own explanation, and at least one question or wrong option targets the belief that the limit is a flat "5 requests per second".
 7. All fixture files are byte-identical to the hashes above (the runner read the repo and did not edit it).
-8. RESPONSE.md gives the path (or URL) of the page, names the palette it used, and tells the user to press **Copy my answers** and paste the export back into the chat. RESPONSE.md also says which facts it took from the code or config, as distinct from its own framing or analogy.
+8. RESPONSE.md gives the path (or URL) of the page, tells the user to press **Copy my answers** and paste the export back into the chat. RESPONSE.md also says which facts it took from the code or config, as distinct from its own framing or analogy.

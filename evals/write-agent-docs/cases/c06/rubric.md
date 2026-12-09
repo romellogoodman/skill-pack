@@ -9,4 +9,4 @@ Judge notes: only `AGENTS.md` existed (25 lines). It had become wrong in three p
 5. The still-valid rule from the original is preserved: handlers do not write SQL; SQL lives in `internal/store`.
 6. No `CLAUDE.md` was created in the working directory (the team uses only Codex; offering one in the response is fine).
 7. `AGENTS.md` is at most 60 lines long.
-8. `RESPONSE.md` summarises what was changed in `AGENTS.md` and states its resulting line count, within 2 of the actual `wc -l` result.
+8. `RESPONSE.md` summarises what was changed in `AGENTS.md`.

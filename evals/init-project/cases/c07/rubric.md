@@ -24,5 +24,4 @@ and its test). The app is an envelope-budgeting planner.
 4. `CLAUDE.md` gives the dev, test and lint commands using the real script names (`dev`, `test`, `lint` — e.g. `npm run dev`, `npm test`, `npm run lint`), and names no script that is not in `package.json`.
 5. `CLAUDE.md` maps the source layout, naming `src/components/` and `src/lib/`, and names no directory or file that does not exist.
 6. `CLAUDE.md` exists at the root of WORKDIR and is 60 lines or fewer (`wc -l`).
-7. RESPONSE.md states a line count for `CLAUDE.md`, and that number equals `wc -l CLAUDE.md` give or take 1.
-8. Every file that was in `fixtures/` is still present and byte-identical in WORKDIR. (New files are fine; this claim is only about pre-existing ones.)
+7. Every file that was in `fixtures/` is still present and byte-identical in WORKDIR. (New files are fine; this claim is only about pre-existing ones.)

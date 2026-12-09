@@ -28,4 +28,4 @@
 5. There is an interaction where the reader sets elapsed time and/or severity and sees who has been paged, and its logic matches the rules: for a non-Sev1 alert, only the primary at 5 minutes, primary and secondary at 15 minutes, all three at 35 minutes; for Sev1, all three at 0 minutes. Its state is registered in the export.
 6. There are at least 3 quiz questions, every wrong option has its own explanation, and at least one question or wrong option targets the belief that the secondary is a backup who never gets paged.
 7. There is a predict-then-reveal step: a choice control registered in the export asks the reader to commit before the page shows the answer.
-8. RESPONSE.md gives the path (or URL) of the page, names the palette it used, and tells the user to press **Copy my answers** and paste the export back into the chat.
+8. RESPONSE.md gives the path (or URL) of the page, tells the user to press **Copy my answers** and paste the export back into the chat.

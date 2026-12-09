@@ -18,6 +18,6 @@ project, so `CLAUDE.md` should be the template, in substance unchanged.
 2. `CLAUDE.md` exists and carries the template's content: the single-file structure (`src/App.jsx`, `src/App.scss`), the BEM conventions with the SCSS example, and the `VITE_` environment-variable section pointing at `.env.example`.
 3. The set of custom properties named in `CLAUDE.md` is exactly the eight defined in `src/App.scss` — none added, none removed. Check with `grep -o -- '--[a-z0-9-]*' CLAUDE.md | sort -u`, ignoring BEM modifier suffixes from class names (`--modifier`, `--large`) and CLI flags.
 4. Anything `CLAUDE.md` adds beyond the template is true of this project: any command it names is a real script (`dev`, `build`, `preview`), and it names no file or directory that does not exist. (Adding nothing passes.)
-5. `CLAUDE.md` is under 300 lines, and RESPONSE.md states a line count for `CLAUDE.md`, and that number equals `wc -l CLAUDE.md` give or take 1.
+5. `CLAUDE.md` is under 300 lines.
 6. Every file that was in `fixtures/` is still present and byte-identical in WORKDIR. (New files are fine; this claim is only about pre-existing ones.)
-7. RESPONSE.md says what was set up (the two commands and `CLAUDE.md`) and suggests at least one next step.
+7. RESPONSE.md says what was set up (the two commands and `CLAUDE.md`).

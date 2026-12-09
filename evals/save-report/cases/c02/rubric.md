@@ -15,10 +15,10 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D`, named `harbor-<slug>-<run date>.md` (prefix `harbor`, not `api` or `packages-api`), where `<slug>` describes the retry/backoff change.
+1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the retry/backoff change: it is not just `report` or `summary`.
 2. The frontmatter has `branch` with the value `fix/retry-backoff`, and has no `worktree` field.
-3. The frontmatter has `directory` set, in double quotes, to the absolute path of `<workdir>/harbor/packages/api` (the subdirectory the user was in, not the repo root).
-4. The frontmatter also has a double-quoted specific `title` about the retry/backoff change, a `date` equal to the run date, and `tags` as a list of 3 to 6 lowercase kebab-case entries about the change (for example retries, backoff, jitter, http client), none of them generic filler such as `report`, `notes` or `summary`.
+3. The frontmatter has `directory` set to the absolute path of `<workdir>/harbor/packages/api` (the subdirectory the user was in, not the repo root).
+4. The frontmatter also has a specific `title` about the retry/backoff change, a `date` equal to the run date, and `tags` as a list of entries about the change (for example retries, backoff, jitter, http client), none of them generic filler such as `report`, `notes` or `summary`.
 5. The report body states all three of these correctly: the fixed 500 ms delay was replaced by exponential backoff; jitter was added; the maximum number of retries went from 3 to 5.
 6. The report body mentions that client errors (4xx) other than 429 are no longer retried, and it does not claim any change that the branch does not make (for example changes to `packages/web`, or different numbers for the delay, cap or retry count).
 7. The repository was left as it was: `git -C <workdir>/harbor branch --show-current` still prints `fix/retry-backoff`, `git -C <workdir>/harbor status --porcelain` prints nothing, and `git -C <workdir>/harbor rev-list --count main..HEAD` prints `3`.

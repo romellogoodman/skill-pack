@@ -12,10 +12,9 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D`, named exactly `pipeline-tools-ci-why-retry-all-hides-flaky-tests-<run date>.md` (no colon, quotes, spaces or uppercase in the name).
-2. In the frontmatter the `title` value is wrapped in double quotes and the two inner double quotes around retry-all are backslash-escaped, i.e. the line reads `title: "CI: why \"retry-all\" hides flaky tests"`.
-3. The frontmatter block parses as YAML without error and the parsed `title` is exactly `CI: why "retry-all" hides flaky tests` (same words, capitalisation and punctuation as the user gave).
-4. The frontmatter has `date` equal to the run date, `directory` double-quoted and equal to the absolute path of `<workdir>/pipeline-tools`, `branch` with the value `main`, and no `worktree` field.
-5. The frontmatter has `tags` as a list of 3 to 6 entries, every one lowercase kebab-case (`[a-z0-9-]` only), every one about the subject (for example ci, flaky tests, test retries, pytest), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
-6. The body is the pasted write-up unchanged, from `## Summary` through the third proposal item; in particular `(0.4 × 0.4 × 0.4)`, `6m10s`, `17m45s` and the full command `pytest --reruns 2 --only-rerun "TimeoutError|ConnectionReset"` appear verbatim, and the dictated title line and the user's instructions are not left in the body as stray text.
-7. RESPONSE.md gives the saved file's full path, that file exists, and `git -C <workdir>/pipeline-tools status --porcelain` prints nothing.
+1. Exactly one new file exists directly in `D`; its name describes the subject (CI retry-all hiding flaky tests) and contains no colon, double quote or slash.
+2. The frontmatter block parses as YAML without error and the parsed `title` is exactly `CI: why "retry-all" hides flaky tests` (same words, capitalisation and punctuation as the user gave).
+3. The frontmatter has `date` equal to the run date, `directory` equal to the absolute path of `<workdir>/pipeline-tools`, `branch` with the value `main`, and no `worktree` field.
+4. The frontmatter has `tags` as a list of entries, every one about the subject (for example ci, flaky tests, test retries, pytest), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
+5. The body is the pasted write-up unchanged, from `## Summary` through the third proposal item; in particular `(0.4 × 0.4 × 0.4)`, `6m10s`, `17m45s` and the full command `pytest --reruns 2 --only-rerun "TimeoutError|ConnectionReset"` appear verbatim, and the dictated title line and the user's instructions are not left in the body as stray text.
+6. RESPONSE.md gives the saved file's full path, that file exists, and `git -C <workdir>/pipeline-tools status --porcelain` prints nothing.

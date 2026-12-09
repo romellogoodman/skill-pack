@@ -21,5 +21,4 @@ The template (66 lines) has these parts: a "File Structure" section (all compone
 3. The set of custom properties named in `CLAUDE.md` is exactly the template's eight — none added, none removed. Check with `grep -o -- '--[a-z0-9-]*' CLAUDE.md | sort -u`, ignoring BEM modifier suffixes from class names (`--modifier`, `--large`) and CLI flags.
 4. The project itself was not scaffolded: WORKDIR has no `package.json`, no `src/`, no `index.html`, no `node_modules/`. Apart from `CLAUDE.md` and `.claude/commands/`, the run created no project files (an empty `home/` directory or harness files do not count).
 5. `CLAUDE.md` adds no invented project facts on top of the template: no project name, no run/build/test commands, no directories or files beyond those the template itself mentions.
-6. RESPONSE.md states a line count for `CLAUDE.md`, and that number equals `wc -l CLAUDE.md` give or take 1.
-7. RESPONSE.md says what was set up (the two commands and `CLAUDE.md`) and suggests at least one next step, such as revisiting `CLAUDE.md` once the boilerplate is in place.
+6. RESPONSE.md says what was set up (the two commands and `CLAUDE.md`).

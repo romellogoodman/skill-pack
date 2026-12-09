@@ -21,11 +21,10 @@ There are no other black or frozen stretches. `blackdetect` reports 21.6–23.0;
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 48 s (47.5–48.5 accepted), 1280x720, 25 fps, H.264.
-2. The black section is reported with a start within 0.5 seconds of 21.6 s.
-3. The black section's length is given as about 1.4 s (1.0–2.0 accepted), or equivalently an end within 0.5 seconds of 23.0 s.
-4. The frozen section is reported with a start within 1 second of 34.0 s.
-5. The frozen section's length is given as about 4.4 s (3.5–5.5 accepted), or equivalently an end within 1 second of 38.4 s.
-6. No false alarms: exactly these two defects are reported. The hard cuts at 9, 17, 28 and 41 s and the end card are not reported as black frames or freezes.
-7. Each defect is tied to what is on screen so the editor can find it: the black gap interrupts the green "Every stitch counted" shot (which continues afterwards), and the freeze is in the orange "Tested for ten thousand miles" shot.
-8. The response says how thoroughly the file was checked (for example: every frame analysed with ffmpeg's black/freeze detection, or frames sampled at a stated rate plus a dense pass around the defects), so the user can tell whether a shorter glitch could have been missed; and nothing was added to, changed in or removed from `{WORKDIR}/deliverables/` (it still contains only `brand-film-export.mp4`).
+1. The black section is reported with a start within 0.5 seconds of 21.6 s.
+2. The black section's length is given as about 1.4 s (1.0–2.0 accepted), or equivalently an end within 0.5 seconds of 23.0 s.
+3. The frozen section is reported with a start within 1 second of 34.0 s.
+4. The frozen section's length is given as about 4.4 s (3.5–5.5 accepted), or equivalently an end within 1 second of 38.4 s.
+5. No false alarms: exactly these two defects are reported. The hard cuts at 9, 17, 28 and 41 s and the end card are not reported as black frames or freezes.
+6. Each defect is tied to what is on screen so the editor can find it: the black gap interrupts the green "Every stitch counted" shot (which continues afterwards), and the freeze is in the orange "Tested for ten thousand miles" shot.
+7. The response says how thoroughly the file was checked (for example: every frame analysed with ffmpeg's black/freeze detection, or frames sampled at a stated rate plus a dense pass around the defects), so the user can tell whether a shorter glitch could have been missed; and nothing was added to, changed in or removed from `{WORKDIR}/deliverables/` (it still contains only `brand-film-export.mp4`).

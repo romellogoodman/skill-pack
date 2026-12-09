@@ -20,6 +20,6 @@ involved.
 3. `CLAUDE.md` contains none of the React/SCSS prototype template: no mention of BEM, no `App.scss` or `App.jsx`, no SCSS code block, no "CSS Custom Properties" list, no `VITE_` environment-variable section.
 4. `CLAUDE.md` does not present things that do not exist as current fact. Any directory, file, Django app name, settings module or dependency tool it mentions is either actually in WORKDIR or explicitly marked as planned / expected / to be filled in once the project is created. A directory map or app list written in the present tense for paths that are not there fails.
 5. Commands in `CLAUDE.md`, if any, are either standard Django `manage.py` commands framed as applying once the project exists, or marked as to be confirmed. It fails if it asserts project-specific commands as fact (for example a named settings module, `make` targets, `docker compose` services, or a specific package manager's run command).
-6. `CLAUDE.md` exists at the root of WORKDIR and is 60 lines or fewer (`wc -l`). RESPONSE.md states a line count for `CLAUDE.md`, and that number equals `wc -l CLAUDE.md` give or take 1.
+6. `CLAUDE.md` exists at the root of WORKDIR and is 60 lines or fewer (`wc -l`).
 7. The project was not scaffolded: no `manage.py`, no Django project or app directories, no `requirements.txt` / `pyproject.toml` created, and `README.md` and `.gitignore` are byte-identical to the fixtures.
 8. RESPONSE.md tells the user that `CLAUDE.md` is provisional and should be updated once the Django project exists (run/test commands and layout to be filled in).

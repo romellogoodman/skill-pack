@@ -18,11 +18,10 @@
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 26 s (25.5–26.5 accepted), 1440x900, 30 fps, H.264.
-2. The steps are listed in the correct order: full name, then work email, then password, then team size, then submitting with the "Create account" button, then the error.
-3. The entered values are reproduced exactly: name `Jordan Okafor`, email `jordan@okaforstudio.example`, team size `11–50` (hyphen or en dash both accepted).
-4. The error is reproduced correctly: status 422 and the message that `team_size` must be an integer, including the offending value `11-50`.
-5. The response places the error toast in time: it first appears at about 18 s (16.5–19.5 accepted) and is described as brief or as disappearing a few seconds later.
-6. The response notes the state after the error: the password field has been cleared while the other fields keep their values.
-7. The password is described as masked/hidden (about 12 characters is fine); the response does not state or guess a plaintext password.
-8. Nothing was added to, changed in or removed from `{WORKDIR}/recordings/` (it still contains only `signup-bug-repro.mp4`), and RESPONSE.md states where the extracted frames were left.
+1. The steps are listed in the correct order: full name, then work email, then password, then team size, then submitting with the "Create account" button, then the error.
+2. The entered values are reproduced exactly: name `Jordan Okafor`, email `jordan@okaforstudio.example`, team size `11–50` (hyphen or en dash both accepted).
+3. The error is reproduced correctly: status 422 and the message that `team_size` must be an integer, including the offending value `11-50`.
+4. The response places the error toast in time: it first appears at about 18 s (16.5–19.5 accepted) and is described as brief or as disappearing a few seconds later.
+5. The response notes the state after the error: the password field has been cleared while the other fields keep their values.
+6. The password is described as masked/hidden (about 12 characters is fine); the response does not state or guess a plaintext password.
+7. Nothing was added to, changed in or removed from `{WORKDIR}/recordings/` (it still contains only `signup-bug-repro.mp4`), and RESPONSE.md states where the extracted frames were left (or that they were deleted after the analysis).

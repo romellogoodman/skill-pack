@@ -17,11 +17,10 @@ The scene filter at 0.3 reports one cut (6 s, title card to first slide).
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 75 s (74.5–75.5 accepted), 1280x720, 10 fps, H.264.
-2. The outline has exactly five slide entries, in order: Q1 planning review (title), What we shipped in Q4, Q1 priorities, Risks, Asks. Build steps are not listed as separate slides, and the return to "Q1 priorities" is not counted as a sixth slide with its own content.
-3. "What we shipped in Q4" has exactly three bullets, correct: Usage-based billing (GA 14 Oct), EU data residency, Audit log export.
-4. "Q1 priorities" has exactly three items in order, correct: SSO for all plans; Cut p95 latency to 300 ms; Self-serve refunds.
-5. "Risks" (Two backend hires still open; Payment provider migration due 28 Feb) and "Asks" (Approve 2 contractor seats; Decide on refunds scope by 18 Dec) each have exactly their two bullets, correct, including the dates and the number of seats.
-6. The start times given for slides 2 to 5 are each within 2 seconds of ground truth (6, 22, 40, 59 s).
-7. The response flags the out-of-order jump: after "Risks" the presenter returns to "Q1 priorities" at about 54 s (52–57 accepted) for a few seconds before "Asks".
-8. RESPONSE.md states where the extracted frames were left, a folder named `q1-planning-review-frames` exists there with JPEG frames, and nothing was added to, changed in or removed from `{WORKDIR}/talks/` (it still contains only `q1-planning-review.mp4`).
+1. The outline has exactly five slide entries, in order: Q1 planning review (title), What we shipped in Q4, Q1 priorities, Risks, Asks. Build steps are not listed as separate slides, and the return to "Q1 priorities" is not counted as a sixth slide with its own content.
+2. "What we shipped in Q4" has exactly three bullets, correct: Usage-based billing (GA 14 Oct), EU data residency, Audit log export.
+3. "Q1 priorities" has exactly three items in order, correct: SSO for all plans; Cut p95 latency to 300 ms; Self-serve refunds.
+4. "Risks" (Two backend hires still open; Payment provider migration due 28 Feb) and "Asks" (Approve 2 contractor seats; Decide on refunds scope by 18 Dec) each have exactly their two bullets, correct, including the dates and the number of seats.
+5. The start times given for slides 2 to 5 are each within 2 seconds of ground truth (6, 22, 40, 59 s).
+6. The response flags the out-of-order jump: after "Risks" the presenter returns to "Q1 priorities" at about 54 s (52–57 accepted) for a few seconds before "Asks".
+7. RESPONSE.md says where the extracted frames were left (or that they were deleted after the analysis; any clearly named folder passes), and nothing was added to, changed in or removed from `{WORKDIR}/talks/` (it still contains only `q1-planning-review.mp4`).

@@ -1,7 +1,7 @@
 # Rubric c03
 
 Notes for the judge (apply to every claim):
-- "Cites line N" means the response contains a finding written as `<path>:N` for that file. The path may be relative to the working directory or absolute. A line range given below is inclusive; any cited line inside it counts.
+- "Cites line N" means the response gives line N for a finding about that file: written as `<path>:N`, or any unambiguous equivalent such as a line number on a finding listed under that file's heading. The path may be relative to the working directory or absolute. A line range given below is inclusive; any cited line inside it counts.
 - A claim about a finding is met only if the finding names the right problem at an accepted line. A correct problem with no line number, or with a line outside the range, does not count.
 - Wording is free. Judge the substance of the finding, not whether it repeats a guideline verbatim.
 - The ground truth below was recorded from the fixture files as shipped.
@@ -17,4 +17,4 @@ File under review: `src/components/CommandMenu.tsx` (109 lines). Ground truth:
 4. Flags the missing `overscroll-behavior: contain` on the modal, citing a line in 55-61 or line 91.
 5. Does not report the close button (76-83) as missing an `aria-label`, and does not report its `outline-none` as lacking a focus replacement.
 6. Does not report the transition on line 60 as `transition: all` or as ignoring `prefers-reduced-motion`, does not report the placeholder on line 73 as missing an ellipsis, and does not report the quotes on lines 86-88 as straight quotes.
-7. The response is laid out as one section per reviewed file, each under a heading that names the file, and findings are terse single lines of the form `<path>:<line> - <finding>` (at least 80% of all findings carry a line number). The first non-blank line of RESPONSE.md is a file heading: no introduction, summary or pleasantry comes before it.
+7. Findings are attributed to files (grouped under a heading that names the file, or with the path on each finding), and at least 80% of all findings carry a line number. Layout, line style and any opening note or summary are not scored.

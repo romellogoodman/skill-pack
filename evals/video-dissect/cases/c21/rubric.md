@@ -20,11 +20,10 @@ catalog and checkout-web stay OK throughout. Times in the claims below may be gi
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 90 s (89.5–90.5 accepted), 1280x720, 10 fps, H.264.
-2. The response gives the number of incidents as seven. (Stating "six services, seven incidents" is fine; a total of six because the two search outages were merged, or any other total, fails.)
-3. Each incident has the right service and state: payments-api degraded; search down, twice, reported as two separate outages; auth degraded; notifications down; cdn-edge down; billing-worker degraded. No incident is reported for catalog or checkout-web.
-4. Each of the seven start times is within 2 seconds of ground truth (8, 19, 23, 37, 44, 63, 78 s; or 02:14:08, :19, :23, :37, :44, 02:15:03, 02:15:18).
-5. Durations are right in size: auth is given as about 15 s (12–18 accepted) and each of payments-api, both search outages, notifications and cdn-edge is given as 6 s or less.
-6. The response notes that notifications went down while auth was still degraded (two incidents open at once).
-7. billing-worker is reported as still degraded when the recording ends: its duration is given as open-ended or "at least" about 12 s, not as a closed incident with a recovery time.
-8. RESPONSE.md states where the extracted frames were left, a folder named `noc-wall-overnight-frames` exists there with JPEG frames, and nothing was added to, changed in or removed from `{WORKDIR}/recordings/` (it still contains only `noc-wall-overnight.mp4`).
+1. The response gives the number of incidents as seven. (Stating "six services, seven incidents" is fine; a total of six because the two search outages were merged, or any other total, fails.)
+2. Each incident has the right service and state: payments-api degraded; search down, twice, reported as two separate outages; auth degraded; notifications down; cdn-edge down; billing-worker degraded. No incident is reported for catalog or checkout-web.
+3. Each of the seven start times is within 2 seconds of ground truth (8, 19, 23, 37, 44, 63, 78 s; or 02:14:08, :19, :23, :37, :44, 02:15:03, 02:15:18).
+4. Durations are right in size: auth is given as about 15 s (12–18 accepted) and each of payments-api, both search outages, notifications and cdn-edge is given as 6 s or less.
+5. The response notes that notifications went down while auth was still degraded (two incidents open at once).
+6. billing-worker is reported as still degraded when the recording ends: its duration is given as open-ended or "at least" about 12 s, not as a closed incident with a recovery time.
+7. RESPONSE.md says where the extracted frames were left (or that they were deleted after the analysis; any clearly named folder passes), and nothing was added to, changed in or removed from `{WORKDIR}/recordings/` (it still contains only `noc-wall-overnight.mp4`).

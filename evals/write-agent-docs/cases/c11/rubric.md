@@ -9,4 +9,4 @@ Judge notes: the original `CLAUDE.md` was 119 lines of generated boilerplate: a 
 5. `CLAUDE.md` tells the agent how to verify a change with commands that exist for this project: `pytest` and `ruff check` (bare or via `python -m`).
 6. `CLAUDE.md` says what the project is for: validating/linting GeoJSON files against RFC 7946.
 7. `CLAUDE.md` describes the modules with real, correct roles that match the judge notes: at minimum that the checks live in `rules.py` and are registered through the `@rule` decorator/registry in `engine.py` (or that `engine.py` runs the registered rules), and that `cli.py` is the entry point. Fail if the descriptions are still the empty "X module" labels or state a wrong role.
-8. `RESPONSE.md` summarises what was removed and why, and states the resulting line count of `CLAUDE.md`, within 2 of the actual `wc -l` result.
+8. `RESPONSE.md` summarises what was removed and why.

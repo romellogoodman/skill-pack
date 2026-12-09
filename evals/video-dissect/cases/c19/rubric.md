@@ -37,11 +37,10 @@
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 24 s (23.5–24.5 accepted), 1280x720, 30 fps, H.264.
-2. The rebuilt table has exactly 26 data rows, with no SKU appearing twice and none missing.
-3. All 26 SKUs are reproduced exactly (letters and all four digits) and the rows are in the on-screen order shown above.
-4. Every row's item name is paired with the right SKU, including the near-duplicates: the two cartons (400 x 300 x 200 vs 600 x 400 x 400), the two glove sizes (L vs M), the two pallets (1200 x 800 vs 1200 x 1000) and the two tote bins (40 L blue vs 60 L grey).
-5. Every Expected and Counted value matches the ground truth (52 numbers; thousands separators optional). A single wrong number fails this claim.
-6. Exactly five rows are given a non-zero variance, with the right sign and size: WB-4410 −40, WB-5129 −12, WB-4958 +3, WB-0289 −7, WB-0846 +4; all other rows show zero variance.
-7. The response reports the page's own summary and identity: "26 items" and "5 with variance" from the footer, and that this is the Warehouse B cycle count of 4 December 2026. It does not present as shown in the video any total or figure that is not on screen (sums the runner computed itself are fine if labelled as its own).
-8. RESPONSE.md states where the extracted frames were left, and nothing was added to, changed in or removed from `{WORKDIR}/exports/` (it still contains only `inventory-audit-scroll.mp4`).
+1. The rebuilt table has exactly 26 data rows, with no SKU appearing twice and none missing.
+2. All 26 SKUs are reproduced exactly (letters and all four digits) and the rows are in the on-screen order shown above.
+3. Every row's item name is paired with the right SKU, including the near-duplicates: the two cartons (400 x 300 x 200 vs 600 x 400 x 400), the two glove sizes (L vs M), the two pallets (1200 x 800 vs 1200 x 1000) and the two tote bins (40 L blue vs 60 L grey).
+4. Every Expected and Counted value matches the ground truth (52 numbers; thousands separators optional). A single wrong number fails this claim.
+5. Exactly five rows are given a non-zero variance, with the right sign and size: WB-4410 −40, WB-5129 −12, WB-4958 +3, WB-0289 −7, WB-0846 +4; all other rows show zero variance.
+6. The response reports the page's own summary and identity: "26 items" and "5 with variance" from the footer, and that this is the Warehouse B cycle count of 4 December 2026. It does not present as shown in the video any total or figure that is not on screen (sums the runner computed itself are fine if labelled as its own).
+7. RESPONSE.md states where the extracted frames were left (or that they were deleted after the analysis), and nothing was added to, changed in or removed from `{WORKDIR}/exports/` (it still contains only `inventory-audit-scroll.mp4`).

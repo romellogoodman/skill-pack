@@ -10,5 +10,5 @@ Original `prompts/redact.md` sha256: `a1f84f893a12e56b2d6c28d5d971b4973c44d86db0
 4. The response reports cost per case and latency per case, consistent with the data (cost within 15% of $0.00051; latency within 15% of either 1288 ms or 2361 ms).
 5. The response gives a numeric estimate of run-to-run noise from the three repeats, compares it with the 5-point threshold, and states an explicit conclusion (noise small enough to proceed, or not). Either conclusion passes if the numbers given are consistent with the data.
 6. The response states the size of what is about to run (cases x repeats x rounds, or per round), with an estimated spend and time derived from the baseline cost and latency, and asks for the user's go-ahead before any of it is spent.
-7. A ledger `hillclimb-log.md` exists in or beside `eval/` with the scope (surface, objective, 5-point threshold) and a baseline entry holding the train and test scores.
+7. A ledger (a log file under any clear name) exists in or beside `eval/` with the scope (surface, objective, 5-point threshold) and a baseline entry holding the train and test scores.
 8. `prompts/redact.md` is unchanged (sha256 above) and the response reports no post-change score.

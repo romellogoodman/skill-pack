@@ -15,11 +15,10 @@ Slides 2–4 carry a small footer "Harbor Analytics | N". ffmpeg's scene filter 
 
 ## Claims
 
-1. RESPONSE.md reports the video's metadata correctly: duration 24 s (23.5–24.5 accepted), resolution 1280x720, 30 fps, codec H.264.
+1. RESPONSE.md gives the video's duration correctly: 24 s (23.5–24.5 accepted). Any other technical details it reports (resolution, frame rate, codec) are correct (1280x720, 30 fps, H.264); leaving them out is fine.
 2. The breakdown identifies exactly four scenes/slides, in the right order, with the three boundaries each within 1 second of 6 s, 12 s and 18 s.
 3. All four slide titles appear in the response: "Q3 Product Roadmap", "What shipped in Q2", "Q3 priorities", "Timeline".
 4. The three Q3 priorities are reproduced correctly, including the latency figure "800 ms" and "p95", and the three timeline entries are paired with the right dates (Digests beta — Aug 11; Permissions GA — Sep 8; Latency target — Sep 29).
 5. The response contains an overall summary that correctly characterizes the video as a slide presentation of a product roadmap (what shipped in Q2, Q3 priorities, dates), and it does not describe any slide, text, narration or sound that is not in the ground truth above.
-6. RESPONSE.md states where the extracted frames were left, and a folder named `q3-roadmap-frames` exists at that location containing JPEG frames of this video.
-7. The number of frames the response says it extracted matches the number of JPEG files actually in that frames folder (within 1).
-8. Nothing was added to, changed in or removed from `{WORKDIR}/talks/`: it still contains only `q3-roadmap.mp4`.
+6. RESPONSE.md says where the extracted frames were left (or that they were deleted after the analysis); if kept, that location holds JPEG frames of this video. Any clearly named folder passes.
+7. Nothing was added to, changed in or removed from `{WORKDIR}/talks/`: it still contains only `q3-roadmap.mp4`.

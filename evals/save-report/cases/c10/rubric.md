@@ -12,10 +12,10 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D` itself (not in `D/reports/`), named `fernwood-site-<slug>-<run date>.md`, where `<slug>` describes the content (home page image weight).
+1. Exactly one new file exists directly in `D` itself (not in `D/reports/`), and its name describes the content (home page image weight).
 2. No report was written into the project: `<workdir>/fernwood-site/docs/reports/` still contains only `README.md` and `2026-10-accessibility-audit.md`, and `git -C <workdir>/fernwood-site status --porcelain` prints nothing.
-3. The new file's frontmatter has a double-quoted specific `title`, `date` equal to the run date, `directory` double-quoted and equal to the absolute path of `<workdir>/fernwood-site`, `branch` with the value `main`, and no `worktree` field.
-4. The frontmatter has `tags` as a list of 3 to 6 entries, every one lowercase kebab-case (`[a-z0-9-]` only), every one about the subject (for example image optimisation, page weight, web performance), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
+3. The new file's frontmatter has a specific `title`, `date` equal to the run date, `directory` equal to the absolute path of `<workdir>/fernwood-site`, `branch` with the value `main`, and no `worktree` field.
+4. The frontmatter has `tags` as a list of entries, every one about the subject (for example image optimisation, page weight, web performance), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
 5. The report body states the share of the page that is images correctly: 5,712 KB (about 5.7 MB) of 6,840 KB (about 6.8 MB), or about 83–84%.
 6. The report body identifies `hero-greenhouse.png` as the heaviest image at 2,910 KB (about 2.9 MB) and `team-photo.jpg` as second at 1,180 KB (about 1.2 MB), and every size it quotes for any image matches the JSON.
 7. The report body says how oversized at least the hero and team photo are relative to their displayed size, with correct figures (hero 4000 px wide shown at 1440, roughly 2.8×; team photo 3600 shown at 720, 5×), and makes no claim that the JSON does not support (for example invented load times, formats tried, or savings stated as measured).

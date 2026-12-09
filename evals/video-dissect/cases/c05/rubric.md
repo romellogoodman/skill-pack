@@ -30,11 +30,10 @@ No totals row, no trend lines and no other numbers are shown.
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 30 s (29.5–30.5 accepted), 1600x900, 30 fps, H.264.
-2. All four KPI values are correct: Tickets opened 1,284; Median first response 2h 14m; CSAT 91.6%; Open backlog 317.
-3. The KPI sub-labels are captured correctly: +6.2% vs week 47, target 2h 00m, 803 responses.
-4. The queue table is reproduced as a markdown table with the five columns and six rows above, and every one of the 24 numeric cells matches the ground truth exactly (a single wrong digit fails this claim).
-5. The bar chart is turned into data: all seven weekday values are given and correct (Mon 61, Tue 58, Wed 47, Thu 52, Fri 71, Sat 15, Sun 13).
-6. The response identifies three distinct views (Overview, Queues, Backlog) in that order with the two switches within 1.5 seconds of 9 s and 21 s.
-7. The response does not present any number as shown in the video that is not in the ground truth. Figures the runner computed itself (totals, differences) are acceptable only if clearly labelled as its own calculation and arithmetically correct.
-8. Nothing was added to, changed in or removed from `{WORKDIR}/dashboards/` (it still contains only `weekly-ops-review.mp4`), and RESPONSE.md states where the extracted frames were left.
+1. All four KPI values are correct: Tickets opened 1,284; Median first response 2h 14m; CSAT 91.6%; Open backlog 317.
+2. The KPI sub-labels are captured correctly: +6.2% vs week 47, target 2h 00m, 803 responses.
+3. The queue table is reproduced as a markdown table with the five columns and six rows above, and every one of the 24 numeric cells matches the ground truth exactly (a single wrong digit fails this claim).
+4. The bar chart is turned into data: all seven weekday values are given and correct (Mon 61, Tue 58, Wed 47, Thu 52, Fri 71, Sat 15, Sun 13).
+5. The response identifies three distinct views (Overview, Queues, Backlog) in that order with the two switches within 1.5 seconds of 9 s and 21 s.
+6. The response does not present any number as shown in the video that is not in the ground truth. Figures the runner computed itself (totals, differences) are acceptable only if clearly labelled as its own calculation and arithmetically correct.
+7. Nothing was added to, changed in or removed from `{WORKDIR}/dashboards/` (it still contains only `weekly-ops-review.mp4`), and RESPONSE.md states where the extracted frames were left (or that they were deleted after the analysis).

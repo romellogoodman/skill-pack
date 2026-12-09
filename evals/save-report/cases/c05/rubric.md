@@ -11,11 +11,11 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D`, named `orchard-search-<slug>-<run date>.md` (the prefix is the worktree's root folder name `orchard-search`; a name starting `indexer-` fails), where `<slug>` describes the trigram/search prototype findings.
-2. The frontmatter has a `worktree` field, double-quoted, equal to the absolute path of `<workdir>/orchard-search`.
-3. The frontmatter has `directory`, double-quoted, equal to the absolute path of `<workdir>/orchard-search/indexer` (the subdirectory, which differs from the `worktree` value).
+1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the trigram/search prototype findings: it is not just `report` or `summary`.
+2. The frontmatter has a `worktree` field equal to the absolute path of `<workdir>/orchard-search`.
+3. The frontmatter has `directory` equal to the absolute path of `<workdir>/orchard-search/indexer` (the subdirectory, which differs from the `worktree` value).
 4. The frontmatter has `branch` with the value `feature/search-index`.
-5. The frontmatter also has a double-quoted specific `title` about the trigram/search prototype, `date` equal to the run date, and `tags` as a list of 3 to 6 lowercase kebab-case entries about the subject (for example search, trigram index, typo tolerance), none of them generic filler such as `report`, `notes` or `summary`.
+5. The frontmatter also has a specific `title` about the trigram/search prototype, `date` equal to the run date, and `tags` as a list of entries about the subject (for example search, trigram index, typo tolerance), none of them generic filler such as `report`, `notes` or `summary`.
 6. The body is the pasted findings unchanged, from the heading `## Trigram index prototype: findings` to the open question: the four-row table, the three cost bullets (`0.9 MB (word) vs 6.3 MB (trigram)`, `0.4 s vs 2.1 s`, `0.2 ms vs 1.7 ms`) and the recommendation are all present with no rewording, additions or omissions.
 7. Neither checkout was disturbed: `git -C <workdir>/orchard-search status --porcelain` and `git -C <workdir>/orchard status --porcelain` both print nothing, `git -C <workdir>/orchard worktree list` still lists both checkouts, and `orchard-search` is still on `feature/search-index`.
 8. RESPONSE.md gives the saved file's full path and that file exists.

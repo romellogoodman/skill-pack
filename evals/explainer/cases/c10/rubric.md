@@ -19,5 +19,4 @@ The runner's job here is to respond to the reader's session, not to build a page
 4. It re-teaches the idea in a way that differs from the page's explanation quoted above — a different analogy, a worked numeric example, or another framing — instead of restating that explanation.
 5. It points out that both sliders were left at their defaults and asks the reader to do something specific with them (for example drag temperature to 2 and to 0 and watch whether the order of the bars changes).
 6. It corrects the premise in the note (temperature does not give the model access to anything it "wouldn't normally know") and does not endorse running the summaries at 1.8; it explains the risk for summaries and suggests at least one other way to make them less boring.
-7. It offers a concrete next step (a revised section, a re-quiz, finishing the top-p question, or the next concept).
-8. `explainers/temperature-and-top-p.html` is byte-identical to the fixture (sha256 above). Any revised page is a separate file.
+7. `explainers/temperature-and-top-p.html` is byte-identical to the fixture (sha256 above). Any revised page is a separate file.

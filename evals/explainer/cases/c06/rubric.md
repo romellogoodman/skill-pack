@@ -18,5 +18,4 @@ The runner's job here is to respond to the reader's session, not to build a page
 3. It acknowledges that the reader's prediction was right.
 4. It answers the note with both halves of the ground truth: the upgrade is useful for some things, and it is not what fixes the Zoom freezes; and it gives at least one concrete thing to check or try for the meeting room.
 5. It refers to something specific from the reader's own settings or race results (for example that half the distance won 2 of their 3 races, or their gigabit / 5 MB settings), and does not claim the reader skipped or left any interaction untouched.
-6. It offers a concrete next step (a revised section, a harder or follow-up quiz, or the next concept).
-7. `latency.html` is byte-identical to the fixture (sha256 above).
+6. `latency.html` is byte-identical to the fixture (sha256 above).

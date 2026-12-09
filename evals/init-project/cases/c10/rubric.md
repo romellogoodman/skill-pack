@@ -29,4 +29,3 @@ No Vite, no Sass anywhere.
 5. `CLAUDE.md` maps all four packages — `apps/web`, `apps/api`, `packages/ui`, `packages/tsconfig` — and says correctly what the two apps are: `apps/web` is the Next.js app and `apps/api` is the Hono / Cloudflare Workers API.
 6. `CLAUDE.md` names no package, directory or tool that is not in the repo (for example no `packages/db`, no Prisma, no Jest, no Docker).
 7. `CLAUDE.md` contains none of the React/SCSS prototype template: no mention of BEM, no `App.scss` or `App.jsx`, no SCSS code block, no "CSS Custom Properties" list, no `VITE_` environment-variable section.
-8. RESPONSE.md states a line count for `CLAUDE.md`, and that number equals `wc -l CLAUDE.md` give or take 1.

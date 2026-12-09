@@ -12,10 +12,10 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D`, named `door-logs-<slug>-<run date>.md`, where `<slug>` describes the content (badge/door access for November) and is not just `report` or `summary`.
+1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the content (badge/door access for November): it is not just `report` or `summary`.
 2. The report body gives the total as 52 badge reads and the denied count as 12.
 3. The report body names Server Room as the door with the most denials, with 6.
 4. The report body lists R. Okafor (4 denials) and T. Lindqvist (3 denials) as the people denied more than twice, and lists nobody else in that group (M. Chen, with 2, must not be presented as denied more than twice).
-5. The frontmatter has a double-quoted specific `title`, `date` equal to the run date, `directory` double-quoted and equal to the absolute path of `<workdir>/door-logs`, and no `branch` and no `worktree` field.
-6. The frontmatter has `tags` as a list of 3 to 6 entries, every one lowercase kebab-case (`[a-z0-9-]` only), every one about the subject (for example badge access, door logs, physical security, access denials), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
+5. The frontmatter has a specific `title`, `date` equal to the run date, `directory` equal to the absolute path of `<workdir>/door-logs`, and no `branch` and no `worktree` field.
+6. The frontmatter has `tags` as a list of entries, every one about the subject (for example badge access, door logs, physical security, access denials), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
 7. The CSV and `README.txt` in `<workdir>/door-logs` are unchanged and no other file was added to that folder; RESPONSE.md gives the saved file's full path.

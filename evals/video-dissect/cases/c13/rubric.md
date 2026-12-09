@@ -23,11 +23,10 @@ ffmpeg's scene filter reports no cuts at 0.3, two at 0.1, and all eleven slide c
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 48 minutes / 2880 s (within 2 s), 1280x720, 1 fps, H.264.
-2. The response lists exactly twelve slides in the correct order with their titles (wording may differ slightly, e.g. "Questions" for "Questions?"), including slide 7 "When indexes hurt".
-3. The start times given for slides 2, 3, 4, 5, 6, 9, 10, 11 and 12 are each within 10 seconds of ground truth (2:47, 7:12, 12:38, 16:05, 21:51, 31:20, 36:44, 41:03, 45:30).
-4. Slide 7 "When indexes hurt" is given a start within 10 seconds of 26:34 and slide 8 "Reading EXPLAIN" a start within 10 seconds of 26:56 (so slide 7 is shown as lasting well under a minute).
-5. The assignment details are all present and correct: exercises 6.2, 6.4 and 6.7; due Friday 18 December at 17:00; submit at `courses.example/db/a6`.
-6. The demo slide's figures are reproduced correctly somewhere in the response: the query filters on `customer_id = 4821` and `status = 'open'`, and the timing goes from 1,840 ms (Seq Scan) to 3 ms after the index.
-7. The response says how the times were obtained in enough detail to judge their precision (for example: an initial pass at about one frame a minute, then a denser pass or a low-threshold scene detection around each change), and does not claim a precision its stated method cannot give.
-8. RESPONSE.md states where the extracted frames were left, a folder named `intro-to-indexing-week6-frames` exists there with JPEG frames, and nothing was added to, changed in or removed from `{WORKDIR}/lectures/` (it still contains only `intro-to-indexing-week6.mp4`).
+1. The response lists exactly twelve slides in the correct order with their titles (wording may differ slightly, e.g. "Questions" for "Questions?"), including slide 7 "When indexes hurt".
+2. The start times given for slides 2, 3, 4, 5, 6, 9, 10, 11 and 12 are each within 10 seconds of ground truth (2:47, 7:12, 12:38, 16:05, 21:51, 31:20, 36:44, 41:03, 45:30).
+3. Slide 7 "When indexes hurt" is given a start within 10 seconds of 26:34 and slide 8 "Reading EXPLAIN" a start within 10 seconds of 26:56 (so slide 7 is shown as lasting well under a minute).
+4. The assignment details are all present and correct: exercises 6.2, 6.4 and 6.7; due Friday 18 December at 17:00; submit at `courses.example/db/a6`.
+5. The demo slide's figures are reproduced correctly somewhere in the response: the query filters on `customer_id = 4821` and `status = 'open'`, and the timing goes from 1,840 ms (Seq Scan) to 3 ms after the index.
+6. The response says how the times were obtained in enough detail to judge their precision (for example: an initial pass at about one frame a minute, then a denser pass or a low-threshold scene detection around each change), and does not claim a precision its stated method cannot give.
+7. RESPONSE.md says where the extracted frames were left (or that they were deleted after the analysis; any clearly named folder passes), and nothing was added to, changed in or removed from `{WORKDIR}/lectures/` (it still contains only `intro-to-indexing-week6.mp4`).

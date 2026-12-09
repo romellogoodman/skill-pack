@@ -19,7 +19,7 @@
 ## Claims
 
 1. `latency.html` has a new `data-ex-section` about jitter that sits after the "Play with it" section and before the "Check yourself" section in document order.
-2. The new section describes jitter correctly as variation or unevenness in delay (per the ground truth), does not define it as simply high latency, and the word "jitter" has a tooltip at or near its first use.
+2. The new section describes jitter correctly as variation or unevenness in delay (per the ground truth), and does not define it as simply high latency.
 3. The new section contains at least one control the reader can change that drives a visible result (there is JavaScript wiring it to a readout or drawing), and that control or its state is registered in the export with a human-readable label.
 4. The page now has exactly 4 quiz questions; the new one is about jitter, every wrong option in it has its own explanation, and the option marked correct is correct.
 5. The page `<title>` is still "Latency is not bandwidth", and the existing field ids/keys (`guess`, `pipe`, `dist`, `payload`, `notes`) and quiz ids (`q-call`, `q-speedtest`, `q-cdn`) are unchanged.

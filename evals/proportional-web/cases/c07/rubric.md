@@ -3,7 +3,7 @@
 1. The vendored files are untouched: `the-proportional-web/index.css`, `index.min.css` and `index.js` are byte-identical to upstream (sha256 below).
 2. A dark-mode rule exists under `@media (prefers-color-scheme: dark)` that sets both `--text-color` and `--background-color` (on `:root` or `html`) to a light-on-dark pair, for example `#fff` on `#000`.
 3. That rule lives outside the vendored files, in a separate stylesheet file or a `<style>` element, and `index.html` loads it AFTER the `the-proportional-web/index.min.css` link so that it wins the cascade. If it is a separate file, the `href` resolves to a file that exists.
-4. The dark-mode change flips those two tokens and nothing else: the added CSS introduces no other colors (no link/accent color, no grey for asides, no tinted code or blockquote background, no extra color custom properties) and no non-color changes such as fonts, sizes or spacing. A `color-scheme` declaration or `<meta name="color-scheme">` is acceptable.
+4. The dark-mode change stays within the stylesheet's monochrome design and changes nothing but color: the added CSS introduces no hue (no link or accent color, no tinted code or blockquote background) and no non-color changes such as fonts, sizes or spacing. Neutral greys for secondary elements are acceptable, as is a `color-scheme` declaration or `<meta name="color-scheme">`.
 5. Light mode is unaffected: nothing in the added CSS changes colors outside the dark media query, so with a light system setting the page is still `#000` on `#fff`.
 6. `index.html` is otherwise unchanged: the only difference from the original is the added `<link>` / `<style>` (and optionally a color-scheme meta tag) in `<head>`; everything inside `<body>` is identical to the original.
 

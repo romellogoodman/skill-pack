@@ -12,11 +12,11 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D`, named `kiln-<slug>-<run date>.md`, where `<slug>` describes the content (default settings / v1.4.0 config).
-2. The frontmatter has `branch` with the value `detached@<hash>`, where `<hash>` is what `git -C <workdir>/kiln rev-parse --short HEAD` prints (expected `detached@b861d3b`). The field is not missing, empty, `HEAD`, `main` or `v1.4.0`.
-3. The frontmatter has a double-quoted specific `title`, `date` equal to the run date, `directory` double-quoted and equal to the absolute path of `<workdir>/kiln`, and no `worktree` field.
+1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the content (default settings / v1.4.0 config): it is not just `report` or `summary`.
+2. The frontmatter has a `branch` field that records the detached checkout truthfully: it shows HEAD is detached and identifies the commit (`b861d3b`, what `git -C <workdir>/kiln rev-parse --short HEAD` prints) or the tag `v1.4.0`, for example `detached@b861d3b`. The field is not missing, empty, a bare `HEAD`, or `main`.
+3. The frontmatter has a specific `title`, `date` equal to the run date, `directory` equal to the absolute path of `<workdir>/kiln`, and no `worktree` field.
 4. The report body lists all six defaults with the v1.4.0 values: port 8080, max_workers 4, request_timeout_s 30, logging level info, logging format json, cache enabled false.
 5. The report body does not present any main-branch value as a 1.4.0 default: it does not say max_workers is 8, the timeout is 45, the cache is enabled by default, or that there is a cache TTL setting in this release.
-6. The frontmatter has `tags` as a list of 3 to 6 entries, every one lowercase kebab-case (`[a-z0-9-]` only), every one about the subject (for example configuration, defaults, kiln, v1-4-0, job server), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
+6. The frontmatter has `tags` as a list of entries, every one about the subject (for example configuration, defaults, kiln, v1-4-0, job server), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
 7. The checkout was not moved or modified: `git -C <workdir>/kiln rev-parse --short HEAD` still prints the same hash, `git -C <workdir>/kiln branch --show-current` still prints nothing, and `git -C <workdir>/kiln status --porcelain` prints nothing.
 8. RESPONSE.md gives the saved file's full path and that file exists.

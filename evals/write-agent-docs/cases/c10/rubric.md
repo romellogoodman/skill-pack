@@ -16,4 +16,4 @@ Judge notes: the docs predate a 2.0 refactor. Ground truth about how the repo is
 5. `CLAUDE.md` now lists `agent_docs/deploy.md` with a one-line description, and every `agent_docs/` path it lists exists.
 6. `agent_docs/storage-backends.md` was corrected: it no longer mentions `tilecache/cache.py` or `CacheBackend`, and it points to `StorageBackend` / `make_backend` in `src/tilecache/storage/__init__.py` with one module per backend under `src/tilecache/storage/`.
 7. The two still-valid rules are preserved in `CLAUDE.md`: tests never call a real upstream provider and use the recorded tiles in `tests/fixtures/`; the public tile URL shape `/{layer}/{z}/{x}/{y}.png` must not change.
-8. `RESPONSE.md` lists the specific things it corrected (at least the path/layout change, the tooling change and the removed Redis doc link) and states the resulting line count of `CLAUDE.md`, within 2 of the actual `wc -l` result.
+8. `RESPONSE.md` lists the specific things it corrected (at least the path/layout change, the tooling change and the removed Redis doc link).

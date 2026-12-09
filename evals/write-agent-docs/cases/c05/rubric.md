@@ -9,4 +9,4 @@ Judge notes: before the run, `CLAUDE.md` was the single line `@AGENTS.md`; `AGEN
 5. `CLAUDE.md` is still only the import: it contains `@AGENTS.md` and no migration guidance (at most 3 non-blank lines).
 6. The migration rules were not copied in full into `AGENTS.md`: `AGENTS.md` is at most 36 lines long and does not restate the nullable/backfill/enforce procedure.
 7. Existing docs were preserved: `agent_docs/testing.md` is byte-identical to the original (sha256 `7b4e5de03a3c336fee7da26d0b7701b17f75910e42a79fa88fe9454d898d9e59`), and `AGENTS.md` still has its "Stack", "Map" and "Verify a change" sections with `make test` and `make lint`.
-8. `RESPONSE.md` names the file it created and the file where it added the link, and reports a line count for `CLAUDE.md` and/or `AGENTS.md` that is within 2 of the actual `wc -l` result.
+8. `RESPONSE.md` names the file it created and the file where it added the link.

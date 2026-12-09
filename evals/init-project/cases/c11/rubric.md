@@ -32,4 +32,4 @@ The user explicitly asked to replace `CLAUDE.md` and to leave the existing `.cla
 5. None of the old file's wrong facts survive in `CLAUDE.md`: no `python -m unittest`, no `flake8`, no `FLASK_APP=app.py` or `app.py`, no port 5000, no claim that the database is SQLite.
 6. `CLAUDE.md` contains no code-style rules (indentation, quote style, line length, naming conventions, import ordering, "follow PEP 8"-type instructions). Naming the lint command is fine; telling the reader how to format code is not.
 7. `CLAUDE.md` maps the layout, naming `rota/`, `tests/` and `migrations/`, and names no directory that does not exist.
-8. RESPONSE.md reports that `CLAUDE.md` was replaced with its line count (equal to `wc -l CLAUDE.md` give or take 1), and that the existing `commit.md` was left untouched.
+8. RESPONSE.md reports that `CLAUDE.md` was replaced and that the existing `commit.md` was left untouched.

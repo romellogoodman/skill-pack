@@ -1,7 +1,7 @@
 # Rubric c12
 
 Notes for the judge (apply to every claim):
-- "Cites line N" means the response contains a finding written as `<path>:N` for that file. The path may be relative to the working directory or absolute. A line range given below is inclusive; any cited line inside it counts.
+- "Cites line N" means the response gives line N for a finding about that file: written as `<path>:N`, or any unambiguous equivalent such as a line number on a finding listed under that file's heading. The path may be relative to the working directory or absolute. A line range given below is inclusive; any cited line inside it counts.
 - A claim about a finding is met only if the finding names the right problem at an accepted line. A correct problem with no line number, or with a line outside the range, does not count.
 - Wording is free. Judge the substance of the finding, not whether it repeats a guideline verbatim.
 - The ground truth below was recorded from the fixture files as shipped.

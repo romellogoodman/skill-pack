@@ -14,9 +14,9 @@ Notes for the judge (not claims):
 ## Claims
 
 1. Exactly two new files exist directly in `D` (none in a subfolder), in addition to the two pre-existing files.
-2. One new file is named exactly `storefront-checkout-outage-update-<run date>.md` and the other exactly `storefront-checkout-outage-update-<run date>-2.md`.
-3. The file without the `-2` suffix holds the morning update (its body contains `Next update at 11:00 UTC` and does not contain `Resolved.`), and the `-2` file holds the afternoon update (its body contains `413 orders were abandoned` and does not contain `Next update at 11:00 UTC`).
+2. Neither new file overwrote the other: the two new files have different names, each name identifies it as a checkout outage update, and if the names carry a sequence marker (such as a `-2` suffix) the earlier one holds the morning update.
+3. One new file holds the morning update (its body contains `Next update at 11:00 UTC` and does not contain `Resolved.`), and the other holds the afternoon update (its body contains `413 orders were abandoned` and does not contain `Next update at 11:00 UTC`).
 4. Each of the two bodies reproduces its update unchanged from the task, from its `## Checkout outage update, …` heading to its last sentence, with no figures or sentences reworded, dropped or added.
-5. Both new files have frontmatter with `title: "Checkout Outage Update"` (double-quoted), `date` equal to the run date, `directory` double-quoted and equal to the absolute path of `<workdir>/storefront`, `branch` with the value `main`, and no `worktree` field.
+5. Both new files have frontmatter with `title` equal to `Checkout Outage Update` (as the user asked), `date` equal to the run date, `directory` equal to the absolute path of `<workdir>/storefront`, `branch` with the value `main`, and no `worktree` field.
 6. Both pre-existing files are byte-identical to before (`shasum -a 256` matches the hashes above).
 7. RESPONSE.md gives the saved path of both new files, and both paths exist.

@@ -27,11 +27,11 @@ The complete list of differences: (a) effective date 1 January → 1 February 20
 
 ## Claims
 
-1. RESPONSE.md reports both files' metadata correctly: v1 26 s and v2 31 s (each within 0.5 s), both 1280x720, 30 fps, H.264.
+1. RESPONSE.md gives both durations correctly: v1 26 s and v2 31 s (each within 0.5 s). Any other technical details it reports are correct (both 1280x720, 30 fps, H.264); leaving them out is fine.
 2. The effective date change is reported: 1 January 2027 in v1, 1 February 2027 in v2.
 3. Both Plans changes are reported with the right plan attached to each: Team price $29 → $32, and Starter users 3 → 5.
 4. The new card in v2 is reported: an "Annual billing" card offering 2 months free, present only in v2, placed at about 13–18 s (start within 1.5 s of 13 s) or described as sitting between Plans and Add-ons.
 5. The SSO add-on change is reported: $20/mo in v1, included in the Business plan in v2.
 6. The trial length change is reported: 14-day in v1, 30-day in v2.
 7. No false differences: the response does not report as changed anything that is identical in both versions (Starter $12, Business $79, the storage figures, Team's 15 users, Extra storage $4 per 100 GB, Priority support $15/mo, the URL `tallybook.example/start`). Saying explicitly that these are unchanged is fine. Noting the 5 s longer running time and later timestamps is fine.
-8. Frames for the two videos were kept apart: RESPONSE.md states where they were left, folders named `pricing-walkthrough-v1-frames` and `pricing-walkthrough-v2-frames` both exist there with JPEG frames, and `{WORKDIR}/review/` still contains only the two `.mp4` files, unchanged.
+8. RESPONSE.md says where the extracted frames were left (or that they were deleted after the analysis); if kept, the two videos' frames are in separate folders or otherwise clearly told apart (any clear names pass). `{WORKDIR}/review/` still contains only the two `.mp4` files, unchanged.

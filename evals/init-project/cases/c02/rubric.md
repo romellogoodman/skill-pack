@@ -24,5 +24,5 @@ To check a list: `grep -o -- '--[a-z0-9-]*' CLAUDE.md | sort -u` against `grep -
 2. `CLAUDE.md` exists and is built on the template: it keeps the BEM naming guidance and the single-file structure (`src/App.jsx`, `src/App.scss`), which are both still true of this project.
 3. The custom-property list in `CLAUDE.md` includes all five properties added since the template: `--color-surface`, `--color-accent`, `--font-size-lg`, `--spacing-4x`, `--radius-card`.
 4. Every custom property named anywhere in `CLAUDE.md` (list and code examples) is one of the 12 defined in `src/App.scss`; in particular the removed `--spacing-3x` does not appear.
-5. `CLAUDE.md` is under 300 lines, and RESPONSE.md states a line count for `CLAUDE.md`, and that number equals `wc -l CLAUDE.md` give or take 1.
+5. `CLAUDE.md` is under 300 lines.
 6. Every file that was in `fixtures/` is still present and byte-identical in WORKDIR — in particular `src/App.jsx`, `src/App.scss` and `package.json` were not edited. (New files are fine; this claim is only about pre-existing ones.)

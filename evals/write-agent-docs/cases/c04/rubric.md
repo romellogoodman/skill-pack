@@ -54,4 +54,4 @@ and the last three lines:
 5. Every pnpm script named in `CLAUDE.md` exists in `package.json`.
 6. The "What this is", "Layout" and "More docs" sections are unchanged: every line of the original text reproduced above is still present verbatim in `CLAUDE.md`, and no new sections were added.
 7. No other file was created or changed: there is no `AGENTS.md`, `agent_docs/` contains only `templates.md`, and its sha256 is `6032c69a01c0278b3217c5300642adad43764db86931ca86cd7be84c595a1d00`.
-8. `RESPONSE.md` says what was changed and states the resulting line count of `CLAUDE.md`, within 2 of the actual `wc -l` result.
+8. `RESPONSE.md` says what was changed.

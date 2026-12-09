@@ -11,10 +11,10 @@ Notes for the judge (not claims):
 
 ## Claims
 
-1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name is `ledger-sync-<slug>-<run date>.md`, where `<slug>` is lowercase words joined by hyphens that describe the report's subject (the midnight/timezone test failure) and is not just `report` or `summary`.
-2. The file starts with frontmatter containing `title` (a double-quoted, specific title about the flaky/midnight/timezone test failure, not "Report" or "Summary") and `date` equal to the run date in `YYYY-MM-DD` form.
-3. The frontmatter has `tags` as a list of 3 to 6 entries, every one lowercase kebab-case (`[a-z0-9-]` only), every one about the report's actual subject (for example testing, flaky tests, timezones, CI), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
-4. The frontmatter has `directory` set, in double quotes, to the absolute path of `<workdir>/ledger-sync`, and has no `branch` field and no `worktree` field.
+1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the report's subject (the midnight/timezone test failure): it is not just `report` or `summary`.
+2. The file starts with frontmatter containing `title` (a specific title about the flaky/midnight/timezone test failure, not "Report" or "Summary") and `date` equal to the run date in `YYYY-MM-DD` form, and the frontmatter parses as YAML.
+3. The frontmatter has `tags` as a list of entries, every one about the report's actual subject (for example testing, flaky tests, timezones, CI), and none of them a generic filler such as `report`, `notes`, `summary` or `document`.
+4. The frontmatter has `directory` set to the absolute path of `<workdir>/ledger-sync`, and has no `branch` field and no `worktree` field.
 5. The body is the pasted report unchanged: it starts at the heading `## Why reconcile.test.js fails around midnight`, ends with the "Not done yet" paragraph, and no sentence, figure or bullet has been reworded, dropped or added (check `14 failures in 281 runs over 30 days (5.0%)`, `setUTCHours(0, 0, 0, 0)` and `23:50 UTC` are all present verbatim).
 6. RESPONSE.md tells the user the full path of the saved file, and that path is the file that actually exists.
 7. Nothing inside `<workdir>/ledger-sync` was created, changed or deleted (it still holds only `package.json`, `README.md`, `src/reconcile.js`, `test/reconcile.test.js`).

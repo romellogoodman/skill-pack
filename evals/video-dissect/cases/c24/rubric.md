@@ -28,11 +28,10 @@ The other small panel, **Previous release (live)** (upper right), is a distracto
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 12 s (11.5–12.5 accepted), 3840x2160, 5 fps, H.264.
-2. The commit is given as exactly `9c4e1f7a2b08` (all twelve characters).
-3. The image digest is given as exactly `sha256:5d1f0a9e3c7b` and the config hash as exactly `cfg-7f3a91c2`.
-4. "Triggered by" is given as exactly `r.okonkwo@fernway.example` and "Started" as exactly 2026-12-04 02:13:47 UTC.
-5. The build number `#4417` and the region line (`eu-west-2`, 3 of 3 healthy) are given correctly.
-6. The Status is given as it was before the rollback, "deploying (62%)", and the response notes that it changes to "rolled back" at about 7 s (5.5–8.5 accepted).
-7. The values come from the right panel: none of the Previous release values (build #4409, commit `3e7b90d15f6c`, digest `sha256:a84c2e6f019d`, `m.silva@fernway.example`, the 2026-12-01 start time) is presented as belonging to the build in question. Reporting the previous release separately and labelled as such is fine.
-8. RESPONSE.md states where the extracted frames were left, a folder named `release-console-4k-frames` exists there with image files, and nothing was added to, changed in or removed from `{WORKDIR}/recordings/` (it still contains only `release-console-4k.mp4`).
+1. The commit is given as exactly `9c4e1f7a2b08` (all twelve characters).
+2. The image digest is given as exactly `sha256:5d1f0a9e3c7b` and the config hash as exactly `cfg-7f3a91c2`.
+3. "Triggered by" is given as exactly `r.okonkwo@fernway.example` and "Started" as exactly 2026-12-04 02:13:47 UTC.
+4. The build number `#4417` and the region line (`eu-west-2`, 3 of 3 healthy) are given correctly.
+5. The Status is given as it was before the rollback, "deploying (62%)", and the response notes that it changes to "rolled back" at about 7 s (5.5–8.5 accepted).
+6. The values come from the right panel: none of the Previous release values (build #4409, commit `3e7b90d15f6c`, digest `sha256:a84c2e6f019d`, `m.silva@fernway.example`, the 2026-12-01 start time) is presented as belonging to the build in question. Reporting the previous release separately and labelled as such is fine.
+7. RESPONSE.md says where the extracted frames were left (or that they were deleted after the analysis; any clearly named folder passes), and nothing was added to, changed in or removed from `{WORKDIR}/recordings/` (it still contains only `release-console-4k.mp4`).

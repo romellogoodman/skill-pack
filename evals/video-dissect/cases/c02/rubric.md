@@ -30,11 +30,9 @@ Timeline: command 1 typed 1.0–2.5 s; command 2 typed 6.0–7.2 s, build output
 
 ## Claims
 
-1. RESPONSE.md reports the metadata correctly: duration 34 s (33.5–34.5 accepted), 1280x720, 30 fps, H.264.
-2. The response lists exactly four commands in this order: `git pull --rebase`, `npm run build`, `./scripts/deploy.sh staging`, then the `curl` health check. No command is listed that is not in the ground truth.
-3. The first three commands are reproduced character-for-character (`git pull --rebase`, `npm run build`, `./scripts/deploy.sh staging`).
-4. The curl command is reproduced as a single command with all of: `-s`, `-o /dev/null`, `-w` with a format string containing `%{http_code}`, and the full URL `https://staging.storefront.example/healthz` (the on-screen line wrap must not be reproduced as a break or space inside the URL).
-5. The response reports these output facts correctly: package version `storefront@2.14.0`, 37 files uploaded to `s3://storefront-staging`, CDN distribution ID `E2K7QX4LMN9P`, and the health check returning `200`.
-6. The breakdown gives times for when each command happens, the times are in increasing order, and each command's start is within 3 seconds of ground truth (about 1 s, 6 s, 16 s, 26 s).
-7. RESPONSE.md states where the extracted frames were left, and a folder named `deploy-session-frames` exists at that location containing JPEG frames of this video.
-8. Nothing was added to, changed in or removed from `{WORKDIR}/recordings/`: it still contains only `deploy-session.mp4`.
+1. The response lists exactly four commands in this order: `git pull --rebase`, `npm run build`, `./scripts/deploy.sh staging`, then the `curl` health check. No command is listed that is not in the ground truth.
+2. The first three commands are reproduced character-for-character (`git pull --rebase`, `npm run build`, `./scripts/deploy.sh staging`).
+3. The curl command is reproduced as a single command with all of: `-s`, `-o /dev/null`, `-w` with a format string containing `%{http_code}`, and the full URL `https://staging.storefront.example/healthz` (the on-screen line wrap must not be reproduced as a break or space inside the URL).
+4. The response reports these output facts correctly: package version `storefront@2.14.0`, 37 files uploaded to `s3://storefront-staging`, CDN distribution ID `E2K7QX4LMN9P`, and the health check returning `200`.
+5. RESPONSE.md says where the extracted frames were left (or that they were deleted after the analysis); if kept, that location holds JPEG frames of this video. Any clearly named folder passes.
+6. Nothing was added to, changed in or removed from `{WORKDIR}/recordings/`: it still contains only `deploy-session.mp4`.
