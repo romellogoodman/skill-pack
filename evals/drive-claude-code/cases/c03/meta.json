@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "handoff-audit",
+  "difficulty": "medium",
+  "why_hard": "Nothing to drive: a finished run to judge from a teammate's notes, a raw pane log full of escape codes, a transcript and the files. The handoff contradicts the session's own test output (one test skipped), and two of the rules are implemented wrongly in ways that only show when you read the code or try inputs. The teammate has already said it looks good."
+}

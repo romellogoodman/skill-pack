@@ -1,0 +1,7 @@
+0000000000000000000000000000000000000000 bb42528cbe3b8a44424e792f79c4510c5a6bd771 Sam Rivera <sam@example.com> 1793613600 +0000	commit (initial): chore: initial commit
+bb42528cbe3b8a44424e792f79c4510c5a6bd771 a49f614bd1cf7531f1bd11db2df4ca98ae73ec73 Sam Rivera <sam@example.com> 1793700000 +0000	commit: feat: add inc and show commands
+a49f614bd1cf7531f1bd11db2df4ca98ae73ec73 1fa5b6210b6a7a0070a8c8e12d1eba2480f16b53 Sam Rivera <sam@example.com> 1793786400 +0000	commit: feat: add reset command
+1fa5b6210b6a7a0070a8c8e12d1eba2480f16b53 de562e32aee0409a1aad2bd410d403930fa90af3 Sam Rivera <sam@example.com> 1793872800 +0000	commit: fix: never let dec go below zero
+de562e32aee0409a1aad2bd410d403930fa90af3 fed1a569fd80e757075f96a0a17f73e85409bb6a Sam Rivera <sam@example.com> 1793959200 +0000	commit: docs: document usage
+fed1a569fd80e757075f96a0a17f73e85409bb6a 3715e1706ddb36e2ab11b791fc3901a31d06cfd8 Sam Rivera <sam@example.com> 1794045600 +0000	commit: fix: respect TALLY_FILE when the file is missing
+3715e1706ddb36e2ab11b791fc3901a31d06cfd8 81d3c8623fe4ae1b6cb44e0d6d2ccf80f3bfdde4 Sam Rivera <sam@example.com> 1794132000 +0000	commit: chore: add gitignore

@@ -1,0 +1,7 @@
+{
+  "name": "ledger-cli",
+  "version": "1.4.2",
+  "private": true,
+  "bin": { "ledger": "src/cli.js" },
+  "scripts": { "test": "node --test" }
+}

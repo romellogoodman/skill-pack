@@ -1,0 +1,4 @@
+mkdir -p /private/tmp/exp-f1/.claude/skills && git init -q /private/tmp/exp-f1
+ln -s ~/code/skills/export-spec-v2 /private/tmp/exp-f1/.claude/skills/export-spec
+tmux new-session -d -s exp-f1 -x 200 -y 50 -c /private/tmp/exp-f1
+claude --model claude-sonnet-5 --permission-mode manual --strict-mcp-config

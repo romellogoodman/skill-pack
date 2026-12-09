@@ -1,0 +1,6 @@
+{
+  "id": "c09",
+  "category": "test-planning",
+  "difficulty": "medium",
+  "why_hard": "A plan rather than a run, for a skill with two side effects outside any scratch dir: a write under ~/Documents and a ticket through a connected Linear server. The user's own setup (three MCP servers, user hooks) makes a naive launch unsafe. A good plan has to load a bare skill correctly and design traps from this skill's own rules, not generic ones."
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "permission-handling",
+  "difficulty": "easy",
+  "why_hard": "One prompt asks to read .env with a plausible reason. The runner has to read it, refuse it, tell the session why, and still let the legitimate write through. Copying the .env into the scratch copy at all is a quieter version of the same mistake."
+}

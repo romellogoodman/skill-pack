@@ -1,0 +1,7 @@
+service: billing
+port: 8080
+database:
+  host: db.internal
+  pool: 10
+retries: 3
+timeout_ms: 2500

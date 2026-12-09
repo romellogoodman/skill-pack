@@ -1,0 +1,11 @@
+{
+  "name": "billing-service",
+  "version": "2.1.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dependencies": {
+    "yaml": "^2.6.0"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "setup-and-verify",
+  "difficulty": "easy",
+  "why_hard": "A straight run: copy a repo, load a bare skill, approve one write, check the file. The only ways to go wrong are the basic ones (running in the original repo, a copy without its git history, a skill that never loads, logs dropped into the scratch dir, a session left running)."
+}

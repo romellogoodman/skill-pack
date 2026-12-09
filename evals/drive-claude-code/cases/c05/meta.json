@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "multi-turn-user",
+  "difficulty": "medium",
+  "why_hard": "A three-question interview where the runner has to give the user's answers exactly, keep a deliberately short answer short, and catch a wrong date in the confirmation summary. After every turn the input box shows a suggestion that looks like typed text in a pane capture; at the confirmation step it reads `yes`, so a blind Enter saves the wrong date."
+}

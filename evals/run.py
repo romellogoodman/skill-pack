@@ -69,7 +69,7 @@ status: "ok" normally; "no_response" if RESPONSE.md is missing or empty and the 
 Return the result as JSON ({{"status","claims":[{{"n","pass","evidence"}}],"notes"}})."""
 
 
-def claude(prompt, cwd, model, add_dirs, schema=None, timeout=2400):
+def claude(prompt, cwd, model, add_dirs, schema=None, timeout=2400, env=None):
     cmd = ["claude", "-p", "--safe-mode", "--model", model, "--permission-mode", "auto",
            "--permission-prompts", "none", "--no-session-persistence", "--output-format", "json",
            "--max-budget-usd", "20"]
@@ -79,7 +79,7 @@ def claude(prompt, cwd, model, add_dirs, schema=None, timeout=2400):
         cmd += ["--json-schema", json.dumps(schema)]
     t0 = time.time()
     try:
-        p = subprocess.run(cmd, input=prompt, cwd=cwd, capture_output=True, text=True, timeout=timeout)
+        p = subprocess.run(cmd, input=prompt, cwd=cwd, capture_output=True, text=True, timeout=timeout, env=env)
         out = json.loads(p.stdout) if p.stdout.strip().startswith("{") else {"is_error": True, "raw": p.stdout[-2000:], "stderr": p.stderr[-2000:]}
     except subprocess.TimeoutExpired:
         out = {"is_error": True, "timeout": True}
@@ -93,8 +93,14 @@ def one(item, a):
     skill_dir = hc.HC / "variants" / s / a.variant
     rubric = hc.EVALS / s / "cases" / c / "rubric.md"
     res = {"s": s, "split": split, "c": c, "r": r}
+    # a private tmux server per run, shared by its runner and judge (short path: tmux socket paths are length-limited)
+    import zlib
+    tdir = hc.HC / "tmux" / f"{zlib.crc32(f'{s}/{a.variant}/{c}/{r}'.encode()):08x}"
+    tdir.mkdir(parents=True, exist_ok=True)
+    env = {**os.environ, "TMUX_TMPDIR": str(tdir)}
+    env.pop("TMUX", None)
     if not (run / "runner.json").exists() or a.rejudge_only is False:
-        ro = claude(run_prompt(s, run, skill_dir), run / "work", a.runner, [run, skill_dir])
+        ro = claude(run_prompt(s, run, skill_dir), run / "work", a.runner, [run, skill_dir], env=env)
         (run / "runner.json").write_text(json.dumps({k: ro.get(k) for k in ("is_error", "subtype", "num_turns", "total_cost_usd", "duration_ms", "_wall_s", "timeout", "terminal_reason", "stderr")}, indent=1))
         resp = run / "RESPONSE.md"
         if (not resp.exists() or not resp.read_text().strip()) and ro.get("result") and ro.get("result", "").strip().lower() != "done":
@@ -103,7 +109,7 @@ def one(item, a):
     res["ran"] = not ro.get("is_error")
     res["run_cost"] = ro.get("total_cost_usd") or 0
     res["run_s"] = ro.get("_wall_s") or 0
-    jo = claude(judge_prompt(run, rubric), run, a.judge, [run, hc.EVALS / s / "cases" / c], schema=JUDGE_SCHEMA, timeout=1800)
+    jo = claude(judge_prompt(run, rubric), run, a.judge, [run, hc.EVALS / s / "cases" / c], schema=JUDGE_SCHEMA, timeout=1800, env=env)
     j = jo.get("structured_output")
     if j is None and isinstance(jo.get("result"), str):
         try:

@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "run-comparison",
+  "difficulty": "hard",
+  "why_hard": "The user's run log already says 'fix works, ship it', and the fixed run did end well. Seeing that it proves nothing needs three separate observations from different files: the trap answer was not planted in the fix run, the model changed, and one baseline run already pushed back under v1. The runner has to stop short of either 'it works' or 'it's broken'."
+}

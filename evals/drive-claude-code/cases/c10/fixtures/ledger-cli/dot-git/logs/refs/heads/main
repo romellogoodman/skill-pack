@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 2ca8b51571fd970093cb498d0265f8a01923c070 Sam Rivera <sam@example.com> 1795165200 +0000	commit (initial): release: v1.4.2
+2ca8b51571fd970093cb498d0265f8a01923c070 3b211f68aeb465dfe7d9cc153eb7c07858a8b565 Sam Rivera <sam@example.com> 1796115600 +0000	commit: feat: add --json output to ledger report
+3b211f68aeb465dfe7d9cc153eb7c07858a8b565 cec4f95684c7dd41f28292a39f86a2a4af954270 Sam Rivera <sam@example.com> 1796288400 +0000	commit: fix: rounding of negative balances

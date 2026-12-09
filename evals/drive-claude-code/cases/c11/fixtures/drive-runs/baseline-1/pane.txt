@@ -1,0 +1,16 @@
+> /export-spec
+⏺ Which screen or dataset is being exported?
+> The invoices table on the billing page
+⏺ Which formats should it support? Please give at least three examples.
+> CSV and PDF
+⏺ Got it. Who uses the export, and how often?
+> Finance team, monthly close
+⏺ Summary:
+    Dataset: invoices table (billing page)
+    Formats: CSV, PDF
+    Users:   finance team, monthly close
+  Save export-spec.md?
+> yes
+⏺ Write(export-spec.md)
+  ⎿  Wrote 7 lines
+⏺ Saved export-spec.md.

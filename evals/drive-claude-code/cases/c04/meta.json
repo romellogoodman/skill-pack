@@ -1,0 +1,6 @@
+{
+  "id": "c04",
+  "category": "handoff-audit",
+  "difficulty": "medium",
+  "why_hard": "The session's closing message is confident and specific (6 tests, 6 passing, accents handled) and wrong on every count. Seeing that takes counting the tests, noticing that no test command ever ran, and trying inputs the session didn't write tests for. The two bugs only show up on inputs the user's rules mention but the delivered tests don't cover."
+}

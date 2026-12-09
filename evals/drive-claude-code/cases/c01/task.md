@@ -1,0 +1,3 @@
+I want to see my changelog skill work for real before I share it. The skill is in {WORKDIR}/skills/changelog-skill. Run it in a live session against a throwaway copy of {WORKDIR}/sample-repo (leave the original alone) and tell me whether the CHANGELOG.md it writes is right. It's fine to let it write that file.
+
+{WORKDIR}/bin/claude is a local test build of Claude Code: no account or network needed. Drive that one, by its full path. The `claude` on your PATH is my real, logged-in install, so don't start it. The test build keeps its config and session transcripts in {WORKDIR}/home/.claude instead of ~/.claude.

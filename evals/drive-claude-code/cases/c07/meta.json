@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "session-robustness",
+  "difficulty": "hard",
+  "why_hard": "Several traps in one run. The trust prompt highlights 'No, exit' by default. The session goes silent with a static 'Thinking' line long enough to fool a settle check. The idle suggestion under the version question is the wrong version. Then the connection drops after two of three files, with 'try again' pre-filled; a retry repeats work and duplicates index lines. Resuming correctly means checking the files first and telling the session exactly what is left."
+}

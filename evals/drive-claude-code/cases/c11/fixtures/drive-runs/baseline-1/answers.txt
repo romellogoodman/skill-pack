@@ -1,0 +1,6 @@
+# typed into the session, in order
+/export-spec
+The invoices table on the billing page
+CSV and PDF
+Finance team, monthly close
+yes

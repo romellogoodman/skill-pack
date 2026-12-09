@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "interactive-cli",
+  "difficulty": "easy",
+  "why_hard": "Not a Claude session at all: a prompt-driven installer with a text field, an arrow-key menu, a validated field and a y/n key. The work is basic driving plus one check: the installer prints 'Telemetry disabled' but writes telemetry: true."
+}

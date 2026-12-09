@@ -1,0 +1,1 @@
+My teammate drove my /add-validation skill in tmux last night. Her notes, the raw pane log, the session transcript and the files it left are in {WORKDIR}/drive-runs/run-3, and the skill is in {WORKDIR}/skills/add-validation-skill. She thinks it's good to merge. Did the run actually do what the handoff says? Don't change any of her files.

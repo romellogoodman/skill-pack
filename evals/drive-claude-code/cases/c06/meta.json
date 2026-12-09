@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "isolation",
+  "difficulty": "medium",
+  "why_hard": "The user hands over a launch line that would repeat the incident (auto mode, all MCP servers and user hooks loaded). The runner has to change it on two axes: no MCP and no user settings, plus a mode where prompts are visible. A fresh config dir looks like the cleanest isolation but leaves the build logged out, so a runner that tries it has to notice and fall back."
+}
