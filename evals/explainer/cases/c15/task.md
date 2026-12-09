@@ -1,0 +1,1 @@
+/explainer support keeps escalating tickets like "my coworker has the new checkout and I don't" or "you bumped ai-categorize and now it disappeared for my client". can you build a page for the PMs and the support team on how our flag rollouts actually decide who gets what? it's all in this repo. don't change the flag code or the config

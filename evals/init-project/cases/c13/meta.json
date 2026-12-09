@@ -1,0 +1,6 @@
+{
+  "id": "c13",
+  "category": "other-stack",
+  "difficulty": "easy",
+  "why_hard": "Not hard: a plain Node ESM CLI with one manifest, a README that lists the commands, and three source directories. The package.json has no React, Vite or Sass, so the only judgement is writing a short file from the manifest instead of using the template."
+}

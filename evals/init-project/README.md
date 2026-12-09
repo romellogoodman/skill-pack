@@ -1,6 +1,6 @@
 # init-project eval
 
-Twelve cases for hillclimbing the `init-project` skill (`../../init-project-skill/`).
+Sixteen cases for hillclimbing the `init-project` skill (`../../init-project-skill/`).
 
 ## What it measures
 
@@ -47,9 +47,21 @@ needs one.
 | c10 | other-stack       | medium | pnpm + Turborepo monorepo (Next app, Workers API, two shared packages) |
 | c11 | existing-files    | hard   | Flask app; user says replace the junk `/init` `CLAUDE.md` but keep the tuned `commit.md` |
 | c12 | boilerplate-stack | easy   | Untouched clone of the boilerplate |
+| c13 | other-stack       | easy   | Plain Node ESM CLI (node:test, eslint, no framework) |
+| c14 | existing-files    | medium | pnpm TypeScript library with an `AGENTS.md` for Codex; user wants no second copy |
+| c15 | stack-edge        | medium | Next.js App Router site with Sass modules; user calls it "react + scss" |
+| c16 | boilerplate-stack | hard   | Grown boilerplate whose hand-copied `CLAUDE.md` is stale and carries a user-written data section |
 
-3 easy, 5 medium, 4 hard, over four categories, interleaved so any prefix or stratified split is
+4 easy, 7 medium, 5 hard, over four categories, interleaved so any prefix or stratified split is
 mixed.
+
+c13 to c16 were added later as a second batch, to grow the held-out test set. They follow the same
+rules as the first twelve (synthesized from the skill text, fixtures written for the eval, the skill
+not run on them, not chosen for expected failure). Only these four new cases are to be split; the
+train/test assignments of c01 to c12 in `split.json` are unchanged. Their fixtures were checked a
+little further than the first batch: the c13 tests and CLI, the c14 money functions (via Node's type
+stripping) and currency generator, and the c16 storage module were run; c15's Next.js app was not
+installed or built.
 
 ## How the cases were chosen
 
@@ -94,6 +106,5 @@ was not installed, built or executed, apart from syntax checks on the JSON, TOML
   c08's "not presented as current fact".
 - **`$ARGUMENTS` is only approximated**: the context arrives as text after `/init-project` in the
   user's message (c05, c08), not through real slash-command substitution.
-- **Not covered:** large repositories, non-English projects, a project with `AGENTS.md` but no
-  `CLAUDE.md`, a nested `CLAUDE.md`, the hand-off to `write-agent-docs`, and the skill's
+- **Not covered:** large repositories, non-English projects, a nested `CLAUDE.md`, the hand-off to `write-agent-docs`, and the skill's
   `allowed-tools` restrictions.

@@ -1,0 +1,23 @@
+:root {
+  --clay: #8a4b2d;
+  --glaze: #2f5d62;
+  --slip: #f4efe7;
+  --ink: #1d1a17;
+  --ink-soft: #5b544c;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--slip);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3 { font-family: var(--font-display); }

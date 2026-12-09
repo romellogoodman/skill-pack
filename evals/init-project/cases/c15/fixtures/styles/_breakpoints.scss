@@ -1,0 +1,6 @@
+$tablet: 48rem;
+$desktop: 72rem;
+
+@mixin up($bp) {
+  @media (min-width: $bp) { @content; }
+}

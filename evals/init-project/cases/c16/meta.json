@@ -1,0 +1,6 @@
+{
+  "id": "c16",
+  "category": "boilerplate-stack",
+  "difficulty": "hard",
+  "why_hard": "The existing CLAUDE.md is the template plus a section the user wrote about where journal data lives and why its storage key must never change, knowledge that cannot be recovered from the template and matters more than anything in it. The user gives consent to update the file, which invites re-copying the template over it. The stale parts are scattered: one custom property renamed and two added, a BEM example that uses the removed property, and an env example naming a variable the project no longer has, while the single-file structure and BEM are still true. An expert reconciles statement by statement and keeps the user's section."
+}

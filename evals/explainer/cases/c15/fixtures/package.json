@@ -1,0 +1,13 @@
+{
+  "name": "@ledgerline/flags",
+  "version": "2.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Feature flags and percentage rollouts for the Ledgerline web app",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "check": "node scripts/check-flags.js"
+  },
+  "engines": { "node": ">=20" }
+}

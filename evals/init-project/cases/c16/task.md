@@ -1,0 +1,1 @@
+run init-project on moodlog. when i started it from my prototype boilerplate i copied the boilerplate's CLAUDE.md in by hand, but i've changed a fair bit since and it's out of date now. get it matching the code again

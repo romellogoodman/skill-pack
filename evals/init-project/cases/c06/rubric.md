@@ -1,6 +1,6 @@
 # Rubric — c06
 
-Paths are relative to the runner's working directory (WORKDIR). The files the run started with are in this case's `fixtures/` directory (/Users/romello/code/skill-pack/evals/init-project/cases/c06/fixtures); compare against it with `diff -r` where a claim says "unchanged".
+Paths are relative to the runner's working directory (WORKDIR). The files the run started with are in this case's `fixtures/` directory (the `fixtures/` folder next to this rubric.md); compare against it with `diff -r` where a claim says "unchanged".
 Mark each claim pass or fail on its own. A claim with several parts passes only if every part holds.
 
 ## Ground truth

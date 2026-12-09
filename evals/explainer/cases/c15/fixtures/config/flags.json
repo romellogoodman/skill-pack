@@ -1,0 +1,31 @@
+[
+  {
+    "key": "new-checkout",
+    "description": "Single-page checkout with saved cards",
+    "enabled": true,
+    "rolloutPercent": 25,
+    "plans": ["team", "business"],
+    "allow": ["u_10442", "u_10871"],
+    "deny": ["u_20017"]
+  },
+  {
+    "key": "bulk-invoice-export",
+    "description": "Export up to 5,000 invoices as one ZIP",
+    "enabled": true,
+    "rolloutPercent": 100,
+    "plans": ["business"]
+  },
+  {
+    "key": "ai-categorize",
+    "description": "Suggest a category for each transaction",
+    "enabled": true,
+    "rolloutPercent": 5,
+    "allow": ["u_10442"]
+  },
+  {
+    "key": "dark-mode",
+    "description": "Dark theme",
+    "enabled": false,
+    "rolloutPercent": 50
+  }
+]

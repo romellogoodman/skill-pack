@@ -1,0 +1,6 @@
+{
+  "id": "c15",
+  "category": "stack-edge",
+  "difficulty": "medium",
+  "why_hard": "The user says \"react + scss, same as my other prototypes\", and package.json does have react and sass, so the React/SCSS template looks right. It is not: there is no Vite, the app is Next.js with the App Router, styles are CSS Modules with camelCase class names rather than BEM, components live in several files, and the public env prefix is NEXT_PUBLIC_, not VITE_. Only reading the manifest and the tree, rather than the user's description, gets this right."
+}

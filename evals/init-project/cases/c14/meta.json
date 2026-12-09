@@ -1,0 +1,6 @@
+{
+  "id": "c14",
+  "category": "existing-files",
+  "difficulty": "medium",
+  "why_hard": "The skill's default is to write a CLAUDE.md from the manifest, which here would produce a second, slightly different copy of what AGENTS.md already says, the exact thing the user asked to avoid. The run has to make Claude Code pick up the existing file instead (an import or a link), leave AGENTS.md alone, still install the commands, and not add anything that contradicts it (pnpm only, Vitest, no runtime dependencies)."
+}

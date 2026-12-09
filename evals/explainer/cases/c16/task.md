@@ -1,0 +1,1 @@
+marketing wants the latency explainer to sound less like a textbook. can you retitle latency.html to "Why your connection feels slow" and rename the "Play with it" section to "Try it yourself"? leave everything else as is. it's linked from the wiki and a lot of people are partway through it, so nobody should lose their answers

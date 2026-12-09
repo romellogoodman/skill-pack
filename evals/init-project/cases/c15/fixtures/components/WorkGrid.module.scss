@@ -1,0 +1,27 @@
+.grid {
+  display: grid;
+  gap: var(--space-m);
+  list-style: none;
+  padding: 0;
+
+  @include bp.up(bp.$tablet) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background: #fff;
+  border: 1px solid color-mix(in srgb, var(--clay) 30%, transparent);
+  padding: var(--space-m);
+}
+
+.cardTitle {
+  display: block;
+  font-family: var(--font-display);
+  color: var(--clay);
+}
+
+.cardMeta {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}

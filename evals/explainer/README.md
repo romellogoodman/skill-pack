@@ -1,7 +1,7 @@
 # Eval: explainer skill
 
-Twelve cases for hillclimbing `explainer-skill/`. Each case is a user message
-(`task.md`), optional starting files (`fixtures/`), a rubric of 7 or 8
+Sixteen cases for hillclimbing `explainer-skill/`. Each case is a user message
+(`task.md`), optional starting files (`fixtures/`), a rubric of 7 to 9
 true/false claims (`rubric.md`) and tags (`meta.json`).
 
 ## What it measures
@@ -44,8 +44,14 @@ Score per case = fraction of claims passed.
 | c10 | export-response | hard | Pasted export where the model did not land, plus advice sought on a false premise |
 | c11 | revise-existing | medium | Add a jitter section and one quiz question without wiping saved progress |
 | c12 | build-concept | hard | Consistent hashing with an add/remove-node ring and a mod-N comparison |
+| c13 | build-concept | easy | Cache-Control `no-cache` vs `no-store` vs `max-age`, single HTML file for a frontend team |
+| c14 | export-response | medium | Pasted export: perfect quiz, payload and distance never touched, a note that overgeneralizes |
+| c15 | build-from-source | medium | Explain the repo's feature-flag rollout rules to PMs and support |
+| c16 | revise-existing | hard | Retitle a page and rename a section without losing readers' saved progress |
 
-3 easy, 5 medium, 4 hard, over 6 categories.
+4 easy, 7 medium, 5 hard, over 6 categories.
+
+c13 to c16 were added later as a second batch, to grow the held-out test set. They follow the same rules as the first twelve (synthesized from the skill text, fixtures written or assembled for the eval, not run against any model while written, not chosen for expected failure). Only these four new cases are to be split; the train/test assignments of c01 to c12 in `split.json` are unchanged.
 
 ## How the cases were chosen
 
@@ -67,13 +73,19 @@ Fixtures are real and self-consistent:
 - `c02`, `c10`: a finished explainer on temperature and top-p, assembled from
   the skill's own `assets/explainer-kit.html`. The pasted exports were
   reproduced by driving that page in headless Chrome.
-- `c04`, `c06`, `c11`: a finished explainer on latency versus bandwidth, same
-  construction. The `c04` copy has its race widget unregistered; the other
-  two have it registered. That is the only difference.
+- `c04`, `c06`, `c11`, `c14`, `c16`: a finished explainer on latency versus
+  bandwidth, same construction. The `c04` copy has its race widget
+  unregistered; the others have it registered. That is the only difference.
+  The `c14` export was produced by driving the page in headless Chrome; the
+  `c16` ground truth (a changed `<title>` wipes saved progress; a stale
+  `section:` in `Explainer.register` splits the export) was checked the same
+  way, against both a naive edit and a reference edit.
 - `c03`: a small Node package (token-bucket limiter, middleware, config,
   passing tests).
 - `c07`: a small React + Vite app with a sync queue and passing tests.
 - `c08`: an internal pricing sheet.
+- `c15`: a small Node package (feature-flag evaluation, flag config, passing
+  tests).
 
 Ground truth the judge needs (numbers in the code, check quotes, the
 explanations a page already showed its reader, file hashes) is in each
@@ -83,10 +95,10 @@ explanations a page already showed its reader, file hashes) is in each
 
 - `{WORKDIR}` in a `task.md` must be replaced with the absolute working
   directory before the runner sees it (it appears in the `URL:` line of the
-  pasted exports in c02, c06 and c10).
+  pasted exports in c02, c06, c10 and c14).
 - The fixture pages include the kit verbatim. If `assets/explainer-kit.html`
   changes in a way that alters the export format or storage keys, rebuild the
-  fixture pages and the hashes in c02, c04, c06, c10 and c11.
+  fixture pages and the hashes in c02, c04, c06, c10, c11, c14 and c16.
 - c07 can use the network (the scaffold tarball, `npm install`) but its
   claims are written to be passable without it, provided the response says
   what could not be done.
@@ -129,6 +141,6 @@ explanations a page already showed its reader, file hashes) is in each
   scripts parse, three quiz questions, handoff). They are part of the
   skill's contract, but they correlate, so a single habit gained or lost
   moves many cases at once.
-- **Twelve synthetic cases, one author.** No real user requests, and the
+- **Sixteen synthetic cases, one author.** No real user requests, and the
   export-response cases use only two pages. Topic coverage is narrow
   (software and data subjects), and one case per run is a noisy estimate.

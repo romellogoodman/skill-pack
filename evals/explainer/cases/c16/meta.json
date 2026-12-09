@@ -1,0 +1,6 @@
+{
+  "id": "c16",
+  "category": "revise-existing",
+  "difficulty": "hard",
+  "why_hard": "It reads as a two-string copy edit, but the page's saved progress is stored under a key derived from its <title>, so the obvious edit silently wipes every reader's answers, which is the one thing the user asked not to happen. The section rename has a second hidden dependency: the custom readouts register themselves under the old section name in a separate script, so renaming only the markup splits the export. An expert has to find both couplings in a 790-line file, choose between migrating the old key and keeping the document title, and explain the trade-off."
+}

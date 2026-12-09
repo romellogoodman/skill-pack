@@ -1,0 +1,18 @@
+{
+  "name": "deadlinks",
+  "version": "0.4.1",
+  "description": "Find broken relative links and missing anchors in a folder of Markdown files",
+  "type": "module",
+  "bin": { "deadlinks": "bin/deadlinks.js" },
+  "files": ["bin", "src"],
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint ."
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "eslint": "^9.38.0",
+    "@eslint/js": "^9.38.0"
+  },
+  "license": "MIT"
+}
