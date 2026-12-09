@@ -65,13 +65,13 @@ def split(names=(), test_target=None):
         print(f"{s}: train {len(sp['train'])} / test {len(sp['test'])}")
 
 
-def prep(variant, names):
+def prep(variant, names, splits=("train", "test")):
     for s in skills(names):
         vdir = HC / "variants" / s / variant
         if not vdir.exists():
             shutil.copytree(REPO / f"{s}-skill", vdir)
         sp = json.loads((EVALS / s / "split.json").read_text())
-        for c in sp["train"] + sp["test"]:
+        for c in [c for k in splits for c in sp[k]]:
             for r in range(1, REPEATS + 1):
                 run = HC / "runs" / s / variant / c / str(r)
                 if run.exists():

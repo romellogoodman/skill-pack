@@ -208,7 +208,7 @@ def main():
     splits = a.splits.split(",")
     hc.REPEATS = a.repeats
     if not a.no_prep:
-        hc.prep(a.variant, a.skills)
+        hc.prep(a.variant, a.skills, splits)
     items = []
     for s in a.skills:
         sp = json.loads((hc.EVALS / s / "split.json").read_text())

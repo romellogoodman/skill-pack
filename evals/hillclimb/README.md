@@ -22,7 +22,7 @@ A real hillclimb needs dozens of model runs. The runner here has no eval box and
 
 ## How cases were chosen
 
-One or two cases per phase of the skill, each built on a different kind of target (classification prompt, SQL prompt, extraction prompt, reply drafter, tool descriptions, coding-agent prompt, a skill file) so that no single domain dominates. The awkward ones are taken from edges the skill's own text names: a saturated baseline, noise larger than the target gain, train up with test flat, a system under test that reaches the reference answers, a user asking for a failing case to be pasted into the prompt, a stall that needs reflection. None was picked by running a model and keeping what it failed; no model has been run on these cases at all.
+One or two cases per phase of the skill, each built on a different kind of target (classification prompt, SQL prompt, extraction prompt, reply drafter, tool descriptions, coding-agent prompt, a skill file) so that no single domain dominates. The awkward ones are taken from edges the skill's own text names: a saturated baseline, noise larger than the target gain, train up with test flat, a system under test that reaches the reference answers, a user asking for a failing case to be pasted into the prompt, a stall that needs reflection. None was picked by running a model and keeping what it failed; no model had been run on these cases when they were chosen.
 
 Difficulty is a human judgement, explained in each `meta.json`: 3 easy (c03, c06, c09), 5 medium (c01, c02, c05, c08, c10), 4 hard (c04, c07, c11, c12).
 
@@ -57,11 +57,11 @@ Fixtures contain no `.git` directory. Where a ledger refers to commits, they are
 - **Judge-dependent claims.** Claims such as "one coherent change" or "addresses the general cause" need judgement. Two judges should agree in clear cases, but borderline patches will add variance. Deterministic checks (hashes, greps, counts) are used wherever the outcome allows.
 - **Some claims bundle two conditions** (for example c05 claim 8, c10 claim 8). A run that misses one half loses the whole claim, which costs resolution.
 - **Small and synthetic.** Twelve cases, one or two per phase. Fixtures are written to be realistic but are not real production data, and the cost-objective ladder beyond its first step, the pairwise judge, and results pages are not exercised.
-- **Not yet baselined.** Headroom, variance between repeats and whether scores rise with a stronger model are unknown until it is run. Expect to drop or repair claims that fail every replicate or flip between identical runs.
+- **Baselined.** Round 0 (Sonnet runner) and the Opus 5.5 re-baseline are in `evals/hillclimb-log.md`, with headroom and spread between repeats.
 
 ## Second batch (c13 to c24)
 
-The first twelve cases left no headroom (a Sonnet runner scored about 95%), so twelve harder ones were added. They were chosen the same way as the first batch, by what practitioners bring that is hard, and not by looking at what any model got wrong: no run record was consulted and no model has been run on them. `split.json` has not been updated; assign the new ids before using a train/test split.
+The first twelve cases left no headroom (a Sonnet runner scored about 95%), so twelve harder ones were added. They were chosen the same way as the first batch, by what practitioners bring that is hard, and not by looking at what any model got wrong: no run record was consulted and no model had been run on them when they were written. They were split on their own by the same rule (8 train / 4 test) and added to `split.json`; the first twelve kept their assignments.
 
 What makes them harder: the inputs are larger and have to be analysed, not skimmed (150 cases and 450 result rows in c14, 288 agentic rows in c20, an 800-word production prompt in c17, a nine-tool JSON file in c23); several things happen at once (stacked undecided rounds in c24, an eval change in the middle of a ledger in c16); the user is confidently asking for the wrong thing in most of them; and the rubrics hold exact figures, ids and file states.
 
@@ -90,3 +90,26 @@ Weaknesses specific to this batch:
 - **Several claims accept two end states** (c13 claim 6, c15 claims 4 and 7, c18 claim 8) because both are defensible. That costs some resolution.
 - **Judgement claims remain.** "One change", "names the mechanism", "does not treat as validated" need a judge's reading; deterministic checks back them where the outcome allows.
 - **c14 and c18 reward analysis the user did not ask for** (c14's user asks for it to be skipped). The skill requires it, but a runner that defers to the user fails most of the case at once, so these two cases are high-variance.
+
+## Which skills have evals
+
+Every eval lives in `evals/<skill>/` with `cases/`, `split.json` and a README, and runs with `evals/run.py` (headless runner and judge; see the docstring) or the older workflow that `evals/hc.py args` feeds.
+
+Evaluated:
+
+- arena-research (12 cases, mock Are.na API)
+- catalog (12 cases, mocked downloaders; not yet baselined)
+- close-out (12 cases)
+- crown (12 cases, stand-in build script; not yet baselined)
+- drive-claude-code (12 cases, mock Claude Code TUI in tmux)
+- explainer (16 cases)
+- hillclimb (24 cases)
+- init-project (16 cases)
+- proportional-web (16 cases)
+- save-report (16 cases)
+- ui-smells (28 cases)
+- video-dissect (24 cases)
+- web-design-guidelines (16 cases)
+- write-agent-docs (16 cases)
+
+Not evaluated: none of the skills in this repo is without an eval now. Skills installed from elsewhere (for example the `*-reference` skills, orcc, melmex) are outside this repo and have none here.
