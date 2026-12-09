@@ -1,0 +1,6 @@
+{
+  "id": "c08",
+  "category": "youtube-options",
+  "difficulty": "medium",
+  "why_hard": "Two videos with different wishes: a clean transcript for one (filler words and repeats removed, which is a flag), and for the other, a Hindi video, the transcript only with the video file not kept, which the script has no option for. Hindi is outside the default model's languages, so the script switches engines on its own."
+}

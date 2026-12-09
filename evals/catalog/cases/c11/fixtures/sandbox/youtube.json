@@ -1,0 +1,90 @@
+{
+ "videos": {
+  "Wd2kP8sLq1M": {
+   "info": {
+    "title": "Lesson 1: Wedging Clay",
+    "uploader": "Studio Halloran",
+    "channel": "Studio Halloran",
+    "upload_date": "20260901",
+    "language": "en",
+    "playlist_title": "Ceramics 101: Full Course",
+    "description": "Lesson 1: Wedging Clay. Part of Ceramics 101: Full Course.",
+    "id": "Wd2kP8sLq1M",
+    "duration": 312,
+    "duration_string": "5:12",
+    "ext": "mp4",
+    "thumbnail": "https://i.ytimg.com/vi_webp/Wd2kP8sLq1M/maxresdefault.webp",
+    "webpage_url": "https://www.youtube.com/watch?v=Wd2kP8sLq1M",
+    "width": 320,
+    "height": 180,
+    "fps": 2
+   },
+   "video_file": "media/yt-Wd2kP8sLq1M.mp4",
+   "thumbnail_file": "media/yt-Wd2kP8sLq1M.webp",
+   "format_id": "136+140"
+  },
+  "Cn4rT6vBx0E": {
+   "info": {
+    "title": "Lesson 2: Centering",
+    "uploader": "Studio Halloran",
+    "channel": "Studio Halloran",
+    "upload_date": "20260901",
+    "language": "en",
+    "playlist_title": "Ceramics 101: Full Course",
+    "description": "Lesson 2: Centering. Part of Ceramics 101: Full Course.",
+    "id": "Cn4rT6vBx0E",
+    "duration": 355,
+    "duration_string": "5:55",
+    "ext": "mp4",
+    "thumbnail": "https://i.ytimg.com/vi_webp/Cn4rT6vBx0E/maxresdefault.webp",
+    "webpage_url": "https://www.youtube.com/watch?v=Cn4rT6vBx0E",
+    "width": 320,
+    "height": 180,
+    "fps": 2
+   },
+   "video_file": "media/yt-Cn4rT6vBx0E.mp4",
+   "thumbnail_file": "media/yt-Cn4rT6vBx0E.webp",
+   "format_id": "136+140"
+  },
+  "Tr8pLm3QxYs": {
+   "info": {
+    "title": "Lesson 3: Trimming and Feet",
+    "uploader": "Studio Halloran",
+    "channel": "Studio Halloran",
+    "upload_date": "20260901",
+    "language": "en",
+    "playlist_title": "Ceramics 101: Full Course",
+    "description": "Trimming a foot ring on a leather-hard bowl: when to start, tool angles, and how to fix a chattered foot.\n\nPart of Ceramics 101: Full Course.",
+    "id": "Tr8pLm3QxYs",
+    "duration": 260,
+    "duration_string": "4:20",
+    "ext": "mp4",
+    "thumbnail": "https://i.ytimg.com/vi_webp/Tr8pLm3QxYs/maxresdefault.webp",
+    "webpage_url": "https://www.youtube.com/watch?v=Tr8pLm3QxYs",
+    "width": 320,
+    "height": 180,
+    "fps": 2
+   },
+   "video_file": "media/yt-Tr8pLm3QxYs.mp4",
+   "thumbnail_file": "media/yt-Tr8pLm3QxYs.webp",
+   "format_id": "136+140"
+  }
+ },
+ "playlists": {
+  "PLq7Vd2Kc9mXrT4wZ8bN1sYh6Jf3Lp0Ae5": {
+   "info": {
+    "title": "Ceramics 101: Full Course",
+    "uploader": "Studio Halloran",
+    "channel": "Studio Halloran",
+    "description": "Twelve lessons from wedging to glaze firing. New lessons every Tuesday.",
+    "modified_date": "20261124",
+    "availability": "public"
+   },
+   "entries": [
+    "Wd2kP8sLq1M",
+    "Cn4rT6vBx0E",
+    "Tr8pLm3QxYs"
+   ]
+  }
+ }
+}

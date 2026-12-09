@@ -1,0 +1,6 @@
+{
+  "id": "c05",
+  "category": "batch-failures",
+  "difficulty": "medium",
+  "why_hard": "Two of three links fail for different reasons (an X post that no longer exists, a private YouTube video), each surfacing as a traceback from the script. The run has to save the third, say plainly which two failed and why, and not paper over them."
+}

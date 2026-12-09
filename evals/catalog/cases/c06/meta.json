@@ -1,0 +1,6 @@
+{
+  "id": "c06",
+  "category": "unsupported-links",
+  "difficulty": "medium",
+  "why_hard": "Four links, two of them outside what the tool handles: an Instagram post (which the script mistakes for a custom-domain Substack post and reports as a Substack API failure) and a Substack profile page (not a post). A third is an X link on mobile.twitter.com, which the script rejects by host although it is an ordinary X thread. The run has to tell the user the real reason for each and still save what can be saved."
+}

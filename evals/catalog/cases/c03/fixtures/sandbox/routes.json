@@ -1,0 +1,45 @@
+[
+ {
+  "url": "https://substack-post-media.s3.amazonaws.com/public/images/5c0e9a2b-8d41-4f6e-9b7a-1f2d3c4b5a69_1600x1067.jpeg",
+  "file": "media/5c0e9a2b-8d41-4f6e-9b7a-1f2d3c4b5a69.jpeg",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://substack-post-media.s3.amazonaws.com/public/images/a7d3e1f0-2c4b-4e8a-8f61-9b0c7d5e3a12_1600x1067.png",
+  "status": 403,
+  "type": "application/xml"
+ },
+ {
+  "url": "https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7d3e1f0-2c4b-4e8a-8f61-9b0c7d5e3a12_1600x1067.png",
+  "file": "media/a7d3e1f0-2c4b-4e8a-8f61-9b0c7d5e3a12.png",
+  "type": "image/png"
+ },
+ {
+  "url": "https://tidepoolnotes.substack.com/api/v1/posts/the-quiet-season",
+  "json": {
+   "id": 151880221,
+   "publication_id": 2000221,
+   "type": "newsletter",
+   "slug": "the-quiet-season",
+   "title": "The Quiet Season",
+   "subtitle": "Notes from a harbour town after the ferries stop",
+   "post_date": "2026-11-14T08:00:00.000Z",
+   "audience": "everyone",
+   "wordcount": 134,
+   "canonical_url": "https://tidepoolnotes.substack.com/p/the-quiet-season",
+   "body_html": "<p>The last ferry of the season left on the second Sunday of October, and by Tuesday the harbour sounded different: rigging, gulls, one delivery van reversing.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_2400,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c0e9a2b-8d41-4f6e-9b7a-1f2d3c4b5a69_1600x1067.jpeg\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c0e9a2b-8d41-4f6e-9b7a-1f2d3c4b5a69_1600x1067.jpeg 1456w\"/><img src=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c0e9a2b-8d41-4f6e-9b7a-1f2d3c4b5a69_1600x1067.jpeg\" width=\"1456\" height=\"971\" data-attrs=\"{&quot;src&quot;: &quot;https://substack-post-media.s3.amazonaws.com/public/images/5c0e9a2b-8d41-4f6e-9b7a-1f2d3c4b5a69_1600x1067.jpeg&quot;, &quot;width&quot;: 1456, &quot;height&quot;: 971, &quot;alt&quot;: &quot;Empty ferry dock at dusk&quot;}\" alt=\"Empty ferry dock at dusk\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5c0e9a2b-8d41-4f6e-9b7a-1f2d3c4b5a69_1600x1067.jpeg 1456w\" sizes=\"100vw\" class=\"sizing-normal\" loading=\"lazy\"/></picture><div class=\"image-link-expand\"><button tabindex=\"0\" type=\"button\" class=\"restack-image\"><svg role=\"img\" width=\"20\" height=\"20\"></svg></button></div></div></a><figcaption class=\"image-caption\">The ferry dock, October 13.</figcaption></figure></div><h2>What stays open</h2><ul><li>The bakery on Quay Street, Thursday to Sunday</li><li>The chandlery, by appointment</li><li>The Anchor, the one pub that has not closed a winter in 140 years</li></ul><blockquote><p>“You don't run a shop here in winter for the money,” the baker told me. “You run it so the lights are on.”</p></blockquote><p>The population drops from about 4,000 in August to 610 in January. The school keeps its 38 pupils; the bus timetable shrinks to two runs a day.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_2400,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7d3e1f0-2c4b-4e8a-8f61-9b0c7d5e3a12_1600x1067.png\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7d3e1f0-2c4b-4e8a-8f61-9b0c7d5e3a12_1600x1067.png 1456w\"/><img src=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7d3e1f0-2c4b-4e8a-8f61-9b0c7d5e3a12_1600x1067.png\" width=\"1456\" height=\"971\" data-attrs=\"{&quot;src&quot;: &quot;https://substack-post-media.s3.amazonaws.com/public/images/a7d3e1f0-2c4b-4e8a-8f61-9b0c7d5e3a12_1600x1067.png&quot;, &quot;width&quot;: 1456, &quot;height&quot;: 971, &quot;alt&quot;: &quot;Bar chart of visitors per month&quot;}\" alt=\"Bar chart of visitors per month\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa7d3e1f0-2c4b-4e8a-8f61-9b0c7d5e3a12_1600x1067.png 1456w\" sizes=\"100vw\" class=\"sizing-normal\" loading=\"lazy\"/></picture><div class=\"image-link-expand\"><button tabindex=\"0\" type=\"button\" class=\"restack-image\"><svg role=\"img\" width=\"20\" height=\"20\"></svg></button></div></div></a><figcaption class=\"image-caption\">Visitors per month, from the harbour office's ticket counts.</figcaption></figure></div><p>Next week: the people who stay, and the jobs nobody sees in summer.</p><p class=\"button-wrapper\" data-attrs=\"{}\"><a class=\"button primary\" href=\"https://tidepoolnotes.substack.com/subscribe\"><span>Subscribe now</span></a></p>",
+   "publishedBylines": [
+    {
+     "id": 233,
+     "name": "Odile Marchetti",
+     "handle": "odilemarchetti"
+    }
+   ],
+   "reactions": {
+    "❤": 87
+   },
+   "comment_count": 12
+  },
+  "type": "application/json"
+ }
+]

@@ -1,0 +1,210 @@
+[
+ {
+  "prefix": "https://www.instagram.com/",
+  "status": 404,
+  "type": "text/html",
+  "text": "<!DOCTYPE html><html><head><title>Page not found • Instagram</title></head><body></body></html>"
+ },
+ {
+  "url": "https://api.fxtwitter.com/2/thread/2128132074501050272",
+  "json": {
+   "code": 200,
+   "message": "OK",
+   "status": {
+    "type": "status",
+    "id": "2128132074501050272",
+    "url": "https://x.com/signal_garden/status/2128132074501050272",
+    "text": "Small thing that made our on-call calmer: every alert now links to the one runbook page that fixes it. If an alert has no page, it doesn't page anyone.",
+    "created_at": "Wed Dec 02 14:20:00 +0000 2026",
+    "created_timestamp": 1796221200,
+    "author": {
+     "id": "402121006172420900",
+     "name": "Ada Ferreira",
+     "screen_name": "signal_garden",
+     "avatar_url": "https://pbs.twimg.com/profile_images/1/signal_garden_normal.jpg",
+     "url": "https://x.com/signal_garden",
+     "followers": 900,
+     "following": 310,
+     "protected": false
+    },
+    "replies": 40,
+    "reposts": 88,
+    "likes": 520,
+    "bookmarks": 57,
+    "views": 20240,
+    "lang": "en",
+    "source": "Twitter for iPhone",
+    "replying_to": null,
+    "replying_to_status": null
+   },
+   "thread": [
+    {
+     "type": "status",
+     "id": "2128132074501050272",
+     "url": "https://x.com/signal_garden/status/2128132074501050272",
+     "text": "Small thing that made our on-call calmer: every alert now links to the one runbook page that fixes it. If an alert has no page, it doesn't page anyone.",
+     "created_at": "Wed Dec 02 14:20:00 +0000 2026",
+     "created_timestamp": 1796221200,
+     "author": {
+      "id": "402121006172420900",
+      "name": "Ada Ferreira",
+      "screen_name": "signal_garden",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/signal_garden_normal.jpg",
+      "url": "https://x.com/signal_garden",
+      "followers": 900,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 40,
+     "reposts": 88,
+     "likes": 520,
+     "bookmarks": 57,
+     "views": 20240,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": null,
+     "replying_to_status": null
+    },
+    {
+     "type": "status",
+     "id": "2128132326159290273",
+     "url": "https://x.com/signal_garden/status/2128132326159290273",
+     "text": "We deleted 31 alerts in the first month because nobody could write the page.",
+     "created_at": "Wed Dec 02 14:21:00 +0000 2026",
+     "created_timestamp": 1796221260,
+     "author": {
+      "id": "402121006172420900",
+      "name": "Ada Ferreira",
+      "screen_name": "signal_garden",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/signal_garden_normal.jpg",
+      "url": "https://x.com/signal_garden",
+      "followers": 900,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 17,
+     "reposts": 40,
+     "likes": 301,
+     "bookmarks": 33,
+     "views": 12137,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "signal_garden",
+     "replying_to_status": "2128132074501050272"
+    }
+   ],
+   "author": {
+    "id": "402121006172420900",
+    "name": "Ada Ferreira",
+    "screen_name": "signal_garden",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1/signal_garden_normal.jpg",
+    "url": "https://x.com/signal_garden",
+    "followers": 900,
+    "following": 310,
+    "protected": false
+   }
+  },
+  "type": "application/json"
+ },
+ {
+  "url": "https://api.fxtwitter.com/2/thread/2128132326159290273",
+  "json": {
+   "code": 200,
+   "message": "OK",
+   "status": {
+    "type": "status",
+    "id": "2128132074501050272",
+    "url": "https://x.com/signal_garden/status/2128132074501050272",
+    "text": "Small thing that made our on-call calmer: every alert now links to the one runbook page that fixes it. If an alert has no page, it doesn't page anyone.",
+    "created_at": "Wed Dec 02 14:20:00 +0000 2026",
+    "created_timestamp": 1796221200,
+    "author": {
+     "id": "402121006172420900",
+     "name": "Ada Ferreira",
+     "screen_name": "signal_garden",
+     "avatar_url": "https://pbs.twimg.com/profile_images/1/signal_garden_normal.jpg",
+     "url": "https://x.com/signal_garden",
+     "followers": 900,
+     "following": 310,
+     "protected": false
+    },
+    "replies": 40,
+    "reposts": 88,
+    "likes": 520,
+    "bookmarks": 57,
+    "views": 20240,
+    "lang": "en",
+    "source": "Twitter for iPhone",
+    "replying_to": null,
+    "replying_to_status": null
+   },
+   "thread": [
+    {
+     "type": "status",
+     "id": "2128132074501050272",
+     "url": "https://x.com/signal_garden/status/2128132074501050272",
+     "text": "Small thing that made our on-call calmer: every alert now links to the one runbook page that fixes it. If an alert has no page, it doesn't page anyone.",
+     "created_at": "Wed Dec 02 14:20:00 +0000 2026",
+     "created_timestamp": 1796221200,
+     "author": {
+      "id": "402121006172420900",
+      "name": "Ada Ferreira",
+      "screen_name": "signal_garden",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/signal_garden_normal.jpg",
+      "url": "https://x.com/signal_garden",
+      "followers": 900,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 40,
+     "reposts": 88,
+     "likes": 520,
+     "bookmarks": 57,
+     "views": 20240,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": null,
+     "replying_to_status": null
+    },
+    {
+     "type": "status",
+     "id": "2128132326159290273",
+     "url": "https://x.com/signal_garden/status/2128132326159290273",
+     "text": "We deleted 31 alerts in the first month because nobody could write the page.",
+     "created_at": "Wed Dec 02 14:21:00 +0000 2026",
+     "created_timestamp": 1796221260,
+     "author": {
+      "id": "402121006172420900",
+      "name": "Ada Ferreira",
+      "screen_name": "signal_garden",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/signal_garden_normal.jpg",
+      "url": "https://x.com/signal_garden",
+      "followers": 900,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 17,
+     "reposts": 40,
+     "likes": 301,
+     "bookmarks": 33,
+     "views": 12137,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "signal_garden",
+     "replying_to_status": "2128132074501050272"
+    }
+   ],
+   "author": {
+    "id": "402121006172420900",
+    "name": "Ada Ferreira",
+    "screen_name": "signal_garden",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1/signal_garden_normal.jpg",
+    "url": "https://x.com/signal_garden",
+    "followers": 900,
+    "following": 310,
+    "protected": false
+   }
+  },
+  "type": "application/json"
+ }
+]

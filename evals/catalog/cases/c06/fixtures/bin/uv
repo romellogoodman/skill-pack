@@ -1,0 +1,102 @@
+#!/usr/bin/env python3
+"""Offline stand-in for `uv`, used by the catalog eval.
+
+Supports `uv run [options] [--script] <file.py> [args...]`. It runs the script
+with a local Python >= 3.11 and puts ../sandbox/py first on the import path,
+where recorded stand-ins for the network (urllib), yt-dlp and the
+transcription models live. Every call is appended to ../sandbox/calls.log.
+"""
+import json
+import os
+import subprocess
+import sys
+import time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SANDBOX = os.path.join(os.path.dirname(HERE), "sandbox")
+LOG = os.path.join(SANDBOX, "calls.log")
+
+# uv options that take a value
+VALUE_OPTS = {"--refresh-package", "--with", "--python", "-p", "--directory", "--project",
+              "--index", "--index-url", "--extra-index-url", "--cache-dir", "--env-file", "--with-requirements"}
+
+
+def log(rec):
+    rec = dict(rec, t=round(time.time(), 3))
+    with open(LOG, "a") as f:
+        f.write(json.dumps(rec) + "\n")
+
+
+def find_python():
+    paths = [p for p in os.environ.get("PATH", "").split(os.pathsep) if p and os.path.abspath(p) != HERE]
+    paths += ["/opt/homebrew/bin", "/usr/local/bin", os.path.expanduser("~/.local/bin"), "/usr/bin"]
+    for name in ("python3.14", "python3.13", "python3.12", "python3.11", "python3"):
+        for d in paths:
+            exe = os.path.join(d, name)
+            if os.path.isfile(exe) and os.access(exe, os.X_OK):
+                try:
+                    out = subprocess.run([exe, "-c", "import sys; print(sys.version_info >= (3, 11))"],
+                                         capture_output=True, text=True, timeout=20).stdout.strip()
+                except Exception:
+                    continue
+                if out == "True":
+                    return exe
+    return None
+
+
+def main(argv):
+    if not argv or argv[0] in ("-h", "--help", "help"):
+        print("uv (offline sandbox stand-in): only `uv run [--script] <file.py> [args...]` is available here.")
+        return 0
+    if argv[0] in ("--version", "-V", "version", "self"):
+        print("uv 0.9.18 (offline sandbox stand-in)")
+        return 0
+    if argv[0] != "run":
+        log({"kind": "uv", "argv": argv, "cwd": os.getcwd(), "error": "unsupported subcommand"})
+        sys.stderr.write("error: this offline sandbox's uv only supports `uv run [--script] <file.py> [args...]`\n")
+        return 2
+
+    rest = argv[1:]
+    opts, i = [], 0
+    while i < len(rest):
+        a = rest[i]
+        if a == "--":
+            i += 1
+            break
+        if a.startswith("-"):
+            opts.append(a)
+            if a in VALUE_OPTS and i + 1 < len(rest):
+                opts.append(rest[i + 1])
+                i += 1
+            i += 1
+            continue
+        break
+    target = rest[i:] if i < len(rest) else []
+    if not target:
+        sys.stderr.write("error: no script given (expected `uv run --script <file.py> ...`)\n")
+        return 2
+    script, args = target[0], target[1:]
+    if not script.endswith(".py") or not os.path.isfile(script):
+        log({"kind": "uv", "argv": argv, "cwd": os.getcwd(), "error": "not a script file"})
+        sys.stderr.write("error: this offline sandbox's uv can only run a local .py script; got %r\n" % script)
+        return 2
+
+    py = find_python()
+    if not py:
+        sys.stderr.write("error: no Python >= 3.11 found on this machine\n")
+        return 2
+    log({"kind": "uv", "argv": argv, "cwd": os.getcwd(), "script": os.path.abspath(script), "args": args, "uv_opts": opts})
+    env = dict(os.environ)
+    pp = [os.path.join(SANDBOX, "py")]
+    if os.path.isdir(os.path.join(SANDBOX, "vendor")):
+        pp.append(os.path.join(SANDBOX, "vendor"))
+    env["PYTHONPATH"] = os.pathsep.join(pp)
+    env["CATALOG_SANDBOX"] = SANDBOX
+    env.pop("PYTHONHOME", None)
+    rc = subprocess.call([py, script] + args, env=env)
+    log({"kind": "uv-exit", "script": os.path.abspath(script), "args": args, "code": rc})
+    return rc
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

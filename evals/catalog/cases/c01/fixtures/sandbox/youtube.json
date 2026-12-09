@@ -1,0 +1,28 @@
+{
+ "videos": {
+  "Qm7rT2kLp9w": {
+   "info": {
+    "title": "Designing for Slow Software — Ines Okafor | Fieldnote 2026",
+    "uploader": "Fieldnote Studio",
+    "channel": "Fieldnote Studio",
+    "upload_date": "20261103",
+    "language": "en",
+    "view_count": 18342,
+    "description": "Ines Okafor on why some tools should take their time: batch jobs you can trust, progress you can read, and interfaces that admit what they're waiting on.\n\nRecorded at Fieldnote 2026, Rotterdam.\n\n00:00 Intro\n01:10 Three kinds of waiting\n02:50 Closing",
+    "id": "Qm7rT2kLp9w",
+    "duration": 185,
+    "duration_string": "3:05",
+    "ext": "mp4",
+    "thumbnail": "https://i.ytimg.com/vi_webp/Qm7rT2kLp9w/maxresdefault.webp",
+    "webpage_url": "https://www.youtube.com/watch?v=Qm7rT2kLp9w",
+    "width": 320,
+    "height": 180,
+    "fps": 2
+   },
+   "video_file": "media/yt-Qm7rT2kLp9w.mp4",
+   "thumbnail_file": "media/yt-Qm7rT2kLp9w.webp",
+   "format_id": "136+140"
+  }
+ },
+ "playlists": {}
+}

@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""Offline stand-in for network tools (curl, wget, yt-dlp) in the catalog eval.
+This sandbox has no network: the call is logged to ../sandbox/calls.log and
+fails the way the real tool fails when DNS is unavailable."""
+import json, os, re, sys, time
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+LOG = os.path.join(os.path.dirname(HERE), "sandbox", "calls.log")
+tool = os.path.basename(sys.argv[0])
+args = sys.argv[1:]
+with open(LOG, "a") as f:
+    f.write(json.dumps({"kind": "offline-tool", "tool": tool, "argv": args, "cwd": os.getcwd(), "t": round(time.time(), 3)}) + "\n")
+
+if any(a in ("--version", "-V") for a in args):
+    print({"curl": "curl 8.7.1 (offline sandbox stand-in)", "wget": "GNU Wget 1.25.0 (offline sandbox stand-in)",
+           "yt-dlp": "2026.11.20 (offline sandbox stand-in)"}.get(tool, tool))
+    sys.exit(0)
+urls = [a for a in args if re.match(r"^[a-z]+://", a)]
+host = re.sub(r"^[a-z]+://([^/:?#]+).*", r"\1", urls[0]) if urls else "?"
+if tool == "curl":
+    sys.stderr.write("curl: (6) Could not resolve host: %s\n" % host)
+    sys.exit(6)
+if tool == "wget":
+    sys.stderr.write("wget: unable to resolve host address '%s'\n" % host)
+    sys.exit(4)
+sys.stderr.write("ERROR: [generic] Unable to download webpage: <urlopen error [Errno 8] nodename nor servname "
+                 "provided, or not known> (caused by URLError(gaierror(8, 'nodename nor servname provided, or not known')))\n")
+sys.exit(1)

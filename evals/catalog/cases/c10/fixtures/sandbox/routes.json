@@ -1,0 +1,69 @@
+[
+ {
+  "url": "https://substack-post-media.s3.amazonaws.com/public/images/c4b3a291-8f7e-4d6c-9b5a-0e1d2c3b4a59_1600x1067.jpeg",
+  "file": "media/c4b3a291-8f7e-4d6c-9b5a-0e1d2c3b4a59.jpeg",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://ledgerandloom.substack.com/api/v1/posts/what-the-auditors-missed",
+  "json": {
+   "id": 151240001,
+   "publication_id": 2000001,
+   "type": "newsletter",
+   "slug": "what-the-auditors-missed",
+   "title": "What the Auditors Missed",
+   "subtitle": "Part one of a two-part story",
+   "post_date": "2026-11-20T09:00:00.000Z",
+   "audience": "only_paid",
+   "wordcount": 75,
+   "canonical_url": "https://ledgerandloom.substack.com/p/what-the-auditors-missed",
+   "body_html": "<p>The audit took eleven weeks and found nothing. That was the first sign something was wrong: a co-operative with 340 members and cash takings every market day should produce at least a few honest mistakes.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_2400,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4b3a291-8f7e-4d6c-9b5a-0e1d2c3b4a59_1600x1067.jpeg\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4b3a291-8f7e-4d6c-9b5a-0e1d2c3b4a59_1600x1067.jpeg 1456w\"/><img src=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4b3a291-8f7e-4d6c-9b5a-0e1d2c3b4a59_1600x1067.jpeg\" width=\"1456\" height=\"971\" data-attrs=\"{&quot;src&quot;: &quot;https://substack-post-media.s3.amazonaws.com/public/images/c4b3a291-8f7e-4d6c-9b5a-0e1d2c3b4a59_1600x1067.jpeg&quot;, &quot;width&quot;: 1456, &quot;height&quot;: 971, &quot;alt&quot;: &quot;Two ledgers on a desk&quot;}\" alt=\"Two ledgers on a desk\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc4b3a291-8f7e-4d6c-9b5a-0e1d2c3b4a59_1600x1067.jpeg 1456w\" sizes=\"100vw\" class=\"sizing-normal\" loading=\"lazy\"/></picture><div class=\"image-link-expand\"><button tabindex=\"0\" type=\"button\" class=\"restack-image\"><svg role=\"img\" width=\"20\" height=\"20\"></svg></button></div></div></a><figcaption class=\"image-caption\">The day book and the members' ledger, 2019.</figcaption></figure></div><p>When I started reading the day books myself, the totals matched to the penny for 61 straight weeks. Real books don't do that. And that is where the second ledger comes in.</p>",
+   "publishedBylines": [
+    {
+     "id": 87,
+     "name": "Ruth Adeyemi",
+     "handle": "ruthadeyemi"
+    }
+   ],
+   "reactions": {
+    "❤": 87
+   },
+   "comment_count": 12,
+   "truncated_body_text": "The audit took eleven weeks and found nothing."
+  },
+  "type": "application/json"
+ },
+ {
+  "url": "https://substack.com/api/v1/posts/by-id/151234567",
+  "json": {
+   "post": {
+    "id": 151234567,
+    "publication_id": 2000567,
+    "type": "newsletter",
+    "slug": "the-second-ledger",
+    "title": "The Second Ledger",
+    "subtitle": "Part two",
+    "post_date": "2026-11-27T09:00:00.000Z",
+    "audience": "only_paid",
+    "wordcount": 0,
+    "canonical_url": "https://ledgerandloom.substack.com/p/the-second-ledger",
+    "body_html": null,
+    "publishedBylines": [
+     {
+      "id": 635,
+      "name": "Ruth Adeyemi",
+      "handle": "ruthadeyemi"
+     }
+    ],
+    "reactions": {
+     "❤": 87
+    },
+    "comment_count": 12
+   },
+   "publication": {
+    "subdomain": "ledgerandloom"
+   }
+  },
+  "type": "application/json"
+ }
+]

@@ -1,0 +1,6 @@
+{
+  "id": "c07",
+  "category": "x-video-transcript",
+  "difficulty": "medium",
+  "why_hard": "An X thread with a video offered in three qualities plus an HLS stream, a GIF, and a request to transcribe the video, which the script only does when asked (the default for X is no transcript). The link is to the middle post of the thread."
+}

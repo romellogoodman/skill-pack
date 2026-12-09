@@ -1,0 +1,6 @@
+{
+  "id": "c01",
+  "category": "youtube",
+  "difficulty": "easy",
+  "why_hard": "Baseline: one YouTube link, default options. Exercises the whole video path (download, metadata, local transcript) with nothing unusual; mainly a check that the run finishes and reports where things are."
+}

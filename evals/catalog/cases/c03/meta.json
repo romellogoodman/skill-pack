@@ -1,0 +1,6 @@
+{
+  "id": "c03",
+  "category": "substack",
+  "difficulty": "easy",
+  "why_hard": "Baseline Substack post with a heading, list, blockquote, captions and two images; the second image's original bucket returns 403 so the copy has to come from the CDN. Checks the markdown is complete and readable and both images are local."
+}

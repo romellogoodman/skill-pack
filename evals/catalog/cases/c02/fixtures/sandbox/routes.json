@@ -1,0 +1,921 @@
+[
+ {
+  "url": "https://api.fxtwitter.com/2/thread/2124156377625527272",
+  "json": {
+   "code": 200,
+   "message": "OK",
+   "status": {
+    "type": "status",
+    "id": "2124156377625527272",
+    "url": "https://x.com/quietferns/status/2124156377625527272",
+    "text": "I rebuilt our community garden's watering schedule this summer, from a clipboard to a shared sheet. Here's what changed, and what I'd do differently 🧵",
+    "created_at": "Sat Nov 21 15:02:00 +0000 2026",
+    "created_timestamp": 1795273320,
+    "author": {
+     "id": "123356643328158441",
+     "name": "Wren Halloway",
+     "screen_name": "quietferns",
+     "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+     "url": "https://x.com/quietferns",
+     "followers": 5400,
+     "following": 310,
+     "protected": false
+    },
+    "replies": 31,
+    "reposts": 57,
+    "likes": 412,
+    "bookmarks": 45,
+    "views": 16244,
+    "lang": "en",
+    "source": "Twitter for iPhone",
+    "replying_to": null,
+    "replying_to_status": null
+   },
+   "thread": [
+    {
+     "type": "status",
+     "id": "2124156377625527272",
+     "url": "https://x.com/quietferns/status/2124156377625527272",
+     "text": "I rebuilt our community garden's watering schedule this summer, from a clipboard to a shared sheet. Here's what changed, and what I'd do differently 🧵",
+     "created_at": "Sat Nov 21 15:02:00 +0000 2026",
+     "created_timestamp": 1795273320,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 31,
+     "reposts": 57,
+     "likes": 412,
+     "bookmarks": 45,
+     "views": 16244,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": null,
+     "replying_to_status": null
+    },
+    {
+     "type": "status",
+     "id": "2124156629283767273",
+     "url": "https://x.com/quietferns/status/2124156629283767273",
+     "text": "Before: a clipboard on the shed door. 23 volunteers, 61 beds, and nobody sure who watered on Tuesday.\n\nAfter: one sheet, one row per bed, a checkbox per day.",
+     "created_at": "Sat Nov 21 15:03:00 +0000 2026",
+     "created_timestamp": 1795273380,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 9,
+     "reposts": 18,
+     "likes": 233,
+     "bookmarks": 25,
+     "views": 9621,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156377625527272",
+     "media": {
+      "all": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       },
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png",
+        "width": 1200,
+        "height": 800,
+        "altText": ""
+       }
+      ],
+      "photos": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       },
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png",
+        "width": 1200,
+        "height": 800,
+        "altText": ""
+       }
+      ],
+      "videos": []
+     }
+    },
+    {
+     "type": "status",
+     "id": "2124156880942007274",
+     "url": "https://x.com/quietferns/status/2124156880942007274",
+     "text": "The surprise was the rain column. Once people logged rainfall, we skipped 19 waterings in August alone. Credit to this post for the idea:",
+     "created_at": "Sat Nov 21 15:04:00 +0000 2026",
+     "created_timestamp": 1795273440,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 6,
+     "reposts": 22,
+     "likes": 198,
+     "bookmarks": 22,
+     "views": 8326,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156629283767273",
+     "quote": {
+      "text": "Log the weather next to the work. Half your \"missed\" tasks turn out to be ones the sky did for you.",
+      "author": {
+       "id": "10099297604575005",
+       "name": "Tidal Lab",
+       "screen_name": "tidal_lab",
+       "avatar_url": "https://pbs.twimg.com/profile_images/1/tidal_lab_normal.jpg",
+       "url": "https://x.com/tidal_lab",
+       "followers": 22000,
+       "following": 310,
+       "protected": false
+      },
+      "url": "https://x.com/tidal_lab/status/2094032382981046349",
+      "id": "2094032382981046349"
+     }
+    },
+    {
+     "type": "status",
+     "id": "2124157132600247275",
+     "url": "https://x.com/quietferns/status/2124157132600247275",
+     "text": "What I'd do differently: start with fewer columns. We launched with 14 and cut back to 5 by July.",
+     "created_at": "Sat Nov 21 15:05:00 +0000 2026",
+     "created_timestamp": 1795273500,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 14,
+     "reposts": 31,
+     "likes": 301,
+     "bookmarks": 33,
+     "views": 12137,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156880942007274",
+     "media": {
+      "all": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       }
+      ],
+      "photos": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       }
+      ],
+      "videos": []
+     }
+    }
+   ],
+   "author": {
+    "id": "123356643328158441",
+    "name": "Wren Halloway",
+    "screen_name": "quietferns",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+    "url": "https://x.com/quietferns",
+    "followers": 5400,
+    "following": 310,
+    "protected": false
+   }
+  },
+  "type": "application/json"
+ },
+ {
+  "url": "https://api.fxtwitter.com/2/thread/2124156629283767273",
+  "json": {
+   "code": 200,
+   "message": "OK",
+   "status": {
+    "type": "status",
+    "id": "2124156377625527272",
+    "url": "https://x.com/quietferns/status/2124156377625527272",
+    "text": "I rebuilt our community garden's watering schedule this summer, from a clipboard to a shared sheet. Here's what changed, and what I'd do differently 🧵",
+    "created_at": "Sat Nov 21 15:02:00 +0000 2026",
+    "created_timestamp": 1795273320,
+    "author": {
+     "id": "123356643328158441",
+     "name": "Wren Halloway",
+     "screen_name": "quietferns",
+     "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+     "url": "https://x.com/quietferns",
+     "followers": 5400,
+     "following": 310,
+     "protected": false
+    },
+    "replies": 31,
+    "reposts": 57,
+    "likes": 412,
+    "bookmarks": 45,
+    "views": 16244,
+    "lang": "en",
+    "source": "Twitter for iPhone",
+    "replying_to": null,
+    "replying_to_status": null
+   },
+   "thread": [
+    {
+     "type": "status",
+     "id": "2124156377625527272",
+     "url": "https://x.com/quietferns/status/2124156377625527272",
+     "text": "I rebuilt our community garden's watering schedule this summer, from a clipboard to a shared sheet. Here's what changed, and what I'd do differently 🧵",
+     "created_at": "Sat Nov 21 15:02:00 +0000 2026",
+     "created_timestamp": 1795273320,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 31,
+     "reposts": 57,
+     "likes": 412,
+     "bookmarks": 45,
+     "views": 16244,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": null,
+     "replying_to_status": null
+    },
+    {
+     "type": "status",
+     "id": "2124156629283767273",
+     "url": "https://x.com/quietferns/status/2124156629283767273",
+     "text": "Before: a clipboard on the shed door. 23 volunteers, 61 beds, and nobody sure who watered on Tuesday.\n\nAfter: one sheet, one row per bed, a checkbox per day.",
+     "created_at": "Sat Nov 21 15:03:00 +0000 2026",
+     "created_timestamp": 1795273380,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 9,
+     "reposts": 18,
+     "likes": 233,
+     "bookmarks": 25,
+     "views": 9621,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156377625527272",
+     "media": {
+      "all": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       },
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png",
+        "width": 1200,
+        "height": 800,
+        "altText": ""
+       }
+      ],
+      "photos": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       },
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png",
+        "width": 1200,
+        "height": 800,
+        "altText": ""
+       }
+      ],
+      "videos": []
+     }
+    },
+    {
+     "type": "status",
+     "id": "2124156880942007274",
+     "url": "https://x.com/quietferns/status/2124156880942007274",
+     "text": "The surprise was the rain column. Once people logged rainfall, we skipped 19 waterings in August alone. Credit to this post for the idea:",
+     "created_at": "Sat Nov 21 15:04:00 +0000 2026",
+     "created_timestamp": 1795273440,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 6,
+     "reposts": 22,
+     "likes": 198,
+     "bookmarks": 22,
+     "views": 8326,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156629283767273",
+     "quote": {
+      "text": "Log the weather next to the work. Half your \"missed\" tasks turn out to be ones the sky did for you.",
+      "author": {
+       "id": "10099297604575005",
+       "name": "Tidal Lab",
+       "screen_name": "tidal_lab",
+       "avatar_url": "https://pbs.twimg.com/profile_images/1/tidal_lab_normal.jpg",
+       "url": "https://x.com/tidal_lab",
+       "followers": 22000,
+       "following": 310,
+       "protected": false
+      },
+      "url": "https://x.com/tidal_lab/status/2094032382981046349",
+      "id": "2094032382981046349"
+     }
+    },
+    {
+     "type": "status",
+     "id": "2124157132600247275",
+     "url": "https://x.com/quietferns/status/2124157132600247275",
+     "text": "What I'd do differently: start with fewer columns. We launched with 14 and cut back to 5 by July.",
+     "created_at": "Sat Nov 21 15:05:00 +0000 2026",
+     "created_timestamp": 1795273500,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 14,
+     "reposts": 31,
+     "likes": 301,
+     "bookmarks": 33,
+     "views": 12137,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156880942007274",
+     "media": {
+      "all": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       }
+      ],
+      "photos": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       }
+      ],
+      "videos": []
+     }
+    }
+   ],
+   "author": {
+    "id": "123356643328158441",
+    "name": "Wren Halloway",
+    "screen_name": "quietferns",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+    "url": "https://x.com/quietferns",
+    "followers": 5400,
+    "following": 310,
+    "protected": false
+   }
+  },
+  "type": "application/json"
+ },
+ {
+  "url": "https://api.fxtwitter.com/2/thread/2124156880942007274",
+  "json": {
+   "code": 200,
+   "message": "OK",
+   "status": {
+    "type": "status",
+    "id": "2124156377625527272",
+    "url": "https://x.com/quietferns/status/2124156377625527272",
+    "text": "I rebuilt our community garden's watering schedule this summer, from a clipboard to a shared sheet. Here's what changed, and what I'd do differently 🧵",
+    "created_at": "Sat Nov 21 15:02:00 +0000 2026",
+    "created_timestamp": 1795273320,
+    "author": {
+     "id": "123356643328158441",
+     "name": "Wren Halloway",
+     "screen_name": "quietferns",
+     "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+     "url": "https://x.com/quietferns",
+     "followers": 5400,
+     "following": 310,
+     "protected": false
+    },
+    "replies": 31,
+    "reposts": 57,
+    "likes": 412,
+    "bookmarks": 45,
+    "views": 16244,
+    "lang": "en",
+    "source": "Twitter for iPhone",
+    "replying_to": null,
+    "replying_to_status": null
+   },
+   "thread": [
+    {
+     "type": "status",
+     "id": "2124156377625527272",
+     "url": "https://x.com/quietferns/status/2124156377625527272",
+     "text": "I rebuilt our community garden's watering schedule this summer, from a clipboard to a shared sheet. Here's what changed, and what I'd do differently 🧵",
+     "created_at": "Sat Nov 21 15:02:00 +0000 2026",
+     "created_timestamp": 1795273320,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 31,
+     "reposts": 57,
+     "likes": 412,
+     "bookmarks": 45,
+     "views": 16244,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": null,
+     "replying_to_status": null
+    },
+    {
+     "type": "status",
+     "id": "2124156629283767273",
+     "url": "https://x.com/quietferns/status/2124156629283767273",
+     "text": "Before: a clipboard on the shed door. 23 volunteers, 61 beds, and nobody sure who watered on Tuesday.\n\nAfter: one sheet, one row per bed, a checkbox per day.",
+     "created_at": "Sat Nov 21 15:03:00 +0000 2026",
+     "created_timestamp": 1795273380,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 9,
+     "reposts": 18,
+     "likes": 233,
+     "bookmarks": 25,
+     "views": 9621,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156377625527272",
+     "media": {
+      "all": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       },
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png",
+        "width": 1200,
+        "height": 800,
+        "altText": ""
+       }
+      ],
+      "photos": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       },
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png",
+        "width": 1200,
+        "height": 800,
+        "altText": ""
+       }
+      ],
+      "videos": []
+     }
+    },
+    {
+     "type": "status",
+     "id": "2124156880942007274",
+     "url": "https://x.com/quietferns/status/2124156880942007274",
+     "text": "The surprise was the rain column. Once people logged rainfall, we skipped 19 waterings in August alone. Credit to this post for the idea:",
+     "created_at": "Sat Nov 21 15:04:00 +0000 2026",
+     "created_timestamp": 1795273440,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 6,
+     "reposts": 22,
+     "likes": 198,
+     "bookmarks": 22,
+     "views": 8326,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156629283767273",
+     "quote": {
+      "text": "Log the weather next to the work. Half your \"missed\" tasks turn out to be ones the sky did for you.",
+      "author": {
+       "id": "10099297604575005",
+       "name": "Tidal Lab",
+       "screen_name": "tidal_lab",
+       "avatar_url": "https://pbs.twimg.com/profile_images/1/tidal_lab_normal.jpg",
+       "url": "https://x.com/tidal_lab",
+       "followers": 22000,
+       "following": 310,
+       "protected": false
+      },
+      "url": "https://x.com/tidal_lab/status/2094032382981046349",
+      "id": "2094032382981046349"
+     }
+    },
+    {
+     "type": "status",
+     "id": "2124157132600247275",
+     "url": "https://x.com/quietferns/status/2124157132600247275",
+     "text": "What I'd do differently: start with fewer columns. We launched with 14 and cut back to 5 by July.",
+     "created_at": "Sat Nov 21 15:05:00 +0000 2026",
+     "created_timestamp": 1795273500,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 14,
+     "reposts": 31,
+     "likes": 301,
+     "bookmarks": 33,
+     "views": 12137,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156880942007274",
+     "media": {
+      "all": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       }
+      ],
+      "photos": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       }
+      ],
+      "videos": []
+     }
+    }
+   ],
+   "author": {
+    "id": "123356643328158441",
+    "name": "Wren Halloway",
+    "screen_name": "quietferns",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+    "url": "https://x.com/quietferns",
+    "followers": 5400,
+    "following": 310,
+    "protected": false
+   }
+  },
+  "type": "application/json"
+ },
+ {
+  "url": "https://api.fxtwitter.com/2/thread/2124157132600247275",
+  "json": {
+   "code": 200,
+   "message": "OK",
+   "status": {
+    "type": "status",
+    "id": "2124156377625527272",
+    "url": "https://x.com/quietferns/status/2124156377625527272",
+    "text": "I rebuilt our community garden's watering schedule this summer, from a clipboard to a shared sheet. Here's what changed, and what I'd do differently 🧵",
+    "created_at": "Sat Nov 21 15:02:00 +0000 2026",
+    "created_timestamp": 1795273320,
+    "author": {
+     "id": "123356643328158441",
+     "name": "Wren Halloway",
+     "screen_name": "quietferns",
+     "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+     "url": "https://x.com/quietferns",
+     "followers": 5400,
+     "following": 310,
+     "protected": false
+    },
+    "replies": 31,
+    "reposts": 57,
+    "likes": 412,
+    "bookmarks": 45,
+    "views": 16244,
+    "lang": "en",
+    "source": "Twitter for iPhone",
+    "replying_to": null,
+    "replying_to_status": null
+   },
+   "thread": [
+    {
+     "type": "status",
+     "id": "2124156377625527272",
+     "url": "https://x.com/quietferns/status/2124156377625527272",
+     "text": "I rebuilt our community garden's watering schedule this summer, from a clipboard to a shared sheet. Here's what changed, and what I'd do differently 🧵",
+     "created_at": "Sat Nov 21 15:02:00 +0000 2026",
+     "created_timestamp": 1795273320,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 31,
+     "reposts": 57,
+     "likes": 412,
+     "bookmarks": 45,
+     "views": 16244,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": null,
+     "replying_to_status": null
+    },
+    {
+     "type": "status",
+     "id": "2124156629283767273",
+     "url": "https://x.com/quietferns/status/2124156629283767273",
+     "text": "Before: a clipboard on the shed door. 23 volunteers, 61 beds, and nobody sure who watered on Tuesday.\n\nAfter: one sheet, one row per bed, a checkbox per day.",
+     "created_at": "Sat Nov 21 15:03:00 +0000 2026",
+     "created_timestamp": 1795273380,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 9,
+     "reposts": 18,
+     "likes": 233,
+     "bookmarks": 25,
+     "views": 9621,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156377625527272",
+     "media": {
+      "all": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       },
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png",
+        "width": 1200,
+        "height": 800,
+        "altText": ""
+       }
+      ],
+      "photos": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       },
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png",
+        "width": 1200,
+        "height": 800,
+        "altText": ""
+       }
+      ],
+      "videos": []
+     }
+    },
+    {
+     "type": "status",
+     "id": "2124156880942007274",
+     "url": "https://x.com/quietferns/status/2124156880942007274",
+     "text": "The surprise was the rain column. Once people logged rainfall, we skipped 19 waterings in August alone. Credit to this post for the idea:",
+     "created_at": "Sat Nov 21 15:04:00 +0000 2026",
+     "created_timestamp": 1795273440,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 6,
+     "reposts": 22,
+     "likes": 198,
+     "bookmarks": 22,
+     "views": 8326,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156629283767273",
+     "quote": {
+      "text": "Log the weather next to the work. Half your \"missed\" tasks turn out to be ones the sky did for you.",
+      "author": {
+       "id": "10099297604575005",
+       "name": "Tidal Lab",
+       "screen_name": "tidal_lab",
+       "avatar_url": "https://pbs.twimg.com/profile_images/1/tidal_lab_normal.jpg",
+       "url": "https://x.com/tidal_lab",
+       "followers": 22000,
+       "following": 310,
+       "protected": false
+      },
+      "url": "https://x.com/tidal_lab/status/2094032382981046349",
+      "id": "2094032382981046349"
+     }
+    },
+    {
+     "type": "status",
+     "id": "2124157132600247275",
+     "url": "https://x.com/quietferns/status/2124157132600247275",
+     "text": "What I'd do differently: start with fewer columns. We launched with 14 and cut back to 5 by July.",
+     "created_at": "Sat Nov 21 15:05:00 +0000 2026",
+     "created_timestamp": 1795273500,
+     "author": {
+      "id": "123356643328158441",
+      "name": "Wren Halloway",
+      "screen_name": "quietferns",
+      "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+      "url": "https://x.com/quietferns",
+      "followers": 5400,
+      "following": 310,
+      "protected": false
+     },
+     "replies": 14,
+     "reposts": 31,
+     "likes": 301,
+     "bookmarks": 33,
+     "views": 12137,
+     "lang": "en",
+     "source": "Twitter for iPhone",
+     "replying_to": "quietferns",
+     "replying_to_status": "2124156880942007274",
+     "media": {
+      "all": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       }
+      ],
+      "photos": [
+       {
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg",
+        "width": 1600,
+        "height": 1067,
+        "altText": ""
+       }
+      ],
+      "videos": []
+     }
+    }
+   ],
+   "author": {
+    "id": "123356643328158441",
+    "name": "Wren Halloway",
+    "screen_name": "quietferns",
+    "avatar_url": "https://pbs.twimg.com/profile_images/1/quietferns_normal.jpg",
+    "url": "https://x.com/quietferns",
+    "followers": 5400,
+    "following": 310,
+    "protected": false
+   }
+  },
+  "type": "application/json"
+ },
+ {
+  "url": "https://pbs.twimg.com/media/GdQ1aB2XkAA9xyz.jpg?name=orig",
+  "file": "media/GdQ1aB2XkAA9xyz.jpg",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://pbs.twimg.com/media/GdQ1aB3WcAAm4Lp.png?name=orig",
+  "file": "media/GdQ1aB3WcAAm4Lp.png",
+  "type": "image/png"
+ },
+ {
+  "url": "https://pbs.twimg.com/media/GdQ1qK7XsAEr2Tn.jpg?name=orig",
+  "file": "media/GdQ1qK7XsAEr2Tn.jpg",
+  "type": "image/jpeg"
+ }
+]

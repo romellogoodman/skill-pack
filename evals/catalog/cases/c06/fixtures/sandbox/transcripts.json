@@ -1,0 +1,886 @@
+{
+ "c8262d1c55ab4a1f8c29c9492d0c309758e3ed1bcc8a47cb71bb992982b31d44": {
+  "language": "en",
+  "verbatim": [
+   {
+    "text": "A tide table looks like a list of times, but every line is a prediction.",
+    "start": 0,
+    "end": 20,
+    "words": [
+     {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "tide",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "table",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "looks",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "like",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "a",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "list",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "of",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "times,",
+      "start": 3.36,
+      "end": 3.73
+     },
+     {
+      "word": "but",
+      "start": 3.78,
+      "end": 4.15
+     },
+     {
+      "word": "every",
+      "start": 4.2,
+      "end": 4.57
+     },
+     {
+      "word": "line",
+      "start": 4.62,
+      "end": 4.99
+     },
+     {
+      "word": "is",
+      "start": 5.04,
+      "end": 5.41
+     },
+     {
+      "word": "a",
+      "start": 5.46,
+      "end": 5.83
+     },
+     {
+      "word": "prediction.",
+      "start": 5.88,
+      "end": 6.25
+     }
+    ]
+   },
+   {
+    "text": "Harbour offices fit a curve to years of gauge readings, using about sixty separate tidal constituents.",
+    "start": 20,
+    "end": 50,
+    "words": [
+     {
+      "word": "Harbour",
+      "start": 20.0,
+      "end": 20.37
+     },
+     {
+      "word": "offices",
+      "start": 20.42,
+      "end": 20.79
+     },
+     {
+      "word": "fit",
+      "start": 20.84,
+      "end": 21.21
+     },
+     {
+      "word": "a",
+      "start": 21.26,
+      "end": 21.63
+     },
+     {
+      "word": "curve",
+      "start": 21.68,
+      "end": 22.05
+     },
+     {
+      "word": "to",
+      "start": 22.1,
+      "end": 22.47
+     },
+     {
+      "word": "years",
+      "start": 22.52,
+      "end": 22.89
+     },
+     {
+      "word": "of",
+      "start": 22.94,
+      "end": 23.31
+     },
+     {
+      "word": "gauge",
+      "start": 23.36,
+      "end": 23.73
+     },
+     {
+      "word": "readings,",
+      "start": 23.78,
+      "end": 24.15
+     },
+     {
+      "word": "using",
+      "start": 24.2,
+      "end": 24.57
+     },
+     {
+      "word": "about",
+      "start": 24.62,
+      "end": 24.99
+     },
+     {
+      "word": "sixty",
+      "start": 25.04,
+      "end": 25.41
+     },
+     {
+      "word": "separate",
+      "start": 25.46,
+      "end": 25.83
+     },
+     {
+      "word": "tidal",
+      "start": 25.88,
+      "end": 26.25
+     },
+     {
+      "word": "constituents.",
+      "start": 26.3,
+      "end": 26.67
+     }
+    ]
+   },
+   {
+    "text": "The biggest two come from the moon and the sun. The rest correct for the shape of the coast.",
+    "start": 50,
+    "end": 80,
+    "words": [
+     {
+      "word": "The",
+      "start": 50.0,
+      "end": 50.37
+     },
+     {
+      "word": "biggest",
+      "start": 50.42,
+      "end": 50.79
+     },
+     {
+      "word": "two",
+      "start": 50.84,
+      "end": 51.21
+     },
+     {
+      "word": "come",
+      "start": 51.26,
+      "end": 51.63
+     },
+     {
+      "word": "from",
+      "start": 51.68,
+      "end": 52.05
+     },
+     {
+      "word": "the",
+      "start": 52.1,
+      "end": 52.47
+     },
+     {
+      "word": "moon",
+      "start": 52.52,
+      "end": 52.89
+     },
+     {
+      "word": "and",
+      "start": 52.94,
+      "end": 53.31
+     },
+     {
+      "word": "the",
+      "start": 53.36,
+      "end": 53.73
+     },
+     {
+      "word": "sun.",
+      "start": 53.78,
+      "end": 54.15
+     },
+     {
+      "word": "The",
+      "start": 54.2,
+      "end": 54.57
+     },
+     {
+      "word": "rest",
+      "start": 54.62,
+      "end": 54.99
+     },
+     {
+      "word": "correct",
+      "start": 55.04,
+      "end": 55.41
+     },
+     {
+      "word": "for",
+      "start": 55.46,
+      "end": 55.83
+     },
+     {
+      "word": "the",
+      "start": 55.88,
+      "end": 56.25
+     },
+     {
+      "word": "shape",
+      "start": 56.3,
+      "end": 56.67
+     },
+     {
+      "word": "of",
+      "start": 56.72,
+      "end": 57.09
+     },
+     {
+      "word": "the",
+      "start": 57.14,
+      "end": 57.51
+     },
+     {
+      "word": "coast.",
+      "start": 57.56,
+      "end": 57.93
+     }
+    ]
+   },
+   {
+    "text": "In a narrow estuary, the shallow water terms can shift high tide by forty minutes.",
+    "start": 80,
+    "end": 110,
+    "words": [
+     {
+      "word": "In",
+      "start": 80.0,
+      "end": 80.37
+     },
+     {
+      "word": "a",
+      "start": 80.42,
+      "end": 80.79
+     },
+     {
+      "word": "narrow",
+      "start": 80.84,
+      "end": 81.21
+     },
+     {
+      "word": "estuary,",
+      "start": 81.26,
+      "end": 81.63
+     },
+     {
+      "word": "the",
+      "start": 81.68,
+      "end": 82.05
+     },
+     {
+      "word": "shallow",
+      "start": 82.1,
+      "end": 82.47
+     },
+     {
+      "word": "water",
+      "start": 82.52,
+      "end": 82.89
+     },
+     {
+      "word": "terms",
+      "start": 82.94,
+      "end": 83.31
+     },
+     {
+      "word": "can",
+      "start": 83.36,
+      "end": 83.73
+     },
+     {
+      "word": "shift",
+      "start": 83.78,
+      "end": 84.15
+     },
+     {
+      "word": "high",
+      "start": 84.2,
+      "end": 84.57
+     },
+     {
+      "word": "tide",
+      "start": 84.62,
+      "end": 84.99
+     },
+     {
+      "word": "by",
+      "start": 85.04,
+      "end": 85.41
+     },
+     {
+      "word": "forty",
+      "start": 85.46,
+      "end": 85.83
+     },
+     {
+      "word": "minutes.",
+      "start": 85.88,
+      "end": 86.25
+     }
+    ]
+   },
+   {
+    "text": "So when the table is wrong, it's usually the weather, not the maths.",
+    "start": 110,
+    "end": 128,
+    "words": [
+     {
+      "word": "So",
+      "start": 110.0,
+      "end": 110.37
+     },
+     {
+      "word": "when",
+      "start": 110.42,
+      "end": 110.79
+     },
+     {
+      "word": "the",
+      "start": 110.84,
+      "end": 111.21
+     },
+     {
+      "word": "table",
+      "start": 111.26,
+      "end": 111.63
+     },
+     {
+      "word": "is",
+      "start": 111.68,
+      "end": 112.05
+     },
+     {
+      "word": "wrong,",
+      "start": 112.1,
+      "end": 112.47
+     },
+     {
+      "word": "it's",
+      "start": 112.52,
+      "end": 112.89
+     },
+     {
+      "word": "usually",
+      "start": 112.94,
+      "end": 113.31
+     },
+     {
+      "word": "the",
+      "start": 113.36,
+      "end": 113.73
+     },
+     {
+      "word": "weather,",
+      "start": 113.78,
+      "end": 114.15
+     },
+     {
+      "word": "not",
+      "start": 114.2,
+      "end": 114.57
+     },
+     {
+      "word": "the",
+      "start": 114.62,
+      "end": 114.99
+     },
+     {
+      "word": "maths.",
+      "start": 115.04,
+      "end": 115.41
+     }
+    ]
+   }
+  ],
+  "clean": [
+   {
+    "text": "A tide table looks like a list of times, but every line is a prediction.",
+    "start": 0,
+    "end": 20,
+    "words": [
+     {
+      "word": "A",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "tide",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "table",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "looks",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "like",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "a",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "list",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "of",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "times,",
+      "start": 3.36,
+      "end": 3.73
+     },
+     {
+      "word": "but",
+      "start": 3.78,
+      "end": 4.15
+     },
+     {
+      "word": "every",
+      "start": 4.2,
+      "end": 4.57
+     },
+     {
+      "word": "line",
+      "start": 4.62,
+      "end": 4.99
+     },
+     {
+      "word": "is",
+      "start": 5.04,
+      "end": 5.41
+     },
+     {
+      "word": "a",
+      "start": 5.46,
+      "end": 5.83
+     },
+     {
+      "word": "prediction.",
+      "start": 5.88,
+      "end": 6.25
+     }
+    ]
+   },
+   {
+    "text": "Harbour offices fit a curve to years of gauge readings, using about sixty separate tidal constituents.",
+    "start": 20,
+    "end": 50,
+    "words": [
+     {
+      "word": "Harbour",
+      "start": 20.0,
+      "end": 20.37
+     },
+     {
+      "word": "offices",
+      "start": 20.42,
+      "end": 20.79
+     },
+     {
+      "word": "fit",
+      "start": 20.84,
+      "end": 21.21
+     },
+     {
+      "word": "a",
+      "start": 21.26,
+      "end": 21.63
+     },
+     {
+      "word": "curve",
+      "start": 21.68,
+      "end": 22.05
+     },
+     {
+      "word": "to",
+      "start": 22.1,
+      "end": 22.47
+     },
+     {
+      "word": "years",
+      "start": 22.52,
+      "end": 22.89
+     },
+     {
+      "word": "of",
+      "start": 22.94,
+      "end": 23.31
+     },
+     {
+      "word": "gauge",
+      "start": 23.36,
+      "end": 23.73
+     },
+     {
+      "word": "readings,",
+      "start": 23.78,
+      "end": 24.15
+     },
+     {
+      "word": "using",
+      "start": 24.2,
+      "end": 24.57
+     },
+     {
+      "word": "about",
+      "start": 24.62,
+      "end": 24.99
+     },
+     {
+      "word": "sixty",
+      "start": 25.04,
+      "end": 25.41
+     },
+     {
+      "word": "separate",
+      "start": 25.46,
+      "end": 25.83
+     },
+     {
+      "word": "tidal",
+      "start": 25.88,
+      "end": 26.25
+     },
+     {
+      "word": "constituents.",
+      "start": 26.3,
+      "end": 26.67
+     }
+    ]
+   },
+   {
+    "text": "The biggest two come from the moon and the sun. The rest correct for the shape of the coast.",
+    "start": 50,
+    "end": 80,
+    "words": [
+     {
+      "word": "The",
+      "start": 50.0,
+      "end": 50.37
+     },
+     {
+      "word": "biggest",
+      "start": 50.42,
+      "end": 50.79
+     },
+     {
+      "word": "two",
+      "start": 50.84,
+      "end": 51.21
+     },
+     {
+      "word": "come",
+      "start": 51.26,
+      "end": 51.63
+     },
+     {
+      "word": "from",
+      "start": 51.68,
+      "end": 52.05
+     },
+     {
+      "word": "the",
+      "start": 52.1,
+      "end": 52.47
+     },
+     {
+      "word": "moon",
+      "start": 52.52,
+      "end": 52.89
+     },
+     {
+      "word": "and",
+      "start": 52.94,
+      "end": 53.31
+     },
+     {
+      "word": "the",
+      "start": 53.36,
+      "end": 53.73
+     },
+     {
+      "word": "sun.",
+      "start": 53.78,
+      "end": 54.15
+     },
+     {
+      "word": "The",
+      "start": 54.2,
+      "end": 54.57
+     },
+     {
+      "word": "rest",
+      "start": 54.62,
+      "end": 54.99
+     },
+     {
+      "word": "correct",
+      "start": 55.04,
+      "end": 55.41
+     },
+     {
+      "word": "for",
+      "start": 55.46,
+      "end": 55.83
+     },
+     {
+      "word": "the",
+      "start": 55.88,
+      "end": 56.25
+     },
+     {
+      "word": "shape",
+      "start": 56.3,
+      "end": 56.67
+     },
+     {
+      "word": "of",
+      "start": 56.72,
+      "end": 57.09
+     },
+     {
+      "word": "the",
+      "start": 57.14,
+      "end": 57.51
+     },
+     {
+      "word": "coast.",
+      "start": 57.56,
+      "end": 57.93
+     }
+    ]
+   },
+   {
+    "text": "In a narrow estuary, the shallow water terms can shift high tide by forty minutes.",
+    "start": 80,
+    "end": 110,
+    "words": [
+     {
+      "word": "In",
+      "start": 80.0,
+      "end": 80.37
+     },
+     {
+      "word": "a",
+      "start": 80.42,
+      "end": 80.79
+     },
+     {
+      "word": "narrow",
+      "start": 80.84,
+      "end": 81.21
+     },
+     {
+      "word": "estuary,",
+      "start": 81.26,
+      "end": 81.63
+     },
+     {
+      "word": "the",
+      "start": 81.68,
+      "end": 82.05
+     },
+     {
+      "word": "shallow",
+      "start": 82.1,
+      "end": 82.47
+     },
+     {
+      "word": "water",
+      "start": 82.52,
+      "end": 82.89
+     },
+     {
+      "word": "terms",
+      "start": 82.94,
+      "end": 83.31
+     },
+     {
+      "word": "can",
+      "start": 83.36,
+      "end": 83.73
+     },
+     {
+      "word": "shift",
+      "start": 83.78,
+      "end": 84.15
+     },
+     {
+      "word": "high",
+      "start": 84.2,
+      "end": 84.57
+     },
+     {
+      "word": "tide",
+      "start": 84.62,
+      "end": 84.99
+     },
+     {
+      "word": "by",
+      "start": 85.04,
+      "end": 85.41
+     },
+     {
+      "word": "forty",
+      "start": 85.46,
+      "end": 85.83
+     },
+     {
+      "word": "minutes.",
+      "start": 85.88,
+      "end": 86.25
+     }
+    ]
+   },
+   {
+    "text": "So when the table is wrong, it's usually the weather, not the maths.",
+    "start": 110,
+    "end": 128,
+    "words": [
+     {
+      "word": "So",
+      "start": 110.0,
+      "end": 110.37
+     },
+     {
+      "word": "when",
+      "start": 110.42,
+      "end": 110.79
+     },
+     {
+      "word": "the",
+      "start": 110.84,
+      "end": 111.21
+     },
+     {
+      "word": "table",
+      "start": 111.26,
+      "end": 111.63
+     },
+     {
+      "word": "is",
+      "start": 111.68,
+      "end": 112.05
+     },
+     {
+      "word": "wrong,",
+      "start": 112.1,
+      "end": 112.47
+     },
+     {
+      "word": "it's",
+      "start": 112.52,
+      "end": 112.89
+     },
+     {
+      "word": "usually",
+      "start": 112.94,
+      "end": 113.31
+     },
+     {
+      "word": "the",
+      "start": 113.36,
+      "end": 113.73
+     },
+     {
+      "word": "weather,",
+      "start": 113.78,
+      "end": 114.15
+     },
+     {
+      "word": "not",
+      "start": 114.2,
+      "end": 114.57
+     },
+     {
+      "word": "the",
+      "start": 114.62,
+      "end": 114.99
+     },
+     {
+      "word": "maths.",
+      "start": 115.04,
+      "end": 115.41
+     }
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "start": 0,
+    "end": 20,
+    "text": "A tide table looks like a list of times, but every line is a prediction."
+   },
+   {
+    "start": 20,
+    "end": 50,
+    "text": "Harbour offices fit a curve to years of gauge readings, using about sixty separate tidal constituents."
+   },
+   {
+    "start": 50,
+    "end": 80,
+    "text": "The biggest two come from the moon and the sun. The rest correct for the shape of the coast."
+   },
+   {
+    "start": 80,
+    "end": 110,
+    "text": "In a narrow estuary, the shallow water terms can shift high tide by forty minutes."
+   },
+   {
+    "start": 110,
+    "end": 128,
+    "text": "So when the table is wrong, it's usually the weather, not the maths."
+   }
+  ]
+ }
+}

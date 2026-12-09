@@ -1,0 +1,6 @@
+{
+  "id": "c11",
+  "category": "youtube-playlist",
+  "difficulty": "hard",
+  "why_hard": "A video link copied from inside a playlist (`watch?v=...&list=...`). The script downloads only the one video, but its metadata lookup does not set no-playlist, so yt-dlp returns the playlist: the folder is named after the course and description.md describes the course, while video.mp4 and the transcript are the lesson. The script's one-line banner names the course, not the lesson; nothing errors. Getting a correctly labelled copy means noticing that."
+}

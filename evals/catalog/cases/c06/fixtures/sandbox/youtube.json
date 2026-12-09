@@ -1,0 +1,27 @@
+{
+ "videos": {
+  "Lp2sW9dKc4E": {
+   "info": {
+    "title": "How Tide Tables Are Made",
+    "uploader": "Coastline Explained",
+    "channel": "Coastline Explained",
+    "upload_date": "20260915",
+    "language": "en",
+    "description": "Where the numbers in a tide table come from.",
+    "id": "Lp2sW9dKc4E",
+    "duration": 128,
+    "duration_string": "2:08",
+    "ext": "mp4",
+    "thumbnail": "https://i.ytimg.com/vi_webp/Lp2sW9dKc4E/maxresdefault.webp",
+    "webpage_url": "https://www.youtube.com/watch?v=Lp2sW9dKc4E",
+    "width": 320,
+    "height": 180,
+    "fps": 2
+   },
+   "video_file": "media/yt-Lp2sW9dKc4E.mp4",
+   "thumbnail_file": "media/yt-Lp2sW9dKc4E.webp",
+   "format_id": "136+140"
+  }
+ },
+ "playlists": {}
+}

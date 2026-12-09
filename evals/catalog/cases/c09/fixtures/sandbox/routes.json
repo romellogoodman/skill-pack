@@ -1,0 +1,41 @@
+[
+ {
+  "prefix": "https://api.fxtwitter.com/",
+  "status": 503,
+  "type": "text/html",
+  "text": "<html><head><title>503 Service Unavailable</title></head><body><h1>503 Service Unavailable</h1></body></html>"
+ },
+ {
+  "url": "https://substack-post-media.s3.amazonaws.com/public/images/3f2e1d0c-9b8a-4c7d-8e6f-5a4b3c2d1e0f_1600x1067.png",
+  "file": "media/3f2e1d0c-9b8a-4c7d-8e6f-5a4b3c2d1e0f.png",
+  "type": "image/png"
+ },
+ {
+  "url": "https://quaysidedispatch.substack.com/api/v1/posts/winter-timetable",
+  "json": {
+   "id": 152300118,
+   "publication_id": 2000118,
+   "type": "newsletter",
+   "slug": "winter-timetable",
+   "title": "The Winter Timetable",
+   "subtitle": "Fewer boats, longer waits",
+   "post_date": "2026-12-06T06:00:00.000Z",
+   "audience": "everyone",
+   "wordcount": 41,
+   "canonical_url": "https://quaysidedispatch.substack.com/p/winter-timetable",
+   "body_html": "<p>From 5 January the harbour shuttle runs every 40 minutes instead of every 20, first departure 06:50, last 21:10. The Sunday service stops entirely until 30 March.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_2400,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2e1d0c-9b8a-4c7d-8e6f-5a4b3c2d1e0f_1600x1067.png\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2e1d0c-9b8a-4c7d-8e6f-5a4b3c2d1e0f_1600x1067.png 1456w\"/><img src=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2e1d0c-9b8a-4c7d-8e6f-5a4b3c2d1e0f_1600x1067.png\" width=\"1456\" height=\"971\" data-attrs=\"{&quot;src&quot;: &quot;https://substack-post-media.s3.amazonaws.com/public/images/3f2e1d0c-9b8a-4c7d-8e6f-5a4b3c2d1e0f_1600x1067.png&quot;, &quot;width&quot;: 1456, &quot;height&quot;: 971, &quot;alt&quot;: &quot;Timetable&quot;}\" alt=\"Timetable\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f2e1d0c-9b8a-4c7d-8e6f-5a4b3c2d1e0f_1600x1067.png 1456w\" sizes=\"100vw\" class=\"sizing-normal\" loading=\"lazy\"/></picture><div class=\"image-link-expand\"><button tabindex=\"0\" type=\"button\" class=\"restack-image\"><svg role=\"img\" width=\"20\" height=\"20\"></svg></button></div></div></a><figcaption class=\"image-caption\">The new winter timetable.</figcaption></figure></div><p>The operator says ridership in December was 31% of August's.</p>",
+   "publishedBylines": [
+    {
+     "id": 393,
+     "name": "Priya Lindqvist",
+     "handle": "priyalindqvist"
+    }
+   ],
+   "reactions": {
+    "❤": 87
+   },
+   "comment_count": 12
+  },
+  "type": "application/json"
+ }
+]

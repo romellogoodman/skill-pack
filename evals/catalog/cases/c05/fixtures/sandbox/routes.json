@@ -1,0 +1,44 @@
+[
+ {
+  "url": "https://api.fxtwitter.com/2/thread/2127472729912249273",
+  "json": {
+   "code": 404,
+   "message": "NOT_FOUND"
+  },
+  "status": 404,
+  "type": "application/json"
+ },
+ {
+  "url": "https://substack-post-media.s3.amazonaws.com/public/images/9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b_1600x1067.jpeg",
+  "file": "media/9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b.jpeg",
+  "type": "image/jpeg"
+ },
+ {
+  "url": "https://ferrousreview.substack.com/api/v1/posts/repair-cafe-ledger",
+  "json": {
+   "id": 151667032,
+   "publication_id": 2000032,
+   "type": "newsletter",
+   "slug": "repair-cafe-ledger",
+   "title": "The Repair Café Ledger",
+   "subtitle": "A year of things people refused to throw away",
+   "post_date": "2026-11-22T10:00:00.000Z",
+   "audience": "everyone",
+   "wordcount": 51,
+   "canonical_url": "https://ferrousreview.substack.com/p/repair-cafe-ledger",
+   "body_html": "<p>Every second Saturday, the repair café in the old library logs what comes through the door. Over twelve months the ledger shows 1,146 items: 402 small appliances, 318 garments, 211 bicycles and 215 everything-else.</p><div class=\"captioned-image-container\"><figure><a class=\"image-link image2 is-viewable-img\" target=\"_blank\" href=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_2400,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b_1600x1067.jpeg\"><div class=\"image2-inset\"><picture><source type=\"image/webp\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b_1600x1067.jpeg 1456w\"/><img src=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b_1600x1067.jpeg\" width=\"1456\" height=\"971\" data-attrs=\"{&quot;src&quot;: &quot;https://substack-post-media.s3.amazonaws.com/public/images/9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b_1600x1067.jpeg&quot;, &quot;width&quot;: 1456, &quot;height&quot;: 971, &quot;alt&quot;: &quot;Repair cafe&quot;}\" alt=\"Repair cafe\" srcset=\"https://substackcdn.com/image/fetch/$s_!x9Qa!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9e8d7c6b-5a4f-4e3d-8c2b-1a0f9e8d7c6b_1600x1067.jpeg 1456w\" sizes=\"100vw\" class=\"sizing-normal\" loading=\"lazy\"/></picture><div class=\"image-link-expand\"><button tabindex=\"0\" type=\"button\" class=\"restack-image\"><svg role=\"img\" width=\"20\" height=\"20\"></svg></button></div></div></a><figcaption class=\"image-caption\">Saturday morning, October.</figcaption></figure></div><p>Seven in ten went home working. The most common fix was a blown fuse.</p>",
+   "publishedBylines": [
+    {
+     "id": 402,
+     "name": "Nell Okonkwo",
+     "handle": "nellokonkwo"
+    }
+   ],
+   "reactions": {
+    "❤": 87
+   },
+   "comment_count": 12
+  },
+  "type": "application/json"
+ }
+]

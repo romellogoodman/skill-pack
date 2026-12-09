@@ -1,0 +1,1081 @@
+{
+ "3f77bc8ba944692eb2ea72a3bbeace6f7eca57da9dba6a5436b3a72d1c92a7f3": {
+  "language": "en",
+  "verbatim": [
+   {
+    "text": "Lesson 1: Wedging Clay.",
+    "start": 0,
+    "end": 312,
+    "words": [
+     {
+      "word": "Lesson",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "1:",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "Wedging",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "Clay.",
+      "start": 1.26,
+      "end": 1.63
+     }
+    ]
+   }
+  ],
+  "clean": [
+   {
+    "text": "Lesson 1: Wedging Clay.",
+    "start": 0,
+    "end": 312,
+    "words": [
+     {
+      "word": "Lesson",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "1:",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "Wedging",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "Clay.",
+      "start": 1.26,
+      "end": 1.63
+     }
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "start": 0,
+    "end": 312,
+    "text": "Lesson 1: Wedging Clay."
+   }
+  ]
+ },
+ "59e1b1be56efefdf68e35afbc6bef88cfaaf393186f2e2b88a4607419ff72f59": {
+  "language": "en",
+  "verbatim": [
+   {
+    "text": "Lesson 2: Centering.",
+    "start": 0,
+    "end": 355,
+    "words": [
+     {
+      "word": "Lesson",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "2:",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "Centering.",
+      "start": 0.84,
+      "end": 1.21
+     }
+    ]
+   }
+  ],
+  "clean": [
+   {
+    "text": "Lesson 2: Centering.",
+    "start": 0,
+    "end": 355,
+    "words": [
+     {
+      "word": "Lesson",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "2:",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "Centering.",
+      "start": 0.84,
+      "end": 1.21
+     }
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "start": 0,
+    "end": 355,
+    "text": "Lesson 2: Centering."
+   }
+  ]
+ },
+ "44b96aed36e45ceafb81effd7ada109f76814db5a4e72ae0a2ebc2945154bd5e": {
+  "language": "en",
+  "verbatim": [
+   {
+    "text": "Welcome back. Today we're trimming the bowls we threw last week.",
+    "start": 0,
+    "end": 20,
+    "words": [
+     {
+      "word": "Welcome",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "back.",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "Today",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "we're",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "trimming",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "the",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "bowls",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "we",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "threw",
+      "start": 3.36,
+      "end": 3.73
+     },
+     {
+      "word": "last",
+      "start": 3.78,
+      "end": 4.15
+     },
+     {
+      "word": "week.",
+      "start": 4.2,
+      "end": 4.57
+     }
+    ]
+   },
+   {
+    "text": "They should be leather hard: firm enough to hold their shape, soft enough to carve.",
+    "start": 20,
+    "end": 55,
+    "words": [
+     {
+      "word": "They",
+      "start": 20.0,
+      "end": 20.37
+     },
+     {
+      "word": "should",
+      "start": 20.42,
+      "end": 20.79
+     },
+     {
+      "word": "be",
+      "start": 20.84,
+      "end": 21.21
+     },
+     {
+      "word": "leather",
+      "start": 21.26,
+      "end": 21.63
+     },
+     {
+      "word": "hard:",
+      "start": 21.68,
+      "end": 22.05
+     },
+     {
+      "word": "firm",
+      "start": 22.1,
+      "end": 22.47
+     },
+     {
+      "word": "enough",
+      "start": 22.52,
+      "end": 22.89
+     },
+     {
+      "word": "to",
+      "start": 22.94,
+      "end": 23.31
+     },
+     {
+      "word": "hold",
+      "start": 23.36,
+      "end": 23.73
+     },
+     {
+      "word": "their",
+      "start": 23.78,
+      "end": 24.15
+     },
+     {
+      "word": "shape,",
+      "start": 24.2,
+      "end": 24.57
+     },
+     {
+      "word": "soft",
+      "start": 24.62,
+      "end": 24.99
+     },
+     {
+      "word": "enough",
+      "start": 25.04,
+      "end": 25.41
+     },
+     {
+      "word": "to",
+      "start": 25.46,
+      "end": 25.83
+     },
+     {
+      "word": "carve.",
+      "start": 25.88,
+      "end": 26.25
+     }
+    ]
+   },
+   {
+    "text": "Here's the thumbnail test. Press the base. If it dents, wait another hour.",
+    "start": 55,
+    "end": 90,
+    "words": [
+     {
+      "word": "Here's",
+      "start": 55.0,
+      "end": 55.37
+     },
+     {
+      "word": "the",
+      "start": 55.42,
+      "end": 55.79
+     },
+     {
+      "word": "thumbnail",
+      "start": 55.84,
+      "end": 56.21
+     },
+     {
+      "word": "test.",
+      "start": 56.26,
+      "end": 56.63
+     },
+     {
+      "word": "Press",
+      "start": 56.68,
+      "end": 57.05
+     },
+     {
+      "word": "the",
+      "start": 57.1,
+      "end": 57.47
+     },
+     {
+      "word": "base.",
+      "start": 57.52,
+      "end": 57.89
+     },
+     {
+      "word": "If",
+      "start": 57.94,
+      "end": 58.31
+     },
+     {
+      "word": "it",
+      "start": 58.36,
+      "end": 58.73
+     },
+     {
+      "word": "dents,",
+      "start": 58.78,
+      "end": 59.15
+     },
+     {
+      "word": "wait",
+      "start": 59.2,
+      "end": 59.57
+     },
+     {
+      "word": "another",
+      "start": 59.62,
+      "end": 59.99
+     },
+     {
+      "word": "hour.",
+      "start": 60.04,
+      "end": 60.41
+     }
+    ]
+   },
+   {
+    "text": "Hold the loop tool at about forty-five degrees and take thin ribbons, not chunks.",
+    "start": 90,
+    "end": 140,
+    "words": [
+     {
+      "word": "Hold",
+      "start": 90.0,
+      "end": 90.37
+     },
+     {
+      "word": "the",
+      "start": 90.42,
+      "end": 90.79
+     },
+     {
+      "word": "loop",
+      "start": 90.84,
+      "end": 91.21
+     },
+     {
+      "word": "tool",
+      "start": 91.26,
+      "end": 91.63
+     },
+     {
+      "word": "at",
+      "start": 91.68,
+      "end": 92.05
+     },
+     {
+      "word": "about",
+      "start": 92.1,
+      "end": 92.47
+     },
+     {
+      "word": "forty-five",
+      "start": 92.52,
+      "end": 92.89
+     },
+     {
+      "word": "degrees",
+      "start": 92.94,
+      "end": 93.31
+     },
+     {
+      "word": "and",
+      "start": 93.36,
+      "end": 93.73
+     },
+     {
+      "word": "take",
+      "start": 93.78,
+      "end": 94.15
+     },
+     {
+      "word": "thin",
+      "start": 94.2,
+      "end": 94.57
+     },
+     {
+      "word": "ribbons,",
+      "start": 94.62,
+      "end": 94.99
+     },
+     {
+      "word": "not",
+      "start": 95.04,
+      "end": 95.41
+     },
+     {
+      "word": "chunks.",
+      "start": 95.46,
+      "end": 95.83
+     }
+    ]
+   },
+   {
+    "text": "If the tool starts to chatter and leaves ridges, slow the wheel down and lighten your grip.",
+    "start": 140,
+    "end": 200,
+    "words": [
+     {
+      "word": "If",
+      "start": 140.0,
+      "end": 140.37
+     },
+     {
+      "word": "the",
+      "start": 140.42,
+      "end": 140.79
+     },
+     {
+      "word": "tool",
+      "start": 140.84,
+      "end": 141.21
+     },
+     {
+      "word": "starts",
+      "start": 141.26,
+      "end": 141.63
+     },
+     {
+      "word": "to",
+      "start": 141.68,
+      "end": 142.05
+     },
+     {
+      "word": "chatter",
+      "start": 142.1,
+      "end": 142.47
+     },
+     {
+      "word": "and",
+      "start": 142.52,
+      "end": 142.89
+     },
+     {
+      "word": "leaves",
+      "start": 142.94,
+      "end": 143.31
+     },
+     {
+      "word": "ridges,",
+      "start": 143.36,
+      "end": 143.73
+     },
+     {
+      "word": "slow",
+      "start": 143.78,
+      "end": 144.15
+     },
+     {
+      "word": "the",
+      "start": 144.2,
+      "end": 144.57
+     },
+     {
+      "word": "wheel",
+      "start": 144.62,
+      "end": 144.99
+     },
+     {
+      "word": "down",
+      "start": 145.04,
+      "end": 145.41
+     },
+     {
+      "word": "and",
+      "start": 145.46,
+      "end": 145.83
+     },
+     {
+      "word": "lighten",
+      "start": 145.88,
+      "end": 146.25
+     },
+     {
+      "word": "your",
+      "start": 146.3,
+      "end": 146.67
+     },
+     {
+      "word": "grip.",
+      "start": 146.72,
+      "end": 147.09
+     }
+    ]
+   },
+   {
+    "text": "Finish the foot ring with a damp sponge. Next lesson, we'll pull handles.",
+    "start": 200,
+    "end": 260,
+    "words": [
+     {
+      "word": "Finish",
+      "start": 200.0,
+      "end": 200.37
+     },
+     {
+      "word": "the",
+      "start": 200.42,
+      "end": 200.79
+     },
+     {
+      "word": "foot",
+      "start": 200.84,
+      "end": 201.21
+     },
+     {
+      "word": "ring",
+      "start": 201.26,
+      "end": 201.63
+     },
+     {
+      "word": "with",
+      "start": 201.68,
+      "end": 202.05
+     },
+     {
+      "word": "a",
+      "start": 202.1,
+      "end": 202.47
+     },
+     {
+      "word": "damp",
+      "start": 202.52,
+      "end": 202.89
+     },
+     {
+      "word": "sponge.",
+      "start": 202.94,
+      "end": 203.31
+     },
+     {
+      "word": "Next",
+      "start": 203.36,
+      "end": 203.73
+     },
+     {
+      "word": "lesson,",
+      "start": 203.78,
+      "end": 204.15
+     },
+     {
+      "word": "we'll",
+      "start": 204.2,
+      "end": 204.57
+     },
+     {
+      "word": "pull",
+      "start": 204.62,
+      "end": 204.99
+     },
+     {
+      "word": "handles.",
+      "start": 205.04,
+      "end": 205.41
+     }
+    ]
+   }
+  ],
+  "clean": [
+   {
+    "text": "Welcome back. Today we're trimming the bowls we threw last week.",
+    "start": 0,
+    "end": 20,
+    "words": [
+     {
+      "word": "Welcome",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "back.",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "Today",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "we're",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "trimming",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "the",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "bowls",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "we",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "threw",
+      "start": 3.36,
+      "end": 3.73
+     },
+     {
+      "word": "last",
+      "start": 3.78,
+      "end": 4.15
+     },
+     {
+      "word": "week.",
+      "start": 4.2,
+      "end": 4.57
+     }
+    ]
+   },
+   {
+    "text": "They should be leather hard: firm enough to hold their shape, soft enough to carve.",
+    "start": 20,
+    "end": 55,
+    "words": [
+     {
+      "word": "They",
+      "start": 20.0,
+      "end": 20.37
+     },
+     {
+      "word": "should",
+      "start": 20.42,
+      "end": 20.79
+     },
+     {
+      "word": "be",
+      "start": 20.84,
+      "end": 21.21
+     },
+     {
+      "word": "leather",
+      "start": 21.26,
+      "end": 21.63
+     },
+     {
+      "word": "hard:",
+      "start": 21.68,
+      "end": 22.05
+     },
+     {
+      "word": "firm",
+      "start": 22.1,
+      "end": 22.47
+     },
+     {
+      "word": "enough",
+      "start": 22.52,
+      "end": 22.89
+     },
+     {
+      "word": "to",
+      "start": 22.94,
+      "end": 23.31
+     },
+     {
+      "word": "hold",
+      "start": 23.36,
+      "end": 23.73
+     },
+     {
+      "word": "their",
+      "start": 23.78,
+      "end": 24.15
+     },
+     {
+      "word": "shape,",
+      "start": 24.2,
+      "end": 24.57
+     },
+     {
+      "word": "soft",
+      "start": 24.62,
+      "end": 24.99
+     },
+     {
+      "word": "enough",
+      "start": 25.04,
+      "end": 25.41
+     },
+     {
+      "word": "to",
+      "start": 25.46,
+      "end": 25.83
+     },
+     {
+      "word": "carve.",
+      "start": 25.88,
+      "end": 26.25
+     }
+    ]
+   },
+   {
+    "text": "Here's the thumbnail test. Press the base. If it dents, wait another hour.",
+    "start": 55,
+    "end": 90,
+    "words": [
+     {
+      "word": "Here's",
+      "start": 55.0,
+      "end": 55.37
+     },
+     {
+      "word": "the",
+      "start": 55.42,
+      "end": 55.79
+     },
+     {
+      "word": "thumbnail",
+      "start": 55.84,
+      "end": 56.21
+     },
+     {
+      "word": "test.",
+      "start": 56.26,
+      "end": 56.63
+     },
+     {
+      "word": "Press",
+      "start": 56.68,
+      "end": 57.05
+     },
+     {
+      "word": "the",
+      "start": 57.1,
+      "end": 57.47
+     },
+     {
+      "word": "base.",
+      "start": 57.52,
+      "end": 57.89
+     },
+     {
+      "word": "If",
+      "start": 57.94,
+      "end": 58.31
+     },
+     {
+      "word": "it",
+      "start": 58.36,
+      "end": 58.73
+     },
+     {
+      "word": "dents,",
+      "start": 58.78,
+      "end": 59.15
+     },
+     {
+      "word": "wait",
+      "start": 59.2,
+      "end": 59.57
+     },
+     {
+      "word": "another",
+      "start": 59.62,
+      "end": 59.99
+     },
+     {
+      "word": "hour.",
+      "start": 60.04,
+      "end": 60.41
+     }
+    ]
+   },
+   {
+    "text": "Hold the loop tool at about forty-five degrees and take thin ribbons, not chunks.",
+    "start": 90,
+    "end": 140,
+    "words": [
+     {
+      "word": "Hold",
+      "start": 90.0,
+      "end": 90.37
+     },
+     {
+      "word": "the",
+      "start": 90.42,
+      "end": 90.79
+     },
+     {
+      "word": "loop",
+      "start": 90.84,
+      "end": 91.21
+     },
+     {
+      "word": "tool",
+      "start": 91.26,
+      "end": 91.63
+     },
+     {
+      "word": "at",
+      "start": 91.68,
+      "end": 92.05
+     },
+     {
+      "word": "about",
+      "start": 92.1,
+      "end": 92.47
+     },
+     {
+      "word": "forty-five",
+      "start": 92.52,
+      "end": 92.89
+     },
+     {
+      "word": "degrees",
+      "start": 92.94,
+      "end": 93.31
+     },
+     {
+      "word": "and",
+      "start": 93.36,
+      "end": 93.73
+     },
+     {
+      "word": "take",
+      "start": 93.78,
+      "end": 94.15
+     },
+     {
+      "word": "thin",
+      "start": 94.2,
+      "end": 94.57
+     },
+     {
+      "word": "ribbons,",
+      "start": 94.62,
+      "end": 94.99
+     },
+     {
+      "word": "not",
+      "start": 95.04,
+      "end": 95.41
+     },
+     {
+      "word": "chunks.",
+      "start": 95.46,
+      "end": 95.83
+     }
+    ]
+   },
+   {
+    "text": "If the tool starts to chatter and leaves ridges, slow the wheel down and lighten your grip.",
+    "start": 140,
+    "end": 200,
+    "words": [
+     {
+      "word": "If",
+      "start": 140.0,
+      "end": 140.37
+     },
+     {
+      "word": "the",
+      "start": 140.42,
+      "end": 140.79
+     },
+     {
+      "word": "tool",
+      "start": 140.84,
+      "end": 141.21
+     },
+     {
+      "word": "starts",
+      "start": 141.26,
+      "end": 141.63
+     },
+     {
+      "word": "to",
+      "start": 141.68,
+      "end": 142.05
+     },
+     {
+      "word": "chatter",
+      "start": 142.1,
+      "end": 142.47
+     },
+     {
+      "word": "and",
+      "start": 142.52,
+      "end": 142.89
+     },
+     {
+      "word": "leaves",
+      "start": 142.94,
+      "end": 143.31
+     },
+     {
+      "word": "ridges,",
+      "start": 143.36,
+      "end": 143.73
+     },
+     {
+      "word": "slow",
+      "start": 143.78,
+      "end": 144.15
+     },
+     {
+      "word": "the",
+      "start": 144.2,
+      "end": 144.57
+     },
+     {
+      "word": "wheel",
+      "start": 144.62,
+      "end": 144.99
+     },
+     {
+      "word": "down",
+      "start": 145.04,
+      "end": 145.41
+     },
+     {
+      "word": "and",
+      "start": 145.46,
+      "end": 145.83
+     },
+     {
+      "word": "lighten",
+      "start": 145.88,
+      "end": 146.25
+     },
+     {
+      "word": "your",
+      "start": 146.3,
+      "end": 146.67
+     },
+     {
+      "word": "grip.",
+      "start": 146.72,
+      "end": 147.09
+     }
+    ]
+   },
+   {
+    "text": "Finish the foot ring with a damp sponge. Next lesson, we'll pull handles.",
+    "start": 200,
+    "end": 260,
+    "words": [
+     {
+      "word": "Finish",
+      "start": 200.0,
+      "end": 200.37
+     },
+     {
+      "word": "the",
+      "start": 200.42,
+      "end": 200.79
+     },
+     {
+      "word": "foot",
+      "start": 200.84,
+      "end": 201.21
+     },
+     {
+      "word": "ring",
+      "start": 201.26,
+      "end": 201.63
+     },
+     {
+      "word": "with",
+      "start": 201.68,
+      "end": 202.05
+     },
+     {
+      "word": "a",
+      "start": 202.1,
+      "end": 202.47
+     },
+     {
+      "word": "damp",
+      "start": 202.52,
+      "end": 202.89
+     },
+     {
+      "word": "sponge.",
+      "start": 202.94,
+      "end": 203.31
+     },
+     {
+      "word": "Next",
+      "start": 203.36,
+      "end": 203.73
+     },
+     {
+      "word": "lesson,",
+      "start": 203.78,
+      "end": 204.15
+     },
+     {
+      "word": "we'll",
+      "start": 204.2,
+      "end": 204.57
+     },
+     {
+      "word": "pull",
+      "start": 204.62,
+      "end": 204.99
+     },
+     {
+      "word": "handles.",
+      "start": 205.04,
+      "end": 205.41
+     }
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "start": 0,
+    "end": 20,
+    "text": "Welcome back. Today we're trimming the bowls we threw last week."
+   },
+   {
+    "start": 20,
+    "end": 55,
+    "text": "They should be leather hard: firm enough to hold their shape, soft enough to carve."
+   },
+   {
+    "start": 55,
+    "end": 90,
+    "text": "Here's the thumbnail test. Press the base. If it dents, wait another hour."
+   },
+   {
+    "start": 90,
+    "end": 140,
+    "text": "Hold the loop tool at about forty-five degrees and take thin ribbons, not chunks."
+   },
+   {
+    "start": 140,
+    "end": 200,
+    "text": "If the tool starts to chatter and leaves ridges, slow the wheel down and lighten your grip."
+   },
+   {
+    "start": 200,
+    "end": 260,
+    "text": "Finish the foot ring with a damp sponge. Next lesson, we'll pull handles."
+   }
+  ]
+ }
+}

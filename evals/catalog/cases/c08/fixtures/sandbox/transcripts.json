@@ -1,0 +1,1842 @@
+{
+ "7479d46884bced78c3674a3092ee741947708613d604a3ccaae89d6d322fdb25": {
+  "language": "en",
+  "verbatim": [
+   {
+    "text": "So, um, today we're we're going to order coffee in Spanish.",
+    "start": 0,
+    "end": 14,
+    "words": [
+     {
+      "word": "So,",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "um,",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "today",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "we're",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "we're",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "going",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "to",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "order",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "coffee",
+      "start": 3.36,
+      "end": 3.73
+     },
+     {
+      "word": "in",
+      "start": 3.78,
+      "end": 4.15
+     },
+     {
+      "word": "Spanish.",
+      "start": 4.2,
+      "end": 4.57
+     }
+    ]
+   },
+   {
+    "text": "The phrase you want is, uh, quisiera un café con leche, which is a polite I would like.",
+    "start": 14,
+    "end": 40,
+    "words": [
+     {
+      "word": "The",
+      "start": 14.0,
+      "end": 14.37
+     },
+     {
+      "word": "phrase",
+      "start": 14.42,
+      "end": 14.79
+     },
+     {
+      "word": "you",
+      "start": 14.84,
+      "end": 15.21
+     },
+     {
+      "word": "want",
+      "start": 15.26,
+      "end": 15.63
+     },
+     {
+      "word": "is,",
+      "start": 15.68,
+      "end": 16.05
+     },
+     {
+      "word": "uh,",
+      "start": 16.1,
+      "end": 16.47
+     },
+     {
+      "word": "quisiera",
+      "start": 16.52,
+      "end": 16.89
+     },
+     {
+      "word": "un",
+      "start": 16.94,
+      "end": 17.31
+     },
+     {
+      "word": "café",
+      "start": 17.36,
+      "end": 17.73
+     },
+     {
+      "word": "con",
+      "start": 17.78,
+      "end": 18.15
+     },
+     {
+      "word": "leche,",
+      "start": 18.2,
+      "end": 18.57
+     },
+     {
+      "word": "which",
+      "start": 18.62,
+      "end": 18.99
+     },
+     {
+      "word": "is",
+      "start": 19.04,
+      "end": 19.41
+     },
+     {
+      "word": "a",
+      "start": 19.46,
+      "end": 19.83
+     },
+     {
+      "word": "polite",
+      "start": 19.88,
+      "end": 20.25
+     },
+     {
+      "word": "I",
+      "start": 20.3,
+      "end": 20.67
+     },
+     {
+      "word": "would",
+      "start": 20.72,
+      "end": 21.09
+     },
+     {
+      "word": "like.",
+      "start": 21.14,
+      "end": 21.51
+     }
+    ]
+   },
+   {
+    "text": "If you say quiero, that's I want, and it's it's fine, but it sounds a bit blunt in a café.",
+    "start": 40,
+    "end": 70,
+    "words": [
+     {
+      "word": "If",
+      "start": 40.0,
+      "end": 40.37
+     },
+     {
+      "word": "you",
+      "start": 40.42,
+      "end": 40.79
+     },
+     {
+      "word": "say",
+      "start": 40.84,
+      "end": 41.21
+     },
+     {
+      "word": "quiero,",
+      "start": 41.26,
+      "end": 41.63
+     },
+     {
+      "word": "that's",
+      "start": 41.68,
+      "end": 42.05
+     },
+     {
+      "word": "I",
+      "start": 42.1,
+      "end": 42.47
+     },
+     {
+      "word": "want,",
+      "start": 42.52,
+      "end": 42.89
+     },
+     {
+      "word": "and",
+      "start": 42.94,
+      "end": 43.31
+     },
+     {
+      "word": "it's",
+      "start": 43.36,
+      "end": 43.73
+     },
+     {
+      "word": "it's",
+      "start": 43.78,
+      "end": 44.15
+     },
+     {
+      "word": "fine,",
+      "start": 44.2,
+      "end": 44.57
+     },
+     {
+      "word": "but",
+      "start": 44.62,
+      "end": 44.99
+     },
+     {
+      "word": "it",
+      "start": 45.04,
+      "end": 45.41
+     },
+     {
+      "word": "sounds",
+      "start": 45.46,
+      "end": 45.83
+     },
+     {
+      "word": "a",
+      "start": 45.88,
+      "end": 46.25
+     },
+     {
+      "word": "bit",
+      "start": 46.3,
+      "end": 46.67
+     },
+     {
+      "word": "blunt",
+      "start": 46.72,
+      "end": 47.09
+     },
+     {
+      "word": "in",
+      "start": 47.14,
+      "end": 47.51
+     },
+     {
+      "word": "a",
+      "start": 47.56,
+      "end": 47.93
+     },
+     {
+      "word": "café.",
+      "start": 47.98,
+      "end": 48.35
+     }
+    ]
+   },
+   {
+    "text": "Um, to ask for it to take away, say para llevar. To stay, para tomar aquí.",
+    "start": 70,
+    "end": 100,
+    "words": [
+     {
+      "word": "Um,",
+      "start": 70.0,
+      "end": 70.37
+     },
+     {
+      "word": "to",
+      "start": 70.42,
+      "end": 70.79
+     },
+     {
+      "word": "ask",
+      "start": 70.84,
+      "end": 71.21
+     },
+     {
+      "word": "for",
+      "start": 71.26,
+      "end": 71.63
+     },
+     {
+      "word": "it",
+      "start": 71.68,
+      "end": 72.05
+     },
+     {
+      "word": "to",
+      "start": 72.1,
+      "end": 72.47
+     },
+     {
+      "word": "take",
+      "start": 72.52,
+      "end": 72.89
+     },
+     {
+      "word": "away,",
+      "start": 72.94,
+      "end": 73.31
+     },
+     {
+      "word": "say",
+      "start": 73.36,
+      "end": 73.73
+     },
+     {
+      "word": "para",
+      "start": 73.78,
+      "end": 74.15
+     },
+     {
+      "word": "llevar.",
+      "start": 74.2,
+      "end": 74.57
+     },
+     {
+      "word": "To",
+      "start": 74.62,
+      "end": 74.99
+     },
+     {
+      "word": "stay,",
+      "start": 75.04,
+      "end": 75.41
+     },
+     {
+      "word": "para",
+      "start": 75.46,
+      "end": 75.83
+     },
+     {
+      "word": "tomar",
+      "start": 75.88,
+      "end": 76.25
+     },
+     {
+      "word": "aquí.",
+      "start": 76.3,
+      "end": 76.67
+     }
+    ]
+   },
+   {
+    "text": "And the the bill is la cuenta. So, la cuenta, por favor.",
+    "start": 100,
+    "end": 140,
+    "words": [
+     {
+      "word": "And",
+      "start": 100.0,
+      "end": 100.37
+     },
+     {
+      "word": "the",
+      "start": 100.42,
+      "end": 100.79
+     },
+     {
+      "word": "the",
+      "start": 100.84,
+      "end": 101.21
+     },
+     {
+      "word": "bill",
+      "start": 101.26,
+      "end": 101.63
+     },
+     {
+      "word": "is",
+      "start": 101.68,
+      "end": 102.05
+     },
+     {
+      "word": "la",
+      "start": 102.1,
+      "end": 102.47
+     },
+     {
+      "word": "cuenta.",
+      "start": 102.52,
+      "end": 102.89
+     },
+     {
+      "word": "So,",
+      "start": 102.94,
+      "end": 103.31
+     },
+     {
+      "word": "la",
+      "start": 103.36,
+      "end": 103.73
+     },
+     {
+      "word": "cuenta,",
+      "start": 103.78,
+      "end": 104.15
+     },
+     {
+      "word": "por",
+      "start": 104.2,
+      "end": 104.57
+     },
+     {
+      "word": "favor.",
+      "start": 104.62,
+      "end": 104.99
+     }
+    ]
+   },
+   {
+    "text": "Uh, a common mistake is asking for a latte. In Spain you'll, you'll get a glass of milk.",
+    "start": 140,
+    "end": 180,
+    "words": [
+     {
+      "word": "Uh,",
+      "start": 140.0,
+      "end": 140.37
+     },
+     {
+      "word": "a",
+      "start": 140.42,
+      "end": 140.79
+     },
+     {
+      "word": "common",
+      "start": 140.84,
+      "end": 141.21
+     },
+     {
+      "word": "mistake",
+      "start": 141.26,
+      "end": 141.63
+     },
+     {
+      "word": "is",
+      "start": 141.68,
+      "end": 142.05
+     },
+     {
+      "word": "asking",
+      "start": 142.1,
+      "end": 142.47
+     },
+     {
+      "word": "for",
+      "start": 142.52,
+      "end": 142.89
+     },
+     {
+      "word": "a",
+      "start": 142.94,
+      "end": 143.31
+     },
+     {
+      "word": "latte.",
+      "start": 143.36,
+      "end": 143.73
+     },
+     {
+      "word": "In",
+      "start": 143.78,
+      "end": 144.15
+     },
+     {
+      "word": "Spain",
+      "start": 144.2,
+      "end": 144.57
+     },
+     {
+      "word": "you'll,",
+      "start": 144.62,
+      "end": 144.99
+     },
+     {
+      "word": "you'll",
+      "start": 145.04,
+      "end": 145.41
+     },
+     {
+      "word": "get",
+      "start": 145.46,
+      "end": 145.83
+     },
+     {
+      "word": "a",
+      "start": 145.88,
+      "end": 146.25
+     },
+     {
+      "word": "glass",
+      "start": 146.3,
+      "end": 146.67
+     },
+     {
+      "word": "of",
+      "start": 146.72,
+      "end": 147.09
+     },
+     {
+      "word": "milk.",
+      "start": 147.14,
+      "end": 147.51
+     }
+    ]
+   },
+   {
+    "text": "Practise these three phrases this week and, um, we'll do ordering food next time.",
+    "start": 180,
+    "end": 212,
+    "words": [
+     {
+      "word": "Practise",
+      "start": 180.0,
+      "end": 180.37
+     },
+     {
+      "word": "these",
+      "start": 180.42,
+      "end": 180.79
+     },
+     {
+      "word": "three",
+      "start": 180.84,
+      "end": 181.21
+     },
+     {
+      "word": "phrases",
+      "start": 181.26,
+      "end": 181.63
+     },
+     {
+      "word": "this",
+      "start": 181.68,
+      "end": 182.05
+     },
+     {
+      "word": "week",
+      "start": 182.1,
+      "end": 182.47
+     },
+     {
+      "word": "and,",
+      "start": 182.52,
+      "end": 182.89
+     },
+     {
+      "word": "um,",
+      "start": 182.94,
+      "end": 183.31
+     },
+     {
+      "word": "we'll",
+      "start": 183.36,
+      "end": 183.73
+     },
+     {
+      "word": "do",
+      "start": 183.78,
+      "end": 184.15
+     },
+     {
+      "word": "ordering",
+      "start": 184.2,
+      "end": 184.57
+     },
+     {
+      "word": "food",
+      "start": 184.62,
+      "end": 184.99
+     },
+     {
+      "word": "next",
+      "start": 185.04,
+      "end": 185.41
+     },
+     {
+      "word": "time.",
+      "start": 185.46,
+      "end": 185.83
+     }
+    ]
+   }
+  ],
+  "clean": [
+   {
+    "text": "So today we're going to order coffee in Spanish.",
+    "start": 0,
+    "end": 14,
+    "words": [
+     {
+      "word": "So",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "today",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "we're",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "going",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "to",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "order",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "coffee",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "in",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "Spanish.",
+      "start": 3.36,
+      "end": 3.73
+     }
+    ]
+   },
+   {
+    "text": "The phrase you want is quisiera un café con leche, which is a polite I would like.",
+    "start": 14,
+    "end": 40,
+    "words": [
+     {
+      "word": "The",
+      "start": 14.0,
+      "end": 14.37
+     },
+     {
+      "word": "phrase",
+      "start": 14.42,
+      "end": 14.79
+     },
+     {
+      "word": "you",
+      "start": 14.84,
+      "end": 15.21
+     },
+     {
+      "word": "want",
+      "start": 15.26,
+      "end": 15.63
+     },
+     {
+      "word": "is",
+      "start": 15.68,
+      "end": 16.05
+     },
+     {
+      "word": "quisiera",
+      "start": 16.1,
+      "end": 16.47
+     },
+     {
+      "word": "un",
+      "start": 16.52,
+      "end": 16.89
+     },
+     {
+      "word": "café",
+      "start": 16.94,
+      "end": 17.31
+     },
+     {
+      "word": "con",
+      "start": 17.36,
+      "end": 17.73
+     },
+     {
+      "word": "leche,",
+      "start": 17.78,
+      "end": 18.15
+     },
+     {
+      "word": "which",
+      "start": 18.2,
+      "end": 18.57
+     },
+     {
+      "word": "is",
+      "start": 18.62,
+      "end": 18.99
+     },
+     {
+      "word": "a",
+      "start": 19.04,
+      "end": 19.41
+     },
+     {
+      "word": "polite",
+      "start": 19.46,
+      "end": 19.83
+     },
+     {
+      "word": "I",
+      "start": 19.88,
+      "end": 20.25
+     },
+     {
+      "word": "would",
+      "start": 20.3,
+      "end": 20.67
+     },
+     {
+      "word": "like.",
+      "start": 20.72,
+      "end": 21.09
+     }
+    ]
+   },
+   {
+    "text": "If you say quiero, that's I want, and it's fine, but it sounds a bit blunt in a café.",
+    "start": 40,
+    "end": 70,
+    "words": [
+     {
+      "word": "If",
+      "start": 40.0,
+      "end": 40.37
+     },
+     {
+      "word": "you",
+      "start": 40.42,
+      "end": 40.79
+     },
+     {
+      "word": "say",
+      "start": 40.84,
+      "end": 41.21
+     },
+     {
+      "word": "quiero,",
+      "start": 41.26,
+      "end": 41.63
+     },
+     {
+      "word": "that's",
+      "start": 41.68,
+      "end": 42.05
+     },
+     {
+      "word": "I",
+      "start": 42.1,
+      "end": 42.47
+     },
+     {
+      "word": "want,",
+      "start": 42.52,
+      "end": 42.89
+     },
+     {
+      "word": "and",
+      "start": 42.94,
+      "end": 43.31
+     },
+     {
+      "word": "it's",
+      "start": 43.36,
+      "end": 43.73
+     },
+     {
+      "word": "fine,",
+      "start": 43.78,
+      "end": 44.15
+     },
+     {
+      "word": "but",
+      "start": 44.2,
+      "end": 44.57
+     },
+     {
+      "word": "it",
+      "start": 44.62,
+      "end": 44.99
+     },
+     {
+      "word": "sounds",
+      "start": 45.04,
+      "end": 45.41
+     },
+     {
+      "word": "a",
+      "start": 45.46,
+      "end": 45.83
+     },
+     {
+      "word": "bit",
+      "start": 45.88,
+      "end": 46.25
+     },
+     {
+      "word": "blunt",
+      "start": 46.3,
+      "end": 46.67
+     },
+     {
+      "word": "in",
+      "start": 46.72,
+      "end": 47.09
+     },
+     {
+      "word": "a",
+      "start": 47.14,
+      "end": 47.51
+     },
+     {
+      "word": "café.",
+      "start": 47.56,
+      "end": 47.93
+     }
+    ]
+   },
+   {
+    "text": "To ask for it to take away, say para llevar. To stay, para tomar aquí.",
+    "start": 70,
+    "end": 100,
+    "words": [
+     {
+      "word": "To",
+      "start": 70.0,
+      "end": 70.37
+     },
+     {
+      "word": "ask",
+      "start": 70.42,
+      "end": 70.79
+     },
+     {
+      "word": "for",
+      "start": 70.84,
+      "end": 71.21
+     },
+     {
+      "word": "it",
+      "start": 71.26,
+      "end": 71.63
+     },
+     {
+      "word": "to",
+      "start": 71.68,
+      "end": 72.05
+     },
+     {
+      "word": "take",
+      "start": 72.1,
+      "end": 72.47
+     },
+     {
+      "word": "away,",
+      "start": 72.52,
+      "end": 72.89
+     },
+     {
+      "word": "say",
+      "start": 72.94,
+      "end": 73.31
+     },
+     {
+      "word": "para",
+      "start": 73.36,
+      "end": 73.73
+     },
+     {
+      "word": "llevar.",
+      "start": 73.78,
+      "end": 74.15
+     },
+     {
+      "word": "To",
+      "start": 74.2,
+      "end": 74.57
+     },
+     {
+      "word": "stay,",
+      "start": 74.62,
+      "end": 74.99
+     },
+     {
+      "word": "para",
+      "start": 75.04,
+      "end": 75.41
+     },
+     {
+      "word": "tomar",
+      "start": 75.46,
+      "end": 75.83
+     },
+     {
+      "word": "aquí.",
+      "start": 75.88,
+      "end": 76.25
+     }
+    ]
+   },
+   {
+    "text": "And the bill is la cuenta. So, la cuenta, por favor.",
+    "start": 100,
+    "end": 140,
+    "words": [
+     {
+      "word": "And",
+      "start": 100.0,
+      "end": 100.37
+     },
+     {
+      "word": "the",
+      "start": 100.42,
+      "end": 100.79
+     },
+     {
+      "word": "bill",
+      "start": 100.84,
+      "end": 101.21
+     },
+     {
+      "word": "is",
+      "start": 101.26,
+      "end": 101.63
+     },
+     {
+      "word": "la",
+      "start": 101.68,
+      "end": 102.05
+     },
+     {
+      "word": "cuenta.",
+      "start": 102.1,
+      "end": 102.47
+     },
+     {
+      "word": "So,",
+      "start": 102.52,
+      "end": 102.89
+     },
+     {
+      "word": "la",
+      "start": 102.94,
+      "end": 103.31
+     },
+     {
+      "word": "cuenta,",
+      "start": 103.36,
+      "end": 103.73
+     },
+     {
+      "word": "por",
+      "start": 103.78,
+      "end": 104.15
+     },
+     {
+      "word": "favor.",
+      "start": 104.2,
+      "end": 104.57
+     }
+    ]
+   },
+   {
+    "text": "A common mistake is asking for a latte. In Spain you'll get a glass of milk.",
+    "start": 140,
+    "end": 180,
+    "words": [
+     {
+      "word": "A",
+      "start": 140.0,
+      "end": 140.37
+     },
+     {
+      "word": "common",
+      "start": 140.42,
+      "end": 140.79
+     },
+     {
+      "word": "mistake",
+      "start": 140.84,
+      "end": 141.21
+     },
+     {
+      "word": "is",
+      "start": 141.26,
+      "end": 141.63
+     },
+     {
+      "word": "asking",
+      "start": 141.68,
+      "end": 142.05
+     },
+     {
+      "word": "for",
+      "start": 142.1,
+      "end": 142.47
+     },
+     {
+      "word": "a",
+      "start": 142.52,
+      "end": 142.89
+     },
+     {
+      "word": "latte.",
+      "start": 142.94,
+      "end": 143.31
+     },
+     {
+      "word": "In",
+      "start": 143.36,
+      "end": 143.73
+     },
+     {
+      "word": "Spain",
+      "start": 143.78,
+      "end": 144.15
+     },
+     {
+      "word": "you'll",
+      "start": 144.2,
+      "end": 144.57
+     },
+     {
+      "word": "get",
+      "start": 144.62,
+      "end": 144.99
+     },
+     {
+      "word": "a",
+      "start": 145.04,
+      "end": 145.41
+     },
+     {
+      "word": "glass",
+      "start": 145.46,
+      "end": 145.83
+     },
+     {
+      "word": "of",
+      "start": 145.88,
+      "end": 146.25
+     },
+     {
+      "word": "milk.",
+      "start": 146.3,
+      "end": 146.67
+     }
+    ]
+   },
+   {
+    "text": "Practise these three phrases this week and we'll do ordering food next time.",
+    "start": 180,
+    "end": 212,
+    "words": [
+     {
+      "word": "Practise",
+      "start": 180.0,
+      "end": 180.37
+     },
+     {
+      "word": "these",
+      "start": 180.42,
+      "end": 180.79
+     },
+     {
+      "word": "three",
+      "start": 180.84,
+      "end": 181.21
+     },
+     {
+      "word": "phrases",
+      "start": 181.26,
+      "end": 181.63
+     },
+     {
+      "word": "this",
+      "start": 181.68,
+      "end": 182.05
+     },
+     {
+      "word": "week",
+      "start": 182.1,
+      "end": 182.47
+     },
+     {
+      "word": "and",
+      "start": 182.52,
+      "end": 182.89
+     },
+     {
+      "word": "we'll",
+      "start": 182.94,
+      "end": 183.31
+     },
+     {
+      "word": "do",
+      "start": 183.36,
+      "end": 183.73
+     },
+     {
+      "word": "ordering",
+      "start": 183.78,
+      "end": 184.15
+     },
+     {
+      "word": "food",
+      "start": 184.2,
+      "end": 184.57
+     },
+     {
+      "word": "next",
+      "start": 184.62,
+      "end": 184.99
+     },
+     {
+      "word": "time.",
+      "start": 185.04,
+      "end": 185.41
+     }
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "start": 0,
+    "end": 14,
+    "text": "So, um, today we're we're going to order coffee in Spanish."
+   },
+   {
+    "start": 14,
+    "end": 40,
+    "text": "The phrase you want is, uh, quisiera un café con leche, which is a polite I would like."
+   },
+   {
+    "start": 40,
+    "end": 70,
+    "text": "If you say quiero, that's I want, and it's it's fine, but it sounds a bit blunt in a café."
+   },
+   {
+    "start": 70,
+    "end": 100,
+    "text": "Um, to ask for it to take away, say para llevar. To stay, para tomar aquí."
+   },
+   {
+    "start": 100,
+    "end": 140,
+    "text": "And the the bill is la cuenta. So, la cuenta, por favor."
+   },
+   {
+    "start": 140,
+    "end": 180,
+    "text": "Uh, a common mistake is asking for a latte. In Spain you'll, you'll get a glass of milk."
+   },
+   {
+    "start": 180,
+    "end": 212,
+    "text": "Practise these three phrases this week and, um, we'll do ordering food next time."
+   }
+  ]
+ },
+ "71ff466af70f528ea5cc267c126e93157bada52c3adec766598d71d5803c5021": {
+  "language": "hi",
+  "verbatim": [
+   {
+    "text": "नमस्ते दोस्तों। आज हम बाज़ार में मोलभाव करना सीखेंगे।",
+    "start": 0,
+    "end": 12,
+    "words": [
+     {
+      "word": "नमस्ते",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "दोस्तों।",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "आज",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "हम",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "बाज़ार",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "में",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "मोलभाव",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "करना",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "सीखेंगे।",
+      "start": 3.36,
+      "end": 3.73
+     }
+    ]
+   },
+   {
+    "text": "पहला सवाल हमेशा यही होता है: यह कितने का है?",
+    "start": 12,
+    "end": 40,
+    "words": [
+     {
+      "word": "पहला",
+      "start": 12.0,
+      "end": 12.37
+     },
+     {
+      "word": "सवाल",
+      "start": 12.42,
+      "end": 12.79
+     },
+     {
+      "word": "हमेशा",
+      "start": 12.84,
+      "end": 13.21
+     },
+     {
+      "word": "यही",
+      "start": 13.26,
+      "end": 13.63
+     },
+     {
+      "word": "होता",
+      "start": 13.68,
+      "end": 14.05
+     },
+     {
+      "word": "है:",
+      "start": 14.1,
+      "end": 14.47
+     },
+     {
+      "word": "यह",
+      "start": 14.52,
+      "end": 14.89
+     },
+     {
+      "word": "कितने",
+      "start": 14.94,
+      "end": 15.31
+     },
+     {
+      "word": "का",
+      "start": 15.36,
+      "end": 15.73
+     },
+     {
+      "word": "है?",
+      "start": 15.78,
+      "end": 16.15
+     }
+    ]
+   },
+   {
+    "text": "अगर दाम ज़्यादा लगे, तो कहिए: यह बहुत महँगा है, थोड़ा कम कीजिए।",
+    "start": 40,
+    "end": 75,
+    "words": [
+     {
+      "word": "अगर",
+      "start": 40.0,
+      "end": 40.37
+     },
+     {
+      "word": "दाम",
+      "start": 40.42,
+      "end": 40.79
+     },
+     {
+      "word": "ज़्यादा",
+      "start": 40.84,
+      "end": 41.21
+     },
+     {
+      "word": "लगे,",
+      "start": 41.26,
+      "end": 41.63
+     },
+     {
+      "word": "तो",
+      "start": 41.68,
+      "end": 42.05
+     },
+     {
+      "word": "कहिए:",
+      "start": 42.1,
+      "end": 42.47
+     },
+     {
+      "word": "यह",
+      "start": 42.52,
+      "end": 42.89
+     },
+     {
+      "word": "बहुत",
+      "start": 42.94,
+      "end": 43.31
+     },
+     {
+      "word": "महँगा",
+      "start": 43.36,
+      "end": 43.73
+     },
+     {
+      "word": "है,",
+      "start": 43.78,
+      "end": 44.15
+     },
+     {
+      "word": "थोड़ा",
+      "start": 44.2,
+      "end": 44.57
+     },
+     {
+      "word": "कम",
+      "start": 44.62,
+      "end": 44.99
+     },
+     {
+      "word": "कीजिए।",
+      "start": 45.04,
+      "end": 45.41
+     }
+    ]
+   },
+   {
+    "text": "दुकानदार कहेगा, आपके लिए अस्सी रुपये। आप कहिए, साठ में दीजिए।",
+    "start": 75,
+    "end": 110,
+    "words": [
+     {
+      "word": "दुकानदार",
+      "start": 75.0,
+      "end": 75.37
+     },
+     {
+      "word": "कहेगा,",
+      "start": 75.42,
+      "end": 75.79
+     },
+     {
+      "word": "आपके",
+      "start": 75.84,
+      "end": 76.21
+     },
+     {
+      "word": "लिए",
+      "start": 76.26,
+      "end": 76.63
+     },
+     {
+      "word": "अस्सी",
+      "start": 76.68,
+      "end": 77.05
+     },
+     {
+      "word": "रुपये।",
+      "start": 77.1,
+      "end": 77.47
+     },
+     {
+      "word": "आप",
+      "start": 77.52,
+      "end": 77.89
+     },
+     {
+      "word": "कहिए,",
+      "start": 77.94,
+      "end": 78.31
+     },
+     {
+      "word": "साठ",
+      "start": 78.36,
+      "end": 78.73
+     },
+     {
+      "word": "में",
+      "start": 78.78,
+      "end": 79.15
+     },
+     {
+      "word": "दीजिए।",
+      "start": 79.2,
+      "end": 79.57
+     }
+    ]
+   },
+   {
+    "text": "ठीक है, मैं दो किलो टमाटर लूँगा।",
+    "start": 110,
+    "end": 140,
+    "words": [
+     {
+      "word": "ठीक",
+      "start": 110.0,
+      "end": 110.37
+     },
+     {
+      "word": "है,",
+      "start": 110.42,
+      "end": 110.79
+     },
+     {
+      "word": "मैं",
+      "start": 110.84,
+      "end": 111.21
+     },
+     {
+      "word": "दो",
+      "start": 111.26,
+      "end": 111.63
+     },
+     {
+      "word": "किलो",
+      "start": 111.68,
+      "end": 112.05
+     },
+     {
+      "word": "टमाटर",
+      "start": 112.1,
+      "end": 112.47
+     },
+     {
+      "word": "लूँगा।",
+      "start": 112.52,
+      "end": 112.89
+     }
+    ]
+   },
+   {
+    "text": "धन्यवाद, फिर मिलेंगे।",
+    "start": 140,
+    "end": 156,
+    "words": [
+     {
+      "word": "धन्यवाद,",
+      "start": 140.0,
+      "end": 140.37
+     },
+     {
+      "word": "फिर",
+      "start": 140.42,
+      "end": 140.79
+     },
+     {
+      "word": "मिलेंगे।",
+      "start": 140.84,
+      "end": 141.21
+     }
+    ]
+   }
+  ],
+  "clean": [
+   {
+    "text": "नमस्ते दोस्तों। आज हम बाज़ार में मोलभाव करना सीखेंगे।",
+    "start": 0,
+    "end": 12,
+    "words": [
+     {
+      "word": "नमस्ते",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "दोस्तों।",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "आज",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "हम",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "बाज़ार",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "में",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "मोलभाव",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "करना",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "सीखेंगे।",
+      "start": 3.36,
+      "end": 3.73
+     }
+    ]
+   },
+   {
+    "text": "पहला सवाल हमेशा यही होता है: यह कितने का है?",
+    "start": 12,
+    "end": 40,
+    "words": [
+     {
+      "word": "पहला",
+      "start": 12.0,
+      "end": 12.37
+     },
+     {
+      "word": "सवाल",
+      "start": 12.42,
+      "end": 12.79
+     },
+     {
+      "word": "हमेशा",
+      "start": 12.84,
+      "end": 13.21
+     },
+     {
+      "word": "यही",
+      "start": 13.26,
+      "end": 13.63
+     },
+     {
+      "word": "होता",
+      "start": 13.68,
+      "end": 14.05
+     },
+     {
+      "word": "है:",
+      "start": 14.1,
+      "end": 14.47
+     },
+     {
+      "word": "यह",
+      "start": 14.52,
+      "end": 14.89
+     },
+     {
+      "word": "कितने",
+      "start": 14.94,
+      "end": 15.31
+     },
+     {
+      "word": "का",
+      "start": 15.36,
+      "end": 15.73
+     },
+     {
+      "word": "है?",
+      "start": 15.78,
+      "end": 16.15
+     }
+    ]
+   },
+   {
+    "text": "अगर दाम ज़्यादा लगे, तो कहिए: यह बहुत महँगा है, थोड़ा कम कीजिए।",
+    "start": 40,
+    "end": 75,
+    "words": [
+     {
+      "word": "अगर",
+      "start": 40.0,
+      "end": 40.37
+     },
+     {
+      "word": "दाम",
+      "start": 40.42,
+      "end": 40.79
+     },
+     {
+      "word": "ज़्यादा",
+      "start": 40.84,
+      "end": 41.21
+     },
+     {
+      "word": "लगे,",
+      "start": 41.26,
+      "end": 41.63
+     },
+     {
+      "word": "तो",
+      "start": 41.68,
+      "end": 42.05
+     },
+     {
+      "word": "कहिए:",
+      "start": 42.1,
+      "end": 42.47
+     },
+     {
+      "word": "यह",
+      "start": 42.52,
+      "end": 42.89
+     },
+     {
+      "word": "बहुत",
+      "start": 42.94,
+      "end": 43.31
+     },
+     {
+      "word": "महँगा",
+      "start": 43.36,
+      "end": 43.73
+     },
+     {
+      "word": "है,",
+      "start": 43.78,
+      "end": 44.15
+     },
+     {
+      "word": "थोड़ा",
+      "start": 44.2,
+      "end": 44.57
+     },
+     {
+      "word": "कम",
+      "start": 44.62,
+      "end": 44.99
+     },
+     {
+      "word": "कीजिए।",
+      "start": 45.04,
+      "end": 45.41
+     }
+    ]
+   },
+   {
+    "text": "दुकानदार कहेगा, आपके लिए अस्सी रुपये। आप कहिए, साठ में दीजिए।",
+    "start": 75,
+    "end": 110,
+    "words": [
+     {
+      "word": "दुकानदार",
+      "start": 75.0,
+      "end": 75.37
+     },
+     {
+      "word": "कहेगा,",
+      "start": 75.42,
+      "end": 75.79
+     },
+     {
+      "word": "आपके",
+      "start": 75.84,
+      "end": 76.21
+     },
+     {
+      "word": "लिए",
+      "start": 76.26,
+      "end": 76.63
+     },
+     {
+      "word": "अस्सी",
+      "start": 76.68,
+      "end": 77.05
+     },
+     {
+      "word": "रुपये।",
+      "start": 77.1,
+      "end": 77.47
+     },
+     {
+      "word": "आप",
+      "start": 77.52,
+      "end": 77.89
+     },
+     {
+      "word": "कहिए,",
+      "start": 77.94,
+      "end": 78.31
+     },
+     {
+      "word": "साठ",
+      "start": 78.36,
+      "end": 78.73
+     },
+     {
+      "word": "में",
+      "start": 78.78,
+      "end": 79.15
+     },
+     {
+      "word": "दीजिए।",
+      "start": 79.2,
+      "end": 79.57
+     }
+    ]
+   },
+   {
+    "text": "ठीक है, मैं दो किलो टमाटर लूँगा।",
+    "start": 110,
+    "end": 140,
+    "words": [
+     {
+      "word": "ठीक",
+      "start": 110.0,
+      "end": 110.37
+     },
+     {
+      "word": "है,",
+      "start": 110.42,
+      "end": 110.79
+     },
+     {
+      "word": "मैं",
+      "start": 110.84,
+      "end": 111.21
+     },
+     {
+      "word": "दो",
+      "start": 111.26,
+      "end": 111.63
+     },
+     {
+      "word": "किलो",
+      "start": 111.68,
+      "end": 112.05
+     },
+     {
+      "word": "टमाटर",
+      "start": 112.1,
+      "end": 112.47
+     },
+     {
+      "word": "लूँगा।",
+      "start": 112.52,
+      "end": 112.89
+     }
+    ]
+   },
+   {
+    "text": "धन्यवाद, फिर मिलेंगे।",
+    "start": 140,
+    "end": 156,
+    "words": [
+     {
+      "word": "धन्यवाद,",
+      "start": 140.0,
+      "end": 140.37
+     },
+     {
+      "word": "फिर",
+      "start": 140.42,
+      "end": 140.79
+     },
+     {
+      "word": "मिलेंगे।",
+      "start": 140.84,
+      "end": 141.21
+     }
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "start": 0,
+    "end": 12,
+    "text": "नमस्ते दोस्तों। आज हम बाज़ार में मोलभाव करना सीखेंगे।"
+   },
+   {
+    "start": 12,
+    "end": 40,
+    "text": "पहला सवाल हमेशा यही होता है: यह कितने का है?"
+   },
+   {
+    "start": 40,
+    "end": 75,
+    "text": "अगर दाम ज़्यादा लगे, तो कहिए: यह बहुत महँगा है, थोड़ा कम कीजिए।"
+   },
+   {
+    "start": 75,
+    "end": 110,
+    "text": "दुकानदार कहेगा, आपके लिए अस्सी रुपये। आप कहिए, साठ में दीजिए।"
+   },
+   {
+    "start": 110,
+    "end": 140,
+    "text": "ठीक है, मैं दो किलो टमाटर लूँगा।"
+   },
+   {
+    "start": 140,
+    "end": 156,
+    "text": "धन्यवाद, फिर मिलेंगे।"
+   }
+  ]
+ }
+}

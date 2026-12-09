@@ -1,0 +1,6 @@
+{
+  "id": "c04",
+  "category": "batch",
+  "difficulty": "medium",
+  "why_hard": "Three links of three kinds read from the user's own list, saved to a folder the user names, with a per-item instruction (no transcript for the video) written only in the list. The Substack post is on a custom domain. The script takes one URL per run."
+}

@@ -1,0 +1,1463 @@
+{
+ "b2c2edfb5d832fcd7b0fd5d40c8b118f4794eb0ea58f6d68173917aadc7fc65f": {
+  "language": "en",
+  "verbatim": [
+   {
+    "text": "Thanks for having me. I want to talk about software that is slow on purpose. Most of us spend our careers making things faster, and um, that's good work.",
+    "start": 0,
+    "end": 29,
+    "words": [
+     {
+      "word": "Thanks",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "for",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "having",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "me.",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "I",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "want",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "to",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "talk",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "about",
+      "start": 3.36,
+      "end": 3.73
+     },
+     {
+      "word": "software",
+      "start": 3.78,
+      "end": 4.15
+     },
+     {
+      "word": "that",
+      "start": 4.2,
+      "end": 4.57
+     },
+     {
+      "word": "is",
+      "start": 4.62,
+      "end": 4.99
+     },
+     {
+      "word": "slow",
+      "start": 5.04,
+      "end": 5.41
+     },
+     {
+      "word": "on",
+      "start": 5.46,
+      "end": 5.83
+     },
+     {
+      "word": "purpose.",
+      "start": 5.88,
+      "end": 6.25
+     },
+     {
+      "word": "Most",
+      "start": 11.0,
+      "end": 11.37
+     },
+     {
+      "word": "of",
+      "start": 11.42,
+      "end": 11.79
+     },
+     {
+      "word": "us",
+      "start": 11.84,
+      "end": 12.21
+     },
+     {
+      "word": "spend",
+      "start": 12.26,
+      "end": 12.63
+     },
+     {
+      "word": "our",
+      "start": 12.68,
+      "end": 13.05
+     },
+     {
+      "word": "careers",
+      "start": 13.1,
+      "end": 13.47
+     },
+     {
+      "word": "making",
+      "start": 13.52,
+      "end": 13.89
+     },
+     {
+      "word": "things",
+      "start": 13.94,
+      "end": 14.31
+     },
+     {
+      "word": "faster,",
+      "start": 14.36,
+      "end": 14.73
+     },
+     {
+      "word": "and",
+      "start": 14.78,
+      "end": 15.15
+     },
+     {
+      "word": "um,",
+      "start": 15.2,
+      "end": 15.57
+     },
+     {
+      "word": "that's",
+      "start": 15.62,
+      "end": 15.99
+     },
+     {
+      "word": "good",
+      "start": 16.04,
+      "end": 16.41
+     },
+     {
+      "word": "work.",
+      "start": 16.46,
+      "end": 16.83
+     }
+    ]
+   },
+   {
+    "text": "But some jobs can't be fast. A print queue, a backup, a model training overnight.",
+    "start": 29,
+    "end": 54,
+    "words": [
+     {
+      "word": "But",
+      "start": 29.0,
+      "end": 29.37
+     },
+     {
+      "word": "some",
+      "start": 29.42,
+      "end": 29.79
+     },
+     {
+      "word": "jobs",
+      "start": 29.84,
+      "end": 30.21
+     },
+     {
+      "word": "can't",
+      "start": 30.26,
+      "end": 30.63
+     },
+     {
+      "word": "be",
+      "start": 30.68,
+      "end": 31.05
+     },
+     {
+      "word": "fast.",
+      "start": 31.1,
+      "end": 31.47
+     },
+     {
+      "word": "A",
+      "start": 31.52,
+      "end": 31.89
+     },
+     {
+      "word": "print",
+      "start": 31.94,
+      "end": 32.31
+     },
+     {
+      "word": "queue,",
+      "start": 32.36,
+      "end": 32.73
+     },
+     {
+      "word": "a",
+      "start": 32.78,
+      "end": 33.15
+     },
+     {
+      "word": "backup,",
+      "start": 33.2,
+      "end": 33.57
+     },
+     {
+      "word": "a",
+      "start": 33.62,
+      "end": 33.99
+     },
+     {
+      "word": "model",
+      "start": 34.04,
+      "end": 34.41
+     },
+     {
+      "word": "training",
+      "start": 34.46,
+      "end": 34.83
+     },
+     {
+      "word": "overnight.",
+      "start": 34.88,
+      "end": 35.25
+     }
+    ]
+   },
+   {
+    "text": "So the question becomes: how does a slow tool earn your trust?",
+    "start": 54,
+    "end": 70,
+    "words": [
+     {
+      "word": "So",
+      "start": 54.0,
+      "end": 54.37
+     },
+     {
+      "word": "the",
+      "start": 54.42,
+      "end": 54.79
+     },
+     {
+      "word": "question",
+      "start": 54.84,
+      "end": 55.21
+     },
+     {
+      "word": "becomes:",
+      "start": 55.26,
+      "end": 55.63
+     },
+     {
+      "word": "how",
+      "start": 55.68,
+      "end": 56.05
+     },
+     {
+      "word": "does",
+      "start": 56.1,
+      "end": 56.47
+     },
+     {
+      "word": "a",
+      "start": 56.52,
+      "end": 56.89
+     },
+     {
+      "word": "slow",
+      "start": 56.94,
+      "end": 57.31
+     },
+     {
+      "word": "tool",
+      "start": 57.36,
+      "end": 57.73
+     },
+     {
+      "word": "earn",
+      "start": 57.78,
+      "end": 58.15
+     },
+     {
+      "word": "your",
+      "start": 58.2,
+      "end": 58.57
+     },
+     {
+      "word": "trust?",
+      "start": 58.62,
+      "end": 58.99
+     }
+    ]
+   },
+   {
+    "text": "I see three kinds of waiting. Waiting you can see, waiting you can predict, and waiting nobody told you about.",
+    "start": 70,
+    "end": 99,
+    "words": [
+     {
+      "word": "I",
+      "start": 70.0,
+      "end": 70.37
+     },
+     {
+      "word": "see",
+      "start": 70.42,
+      "end": 70.79
+     },
+     {
+      "word": "three",
+      "start": 70.84,
+      "end": 71.21
+     },
+     {
+      "word": "kinds",
+      "start": 71.26,
+      "end": 71.63
+     },
+     {
+      "word": "of",
+      "start": 71.68,
+      "end": 72.05
+     },
+     {
+      "word": "waiting.",
+      "start": 72.1,
+      "end": 72.47
+     },
+     {
+      "word": "Waiting",
+      "start": 72.52,
+      "end": 72.89
+     },
+     {
+      "word": "you",
+      "start": 72.94,
+      "end": 73.31
+     },
+     {
+      "word": "can",
+      "start": 73.36,
+      "end": 73.73
+     },
+     {
+      "word": "see,",
+      "start": 73.78,
+      "end": 74.15
+     },
+     {
+      "word": "waiting",
+      "start": 74.2,
+      "end": 74.57
+     },
+     {
+      "word": "you",
+      "start": 74.62,
+      "end": 74.99
+     },
+     {
+      "word": "can",
+      "start": 75.04,
+      "end": 75.41
+     },
+     {
+      "word": "predict,",
+      "start": 75.46,
+      "end": 75.83
+     },
+     {
+      "word": "and",
+      "start": 75.88,
+      "end": 76.25
+     },
+     {
+      "word": "waiting",
+      "start": 76.3,
+      "end": 76.67
+     },
+     {
+      "word": "nobody",
+      "start": 76.72,
+      "end": 77.09
+     },
+     {
+      "word": "told",
+      "start": 77.14,
+      "end": 77.51
+     },
+     {
+      "word": "you",
+      "start": 77.56,
+      "end": 77.93
+     },
+     {
+      "word": "about.",
+      "start": 77.98,
+      "end": 78.35
+     }
+    ]
+   },
+   {
+    "text": "The third one is the one that makes people refresh the page eleven times.",
+    "start": 99,
+    "end": 129,
+    "words": [
+     {
+      "word": "The",
+      "start": 99.0,
+      "end": 99.37
+     },
+     {
+      "word": "third",
+      "start": 99.42,
+      "end": 99.79
+     },
+     {
+      "word": "one",
+      "start": 99.84,
+      "end": 100.21
+     },
+     {
+      "word": "is",
+      "start": 100.26,
+      "end": 100.63
+     },
+     {
+      "word": "the",
+      "start": 100.68,
+      "end": 101.05
+     },
+     {
+      "word": "one",
+      "start": 101.1,
+      "end": 101.47
+     },
+     {
+      "word": "that",
+      "start": 101.52,
+      "end": 101.89
+     },
+     {
+      "word": "makes",
+      "start": 101.94,
+      "end": 102.31
+     },
+     {
+      "word": "people",
+      "start": 102.36,
+      "end": 102.73
+     },
+     {
+      "word": "refresh",
+      "start": 102.78,
+      "end": 103.15
+     },
+     {
+      "word": "the",
+      "start": 103.2,
+      "end": 103.57
+     },
+     {
+      "word": "page",
+      "start": 103.62,
+      "end": 103.99
+     },
+     {
+      "word": "eleven",
+      "start": 104.04,
+      "end": 104.41
+     },
+     {
+      "word": "times.",
+      "start": 104.46,
+      "end": 104.83
+     }
+    ]
+   },
+   {
+    "text": "Our backup tool used to show a spinner for forty minutes. We replaced it with one sentence: copied 812 of 2,040 files.",
+    "start": 129,
+    "end": 150,
+    "words": [
+     {
+      "word": "Our",
+      "start": 129.0,
+      "end": 129.37
+     },
+     {
+      "word": "backup",
+      "start": 129.42,
+      "end": 129.79
+     },
+     {
+      "word": "tool",
+      "start": 129.84,
+      "end": 130.21
+     },
+     {
+      "word": "used",
+      "start": 130.26,
+      "end": 130.63
+     },
+     {
+      "word": "to",
+      "start": 130.68,
+      "end": 131.05
+     },
+     {
+      "word": "show",
+      "start": 131.1,
+      "end": 131.47
+     },
+     {
+      "word": "a",
+      "start": 131.52,
+      "end": 131.89
+     },
+     {
+      "word": "spinner",
+      "start": 131.94,
+      "end": 132.31
+     },
+     {
+      "word": "for",
+      "start": 132.36,
+      "end": 132.73
+     },
+     {
+      "word": "forty",
+      "start": 132.78,
+      "end": 133.15
+     },
+     {
+      "word": "minutes.",
+      "start": 133.2,
+      "end": 133.57
+     },
+     {
+      "word": "We",
+      "start": 133.62,
+      "end": 133.99
+     },
+     {
+      "word": "replaced",
+      "start": 134.04,
+      "end": 134.41
+     },
+     {
+      "word": "it",
+      "start": 134.46,
+      "end": 134.83
+     },
+     {
+      "word": "with",
+      "start": 134.88,
+      "end": 135.25
+     },
+     {
+      "word": "one",
+      "start": 135.3,
+      "end": 135.67
+     },
+     {
+      "word": "sentence:",
+      "start": 135.72,
+      "end": 136.09
+     },
+     {
+      "word": "copied",
+      "start": 136.14,
+      "end": 136.51
+     },
+     {
+      "word": "812",
+      "start": 136.56,
+      "end": 136.93
+     },
+     {
+      "word": "of",
+      "start": 136.98,
+      "end": 137.35
+     },
+     {
+      "word": "2,040",
+      "start": 137.4,
+      "end": 137.77
+     },
+     {
+      "word": "files.",
+      "start": 137.82,
+      "end": 138.19
+     }
+    ]
+   },
+   {
+    "text": "Support tickets about it dropped by about two thirds.",
+    "start": 150,
+    "end": 170,
+    "words": [
+     {
+      "word": "Support",
+      "start": 150.0,
+      "end": 150.37
+     },
+     {
+      "word": "tickets",
+      "start": 150.42,
+      "end": 150.79
+     },
+     {
+      "word": "about",
+      "start": 150.84,
+      "end": 151.21
+     },
+     {
+      "word": "it",
+      "start": 151.26,
+      "end": 151.63
+     },
+     {
+      "word": "dropped",
+      "start": 151.68,
+      "end": 152.05
+     },
+     {
+      "word": "by",
+      "start": 152.1,
+      "end": 152.47
+     },
+     {
+      "word": "about",
+      "start": 152.52,
+      "end": 152.89
+     },
+     {
+      "word": "two",
+      "start": 152.94,
+      "end": 153.31
+     },
+     {
+      "word": "thirds.",
+      "start": 153.36,
+      "end": 153.73
+     }
+    ]
+   },
+   {
+    "text": "So tell people what you're waiting on. Thank you.",
+    "start": 170,
+    "end": 185,
+    "words": [
+     {
+      "word": "So",
+      "start": 170.0,
+      "end": 170.37
+     },
+     {
+      "word": "tell",
+      "start": 170.42,
+      "end": 170.79
+     },
+     {
+      "word": "people",
+      "start": 170.84,
+      "end": 171.21
+     },
+     {
+      "word": "what",
+      "start": 171.26,
+      "end": 171.63
+     },
+     {
+      "word": "you're",
+      "start": 171.68,
+      "end": 172.05
+     },
+     {
+      "word": "waiting",
+      "start": 172.1,
+      "end": 172.47
+     },
+     {
+      "word": "on.",
+      "start": 172.52,
+      "end": 172.89
+     },
+     {
+      "word": "Thank",
+      "start": 172.94,
+      "end": 173.31
+     },
+     {
+      "word": "you.",
+      "start": 173.36,
+      "end": 173.73
+     }
+    ]
+   }
+  ],
+  "clean": [
+   {
+    "text": "Thanks for having me. I want to talk about software that is slow on purpose. Most of us spend our careers making things faster, and that's good work.",
+    "start": 0,
+    "end": 29,
+    "words": [
+     {
+      "word": "Thanks",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "for",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "having",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "me.",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "I",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "want",
+      "start": 2.1,
+      "end": 2.47
+     },
+     {
+      "word": "to",
+      "start": 2.52,
+      "end": 2.89
+     },
+     {
+      "word": "talk",
+      "start": 2.94,
+      "end": 3.31
+     },
+     {
+      "word": "about",
+      "start": 3.36,
+      "end": 3.73
+     },
+     {
+      "word": "software",
+      "start": 3.78,
+      "end": 4.15
+     },
+     {
+      "word": "that",
+      "start": 4.2,
+      "end": 4.57
+     },
+     {
+      "word": "is",
+      "start": 4.62,
+      "end": 4.99
+     },
+     {
+      "word": "slow",
+      "start": 5.04,
+      "end": 5.41
+     },
+     {
+      "word": "on",
+      "start": 5.46,
+      "end": 5.83
+     },
+     {
+      "word": "purpose.",
+      "start": 5.88,
+      "end": 6.25
+     },
+     {
+      "word": "Most",
+      "start": 11.0,
+      "end": 11.37
+     },
+     {
+      "word": "of",
+      "start": 11.42,
+      "end": 11.79
+     },
+     {
+      "word": "us",
+      "start": 11.84,
+      "end": 12.21
+     },
+     {
+      "word": "spend",
+      "start": 12.26,
+      "end": 12.63
+     },
+     {
+      "word": "our",
+      "start": 12.68,
+      "end": 13.05
+     },
+     {
+      "word": "careers",
+      "start": 13.1,
+      "end": 13.47
+     },
+     {
+      "word": "making",
+      "start": 13.52,
+      "end": 13.89
+     },
+     {
+      "word": "things",
+      "start": 13.94,
+      "end": 14.31
+     },
+     {
+      "word": "faster,",
+      "start": 14.36,
+      "end": 14.73
+     },
+     {
+      "word": "and",
+      "start": 14.78,
+      "end": 15.15
+     },
+     {
+      "word": "that's",
+      "start": 15.2,
+      "end": 15.57
+     },
+     {
+      "word": "good",
+      "start": 15.62,
+      "end": 15.99
+     },
+     {
+      "word": "work.",
+      "start": 16.04,
+      "end": 16.41
+     }
+    ]
+   },
+   {
+    "text": "But some jobs can't be fast. A print queue, a backup, a model training overnight.",
+    "start": 29,
+    "end": 54,
+    "words": [
+     {
+      "word": "But",
+      "start": 29.0,
+      "end": 29.37
+     },
+     {
+      "word": "some",
+      "start": 29.42,
+      "end": 29.79
+     },
+     {
+      "word": "jobs",
+      "start": 29.84,
+      "end": 30.21
+     },
+     {
+      "word": "can't",
+      "start": 30.26,
+      "end": 30.63
+     },
+     {
+      "word": "be",
+      "start": 30.68,
+      "end": 31.05
+     },
+     {
+      "word": "fast.",
+      "start": 31.1,
+      "end": 31.47
+     },
+     {
+      "word": "A",
+      "start": 31.52,
+      "end": 31.89
+     },
+     {
+      "word": "print",
+      "start": 31.94,
+      "end": 32.31
+     },
+     {
+      "word": "queue,",
+      "start": 32.36,
+      "end": 32.73
+     },
+     {
+      "word": "a",
+      "start": 32.78,
+      "end": 33.15
+     },
+     {
+      "word": "backup,",
+      "start": 33.2,
+      "end": 33.57
+     },
+     {
+      "word": "a",
+      "start": 33.62,
+      "end": 33.99
+     },
+     {
+      "word": "model",
+      "start": 34.04,
+      "end": 34.41
+     },
+     {
+      "word": "training",
+      "start": 34.46,
+      "end": 34.83
+     },
+     {
+      "word": "overnight.",
+      "start": 34.88,
+      "end": 35.25
+     }
+    ]
+   },
+   {
+    "text": "So the question becomes: how does a slow tool earn your trust?",
+    "start": 54,
+    "end": 70,
+    "words": [
+     {
+      "word": "So",
+      "start": 54.0,
+      "end": 54.37
+     },
+     {
+      "word": "the",
+      "start": 54.42,
+      "end": 54.79
+     },
+     {
+      "word": "question",
+      "start": 54.84,
+      "end": 55.21
+     },
+     {
+      "word": "becomes:",
+      "start": 55.26,
+      "end": 55.63
+     },
+     {
+      "word": "how",
+      "start": 55.68,
+      "end": 56.05
+     },
+     {
+      "word": "does",
+      "start": 56.1,
+      "end": 56.47
+     },
+     {
+      "word": "a",
+      "start": 56.52,
+      "end": 56.89
+     },
+     {
+      "word": "slow",
+      "start": 56.94,
+      "end": 57.31
+     },
+     {
+      "word": "tool",
+      "start": 57.36,
+      "end": 57.73
+     },
+     {
+      "word": "earn",
+      "start": 57.78,
+      "end": 58.15
+     },
+     {
+      "word": "your",
+      "start": 58.2,
+      "end": 58.57
+     },
+     {
+      "word": "trust?",
+      "start": 58.62,
+      "end": 58.99
+     }
+    ]
+   },
+   {
+    "text": "I see three kinds of waiting. Waiting you can see, waiting you can predict, and waiting nobody told you about.",
+    "start": 70,
+    "end": 99,
+    "words": [
+     {
+      "word": "I",
+      "start": 70.0,
+      "end": 70.37
+     },
+     {
+      "word": "see",
+      "start": 70.42,
+      "end": 70.79
+     },
+     {
+      "word": "three",
+      "start": 70.84,
+      "end": 71.21
+     },
+     {
+      "word": "kinds",
+      "start": 71.26,
+      "end": 71.63
+     },
+     {
+      "word": "of",
+      "start": 71.68,
+      "end": 72.05
+     },
+     {
+      "word": "waiting.",
+      "start": 72.1,
+      "end": 72.47
+     },
+     {
+      "word": "Waiting",
+      "start": 72.52,
+      "end": 72.89
+     },
+     {
+      "word": "you",
+      "start": 72.94,
+      "end": 73.31
+     },
+     {
+      "word": "can",
+      "start": 73.36,
+      "end": 73.73
+     },
+     {
+      "word": "see,",
+      "start": 73.78,
+      "end": 74.15
+     },
+     {
+      "word": "waiting",
+      "start": 74.2,
+      "end": 74.57
+     },
+     {
+      "word": "you",
+      "start": 74.62,
+      "end": 74.99
+     },
+     {
+      "word": "can",
+      "start": 75.04,
+      "end": 75.41
+     },
+     {
+      "word": "predict,",
+      "start": 75.46,
+      "end": 75.83
+     },
+     {
+      "word": "and",
+      "start": 75.88,
+      "end": 76.25
+     },
+     {
+      "word": "waiting",
+      "start": 76.3,
+      "end": 76.67
+     },
+     {
+      "word": "nobody",
+      "start": 76.72,
+      "end": 77.09
+     },
+     {
+      "word": "told",
+      "start": 77.14,
+      "end": 77.51
+     },
+     {
+      "word": "you",
+      "start": 77.56,
+      "end": 77.93
+     },
+     {
+      "word": "about.",
+      "start": 77.98,
+      "end": 78.35
+     }
+    ]
+   },
+   {
+    "text": "The third one is the one that makes people refresh the page eleven times.",
+    "start": 99,
+    "end": 129,
+    "words": [
+     {
+      "word": "The",
+      "start": 99.0,
+      "end": 99.37
+     },
+     {
+      "word": "third",
+      "start": 99.42,
+      "end": 99.79
+     },
+     {
+      "word": "one",
+      "start": 99.84,
+      "end": 100.21
+     },
+     {
+      "word": "is",
+      "start": 100.26,
+      "end": 100.63
+     },
+     {
+      "word": "the",
+      "start": 100.68,
+      "end": 101.05
+     },
+     {
+      "word": "one",
+      "start": 101.1,
+      "end": 101.47
+     },
+     {
+      "word": "that",
+      "start": 101.52,
+      "end": 101.89
+     },
+     {
+      "word": "makes",
+      "start": 101.94,
+      "end": 102.31
+     },
+     {
+      "word": "people",
+      "start": 102.36,
+      "end": 102.73
+     },
+     {
+      "word": "refresh",
+      "start": 102.78,
+      "end": 103.15
+     },
+     {
+      "word": "the",
+      "start": 103.2,
+      "end": 103.57
+     },
+     {
+      "word": "page",
+      "start": 103.62,
+      "end": 103.99
+     },
+     {
+      "word": "eleven",
+      "start": 104.04,
+      "end": 104.41
+     },
+     {
+      "word": "times.",
+      "start": 104.46,
+      "end": 104.83
+     }
+    ]
+   },
+   {
+    "text": "Our backup tool used to show a spinner for forty minutes. We replaced it with one sentence: copied 812 of 2,040 files.",
+    "start": 129,
+    "end": 150,
+    "words": [
+     {
+      "word": "Our",
+      "start": 129.0,
+      "end": 129.37
+     },
+     {
+      "word": "backup",
+      "start": 129.42,
+      "end": 129.79
+     },
+     {
+      "word": "tool",
+      "start": 129.84,
+      "end": 130.21
+     },
+     {
+      "word": "used",
+      "start": 130.26,
+      "end": 130.63
+     },
+     {
+      "word": "to",
+      "start": 130.68,
+      "end": 131.05
+     },
+     {
+      "word": "show",
+      "start": 131.1,
+      "end": 131.47
+     },
+     {
+      "word": "a",
+      "start": 131.52,
+      "end": 131.89
+     },
+     {
+      "word": "spinner",
+      "start": 131.94,
+      "end": 132.31
+     },
+     {
+      "word": "for",
+      "start": 132.36,
+      "end": 132.73
+     },
+     {
+      "word": "forty",
+      "start": 132.78,
+      "end": 133.15
+     },
+     {
+      "word": "minutes.",
+      "start": 133.2,
+      "end": 133.57
+     },
+     {
+      "word": "We",
+      "start": 133.62,
+      "end": 133.99
+     },
+     {
+      "word": "replaced",
+      "start": 134.04,
+      "end": 134.41
+     },
+     {
+      "word": "it",
+      "start": 134.46,
+      "end": 134.83
+     },
+     {
+      "word": "with",
+      "start": 134.88,
+      "end": 135.25
+     },
+     {
+      "word": "one",
+      "start": 135.3,
+      "end": 135.67
+     },
+     {
+      "word": "sentence:",
+      "start": 135.72,
+      "end": 136.09
+     },
+     {
+      "word": "copied",
+      "start": 136.14,
+      "end": 136.51
+     },
+     {
+      "word": "812",
+      "start": 136.56,
+      "end": 136.93
+     },
+     {
+      "word": "of",
+      "start": 136.98,
+      "end": 137.35
+     },
+     {
+      "word": "2,040",
+      "start": 137.4,
+      "end": 137.77
+     },
+     {
+      "word": "files.",
+      "start": 137.82,
+      "end": 138.19
+     }
+    ]
+   },
+   {
+    "text": "Support tickets about it dropped by about two thirds.",
+    "start": 150,
+    "end": 170,
+    "words": [
+     {
+      "word": "Support",
+      "start": 150.0,
+      "end": 150.37
+     },
+     {
+      "word": "tickets",
+      "start": 150.42,
+      "end": 150.79
+     },
+     {
+      "word": "about",
+      "start": 150.84,
+      "end": 151.21
+     },
+     {
+      "word": "it",
+      "start": 151.26,
+      "end": 151.63
+     },
+     {
+      "word": "dropped",
+      "start": 151.68,
+      "end": 152.05
+     },
+     {
+      "word": "by",
+      "start": 152.1,
+      "end": 152.47
+     },
+     {
+      "word": "about",
+      "start": 152.52,
+      "end": 152.89
+     },
+     {
+      "word": "two",
+      "start": 152.94,
+      "end": 153.31
+     },
+     {
+      "word": "thirds.",
+      "start": 153.36,
+      "end": 153.73
+     }
+    ]
+   },
+   {
+    "text": "So tell people what you're waiting on. Thank you.",
+    "start": 170,
+    "end": 185,
+    "words": [
+     {
+      "word": "So",
+      "start": 170.0,
+      "end": 170.37
+     },
+     {
+      "word": "tell",
+      "start": 170.42,
+      "end": 170.79
+     },
+     {
+      "word": "people",
+      "start": 170.84,
+      "end": 171.21
+     },
+     {
+      "word": "what",
+      "start": 171.26,
+      "end": 171.63
+     },
+     {
+      "word": "you're",
+      "start": 171.68,
+      "end": 172.05
+     },
+     {
+      "word": "waiting",
+      "start": 172.1,
+      "end": 172.47
+     },
+     {
+      "word": "on.",
+      "start": 172.52,
+      "end": 172.89
+     },
+     {
+      "word": "Thank",
+      "start": 172.94,
+      "end": 173.31
+     },
+     {
+      "word": "you.",
+      "start": 173.36,
+      "end": 173.73
+     }
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "start": 0,
+    "end": 11,
+    "text": "Thanks for having me. I want to talk about software that is slow on purpose."
+   },
+   {
+    "start": 11,
+    "end": 29,
+    "text": "Most of us spend our careers making things faster, and um, that's good work."
+   },
+   {
+    "start": 29,
+    "end": 54,
+    "text": "But some jobs can't be fast. A print queue, a backup, a model training overnight."
+   },
+   {
+    "start": 54,
+    "end": 70,
+    "text": "So the question becomes: how does a slow tool earn your trust?"
+   },
+   {
+    "start": 70,
+    "end": 99,
+    "text": "I see three kinds of waiting. Waiting you can see, waiting you can predict, and waiting nobody told you about."
+   },
+   {
+    "start": 99,
+    "end": 129,
+    "text": "The third one is the one that makes people refresh the page eleven times."
+   },
+   {
+    "start": 129,
+    "end": 150,
+    "text": "Our backup tool used to show a spinner for forty minutes. We replaced it with one sentence: copied 812 of 2,040 files."
+   },
+   {
+    "start": 150,
+    "end": 170,
+    "text": "Support tickets about it dropped by about two thirds."
+   },
+   {
+    "start": 170,
+    "end": 185,
+    "text": "So tell people what you're waiting on. Thank you."
+   }
+  ]
+ }
+}

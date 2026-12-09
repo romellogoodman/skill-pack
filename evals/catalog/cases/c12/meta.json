@@ -1,0 +1,6 @@
+{
+  "id": "c12",
+  "category": "update-archive",
+  "difficulty": "hard",
+  "why_hard": "Re-saving into an existing archive after the author deleted a post from the middle of the thread and added two. The script names media by post position and skips files that already exist, so a plain re-run links post 3 to the deleted post's photo and post 4 to the old post 4's photo, and reports nothing amiss. The user's notes file sits in the same folder."
+}

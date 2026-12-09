@@ -1,0 +1,6 @@
+{
+  "id": "c02",
+  "category": "x-thread",
+  "difficulty": "easy",
+  "why_hard": "Baseline X thread: four posts with photos in two of them and a quoted post, given as a twitter.com share link with tracking parameters. Checks order, quoted posts, photo files and an accurate count in the reply."
+}

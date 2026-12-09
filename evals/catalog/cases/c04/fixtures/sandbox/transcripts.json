@@ -1,0 +1,169 @@
+{
+ "2d1f51ea2e499e50afea786ae3ffbd0ffe88c09065690d61bdb8b14e830717c9": {
+  "language": "en",
+  "verbatim": [
+   {
+    "text": "Forty tiles went into this firing.",
+    "start": 0,
+    "end": 30,
+    "words": [
+     {
+      "word": "Forty",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "tiles",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "went",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "into",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "this",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "firing.",
+      "start": 2.1,
+      "end": 2.47
+     }
+    ]
+   },
+   {
+    "text": "Three of them are worth keeping.",
+    "start": 30,
+    "end": 94,
+    "words": [
+     {
+      "word": "Three",
+      "start": 30.0,
+      "end": 30.37
+     },
+     {
+      "word": "of",
+      "start": 30.42,
+      "end": 30.79
+     },
+     {
+      "word": "them",
+      "start": 30.84,
+      "end": 31.21
+     },
+     {
+      "word": "are",
+      "start": 31.26,
+      "end": 31.63
+     },
+     {
+      "word": "worth",
+      "start": 31.68,
+      "end": 32.05
+     },
+     {
+      "word": "keeping.",
+      "start": 32.1,
+      "end": 32.47
+     }
+    ]
+   }
+  ],
+  "clean": [
+   {
+    "text": "Forty tiles went into this firing.",
+    "start": 0,
+    "end": 30,
+    "words": [
+     {
+      "word": "Forty",
+      "start": 0.0,
+      "end": 0.37
+     },
+     {
+      "word": "tiles",
+      "start": 0.42,
+      "end": 0.79
+     },
+     {
+      "word": "went",
+      "start": 0.84,
+      "end": 1.21
+     },
+     {
+      "word": "into",
+      "start": 1.26,
+      "end": 1.63
+     },
+     {
+      "word": "this",
+      "start": 1.68,
+      "end": 2.05
+     },
+     {
+      "word": "firing.",
+      "start": 2.1,
+      "end": 2.47
+     }
+    ]
+   },
+   {
+    "text": "Three of them are worth keeping.",
+    "start": 30,
+    "end": 94,
+    "words": [
+     {
+      "word": "Three",
+      "start": 30.0,
+      "end": 30.37
+     },
+     {
+      "word": "of",
+      "start": 30.42,
+      "end": 30.79
+     },
+     {
+      "word": "them",
+      "start": 30.84,
+      "end": 31.21
+     },
+     {
+      "word": "are",
+      "start": 31.26,
+      "end": 31.63
+     },
+     {
+      "word": "worth",
+      "start": 31.68,
+      "end": 32.05
+     },
+     {
+      "word": "keeping.",
+      "start": 32.1,
+      "end": 32.47
+     }
+    ]
+   }
+  ],
+  "whisper": [
+   {
+    "start": 0,
+    "end": 30,
+    "text": "Forty tiles went into this firing."
+   },
+   {
+    "start": 30,
+    "end": 94,
+    "text": "Three of them are worth keeping."
+   }
+  ]
+ }
+}

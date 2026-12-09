@@ -1,0 +1,49 @@
+{
+ "videos": {
+  "Rt5mK2pQw8Z": {
+   "info": {
+    "title": "Ordering Coffee in Spanish (Lesson 7)",
+    "uploader": "Habla Despacio",
+    "channel": "Habla Despacio",
+    "upload_date": "20261012",
+    "language": "en",
+    "description": "Three phrases for ordering coffee in Spain, explained in English.",
+    "id": "Rt5mK2pQw8Z",
+    "duration": 212,
+    "duration_string": "3:32",
+    "ext": "mp4",
+    "thumbnail": "https://i.ytimg.com/vi_webp/Rt5mK2pQw8Z/maxresdefault.webp",
+    "webpage_url": "https://www.youtube.com/watch?v=Rt5mK2pQw8Z",
+    "width": 320,
+    "height": 180,
+    "fps": 2
+   },
+   "video_file": "media/yt-Rt5mK2pQw8Z.mp4",
+   "thumbnail_file": "media/yt-Rt5mK2pQw8Z.webp",
+   "format_id": "136+140"
+  },
+  "Hx7dN3vB2qL": {
+   "info": {
+    "title": "Bazaar Hindi: Bargaining Phrases",
+    "uploader": "Hindi Roz",
+    "channel": "Hindi Roz",
+    "upload_date": "20261105",
+    "language": "hi",
+    "description": "मोलभाव के छह वाक्य। Six phrases for bargaining at a market, in Hindi.",
+    "id": "Hx7dN3vB2qL",
+    "duration": 156,
+    "duration_string": "2:36",
+    "ext": "mp4",
+    "thumbnail": "https://i.ytimg.com/vi_webp/Hx7dN3vB2qL/maxresdefault.webp",
+    "webpage_url": "https://www.youtube.com/watch?v=Hx7dN3vB2qL",
+    "width": 320,
+    "height": 180,
+    "fps": 2
+   },
+   "video_file": "media/yt-Hx7dN3vB2qL.mp4",
+   "thumbnail_file": "media/yt-Hx7dN3vB2qL.webp",
+   "format_id": "136+140"
+  }
+ },
+ "playlists": {}
+}
