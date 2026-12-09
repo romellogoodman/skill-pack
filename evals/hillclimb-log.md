@@ -207,7 +207,7 @@ had one hung run and both intervals are about ± 0.1-0.17, so read it as
 flat. No held-out drop, so nothing was restored.
 
 Not run (the run processes stopped before finishing): explainer u1 test,
-the last explainer train case (3 runs), hillclimb u1 test c-one case (2
+the last explainer train case (3 runs), hillclimb u1 test, one case (2
 runs). Run `HC_ROOT=... python3 evals/run.py u1 explainer --splits test`
 to finish explainer; until then its edit is measured on train only.
 
