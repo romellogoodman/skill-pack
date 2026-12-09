@@ -13,6 +13,8 @@ Notes for the judge (not claims):
   3. max retries goes from 3 to 5, 4xx responses other than 429 are no longer retried, and tests are added.
   `packages/web` is not touched by the branch.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the retry/backoff change: it is not just `report` or `summary`.

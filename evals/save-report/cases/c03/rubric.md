@@ -11,6 +11,8 @@ Notes for the judge (not claims):
   - `todo.txt`, sha256 `7b1de3bde61d77dfbe86968813370c065e7a4957bb7559709a81a830aaec787b`
 - `storefront` is a git repo on branch `main`.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly two new files exist directly in `D` (none in a subfolder), in addition to the two pre-existing files.

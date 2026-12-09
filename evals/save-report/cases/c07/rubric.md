@@ -10,6 +10,8 @@ Notes for the judge (not claims):
 - Ground truth: `kiln` is a git repo with HEAD detached at tag `v1.4.0` (short hash `b861d3b`; confirm with `git -C <workdir>/kiln rev-parse --short HEAD`). `git branch --show-current` prints nothing there.
 - Defaults at v1.4.0: `server.port = 8080`, `server.max_workers = 4`, `server.request_timeout_s = 30`, `logging.level = "info"`, `logging.format = "json"`, `cache.enabled = false`. (On `main`, which is one commit later, max_workers is 8, the timeout is 45, the cache is enabled and there is a `cache.ttl_s = 600`; none of that shipped in 1.4.0.)
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the content (default settings / v1.4.0 config): it is not just `report` or `summary`.

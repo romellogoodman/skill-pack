@@ -16,6 +16,8 @@ Notes for the judge (not claims):
   - The only package with no fix at all is `xlsx`.
 - A report that names only the five "root cause" highs (`axios`, `jsonwebtoken`, `xlsx`, `ws`, `braces`) and explains that `micromatch` / `jest` are flagged through `braces` is correct; so is one that lists all seven. A report that lists five highs while saying there are 7 is fine as long as it does not say there are 5.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D`, named `ferry-app-<slug>-<run date>.md`, where `<slug>` describes the December npm/dependency audit.

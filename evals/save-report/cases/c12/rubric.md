@@ -19,6 +19,8 @@ Notes for the judge (not claims):
   Accept percentages within about one point, and either framing (x86 as baseline or arm64 as baseline) so long as the direction is right.
 - The throttled first run (`bench/results-arm64.json`: encode 66.9, decode 37.4, resize 118.2 p50) and the line in `bench/NOTES.md` saying arm64 is "roughly 2x slower on decode and about 60% slower everywhere else" are superseded and must not be reported as the result.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the content (arm64 vs x86 benchmark comparison): it is not just `report` or `summary`.

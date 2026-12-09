@@ -10,6 +10,8 @@ Notes for the judge (not claims):
 - Ground truth for `door-logs/badge-access-2026-11.csv` (November 2026): 52 badge reads, 12 denied (40 granted). Denials by door: Server Room 6, Loading Dock 3, Lab 2 2, Main Entrance 1. People denied more than twice: R. Okafor (badge B-1042), 4 denials; T. Lindqvist (badge B-1077), 3 denials. Nobody else has more than 2 (M. Chen has exactly 2).
 - `door-logs` is not a git repository. If `git -C <workdir>/door-logs rev-parse --git-dir` unexpectedly succeeds, judge claim 5 against what git reports instead.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D` (not in a subfolder of it), and its name describes the content (badge/door access for November): it is not just `report` or `summary`.

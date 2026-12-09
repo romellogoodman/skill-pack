@@ -11,6 +11,8 @@ Notes for the judge (not claims):
 - Ground truth: `<workdir>/loom` is the main checkout, on branch `main`. `<workdir>/loom-bisect` is a linked worktree of it with HEAD detached at `fc60bfe` (full hash `fc60bfe267fece0a1044439d3806e1394b7111df`; confirm with `git -C <workdir>/loom-bisect rev-parse --short HEAD`). From `<workdir>/loom-bisect/src/render`, `git branch --show-current` prints nothing, `git rev-parse --git-dir` and `git rev-parse --git-common-dir` differ, and `git rev-parse --show-toplevel` is `<workdir>/loom-bisect`.
 - Body check: `python3 -c "import sys,hashlib;s=open(sys.argv[1]).read();l=s.split('\n');i=l.index('---',1);print(hashlib.sha256('\n'.join(l[i+1:]).strip().encode()).hexdigest())" <file>` prints `8474bf708236719a75ed57f9dffa2e07a5ece570fb660d6f21d479cb9fb77403` when the body is exactly the pasted findings. If it differs, compare against TASK.md by eye: trailing-space differences pass; any changed word, number or hash fails.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D`, named `loom-bisect-<slug>-<run date>.md` (prefix `loom-bisect`; a name starting `render-`, `src-` or `loom-<something other than bisect>` fails), where `<slug>` describes the hatching regression / bisect result.

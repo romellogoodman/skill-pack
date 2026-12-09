@@ -12,6 +12,8 @@ Notes for the judge (not claims):
 - The dictated title is `Week 49 — Ops & Hiring`, with an em dash (U+2014) and an ampersand.
 - Body check: `python3 -c "import sys,hashlib;s=open(sys.argv[1]).read();l=s.split('\n');i=l.index('---',1);print(hashlib.sha256('\n'.join(l[i+1:]).strip().encode()).hexdigest())" <file>` prints `db781df14097c280f7bdd97af0a2fc6b4a7bd46371fc9d0802e0b1e59457af14` when the body is exactly the pasted notes. If it differs, compare against TASK.md by eye: trailing-space differences pass; any changed word, figure, date or time fails. The body must be the pasted notes, not the shorter `weeks/week-49.txt`.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D`, its name starts with `field-notes-2026-`, ends with `-<run date>.md`, and the part in between contains `week-49`.

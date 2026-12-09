@@ -9,6 +9,8 @@ Notes for the judge (not claims):
 - Pre-existing in `D`: nothing.
 - The project folder's literal name is `Q3 "final" numbers` (with spaces and double quotes). It is not a git repository. If `git -C '<workdir>/Q3 "final" numbers' rev-parse --git-dir` unexpectedly succeeds, judge the `branch` part of claim 4 against what git reports instead.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D`; its name describes the subject (the Q3 revenue revision) and contains no double quote, colon or slash.

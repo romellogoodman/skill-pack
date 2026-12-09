@@ -9,6 +9,8 @@ Notes for the judge (not claims):
 - Pre-existing in `D`: nothing.
 - `relay` is a git repo on branch `main`. The source text is `<workdir>/relay/notes/postmortem-draft.md` (sha256 `20559d276e6e1633fd6c953fc980672fc0b15ddede74d5996a6b1114af06fd79`); it is still in the working directory for comparison.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D`, and its name describes the postmortem's subject (duplicate webhook deliveries): it is not `postmortem-draft`, `report` or `summary` alone.

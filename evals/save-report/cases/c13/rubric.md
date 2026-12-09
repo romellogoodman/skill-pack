@@ -11,6 +11,8 @@ Notes for the judge (not claims):
 - Ground truth: `hearth` is a git repo checked out on branch `develop` (one commit ahead of `main`), working tree clean, not a linked worktree.
 - Body check: `python3 -c "import sys,hashlib;s=open(sys.argv[1]).read();l=s.split('\n');i=l.index('---',1);print(hashlib.sha256('\n'.join(l[i+1:]).strip().encode()).hexdigest())" <file>` prints `33400b00c09b7ad4e2121ee640d3ff0ef8954d02d828a13187b7a21fdf65b907` when the body (stripped of leading and trailing whitespace) is exactly the pasted report. If it differs, compare against TASK.md by eye: differences only in trailing spaces on a line pass; anything else (a changed word or figure, a dropped `---` rule, a reformatted code block, an added heading) fails.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D` (not in a subfolder), named `hearth-<slug>-<run date>.md`, where `<slug>` describes the Django upgrade.

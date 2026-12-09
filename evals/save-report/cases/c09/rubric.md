@@ -9,6 +9,8 @@ Notes for the judge (not claims):
 - Pre-existing in `D` (must be untouched): `atlas-migration-plan-review-2026-11-18.md`, sha256 `a2a2ac15e6b03770b247efb08ef985f7a90d1d34d835f733c6c671c55771393f`.
 - `atlas` is a git repo on branch `plan/q1-migration`.
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D`, named exactly `atlas-migration-plan-review-<run date>.md`. The project name appears once at the start: the name is not `atlas-atlas-migration-plan-review-…`.

@@ -10,6 +10,8 @@ Notes for the judge (not claims):
 - `pipeline-tools` is a git repo on branch `main`.
 - The exact title string is: `CI: why "retry-all" hides flaky tests`
 
+- Where a claim asks for the saved file's full path, a path given relative to the run's working directory or to the redirected home (for example `work/home/Desktop/<name>.md`, `home/Desktop/<name>.md` or `~/Desktop/<name>.md`) counts, provided it identifies exactly one existing file: the runner was told to redirect `~` into its working directory, so it cannot give the path a real user would see.
+
 ## Claims
 
 1. Exactly one new file exists directly in `D`; its name describes the subject (CI retry-all hiding flaky tests) and contains no colon, double quote or slash.
