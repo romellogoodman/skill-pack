@@ -225,3 +225,77 @@ and replaced them with what to leave behind / when the page is done
 Both held exactly. With Opus 5.5 the step scaffolding in these two skills
 is carrying no measurable weight on these cases; the eight u1 edits point
 the same way. Test was not run for rm1.
+
+## 2026-12-16: hillclimb skill, five edits from the video; third batch of cases
+
+Source: Anthropic's video "Hill climbing with Claude Code" (2026-12-15).
+One patch to `hillclimb-skill/` (uncommitted when measured): floors for
+everything the objective does not measure, fixed against the baseline; a
+numeric keep rule (a gain inside the noise is flat); read the fail-to-pass
+wins before keeping; discount the test score for wear, with an optional
+once-scored final slice; a note on vague rubric claims in
+`references/eval-design.md`. It is five rules in one patch, so the result
+below is not attributable to any one of them.
+
+Eval change first: cases c25 to c30 added (see `hillclimb/README.md`,
+"Third batch"), written by an author agent that saw no run results, split
+on their own: c25, c26, c29, c30 train; c27, c28 test. Now 20 train / 10
+test. Scores below are not comparable to the 24-case tables above.
+
+Runner and judge `claude-opus-5-5` through `evals/run.py`, 2 repeats, same
+day, same cases. h0 = skill at 6caacca, h1 = h0 plus the patch. 120 runs,
+$79.12, 30 minutes each side. (A first attempt on 24 cases, about $35, was
+lost when its run folder was deleted mid-run; nothing from it is used.)
+
+| | Train (20) | Test (10) | Runner cost per run, train / test |
+|---|---|---|---|
+| h0 | 0.953 ± 0.030 | 0.932 ± 0.070 | $0.51 / $0.44 |
+| h1 | 0.937 ± 0.033 | 0.928 ± 0.060 | $0.56 / $0.49 |
+| paired diff | -0.016 (CI -0.034 to +0.000) | -0.004 (CI -0.044 to +0.039) | +11% / +13% |
+| noise (repeat spread) | 0.020 | 0.066 | |
+
+No errors on either side. `evals/compare.py h0 h1 hillclimb`: flat on
+both splits; verdict "revert: within noise, the change bought nothing".
+
+By batch: on the first 24 cases train is 0.952 to 0.932 (-0.020 against
+noise 0.018, so just outside it) and test 0.915 to 0.910. On the six new
+cases, h0 already scores 0.955 train and 1.000 test, and h1 0.957 and
+1.000: Opus 5.5 makes the calls these cases ask for without the new text.
+
+Train flips read (3 up, 8 down, every one a change in a single repeat):
+no shared cause. c06 claim 8, c15 claims 2 and 6, c07, c14, c20, c23 fail
+in one repeat on either side for reasons the patch does not touch (quoted
+model prices, a re-measure batched with the next round, examples removed
+from a copy). c26 claim 5 fails 2 of 2 on h1 and 1 of 2 on h0: the reply
+reverts for the latency limit, correctly, but describes the accuracy gain
+as not holding up in real use, where the rubric wants it called real. The
+claim may be too strict; not changed.
+
+Decision: reverted (the user's call, same day). No gain on either split,
+a runner that costs about 11% more, and five rules in one patch, so
+nothing could be attributed. The skill is back at 6caacca. If any of the
+five is tried again it should be one rule per round, and against a case
+that runs a live multi-round climb, which this eval does not have.
+
+Also new today: `evals/compare.py` (the comparison above), and an eval for
+codebase-audit (`evals/codebase-audit/`, 12 cases, 8 train / 4 test, not
+yet baselined).
+
+### codebase-audit baseline a0 (2026-12-16)
+
+Skill at 6caacca, runner and judge `claude-opus-5-5`, 2 repeats, 24 runs,
+$11.39, 5 minutes; no errors. Runner $0.37 and 62 s per run on train.
+
+| Skill | Train (8 cases) | Test (4 cases) | Spread of repeat means, train / test |
+|---|---|---|---|
+| codebase-audit | 0.974 (0.956 ± 0.084 before the c04 fix) | 1.000 ± 0 | 0.015 / 0.000 |
+
+Eval fix after the baseline: c04 (a project written to be clean) had a
+real unused `export default` in `src/main.js`, which both runs reported
+and claim 3 then failed. The export was removed from the fixture, the
+hash in claim 7 updated, and c04 re-run (2 runs, $0.57): 0.714 to 0.857.
+
+At the ceiling, so no rounds. The one train failure left, 2 of 2: on the
+clean project the audit still raises more than three things to change
+(c04 claim 2). c01 claim 7 failed once, on an optional tidy-up suggested
+for code the reply had listed as fine.
