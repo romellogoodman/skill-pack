@@ -24,7 +24,7 @@ Each subdirectory is a self-contained skill — drop it into your agent's skills
 
 ## Evals
 
-[`evals/`](./evals/) holds an eval for nine of the skills: 12 to 24 cases each (a user message, fixtures, and a rubric of checkable claims), split into train and test. A Sonnet subagent follows the skill on each case and an Opus subagent marks the rubric. `evals/hc.py` splits cases and lays out clean run directories; [`evals/hillclimb-log.md`](./evals/hillclimb-log.md) has the baselines, the one round tried, and the failures left unfixed. The folder is not a skill and is not installed.
+[`evals/`](./evals/) holds an eval for every skill in this repo: 12 to 30 cases each (a user message, fixtures, and a rubric of checkable claims), split into train and test. `evals/run.py` runs a variant of a skill over its cases with headless Claude Code sessions (a runner that follows the skill, a separate judge that marks the rubric) and prints test results as aggregates only. `evals/compare.py` puts two variants side by side and applies the hillclimb skill's keep rule: both splits up by more than the noise, no floor broken on cost or time, and a list of the train claims that flipped to read before keeping. `evals/hc.py` splits cases and lays out clean run directories. [`evals/hillclimb-log.md`](./evals/hillclimb-log.md) has the baselines, the rounds tried, and the failures left unfixed. The folder is not a skill and is not installed.
 
 ## License
 

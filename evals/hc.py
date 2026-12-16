@@ -11,12 +11,12 @@
 Run directories and skill snapshots live under $HC_ROOT (outside the repo), so
 the system under test works nowhere near the rubrics.
 """
-import json, os, random, shutil, sys
+import json, os, random, shutil, sys, tempfile
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 EVALS = REPO / "evals"
-HC = Path(os.environ.get("HC_ROOT", "/private/tmp/claude-501/s/356837363963/scratchpad/hc"))
+HC = Path(os.environ.get("HC_ROOT") or Path(tempfile.gettempdir()) / "skill-pack-hc")
 REPEATS = 3
 SEED = 20261207
 
