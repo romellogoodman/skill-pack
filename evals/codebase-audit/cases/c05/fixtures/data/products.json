@@ -1,0 +1,8 @@
+[
+  { "id": "oat-flour", "name": "Oat flour, 1 kg", "pricePence": 240, "category": "baking", "image": "https://images.larder.example/oat-flour.jpg", "description": "Stoneground at Fenwick Mill from this year's oats." },
+  { "id": "rapeseed-oil", "name": "Cold-pressed rapeseed oil, 500 ml", "pricePence": 520, "category": "pantry", "image": "https://images.larder.example/rapeseed-oil.jpg", "description": "Pressed and bottled nine miles away." },
+  { "id": "heather-honey", "name": "Heather honey, 340 g", "pricePence": 690, "category": "pantry", "image": "https://images.larder.example/heather-honey.jpg", "description": "From hives on the north moor. Sets firm." },
+  { "id": "rye-starter", "name": "Rye sourdough starter", "pricePence": 350, "category": "baking", "image": "https://images.larder.example/rye-starter.jpg", "description": "Live starter, fed the morning it ships." },
+  { "id": "green-lentils", "name": "Green lentils, 500 g", "pricePence": 210, "category": "pulses", "image": "https://images.larder.example/green-lentils.jpg", "description": "Grown in Lincolnshire, no soaking needed." },
+  { "id": "carlin-peas", "name": "Carlin peas, 500 g", "pricePence": 230, "category": "pulses", "image": "https://images.larder.example/carlin-peas.jpg", "description": "A nutty brown pea, good in stews." }
+]

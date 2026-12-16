@@ -1,0 +1,1 @@
+Our co-op's shop ({WORKDIR}) was ported from a create-react-app project to the Next.js App Router by a volunteer last year, and I suspect a lot of it is still written the old way. Could you audit it and tell me where we're doing by hand what Next would do for us, plus anything that can just be removed? Findings only for now; we'll pick what to fix at Thursday's meeting.

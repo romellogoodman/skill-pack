@@ -1,0 +1,1 @@
+We tag Pulseboard 2.0 on Friday and I want the dead code out before then. Go through {WORKDIR} and tell me what is safe to delete: files, exports, CSS, dependencies. I've been burned before by deleting something that turned out to be used from somewhere odd, so only list what you're sure about, and I'll do the deleting myself.

@@ -1,0 +1,19 @@
+{
+  "name": "parcelhub",
+  "private": true,
+  "version": "1.9.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "lodash": "^4.17.21",
+    "node-fetch": "^3.3.2"
+  }
+}

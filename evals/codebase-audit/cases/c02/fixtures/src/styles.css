@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1c2321;
+}
+
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.trip {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #d9dedb;
+}
+
+.trip-meta {
+  color: #56615c;
+}
+
+.badge-offline {
+  color: #9a3412;
+}
+
+.signup {
+  display: grid;
+  gap: 8px;
+  max-width: 360px;
+}
+
+.error {
+  color: #b3261e;
+}

@@ -1,0 +1,1 @@
+Queueline ({WORKDIR}) is the check-in screen for our clinic's waiting room. It has picked up polyfills and hand-written helpers over the years and I'd like to know which of them we can drop for something built into the browser. Please audit it and give me the list. Don't edit anything; changes to this go through a clinical safety sign-off.

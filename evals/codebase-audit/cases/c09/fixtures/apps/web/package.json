@@ -1,0 +1,23 @@
+{
+  "name": "web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "gen:api": "openapi-typescript http://localhost:8787/openapi.json -o src/generated/api-types.ts"
+  },
+  "dependencies": {
+    "@fieldnote/ui": "workspace:*",
+    "@fieldnote/utils": "workspace:*",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "openapi-typescript": "^7.4.4",
+    "vite": "^5.4.11"
+  }
+}

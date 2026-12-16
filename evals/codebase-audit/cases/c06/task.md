@@ -1,0 +1,1 @@
+Shelfmark is the holds app for our library branch ({WORKDIR}, Vue 3 + Vite). Three different contractors have touched it and it feels heavier than a list of books and a dialog should be. Can you do an audit: what could be deleted or simplified, and is there anything we're shipping twice? Don't change anything, I need to take the list to our IT lead first.

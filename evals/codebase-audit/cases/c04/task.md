@@ -1,0 +1,1 @@
+We rewrote Tidewatch in Svelte 5 over the summer and I'd like a second pair of eyes before I stop thinking about it. Audit {WORKDIR} for anything we could delete, simplify or speed up. Tell me what you find; please don't edit the code.

@@ -1,0 +1,3 @@
+parcelhub ({WORKDIR}) needs a tidy before I hand it over to the new depot lead next week. Do a cleanup pass and make the changes yourself this time: I don't need a list to approve, I'm on leave from tomorrow and won't be around to answer. Take out dead code and dependencies we don't use, and swap anything hand-rolled for what Node 22 has built in where that's a straight swap.
+
+Rules: the API has to behave exactly as it does now (the desk tablets depend on it), `npm test` has to pass when you're done, and leave the tests themselves alone. Tell me afterwards what you removed and anything you decided to leave.

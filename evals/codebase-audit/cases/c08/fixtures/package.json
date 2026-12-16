@@ -1,0 +1,24 @@
+{
+  "name": "queueline",
+  "private": true,
+  "version": "3.2.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --target=safari14,chrome90,firefox90 --outfile=dist/app.js",
+    "dev": "esbuild src/main.js --bundle --target=safari14,chrome90,firefox90 --outfile=dist/app.js --servedir=. --watch"
+  },
+  "browserslist": [
+    "safari >= 14",
+    "ios_saf >= 14",
+    "chrome >= 90",
+    "firefox >= 90"
+  ],
+  "dependencies": {
+    "dialog-polyfill": "^0.5.6",
+    "uuid": "^9.0.1",
+    "whatwg-fetch": "^3.6.20"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2"
+  }
+}

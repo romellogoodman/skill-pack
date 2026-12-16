@@ -1,0 +1,5 @@
+{
+  "title": "Ops room",
+  "refreshSeconds": 30,
+  "widgets": ["clock", "uptime", "queue", "notes"]
+}

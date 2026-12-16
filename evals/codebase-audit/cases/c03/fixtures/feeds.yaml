@@ -1,0 +1,6 @@
+feeds:
+  - name: Harbour notices
+    url: https://example.org/harbour/notices.xml
+  - name: Tide warnings
+    url: https://example.org/tides/warnings.atom
+retries: 2

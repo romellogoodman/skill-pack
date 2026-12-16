@@ -1,0 +1,1 @@
+I inherited this sign-up app for our walking club ({WORKDIR}, React with Vite). It works, but the last person reached for hooks a lot and I find it hard to follow. Could you audit it and tell me what state, effects and memoization could simply go? Report only please, I want to understand the changes before anyone makes them.

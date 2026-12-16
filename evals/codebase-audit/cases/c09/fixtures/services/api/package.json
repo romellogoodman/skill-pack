@@ -1,0 +1,14 @@
+{
+  "name": "api",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --experimental-strip-types src/server.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fieldnote/utils": "workspace:*",
+    "node-fetch": "^3.3.2"
+  }
+}

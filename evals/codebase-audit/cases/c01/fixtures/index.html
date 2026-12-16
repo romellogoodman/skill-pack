@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marlow &amp; Finch Cycle Repair</title>
+  <meta name="description" content="Bike servicing, wheel building and repairs in Harbour Street. Same-week turnaround.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#top">Marlow &amp; Finch</a>
+    <button class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav">
+      <a href="#services">Services</a>
+      <a href="#workshop">Workshop</a>
+      <a href="#faq">Questions</a>
+      <a href="#contact">Book a repair</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Your bike, back on the road this week</h1>
+        <p>Servicing, wheel building and repairs from a two-stand workshop on Harbour Street. Most jobs are ready in three working days.</p>
+        <a class="button" href="#contact">Book a repair</a>
+      </div>
+      <img class="hero-photo" src="img/workshop-stand.jpg" alt="A road bike clamped in a repair stand in the workshop">
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Standard service</h3>
+          <p>Gears and brakes adjusted, drivetrain cleaned, wheels trued, every bolt checked.</p>
+          <p class="price">£65</p>
+        </article>
+        <article class="card">
+          <h3>Full overhaul</h3>
+          <p>Stripped to the frame. New cables, bearings regreased, hydraulic brakes bled.</p>
+          <p class="price">£140</p>
+        </article>
+        <article class="card">
+          <h3>Wheel build</h3>
+          <p>Hand-built on your hubs or ours, tensioned and stress-relieved. Parts extra.</p>
+          <p class="price">£45 per wheel</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="workshop" class="section">
+      <h2>In the workshop</h2>
+      <div class="gallery">
+        <img src="img/truing-stand.jpg" alt="A wheel in a truing stand">
+        <img src="img/bench.jpg" alt="Tools laid out on the workbench">
+        <img src="img/shopfront.jpg" alt="The shop front on Harbour Street">
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2>Questions</h2>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do I need to book?</button>
+          <div class="faq-answer">
+            <p>For a service, yes: we take six bikes a day. Punctures and quick adjustments are done while you wait.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">How long will it take?</button>
+          <div class="faq-answer">
+            <p>Three working days for a standard service. An overhaul takes a week, longer if parts have to be ordered.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Do you work on e-bikes?</button>
+          <div class="faq-answer">
+            <p>Mechanical work on any e-bike. Motor and battery diagnostics for Bosch and Shimano systems only.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">Can I leave my bike outside opening hours?</button>
+          <div class="faq-answer">
+            <p>Yes. There is a locked drop-off cage by the side door; the code is in your booking email.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Book a repair</h2>
+      <form id="contact-form" class="contact-form" action="/api/enquiries" method="post">
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+
+        <label for="message">What does the bike need?</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button class="button" type="submit">Send enquiry</button>
+        <p id="form-status" class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>14 Harbour Street · Tuesday to Saturday, 9 to 5.30</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

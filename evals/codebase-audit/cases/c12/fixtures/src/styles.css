@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #16202a;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 16px 24px;
+  border-bottom: 1px solid #d5dbe1;
+}
+
+.summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 24px;
+}
+
+.summary-card {
+  flex: 1;
+  padding: 16px;
+  border: 1px solid #d5dbe1;
+  border-radius: 6px;
+}
+
+.summary-card strong {
+  display: block;
+  font-size: 1.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 24px 12px;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  padding: 8px 24px;
+  border-bottom: 1px solid #e3e8ed;
+  text-align: left;
+}
+
+.table th button {
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.row--selected {
+  background: #e8f1fb;
+}
+
+.status--held {
+  color: #a4161a;
+  font-weight: 600;
+}

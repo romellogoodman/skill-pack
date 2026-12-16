@@ -1,0 +1,1 @@
+feedsnap is a little CLI I've kept going since Node 14 ({WORKDIR}). It only has to run on Node 22 now. What's in here that I no longer need: dependencies Node covers itself, anything unused? A list is enough, don't change anything yet.

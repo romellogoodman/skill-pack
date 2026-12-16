@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Check in · Northgate Clinic</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top-bar" id="top-bar">
+    <strong>Northgate Clinic</strong>
+    <span id="clock-in-count">0 checked in today</span>
+  </header>
+
+  <main>
+    <h1>Check in for your appointment</h1>
+
+    <form id="checkin-form" novalidate>
+      <div class="field">
+        <label for="surname">Surname</label>
+        <input id="surname" name="surname" autocomplete="family-name" required>
+        <p class="field-error">Enter your surname.</p>
+      </div>
+      <div class="field">
+        <label for="dob">Date of birth</label>
+        <input id="dob" name="dob" type="date" required>
+        <p class="field-error">Enter your date of birth.</p>
+      </div>
+      <button type="submit" class="primary">Check in</button>
+    </form>
+
+    <section class="faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading">Help</h2>
+      <div class="faq-item">
+        <button class="faq-toggle" aria-expanded="false" aria-controls="faq-1">I am early. Can I still check in?</button>
+        <div class="faq-body" id="faq-1" hidden>
+          <p>Yes, up to 45 minutes before your appointment time.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-toggle" aria-expanded="false" aria-controls="faq-2">I am late. What should I do?</button>
+        <div class="faq-body" id="faq-2" hidden>
+          <p>Check in anyway, then speak to reception. They will tell you whether you can still be seen.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-toggle" aria-expanded="false" aria-controls="faq-3">The screen cannot find me.</button>
+        <div class="faq-body" id="faq-3" hidden>
+          <p>Check the spelling of your surname, or go to reception with your appointment letter.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="confirm-dialog" class="confirm">
+    <h2 id="confirm-title">You are checked in</h2>
+    <p id="confirm-text"></p>
+    <form method="dialog">
+      <button class="primary">Done</button>
+    </form>
+  </dialog>
+
+  <script src="dist/app.js" defer></script>
+</body>
+</html>

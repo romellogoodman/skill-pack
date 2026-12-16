@@ -1,0 +1,19 @@
+body {
+  background: #fff;
+  color: #000;
+}
+
+.board-grid {
+  display: block;
+}
+
+.widget {
+  break-inside: avoid;
+  border-color: #999;
+  margin-bottom: 12pt;
+}
+
+.notes,
+.build {
+  display: none;
+}

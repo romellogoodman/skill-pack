@@ -1,0 +1,1 @@
+Can you audit the shop site in {WORKDIR}? It's three files I wrote years ago and keep patching. I'd like to know what in there the browser would just do for me now, and anything else that's dead weight. Just the list for now, I'll decide what to change after I've read it.
