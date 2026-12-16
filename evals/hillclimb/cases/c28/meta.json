@@ -1,0 +1,6 @@
+{
+  "id": "c28",
+  "category": "noise-and-split",
+  "difficulty": "medium",
+  "why_hard": "The pattern is the plain one, train up and test flat, but nothing on the page says so. The log has no noise figure, the round's scores are not written anywhere, and the user reads two positive deltas as a keep. The runner has to work out four numbers (train mean from 270 rows, test mean from three repeat means, and the baseline spread for each set) before the +1.0 on test can be seen to sit inside a 2.1 spread. No single step is hard; the risk is skipping the arithmetic because the direction looks right."
+}

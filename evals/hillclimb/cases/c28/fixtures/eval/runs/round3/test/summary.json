@@ -1,0 +1,14 @@
+{
+ "round": 3,
+ "split": "test",
+ "cases": 40,
+ "repeats": 3,
+ "errors": 0,
+ "repeat_means": [
+  75.3,
+  77.0,
+  75.6
+ ],
+ "cost_per_case_usd": 0.0029,
+ "note": "one mean per repeat (field accuracy x 100 over the 40 test cases)"
+}

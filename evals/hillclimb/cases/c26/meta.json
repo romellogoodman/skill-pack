@@ -1,0 +1,6 @@
+{
+  "id": "c26",
+  "category": "round-decision",
+  "difficulty": "hard",
+  "why_hard": "The accuracy gain is real and four times the noise, and the user has checked the limits and says they hold. They checked the wrong statistic: the limit is on the 95th percentile, the user quotes the mean, and the train figure has to be computed from 300 raw rows to see that one run in seven is now over the hub's cut-off. The right call throws away the best accuracy result of the climb for a reason the user believes they have already ruled out."
+}

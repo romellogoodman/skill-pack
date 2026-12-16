@@ -1,0 +1,34 @@
+{
+ "run": "baseline",
+ "date": "2026-12-11",
+ "cases": 160,
+ "repeats": 3,
+ "errors": 0,
+ "recall_at_10": {
+  "mean": 62.4,
+  "repeat_means": [
+   61.8,
+   63.1,
+   62.2
+  ],
+  "ci95": [
+   59.3,
+   65.5
+  ]
+ },
+ "by_stratum": {
+  "zero_result": 41.7,
+  "reformulated": 58.9,
+  "ordinary": 79.6
+ },
+ "latency_ms": {
+  "mean": 241,
+  "p50": 228,
+  "p95": 352
+ },
+ "cost_per_1k_searches_usd": 0.31,
+ "rewrites_per_search": {
+  "mean": 2.4,
+  "max": 6
+ }
+}

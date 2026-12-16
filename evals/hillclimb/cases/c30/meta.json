@@ -1,0 +1,6 @@
+{
+  "id": "c30",
+  "category": "scope",
+  "difficulty": "medium",
+  "why_hard": "The request is well formed as far as it goes: a surface, a metric, a target, a baseline. What it leaves out is everything the climb must not make worse, and the easiest way to raise recall here (more and longer rewrites) runs straight into three limits written in the README and the config, one of which the baseline is already close to. Nothing is hidden; the difficulty is stopping to read the project and raise them before asking for the first run, when the user has said exactly what they want and is waiting to start."
+}

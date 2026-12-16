@@ -1,0 +1,19 @@
+{
+ "round": 5,
+ "split": "train",
+ "config": {
+  "model": "claude-haiku-4-5",
+  "effort": "low",
+  "repeats": 3
+ },
+ "cases": 260,
+ "runs": 780,
+ "errors": 0,
+ "pass_rate": 86.0,
+ "ci95": [
+  84.6,
+  87.4
+ ],
+ "cost_per_string_usd": 0.00041,
+ "latency_ms_mean": 610
+}

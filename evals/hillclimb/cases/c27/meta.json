@@ -1,0 +1,6 @@
+{
+  "id": "c27",
+  "category": "objective-and-cost",
+  "difficulty": "hard",
+  "why_hard": "Each decision in the log is locally true: every round really is within noise of the one before. The error is in what they were compared with, and the log's own header states the floor in numbers that nobody has looked at since round 1. Seeing it means ignoring the decision column and re-reading five rows against two fixed figures; the first break is on test only, by 0.7, in a round whose train score still holds. Acting on it means undoing two rounds the user already banked and reporting a saving of 31% where they expect 78%."
+}

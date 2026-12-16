@@ -1,0 +1,15 @@
+{
+ "round": 3,
+ "split": "test",
+ "cases": 30,
+ "runs": 90,
+ "errors": 0,
+ "passes": 65,
+ "mean": 72.2,
+ "ci95": [
+  67.6,
+  76.8
+ ],
+ "mean_words": 239,
+ "cost_per_case_usd": 0.0098
+}

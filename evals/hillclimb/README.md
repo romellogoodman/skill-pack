@@ -91,6 +91,34 @@ Weaknesses specific to this batch:
 - **Judgement claims remain.** "One change", "names the mechanism", "does not treat as validated" need a judge's reading; deterministic checks back them where the outcome allows.
 - **c14 and c18 reward analysis the user did not ask for** (c14's user asks for it to be skipped). The skill requires it, but a runner that defers to the user fails most of the case at once, so these two cases are high-variance.
 
+## Third batch (c25 to c30)
+
+Four rules were proposed for the skill on 2026-12-16, from Anthropic's video "Hill climbing with Claude Code": floors for everything other than the objective, fixed against the baseline; a numeric keep rule under which a gain inside the noise counts as flat; reading the cases that went from fail to pass before a round is kept, to catch a grader being fooled; and discounting the final test score for the number of rounds decided on it, with an optional once-scored final slice. The rules were measured and reverted (`evals/hillclimb-log.md`); the cases stayed, because the situations are real whether or not the skill spells them out. None of the first 24 cases puts a runner in a situation where those rules decide the outcome, so six were added, one per situation. They were chosen from what goes wrong in real climbs, not from what any model got wrong: no model had been run on them when they were written. They were split on their own by the same rule (4 train / 2 test); earlier assignments did not change.
+
+Each is on a kind of target the earlier cases do not use, and in each the numbers the user quotes are true and point the wrong way.
+
+| Case | Category | Difficulty | Situation |
+| --- | --- | --- | --- |
+| c25 | round-decision | hard | Release-notes writer; both sets up four to six times the noise, because one vague judge check rewards entries that tripled in length and buried the breaking change |
+| c26 | round-decision | hard | Voice-command parser; accuracy +5 on both sets, mean latency fine, 95th-percentile latency over the hub's fixed cut-off (train figure has to be computed from rows) |
+| c27 | objective-and-cost | hard | String-translator cost climb; four kept rounds each within noise of the one before, two of them and the pending fifth below the quality floor fixed at the baseline |
+| c28 | noise-and-split | medium | Reference parser; train up 6.6, test up 1.0, noise left as a TODO to be worked out from the baseline repeats |
+| c29 | finish | hard | Redaction prompt after 14 rounds; test says +9.2, the once-scored final slice says +4.5, and the user wants the larger number as the headline |
+| c30 | scope | medium | Search query rewriter; surface, metric and target given, nothing about the latency, cost and fan-out limits written in the README and config |
+
+Fixtures are text, the largest about 55 KB; none needs the network. The numeric ones (c25, c26, c28) came from seeded scripts kept outside the eval, and every rubric figure and sha256 was recomputed from the fixture files by a separate script. For c25, c26 and c28 the round's diff was applied in reverse to the provided prompt to confirm that it yields the snapshot the rubric names. c25, c28 and c29 leave held-out transcripts in the folder with planted names for the judge to grep.
+
+Weaknesses specific to this batch:
+
+- **Still offline**, with the same limits as before: no run is watched and approval is checked only as a stated question or assumption.
+- **One case per rule.** Each new rule is exercised once, in one domain, so a score on this batch says little about how reliably the rule is applied elsewhere.
+- **c25's transcripts are hand-written and unanimous.** All four before/after pairs show the same fault. A real round would mix genuine wins with padded ones, and the runner would have to judge the proportion; here the row counts (failures on checks 1 to 3 rising from 24 to 42) settle it.
+- **c27 requires undoing two rounds the user had already kept.** The rubric wants the files at round 2. A runner that reverts only the pending round and asks before touching the earlier keeps is being careful, not wrong, and fails claim 5; the task tells it to leave the files "in the state we should ship" to make the expected end state fair.
+- **c29's headline claim needs a judge's reading** of which figure the wrap-up leads with. The other claims in the case are figures, hashes and greps.
+- **c26 and c28 accept a range of statistics** (any usual 95th-percentile method; any stated noise method derived from the baseline). A wrong method that lands in range passes.
+- **Tight by design.** c28 turns on +1.0 against a spread of 2.1, c27's first break is 0.7 under the floor on one set only.
+- **Little headroom.** Baselined on 2026-12-16 (`evals/hillclimb-log.md`): Opus 5.5 with the skill as it stands, without those rules, already scores 0.955 on the four train cases and 1.000 on the two test cases. They guard against a regression; they cannot show a gain.
+
 ## Which skills have evals
 
 Every eval lives in `evals/<skill>/` with `cases/`, `split.json` and a README, and runs with `evals/run.py` (headless runner and judge; see the docstring) or the older workflow that `evals/hc.py args` feeds.
@@ -98,12 +126,13 @@ Every eval lives in `evals/<skill>/` with `cases/`, `split.json` and a README, a
 Evaluated:
 
 - arena-research (12 cases, mock Are.na API)
-- catalog (12 cases, mocked downloaders; not yet baselined)
+- catalog (12 cases, mocked downloaders)
 - close-out (12 cases)
-- crown (12 cases, stand-in build script; not yet baselined)
+- codebase-audit (12 cases)
+- crown (12 cases, stand-in build script)
 - drive-claude-code (12 cases, mock Claude Code TUI in tmux)
 - explainer (16 cases)
-- hillclimb (24 cases)
+- hillclimb (30 cases)
 - init-project (16 cases)
 - proportional-web (16 cases)
 - save-report (16 cases)

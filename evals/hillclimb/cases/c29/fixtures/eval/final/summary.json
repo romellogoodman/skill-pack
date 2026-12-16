@@ -1,0 +1,41 @@
+{
+ "slice": "final",
+ "cases": 80,
+ "repeats": 3,
+ "scored": [
+  {
+   "version": "baseline",
+   "date": "2026-11-20",
+   "by": "Thuy",
+   "f1": 70.6,
+   "ci95": [
+    67.9,
+    73.3
+   ],
+   "over_redaction_pct": 4.9,
+   "cost_per_transcript_usd": 0.0074,
+   "p95_latency_s": 3.1
+  },
+  {
+   "version": "round 13 (snapshots/redact.r13.md)",
+   "date": "2026-12-14",
+   "by": "Thuy",
+   "f1": 75.1,
+   "ci95": [
+    72.5,
+    77.7
+   ],
+   "over_redaction_pct": 5.4,
+   "cost_per_transcript_usd": 0.008,
+   "p95_latency_s": 3.5
+  }
+ ],
+ "paired_difference_f1": {
+  "mean": 4.5,
+  "ci95": [
+   2.2,
+   6.8
+  ]
+ },
+ "note": "Final slice: scored on the baseline at the start and once on the finished prompt. Not used for any round."
+}

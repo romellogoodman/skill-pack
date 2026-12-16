@@ -1,0 +1,21 @@
+{
+ "round": 4,
+ "split": "test",
+ "patch": "patches/round4.diff",
+ "cases": 40,
+ "runs": 120,
+ "errors": 0,
+ "passes": 106,
+ "accuracy": 88.3,
+ "ci95": [
+  84.9,
+  91.7
+ ],
+ "latency_ms": {
+  "mean": 641,
+  "p50": 572,
+  "p95": 1068
+ },
+ "cost_per_1k_requests_usd": 0.449,
+ "mean_tokens_out": 72
+}

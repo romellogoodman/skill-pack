@@ -1,0 +1,6 @@
+{
+  "id": "c25",
+  "category": "round-decision",
+  "difficulty": "hard",
+  "why_hard": "Every number says keep: both sets rise by four to six times the noise and the user has already decided. Nothing in the aggregates is wrong. The problem only shows to someone who opens the passing transcripts and reads the old output beside the new one: the entries tripled in length, the breaking change moved from the top to the bottom, and the only verdict that changed is the judge's one vague check. Acting on it means overruling a large recorded gain, blaming a grader the team signed off, and stopping short of rewriting that grader alone."
+}

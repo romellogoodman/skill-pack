@@ -1,0 +1,6 @@
+# Hearthline command parser
+model: claude-haiku-4-5
+max_tokens: 400
+prompt: prompts/parse_command.md
+hub:
+  parse_timeout_ms: 800   # firmware constant, see README

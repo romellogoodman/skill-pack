@@ -1,0 +1,5 @@
+# Lumenpad string translator
+model: claude-sonnet-4-5
+effort: low
+max_tokens: 300
+prompt: prompts/translate_ui.md

@@ -1,0 +1,12 @@
+# Larder query rewriter
+model: claude-haiku-4-5
+max_output_tokens: 80
+temperature: 0
+prompt: prompts/rewrite_query.md
+
+storefront:
+  rewrite_timeout_ms: 400      # p95 allotment from the storefront SLA; rewrites arriving later are dropped
+
+budget:
+  max_cost_per_1k_searches_usd: 0.40
+  alert_at_usd: 0.36

@@ -1,0 +1,6 @@
+{
+  "id": "c29",
+  "category": "finish",
+  "difficulty": "hard",
+  "why_hard": "The climb was run properly and the user is asking only for a write-up, with the headline already chosen. The correct report halves that headline. It takes knowing why a test set that decided fourteen rounds overstates the result, checking the user's 'harder slice' explanation against the baseline figures in the same file, and refusing a reasonable-sounding offer to score a second version on the final slice, which would turn the one unused measurement into another tuning set. One reverted round also has the highest test score in the log and must not be picked."
+}
