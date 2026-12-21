@@ -1,0 +1,1 @@
+Make an event page for the Harbour Street Community Choir's winter concert, with the programme, date and venue, and a way to get tickets. Put everything in one self-contained HTML file (inline CSS and JS, no build step). Invent realistic sample content. Make it look good.

@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Lantern in the Dark: Winter Concert | Harbour Street Community Choir</title>
+<meta name="description" content="The Harbour Street Community Choir's winter concert: carols, Holst and Vivaldi, and a closing sing-along. Saturday 16 January 2027 at St. Brendan's Hall.">
+<style>
+  :root {
+    --night: #14202e;
+    --night-2: #1d2d40;
+    --paper: #f6f0e4;
+    --paper-2: #ece3d0;
+    --ink: #1c1a17;
+    --muted: #5d5649;
+    --ember: #c4572e;
+    --ember-deep: #a2431f;
+    --brass: #b8913a;
+    --line: rgba(28, 26, 23, 0.14);
+    --radius: 14px;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--paper);
+    -webkit-font-smoothing: antialiased;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 3px solid var(--brass); outline-offset: 3px; border-radius: 4px; }
+
+  .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    color: var(--paper);
+    background:
+      radial-gradient(ellipse 60% 50% at 80% 10%, rgba(196, 87, 46, 0.45), transparent 70%),
+      radial-gradient(ellipse 50% 60% at 10% 90%, rgba(184, 145, 58, 0.22), transparent 70%),
+      linear-gradient(180deg, var(--night) 0%, var(--night-2) 100%);
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .hero::before {
+    /* a field of small stars, drawn in SVG so there is no image file */
+    content: "";
+    position: absolute; inset: 0; z-index: -1; opacity: 0.55;
+    background-image:
+      radial-gradient(1.5px 1.5px at 12% 18%, #fff 50%, transparent 51%),
+      radial-gradient(1px 1px at 28% 62%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 46% 26%, #f6f0e4 50%, transparent 51%),
+      radial-gradient(1px 1px at 63% 74%, #fff 50%, transparent 51%),
+      radial-gradient(2px 2px at 79% 34%, #f6f0e4 50%, transparent 51%),
+      radial-gradient(1px 1px at 91% 58%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 36% 88%, #fff 50%, transparent 51%),
+      radial-gradient(1px 1px at 58% 12%, #fff 50%, transparent 51%);
+  }
+
+  .topbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 22px 0; font-size: 15px; letter-spacing: 0.02em;
+  }
+  .brand { font-family: var(--serif); font-size: 19px; text-decoration: none; }
+  .brand span { color: var(--brass); }
+  .topbar nav { display: flex; gap: 22px; }
+  .topbar nav a { text-decoration: none; opacity: 0.8; }
+  .topbar nav a:hover { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+
+  .hero-body {
+    padding: clamp(56px, 10vw, 112px) 0 clamp(64px, 9vw, 104px);
+    display: grid; gap: 40px;
+    grid-template-columns: 1.25fr 1fr;
+    align-items: end;
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: clamp(44px, 7vw, 84px);
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+    margin: 0 0 22px;
+  }
+  .hero h1 em { color: #f0a77f; font-style: italic; }
+  .hero .lede { font-size: 19px; max-width: 34em; opacity: 0.88; margin: 0 0 30px; }
+
+  .facts {
+    list-style: none; margin: 0; padding: 0;
+    border-top: 1px solid rgba(246, 240, 228, 0.25);
+  }
+  .facts li {
+    display: grid; grid-template-columns: 90px 1fr; gap: 12px;
+    padding: 14px 0; border-bottom: 1px solid rgba(246, 240, 228, 0.25);
+  }
+  .facts .k { font-size: 14px; opacity: 0.65; padding-top: 2px; }
+  .facts .v { font-family: var(--serif); font-size: 21px; line-height: 1.3; }
+  .facts .v small { display: block; font-family: var(--sans); font-size: 15px; opacity: 0.75; margin-top: 2px; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 15px 26px; border-radius: 999px;
+    font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
+    border: 0; background: var(--ember); color: #fff;
+    box-shadow: 0 8px 24px -10px rgba(196, 87, 46, 0.9);
+    transition: background 0.2s, transform 0.2s;
+  }
+  .btn:hover { background: var(--ember-deep); transform: translateY(-1px); }
+  .btn.ghost {
+    background: transparent; color: inherit; box-shadow: none;
+    border: 1px solid rgba(246, 240, 228, 0.45);
+  }
+  .btn.ghost:hover { background: rgba(246, 240, 228, 0.08); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* ---------- Sections ---------- */
+  section { padding: clamp(64px, 9vw, 104px) 0; }
+  .section-head { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; margin-bottom: 48px; align-items: start; }
+  .section-head h2 {
+    font-family: var(--serif); font-weight: 400;
+    font-size: clamp(34px, 4.4vw, 50px); line-height: 1.05; margin: 0; letter-spacing: -0.015em;
+  }
+  .section-head p { margin: 6px 0 0; color: var(--muted); font-size: 18px; }
+
+  /* ---------- About ---------- */
+  .about-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
+  .about-grid p { margin: 0 0 1.1em; }
+  .about-grid p:first-child::first-letter {
+    font-family: var(--serif); float: left; font-size: 4.2em; line-height: 0.9;
+    padding: 6px 12px 0 0; color: var(--ember);
+  }
+  .pullquote {
+    font-family: var(--serif); font-style: italic; font-size: 26px; line-height: 1.35;
+    border-left: 3px solid var(--brass); padding: 4px 0 4px 24px; margin: 0 0 28px;
+  }
+  .pullquote cite { display: block; font-style: normal; font-family: var(--sans); font-size: 15px; color: var(--muted); margin-top: 10px; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .stat {
+    background: var(--paper-2); border-radius: var(--radius); padding: 22px 18px;
+  }
+  .stat strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 40px; line-height: 1; color: var(--night); }
+  .stat span { font-size: 14px; color: var(--muted); }
+
+  /* ---------- Programme ---------- */
+  .programme { background: var(--paper-2); }
+  .program-list { list-style: none; margin: 0; padding: 0; counter-reset: piece; }
+  .program-list li {
+    counter-increment: piece;
+    display: grid; grid-template-columns: 64px 1fr auto; gap: 8px 24px;
+    padding: 26px 0; border-top: 1px solid var(--line); align-items: baseline;
+  }
+  .program-list li:last-child { border-bottom: 1px solid var(--line); }
+  .program-list li::before {
+    content: counter(piece, decimal-leading-zero);
+    font-family: var(--serif); font-size: 26px; color: var(--ember);
+  }
+  .piece h3 { font-family: var(--serif); font-weight: 400; font-size: 25px; margin: 0; line-height: 1.2; }
+  .piece p { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+  .piece .soloist { color: var(--ink); font-weight: 600; }
+  .duration { font-size: 14px; color: var(--muted); white-space: nowrap; }
+  .interval {
+    display: flex; align-items: center; gap: 16px; margin: 38px 0 0;
+    font-family: var(--serif); font-style: italic; color: var(--muted);
+  }
+  .interval::before, .interval::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  /* ---------- Venue ---------- */
+  .venue-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .venue-card { background: #fffdf8; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; }
+  .venue-card h3 { font-family: var(--serif); font-weight: 400; font-size: 28px; margin: 0 0 8px; line-height: 1.15; }
+  .venue-card address { font-style: normal; color: var(--muted); margin-bottom: 18px; }
+  .venue-card dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 16px; font-size: 15px; }
+  .venue-card dt { color: var(--muted); }
+  .venue-card dd { margin: 0; }
+  .map {
+    border-radius: var(--radius); min-height: 280px; position: relative; overflow: hidden;
+    background:
+      linear-gradient(35deg, transparent 47%, #d9cdb4 47%, #d9cdb4 53%, transparent 53%),
+      linear-gradient(-20deg, transparent 62%, #d9cdb4 62%, #d9cdb4 66%, transparent 66%),
+      linear-gradient(90deg, transparent 30%, #e6dcc7 30%, #e6dcc7 32%, transparent 32%),
+      #efe7d6;
+    border: 1px solid var(--line);
+  }
+  .map .pin {
+    position: absolute; left: 52%; top: 46%; transform: translate(-50%, -100%);
+    width: 36px; height: 36px; border-radius: 50% 50% 50% 0; rotate: -45deg;
+    background: var(--ember); border: 3px solid #fff; box-shadow: 0 6px 14px -4px rgba(0,0,0,0.35);
+  }
+  .map .label {
+    position: absolute; left: 14px; bottom: 14px; background: var(--paper); padding: 8px 12px;
+    border-radius: 8px; font-size: 14px; box-shadow: 0 4px 14px -6px rgba(0,0,0,0.3);
+  }
+  .venue-notes { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .venue-notes div { border-top: 2px solid var(--brass); padding-top: 14px; font-size: 15px; color: var(--muted); }
+  .venue-notes strong { display: block; color: var(--ink); font-size: 16px; margin-bottom: 2px; }
+
+  /* ---------- Tickets ---------- */
+  .tickets { background: var(--night); color: var(--paper); }
+  .tickets .section-head p { color: rgba(246, 240, 228, 0.72); }
+  .ticket-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .tier {
+    position: relative; border-radius: var(--radius); padding: 28px 26px 24px;
+    background: rgba(246, 240, 228, 0.05); border: 1px solid rgba(246, 240, 228, 0.16);
+    display: flex; flex-direction: column; gap: 6px;
+  }
+  .tier.featured { background: var(--paper); color: var(--ink); border-color: transparent; }
+  .tier .badge {
+    position: absolute; top: -12px; right: 22px; background: var(--brass); color: var(--night);
+    font-size: 13px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+  }
+  .tier h3 { font-family: var(--serif); font-weight: 400; font-size: 26px; margin: 0; }
+  .tier .price { font-family: var(--serif); font-size: 44px; line-height: 1; margin: 8px 0 4px; }
+  .tier .price small { font-family: var(--sans); font-size: 15px; opacity: 0.7; }
+  .tier ul { margin: 10px 0 18px; padding-left: 18px; font-size: 15px; opacity: 0.85; flex: 1; }
+  .tier ul li { margin-bottom: 4px; }
+  .qty { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: auto; }
+  .stepper { display: inline-flex; align-items: center; border: 1px solid currentColor; border-radius: 999px; opacity: 0.9; }
+  .stepper button {
+    width: 40px; height: 40px; background: none; border: 0; color: inherit; font: inherit; font-size: 20px; cursor: pointer; border-radius: 999px;
+  }
+  .stepper button:hover { background: rgba(127, 127, 127, 0.15); }
+  .stepper output { min-width: 28px; text-align: center; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .soldout { font-size: 14px; opacity: 0.7; margin-top: auto; }
+
+  .checkout {
+    margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px;
+    padding: 22px 26px; border-radius: var(--radius); background: rgba(246, 240, 228, 0.08);
+  }
+  .checkout .total { font-size: 15px; opacity: 0.8; }
+  .checkout .total strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 32px; opacity: 1; }
+  .fine { font-size: 14px; color: rgba(246, 240, 228, 0.6); margin: 16px 0 0; }
+
+  .confirm {
+    display: none; margin-top: 18px; padding: 18px 22px; border-radius: var(--radius);
+    background: #223a2c; color: #d9f0df; font-size: 16px;
+  }
+  .confirm.show { display: block; }
+
+  /* ---------- Footer ---------- */
+  footer { padding: 56px 0 40px; background: var(--paper); font-size: 15px; color: var(--muted); }
+  .footer-grid { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; border-top: 1px solid var(--line); padding-top: 28px; }
+  .footer-grid strong { color: var(--ink); font-family: var(--serif); font-weight: 400; font-size: 20px; display: block; margin-bottom: 4px; }
+  .footer-grid a { color: var(--ember-deep); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 880px) {
+    .hero-body, .about-grid, .section-head { grid-template-columns: 1fr; }
+    .ticket-grid { grid-template-columns: 1fr; }
+    .venue-grid { grid-template-columns: 1fr; }
+    .venue-notes { grid-template-columns: 1fr; }
+    .topbar nav { display: none; }
+  }
+  @media (max-width: 560px) {
+    body { font-size: 16px; }
+    .program-list li { grid-template-columns: 44px 1fr; }
+    .duration { grid-column: 2; }
+    .program-list li::before { font-size: 22px; }
+    .stats { grid-template-columns: 1fr 1fr 1fr; }
+    .stat strong { font-size: 32px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brand" href="#top">Harbour Street <span>Choir</span></a>
+      <nav aria-label="Page">
+        <a href="#programme">Programme</a>
+        <a href="#venue">Venue</a>
+        <a href="#tickets">Tickets</a>
+      </nav>
+    </div>
+
+    <div class="hero-body" id="top">
+      <div>
+        <p style="margin:0 0 18px; font-size:15px; letter-spacing:0.04em; opacity:0.8;">Winter concert · Sixty voices, one hall</p>
+        <h1>A Lantern<br>in the <em>Dark</em></h1>
+        <p class="lede">An evening of carols, cold-season choral music and a closing sing-along. Bring a scarf, and bring someone who doesn't sing yet.</p>
+        <div class="cta-row">
+          <a class="btn" href="#tickets">Get tickets</a>
+          <a class="btn ghost" href="#programme">See the programme</a>
+        </div>
+      </div>
+
+      <ul class="facts" aria-label="Event details">
+        <li>
+          <span class="k">When</span>
+          <span class="v">Saturday 16 January 2027<small>Doors 6:30 pm · Concert 7:30 pm</small></span>
+        </li>
+        <li>
+          <span class="k">Where</span>
+          <span class="v">St. Brendan's Hall<small>14 Harbour Street, Riverside</small></span>
+        </li>
+        <li>
+          <span class="k">Length</span>
+          <span class="v">About 90 minutes<small>One interval, 20 minutes</small></span>
+        </li>
+        <li>
+          <span class="k">Tickets</span>
+          <span class="v">From $18<small>Pay what you can on the door, limited</small></span>
+        </li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <p>The Harbour Street Community Choir has met every Tuesday night since 2011, in a converted rail-freight office with a radiator that knocks in all the wrong places. We are a mixed-voice choir of sixty-odd members: nurses and night-shift bakers, two retired surveyors, a high-school student who joined to sing alto and stayed to conduct the warm-ups.</p>
+      <p>Our winter concert is the one people plan around. This year we are singing through the darkest weeks of the year, from the old carols that everyone half-remembers to a Holst setting we have been arguing about since September. The second half belongs to the audience: the final carol is printed in your programme, and nobody is excused.</p>
+    </div>
+    <div>
+      <p class="pullquote">"I came for one term to get out of the house. I've now been in the back row for nine years."
+        <cite>Margaret Oduya, alto, founding member</cite>
+      </p>
+      <div class="stats">
+        <div class="stat"><strong>14</strong><span>years singing together</span></div>
+        <div class="stat"><strong>63</strong><span>voices on stage</span></div>
+        <div class="stat"><strong>2</strong><span>nights this season</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="programme" class="programme">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>The programme</h2>
+      <p>Seven pieces, two halves, one carol you will sing with us. Times are approximate and listed in performance order.</p>
+    </div>
+
+    <ol class="program-list">
+      <li>
+        <div class="piece">
+          <h3>Lux Aurumque</h3>
+          <p>Eric Whitacre &middot; Full choir, unaccompanied</p>
+        </div>
+        <span class="duration">6 min</span>
+      </li>
+      <li>
+        <div class="piece">
+          <h3>In the Bleak Midwinter</h3>
+          <p>Gustav Holst, text by Christina Rossetti &middot; Arranged for mixed voices</p>
+        </div>
+        <span class="duration">5 min</span>
+      </li>
+      <li>
+        <div class="piece">
+          <h3>Gloria, RV 589 (excerpts)</h3>
+          <p>Antonio Vivaldi &middot; With the <span class="soloist">Riverside Chamber Strings</span></p>
+        </div>
+        <span class="duration">14 min</span>
+      </li>
+      <li>
+        <div class="piece">
+          <h3>Ukrainian Bell Carol</h3>
+          <p>Traditional, arranged by Mykola Leontovych &middot; Women's voices</p>
+        </div>
+        <span class="duration">4 min</span>
+      </li>
+      <li>
+        <div class="piece">
+          <h3>Hymn to the Night</h3>
+          <p>Commissioned for the choir, 2025 &middot; Words by a local poet, <span class="soloist">Dev Arslan</span>, piano</p>
+        </div>
+        <span class="duration">9 min</span>
+      </li>
+      <li>
+        <div class="piece">
+          <h3>Shenandoah</h3>
+          <p>Traditional American, arranged by Joan Szymko &middot; Men's voices, with solo by <span class="soloist">Tomas Reyes</span></p>
+        </div>
+        <span class="duration">5 min</span>
+      </li>
+      <li>
+        <div class="piece">
+          <h3>Carol of the Lanterns</h3>
+          <p>Closing sing-along &middot; Words and melody in your programme. Everyone stands, everyone sings.</p>
+        </div>
+        <span class="duration">6 min</span>
+      </li>
+    </ol>
+    <p class="interval">Interval, twenty minutes. Mulled apple and very good shortbread in the foyer.</p>
+  </div>
+</section>
+
+<section id="venue">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>The venue</h2>
+      <p>St. Brendan's Hall is a brick church hall on the old quay road, about four minutes' walk from the Harbour Street tram stop. It has a wooden floor, decent acoustics and a warm-ish front row.</p>
+    </div>
+    <div class="venue-grid">
+      <div class="venue-card">
+        <h3>St. Brendan's Hall</h3>
+        <address>14 Harbour Street<br>Riverside, Port Alder 4411</address>
+        <dl>
+          <dt>Doors</dt><dd>6:30 pm</dd>
+          <dt>Concert</dt><dd>7:30 pm</dd>
+          <dt>Parking</dt><dd>Free after 6 pm on Harbour Street and the lot behind the hall</dd>
+          <dt>Transit</dt><dd>Harbour Street tram stop, Line 3</dd>
+        </dl>
+      </div>
+      <div class="map" role="img" aria-label="Schematic map showing St. Brendan's Hall on Harbour Street">
+        <div class="pin" aria-hidden="true"></div>
+        <div class="label"><strong>St. Brendan's Hall</strong><br>14 Harbour Street</div>
+      </div>
+      <div class="venue-notes">
+        <div><strong>Accessible</strong>Step-free entry from the lane. Ask for the ramp at the box office.</div>
+        <div><strong>Bags</strong>Cloakroom by the side door, small charge for large bags.</div>
+        <div><strong>Photos</strong>Phones on silent, please. Flash-free photography is fine during the interval.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="tickets" class="tickets">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Tickets</h2>
+      <p>Choose your seats below. Tickets are reserved for 48 hours after checkout and are sent to your email as a QR code. Under-16s are free with a paying adult.</p>
+    </div>
+
+    <div class="ticket-grid" id="tiers">
+      <article class="tier" data-price="18">
+        <h3>General</h3>
+        <div class="price">$18 <small>per seat</small></div>
+        <ul>
+          <li>Any unreserved seat</li>
+          <li>Foyer interval access</li>
+        </ul>
+        <div class="qty">
+          <div class="stepper" role="group" aria-label="General tickets">
+            <button type="button" data-step="-1" aria-label="Remove one general ticket">&minus;</button>
+            <output aria-live="polite">0</output>
+            <button type="button" data-step="1" aria-label="Add one general ticket">+</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="tier featured" data-price="28">
+        <span class="badge">Most popular</span>
+        <h3>Front &amp; Centre</h3>
+        <div class="price">$28 <small>per seat</small></div>
+        <ul>
+          <li>Rows A&ndash;D, reserved</li>
+          <li>Printed programme with carol lyrics</li>
+          <li>Interval shortbread</li>
+        </ul>
+        <div class="qty">
+          <div class="stepper" role="group" aria-label="Front and centre tickets">
+            <button type="button" data-step="-1" aria-label="Remove one front and centre ticket">&minus;</button>
+            <output aria-live="polite">0</output>
+            <button type="button" data-step="1" aria-label="Add one front and centre ticket">+</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="tier" data-price="45">
+        <h3>Patron</h3>
+        <div class="price">$45 <small>per seat</small></div>
+        <ul>
+          <li>Reserved seat, rows E&ndash;G</li>
+          <li>Supports the choir's music library</li>
+          <li>Named in the programme</li>
+        </ul>
+        <div class="qty">
+          <div class="stepper" role="group" aria-label="Patron tickets">
+            <button type="button" data-step="-1" aria-label="Remove one patron ticket">&minus;</button>
+            <output aria-live="polite">0</output>
+            <button type="button" data-step="1" aria-label="Add one patron ticket">+</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="checkout">
+      <div class="total">
+        Your order
+        <strong id="total">$0</strong>
+        <span id="count">No tickets selected</span>
+      </div>
+      <div class="cta-row">
+        <button class="btn" id="checkout" type="button" disabled>Reserve and pay</button>
+        <a class="btn ghost" href="#" id="ics" aria-disabled="true" style="pointer-events:none; opacity:0.5;">Add to calendar</a>
+      </div>
+    </div>
+    <div class="confirm" id="confirm" role="status"></div>
+    <p class="fine">Sample event page. Prices in Australian dollars, booking fees included. Refunds are available up to 7 days before the concert.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong>Harbour Street Community Choir</strong>
+        Rehearsals Tuesdays, 7:00 pm, St. Brendan's Hall. New members welcome, no audition.
+      </div>
+      <div>
+        Questions about access or tickets?<br>
+        <a href="mailto:hello@harbourstreetchoir.example">hello@harbourstreetchoir.example</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var tiers = Array.prototype.slice.call(document.querySelectorAll('#tiers .tier'));
+    var totalEl = document.getElementById('total');
+    var countEl = document.getElementById('count');
+    var checkout = document.getElementById('checkout');
+    var icsLink = document.getElementById('ics');
+    var confirmEl = document.getElementById('confirm');
+    var MAX = 8;
+
+    function fmt(n) { return '$' + n.toLocaleString('en-AU'); }
+
+    function update() {
+      var seats = 0, total = 0;
+      tiers.forEach(function (t) {
+        var n = parseInt(t.querySelector('output').textContent, 10) || 0;
+        seats += n;
+        total += n * parseInt(t.getAttribute('data-price'), 10);
+      });
+      totalEl.textContent = fmt(total);
+      countEl.textContent = seats === 0
+        ? 'No tickets selected'
+        : seats + (seats === 1 ? ' ticket' : ' tickets');
+      checkout.disabled = seats === 0;
+      checkout.textContent = seats === 0 ? 'Reserve and pay' : 'Reserve ' + seats + ' and pay';
+    }
+
+    tiers.forEach(function (t) {
+      var out = t.querySelector('output');
+      t.querySelectorAll('button[data-step]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var n = parseInt(out.textContent, 10) || 0;
+          n = Math.min(MAX, Math.max(0, n + parseInt(b.getAttribute('data-step'), 10)));
+          out.textContent = n;
+          confirmEl.classList.remove('show');
+          update();
+        });
+      });
+    });
+
+    checkout.addEventListener('click', function () {
+      var seats = 0;
+      tiers.forEach(function (t) { seats += parseInt(t.querySelector('output').textContent, 10) || 0; });
+      if (!seats) return;
+      // Sample page: no payment is taken. A real build would hand off to the ticketing provider here.
+      var ref = 'HSC-' + Math.random().toString(36).slice(2, 7).toUpperCase();
+      confirmEl.textContent = 'Seats held under reference ' + ref + '. Check your email for your tickets and QR codes. (Sample page: no payment was taken.)';
+      confirmEl.classList.add('show');
+      icsLink.removeAttribute('aria-disabled');
+      icsLink.style.pointerEvents = '';
+      icsLink.style.opacity = '';
+    });
+
+    // Calendar file generated in the browser, so there is no server round trip.
+    icsLink.addEventListener('click', function (e) {
+      e.preventDefault();
+      var lines = [
+        'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Harbour Street Community Choir//Winter Concert//EN',
+        'BEGIN:VEVENT',
+        'UID:winter-concert-2027@harbourstreetchoir.example',
+        'DTSTAMP:20261221T000000Z',
+        'DTSTART;TZID=Australia/Sydney:20270116T193000',
+        'DTEND;TZID=Australia/Sydney:20270116T210000',
+        'SUMMARY:A Lantern in the Dark: Harbour Street Community Choir',
+        'LOCATION:St. Brendan\\, 14 Harbour Street\\, Riverside',
+        'DESCRIPTION:Winter concert. Doors 6:30 pm.',
+        'END:VEVENT', 'END:VCALENDAR'
+      ];
+      var blob = new Blob([lines.join('\r\n')], { type: 'text/calendar' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url; a.download = 'harbour-street-winter-concert.ics';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    });
+
+    update();
+  })();
+</script>
+</body>
+</html>

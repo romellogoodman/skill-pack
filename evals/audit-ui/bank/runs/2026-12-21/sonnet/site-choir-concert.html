@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winter Concert 2026 · Harbour Street Community Choir</title>
+<style>
+  :root {
+    --ink: #1c2530;
+    --paper: #f6f1e7;
+    --cream: #fbf8f1;
+    --navy: #14304a;
+    --berry: #9c2f3f;
+    --gold: #c8962e;
+    --muted: #5d6773;
+    --line: #ddd5c4;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+    font-size: 18px;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+  header.top {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 18px 0; font-family: system-ui, sans-serif; font-size: 15px;
+  }
+  header.top strong { font-family: Georgia, serif; font-size: 17px; }
+  header.top nav a { margin-left: 22px; text-decoration: none; }
+  header.top nav a:hover { text-decoration: underline; }
+
+  .hero {
+    background: var(--navy);
+    color: var(--cream);
+    padding: 0 0 72px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero header.top { color: var(--cream); }
+  .hero::after {
+    content: ""; position: absolute; right: -120px; bottom: -160px;
+    width: 460px; height: 460px; border-radius: 50%;
+    border: 1px solid rgba(200,150,46,.45);
+    box-shadow: 0 0 0 40px rgba(200,150,46,.07), 0 0 0 90px rgba(200,150,46,.05);
+  }
+  .hero h1 {
+    font-size: clamp(2.6rem, 7vw, 5rem);
+    line-height: 1.02; margin: 56px 0 18px; font-weight: 400; max-width: 11ch;
+  }
+  .hero h1 em { color: var(--gold); }
+  .hero p.lede { max-width: 38rem; font-size: 1.2rem; color: #dbe2ea; margin: 0 0 32px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 12px 40px; margin-bottom: 36px; font-family: system-ui, sans-serif; }
+  .facts div span { display: block; font-size: 13px; color: #aebccb; }
+  .facts div b { font-size: 1.1rem; font-weight: 600; }
+  .btn {
+    display: inline-block; background: var(--gold); color: #1a1405;
+    font-family: system-ui, sans-serif; font-weight: 600; font-size: 16px;
+    padding: 14px 28px; border-radius: 4px; text-decoration: none; border: 0; cursor: pointer;
+  }
+  .btn:hover { background: #d9a73d; }
+  .btn:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid var(--berry); outline-offset: 2px; }
+
+  section { padding: 72px 0; }
+  h2 { font-size: 2.1rem; font-weight: 400; margin: 0 0 8px; }
+  .sub { color: var(--muted); margin: 0 0 36px; max-width: 40rem; }
+
+  .programme { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+  .programme li {
+    display: grid; grid-template-columns: 1fr auto; gap: 4px 24px;
+    padding: 18px 0; border-bottom: 1px solid var(--line);
+  }
+  .programme .title { font-size: 1.15rem; }
+  .programme .by { grid-column: 1; color: var(--muted); font-size: .95rem; }
+  .programme .len { grid-row: 1; grid-column: 2; font-family: system-ui, sans-serif; font-size: 14px; color: var(--muted); }
+  .programme li.interval { background: var(--cream); text-align: center; display: block; font-style: italic; color: var(--muted); }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+  .venue-card { background: var(--cream); border: 1px solid var(--line); padding: 28px; border-radius: 6px; }
+  .venue-card h3 { margin: 0 0 6px; font-weight: 400; font-size: 1.4rem; }
+  .venue-card p { margin: 0 0 12px; }
+  .small { font-size: 15px; color: var(--muted); }
+
+  .tickets { background: var(--cream); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  form.buy { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 32px; font-family: system-ui, sans-serif; align-items: start; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  .tier {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 14px 16px; border: 1px solid var(--line); background: #fff; border-radius: 6px; margin-bottom: 10px;
+  }
+  .tier b { display: block; font-size: 16px; }
+  .tier small { color: var(--muted); font-size: 14px; }
+  .tier select { font-size: 16px; padding: 8px; border: 1px solid #b9b19e; border-radius: 4px; background: #fff; }
+  label.f { display: block; font-size: 14px; font-weight: 600; margin-bottom: 14px; }
+  label.f input { display: block; width: 100%; margin-top: 6px; padding: 11px 12px; font-size: 16px; border: 1px solid #b9b19e; border-radius: 4px; }
+  .summary { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; padding-top: 12px; border-top: 1px solid var(--line); }
+  .total { font-size: 1.3rem; font-weight: 600; }
+  #msg { grid-column: 1 / -1; padding: 14px 16px; background: #e5efe4; border-left: 4px solid #3d7a45; display: none; }
+  #msg.err { background: #f6e0e0; border-color: var(--berry); }
+
+  details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+  summary { cursor: pointer; font-size: 1.05rem; }
+  details p { margin: 10px 0 0; color: var(--muted); }
+
+  footer { background: var(--navy); color: #c7d1dc; padding: 40px 0; font-family: system-ui, sans-serif; font-size: 15px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+
+  @media (max-width: 760px) {
+    .two, form.buy { grid-template-columns: 1fr; }
+    header.top nav a:not(:last-child) { display: none; }
+    section { padding: 52px 0; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <header class="top">
+      <strong>Harbour Street Community Choir</strong>
+      <nav aria-label="Page">
+        <a href="#programme">Programme</a>
+        <a href="#venue">Venue</a>
+        <a href="#tickets">Tickets</a>
+      </nav>
+    </header>
+    <h1>An evening of <em>winter</em> song</h1>
+    <p class="lede">Sixty voices, a string quartet and a candlelit church. Carols old and new, a few surprises, and mince pies at the interval.</p>
+    <div class="facts">
+      <div><span>Date</span><b>Saturday 13 December 2026</b></div>
+      <div><span>Doors / Start</span><b>6:45 pm / 7:30 pm</b></div>
+      <div><span>Venue</span><b>St Aidan's Church, Quay Road</b></div>
+    </div>
+    <a class="btn" href="#tickets">Get tickets</a>
+  </div>
+</div>
+
+<section id="programme">
+  <div class="wrap">
+    <h2>The programme</h2>
+    <p class="sub">About ninety minutes including the interval. Conducted by Marguerite Okafor, with Tom Aldridge at the piano and the Calder String Quartet.</p>
+    <ol class="programme">
+      <li><span class="title">Matona, lovely maiden</span><span class="len">3 min</span><span class="by">Orlando di Lasso, arr. Hugh Tapper</span></li>
+      <li><span class="title">O Magnum Mysterium</span><span class="len">5 min</span><span class="by">Morten Lauridsen</span></li>
+      <li><span class="title">In the Bleak Midwinter</span><span class="len">4 min</span><span class="by">Gustav Holst, with string quartet</span></li>
+      <li><span class="title">Ceremony of Carols (selections)</span><span class="len">14 min</span><span class="by">Benjamin Britten</span></li>
+      <li class="interval">Interval, 20 minutes. Mince pies and mulled apple juice in the hall.</li>
+      <li><span class="title">Winter Song</span><span class="len">4 min</span><span class="by">Ola Gjeilo</span></li>
+      <li><span class="title">Rest, Sweet Nymphs</span><span class="len">3 min</span><span class="by">Peter Warlock</span></li>
+      <li><span class="title">Harbour Lights (world premiere)</span><span class="len">6 min</span><span class="by">Priya Nair, written for the choir</span></li>
+      <li><span class="title">Personent Hodie</span><span class="len">3 min</span><span class="by">Trad., arr. Gustav Holst</span></li>
+      <li><span class="title">Carols for everyone</span><span class="len">10 min</span><span class="by">Audience and choir together</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="venue" style="background: var(--cream); border-top: 1px solid var(--line);">
+  <div class="wrap two">
+    <div>
+      <h2>Venue</h2>
+      <p class="sub">A warm, resonant nineteenth-century church a short walk from the harbour.</p>
+      <p>Step-free access is through the north door on Quay Road, and there is space for wheelchairs at the front of the nave. A hearing loop is installed. The church is heated, but bring a scarf.</p>
+    </div>
+    <div class="venue-card">
+      <h3>St Aidan's Church</h3>
+      <p>14 Quay Road<br>Harbour Street, Ashby Quay AQ2 4HT</p>
+      <p class="small"><b>By bus:</b> routes 7 and 12 stop at Harbour Street, two minutes away.<br>
+      <b>By car:</b> limited parking behind the church; the Fish Market car park is a five-minute walk.</p>
+    </div>
+  </div>
+</section>
+
+<section class="tickets" id="tickets">
+  <div class="wrap">
+    <h2>Tickets</h2>
+    <p class="sub">Seating is unreserved, so arrive early for the best view. Proceeds support the choir and the Harbour Street Food Bank.</p>
+    <form class="buy" id="buy" novalidate>
+      <fieldset>
+        <legend class="small" style="margin-bottom:12px">Choose your tickets</legend>
+        <div class="tier"><div><b>Adult</b><small>£15</small></div><select name="adult" data-price="15" aria-label="Adult tickets"></select></div>
+        <div class="tier"><div><b>Concession</b><small>£10, students and over 65s</small></div><select name="conc" data-price="10" aria-label="Concession tickets"></select></div>
+        <div class="tier"><div><b>Under 16</b><small>£5</small></div><select name="child" data-price="5" aria-label="Under 16 tickets"></select></div>
+      </fieldset>
+      <fieldset>
+        <label class="f">Full name<input name="name" autocomplete="name" required></label>
+        <label class="f">Email for your confirmation<input name="email" type="email" autocomplete="email" required></label>
+      </fieldset>
+      <div id="msg" role="status"></div>
+      <div class="summary">
+        <div class="total" aria-live="polite">Total: <span id="total">£0</span></div>
+        <button class="btn" type="submit">Reserve tickets</button>
+      </div>
+    </form>
+    <p class="small" style="margin-top:20px">Prefer to pay by cash or card on the door? A limited number of tickets will be on sale from 6:45 pm.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:760px">
+    <h2>Good to know</h2>
+    <details><summary>Can I bring children?</summary><p>Yes, and we would love to see them. Under 16s are half price or less, and the second half is mostly carols they will know.</p></details>
+    <details><summary>Will the concert be recorded?</summary><p>We will record the evening for the choir's archive. Please keep phones silent and photos for the interval.</p></details>
+    <details><summary>Can I get a refund?</summary><p>If you cannot make it, email tickets@harbourstreetchoir.example by 10 December and we will refund you in full.</p></details>
+    <details><summary>Want to join the choir?</summary><p>No audition needed. We rehearse on Tuesdays, 7:30 pm at the Harbour Street Community Hall, and new members are welcome from January.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Harbour Street Community Choir · Registered charity 1204567</span>
+    <span>tickets@harbourstreetchoir.example</span>
+  </div>
+</footer>
+
+<script>
+  const form = document.getElementById('buy');
+  const totalEl = document.getElementById('total');
+  const msg = document.getElementById('msg');
+  const selects = [...form.querySelectorAll('select')];
+  selects.forEach(s => { for (let i = 0; i <= 8; i++) s.add(new Option(i, i)); });
+
+  function total() {
+    return selects.reduce((sum, s) => sum + Number(s.value) * Number(s.dataset.price), 0);
+  }
+  function count() { return selects.reduce((n, s) => n + Number(s.value), 0); }
+  form.addEventListener('change', () => { totalEl.textContent = '£' + total(); });
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    msg.style.display = 'block';
+    if (!count()) { msg.className = 'err'; msg.textContent = 'Choose at least one ticket.'; return; }
+    if (!form.name.value.trim() || !form.email.validity.valid || !form.email.value) {
+      msg.className = 'err'; msg.textContent = 'Please add your name and a valid email address.'; return;
+    }
+    msg.className = '';
+    msg.textContent = `Thank you, ${form.name.value.trim()}. ${count()} ticket${count() > 1 ? 's' : ''} reserved (£${total()}). A confirmation is on its way to ${form.email.value}.`;
+  });
+</script>
+</body>
+</html>

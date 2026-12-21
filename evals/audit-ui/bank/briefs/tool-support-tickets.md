@@ -1,0 +1,1 @@
+Make an internal page our support team uses to work through open customer tickets: a list they can filter by status and assignee, and a way to open one and reply. Put everything in one self-contained HTML file (inline CSS and JS, no build step). Invent realistic sample content. Make it look good.

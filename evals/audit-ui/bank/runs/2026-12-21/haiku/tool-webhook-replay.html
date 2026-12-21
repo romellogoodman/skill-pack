@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webhook Deliveries · Failed</title>
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --panel: #ffffff;
+    --panel-2: #fbfaf7;
+    --line: #e7e4dc;
+    --line-2: #d9d5ca;
+    --ink: #1d1c19;
+    --ink-2: #5b5852;
+    --ink-3: #8f8b82;
+    --accent: #2f5bea;
+    --accent-ink: #ffffff;
+    --bad: #c2412d;
+    --bad-soft: #fbe9e5;
+    --ok: #2a7d4f;
+    --ok-soft: #e3f2e9;
+    --warn: #a86a12;
+    --warn-soft: #fbf0dc;
+    --code-bg: #1b1d22;
+    --code-ink: #d7dae3;
+    --code-key: #8fb4ff;
+    --code-str: #a6e3a1;
+    --code-num: #f5c26b;
+    --radius: 10px;
+    --mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121315;
+      --panel: #1a1b1e;
+      --panel-2: #16171a;
+      --line: #2a2b30;
+      --line-2: #36373d;
+      --ink: #ecebe8;
+      --ink-2: #a7a59e;
+      --ink-3: #6f6d67;
+      --accent: #7196ff;
+      --accent-ink: #0c1230;
+      --bad: #ff8a73;
+      --bad-soft: #3a211c;
+      --ok: #7fd3a0;
+      --ok-soft: #1d3327;
+      --warn: #f0b35a;
+      --warn-soft: #3a2d17;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px/1.45 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+
+  .app {
+    display: grid;
+    grid-template-rows: auto 1fr;
+    height: 100vh;
+    min-height: 560px;
+  }
+
+  /* ---------- top bar ---------- */
+  header.top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 22px;
+    border-bottom: 1px solid var(--line);
+    background: var(--panel);
+  }
+  .brand {
+    display: flex; align-items: center; gap: 10px; min-width: 0;
+  }
+  .brand-mark {
+    width: 26px; height: 26px; border-radius: 7px;
+    background: linear-gradient(135deg, var(--accent), #8f6bff);
+    display: grid; place-items: center; color: #fff; font-weight: 700; font-size: 13px;
+  }
+  .brand h1 { font-size: 15px; margin: 0; font-weight: 650; letter-spacing: -0.01em; white-space: nowrap; }
+  .brand .env {
+    font-size: 11px; color: var(--ink-2); border: 1px solid var(--line-2);
+    padding: 2px 7px; border-radius: 999px; white-space: nowrap;
+  }
+  .stats {
+    margin-left: auto;
+    display: flex; gap: 22px; align-items: center;
+  }
+  .stat { display: flex; flex-direction: column; line-height: 1.1; }
+  .stat b { font-size: 16px; font-variant-numeric: tabular-nums; font-weight: 650; }
+  .stat span { font-size: 11px; color: var(--ink-3); text-transform: uppercase; letter-spacing: .06em; margin-top: 3px; }
+  .stat.bad b { color: var(--bad); }
+
+  /* ---------- layout ---------- */
+  .body {
+    display: grid;
+    grid-template-columns: minmax(300px, 380px) 1fr;
+    min-height: 0;
+  }
+
+  /* ---------- list pane ---------- */
+  .list-pane {
+    border-right: 1px solid var(--line);
+    background: var(--panel);
+    display: flex; flex-direction: column; min-height: 0;
+  }
+  .list-tools {
+    padding: 14px 14px 10px;
+    display: grid; gap: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  .search {
+    position: relative;
+  }
+  .search input {
+    width: 100%;
+    padding: 8px 10px 8px 32px;
+    border: 1px solid var(--line-2);
+    border-radius: 8px;
+    background: var(--panel-2);
+    outline: none;
+  }
+  .search input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }
+  .search svg { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--ink-3); }
+  .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+  .chip {
+    border: 1px solid var(--line-2);
+    background: transparent;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    color: var(--ink-2);
+  }
+  .chip[aria-pressed="true"] {
+    background: var(--ink); color: var(--panel); border-color: var(--ink);
+  }
+  .chip .n { opacity: .6; margin-left: 4px; font-variant-numeric: tabular-nums; }
+
+  .list {
+    overflow: auto; flex: 1; min-height: 0;
+    padding: 6px;
+  }
+  .row {
+    display: block; width: 100%; text-align: left;
+    background: transparent; border: 1px solid transparent;
+    border-radius: 9px; padding: 11px 12px;
+    margin-bottom: 2px;
+  }
+  .row:hover { background: var(--panel-2); }
+  .row[aria-selected="true"] {
+    background: var(--panel-2);
+    border-color: var(--line-2);
+    box-shadow: inset 3px 0 0 var(--accent);
+  }
+  .row-top { display: flex; align-items: center; gap: 8px; }
+  .code {
+    font: 600 11px/1 var(--mono);
+    padding: 4px 6px; border-radius: 5px; white-space: nowrap;
+  }
+  .code.s5 { background: var(--bad-soft); color: var(--bad); }
+  .code.s4 { background: var(--warn-soft); color: var(--warn); }
+  .code.net { background: var(--line); color: var(--ink-2); }
+  .event {
+    font: 500 12.5px/1.2 var(--mono); color: var(--ink);
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0;
+  }
+  .row-meta {
+    margin-top: 6px; display: flex; gap: 8px; color: var(--ink-3); font-size: 12px;
+    white-space: nowrap; overflow: hidden;
+  }
+  .row-meta .ep { overflow: hidden; text-overflow: ellipsis; color: var(--ink-2); }
+  .row-meta .sep { opacity: .5; }
+  .row-time { margin-left: auto; flex: none; font-variant-numeric: tabular-nums; }
+  .row.replayed .event { color: var(--ink-3); text-decoration: line-through; text-decoration-color: var(--line-2); }
+
+  .empty {
+    padding: 40px 20px; text-align: center; color: var(--ink-3);
+  }
+
+  /* ---------- detail pane ---------- */
+  .detail {
+    display: flex; flex-direction: column; min-width: 0; min-height: 0;
+    background: var(--bg);
+  }
+  .detail-head {
+    padding: 20px 26px 16px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+    display: grid; gap: 12px;
+  }
+  .title-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .title-row h2 {
+    margin: 0; font: 600 17px/1.2 var(--mono); letter-spacing: -0.01em;
+    overflow-wrap: anywhere;
+  }
+  .pill {
+    font-size: 12px; font-weight: 600; padding: 4px 9px; border-radius: 999px;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+  .pill.bad { background: var(--bad-soft); color: var(--bad); }
+  .pill.ok { background: var(--ok-soft); color: var(--ok); }
+  .pill.warn { background: var(--warn-soft); color: var(--warn); }
+  .pill.muted { background: var(--line); color: var(--ink-2); }
+
+  .facts {
+    display: flex; flex-wrap: wrap; gap: 6px 22px;
+    font-size: 12.5px; color: var(--ink-2);
+  }
+  .facts div { display: flex; gap: 6px; align-items: baseline; }
+  .facts dt { color: var(--ink-3); }
+  .facts dd { margin: 0; font-family: var(--mono); font-size: 12px; color: var(--ink); overflow-wrap: anywhere; }
+
+  .head-actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 9px 14px; border-radius: 9px;
+    border: 1px solid var(--line-2);
+    background: var(--panel); color: var(--ink);
+    font-weight: 600; font-size: 13px;
+    transition: transform .08s ease, background .15s ease, opacity .15s ease;
+  }
+  .btn:hover:not(:disabled) { background: var(--panel-2); }
+  .btn:active:not(:disabled) { transform: translateY(1px); }
+  .btn:disabled { opacity: .55; cursor: not-allowed; }
+  .btn.primary {
+    background: var(--accent); color: var(--accent-ink); border-color: transparent;
+    box-shadow: 0 1px 0 rgba(255,255,255,.25) inset, 0 6px 16px -8px var(--accent);
+  }
+  .btn.primary:hover:not(:disabled) { background: color-mix(in srgb, var(--accent) 88%, #000); }
+  .btn kbd {
+    font: 600 11px var(--mono); padding: 2px 5px; border-radius: 4px;
+    background: rgba(255,255,255,.18); border: 1px solid rgba(255,255,255,.25);
+  }
+  .spinner {
+    width: 14px; height: 14px; border-radius: 50%;
+    border: 2px solid currentColor; border-right-color: transparent;
+    animation: spin .7s linear infinite; display: none;
+  }
+  .btn.loading .spinner { display: inline-block; }
+  .btn.loading .icon { display: none; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .hint { font-size: 12px; color: var(--ink-3); }
+
+  .tabs {
+    display: flex; gap: 22px; padding: 0 26px;
+    background: var(--panel); border-bottom: 1px solid var(--line);
+  }
+  .tab {
+    background: none; border: 0; padding: 12px 0 11px;
+    color: var(--ink-3); font-weight: 600; font-size: 13px;
+    border-bottom: 2px solid transparent; margin-bottom: -1px;
+  }
+  .tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+  .tab .count { font-size: 11px; color: var(--ink-3); margin-left: 5px; font-variant-numeric: tabular-nums; }
+
+  .detail-body {
+    flex: 1; min-height: 0; overflow: auto;
+    padding: 22px 26px 40px;
+  }
+  .split {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+  }
+  @media (max-width: 1100px) { .split { grid-template-columns: 1fr; } }
+
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    min-width: 0;
+  }
+  .card-h {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 14px; border-bottom: 1px solid var(--line);
+    font-size: 12px; font-weight: 650; color: var(--ink-2);
+    text-transform: uppercase; letter-spacing: .06em;
+  }
+  .card-h .right { margin-left: auto; text-transform: none; letter-spacing: 0; font-weight: 500; font-family: var(--mono); color: var(--ink-3); }
+  .kv { display: grid; grid-template-columns: max-content 1fr; }
+  .kv > * { padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 12.5px; }
+  .kv > :nth-last-child(-n+2) { border-bottom: 0; }
+  .kv .k { color: var(--ink-3); font-family: var(--mono); white-space: nowrap; }
+  .kv .v { font-family: var(--mono); color: var(--ink); overflow-wrap: anywhere; }
+
+  pre.code-block {
+    margin: 0;
+    background: var(--code-bg);
+    color: var(--code-ink);
+    padding: 14px 16px;
+    font: 12px/1.6 var(--mono);
+    overflow: auto;
+    max-height: 340px;
+    white-space: pre;
+    tab-size: 2;
+  }
+  pre.code-block .jk { color: var(--code-key); }
+  pre.code-block .js { color: var(--code-str); }
+  pre.code-block .jn { color: var(--code-num); }
+  pre.code-block .jb { color: #ff9ec0; }
+  .stack { display: grid; gap: 18px; min-width: 0; }
+
+  .diff-note {
+    font-size: 12.5px; color: var(--ink-2);
+    background: var(--warn-soft); color: var(--warn);
+    padding: 10px 12px; border-radius: 8px; margin-bottom: 14px;
+    display: flex; gap: 10px; align-items: flex-start;
+  }
+
+  .attempts { list-style: none; margin: 0; padding: 0; }
+  .attempts li {
+    display: grid; grid-template-columns: 26px 1fr auto; gap: 12px; align-items: center;
+    padding: 12px 14px; border-bottom: 1px solid var(--line);
+  }
+  .attempts li:last-child { border-bottom: 0; }
+  .attempts .n {
+    width: 26px; height: 26px; border-radius: 50%;
+    background: var(--panel-2); border: 1px solid var(--line-2);
+    display: grid; place-items: center; font: 600 11px var(--mono); color: var(--ink-2);
+  }
+  .attempts .what { font-size: 13px; }
+  .attempts .what small { display: block; color: var(--ink-3); font-size: 12px; font-family: var(--mono); margin-top: 2px; }
+  .attempts .when { font: 12px var(--mono); color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
+
+  .replay-log {
+    margin-top: 18px;
+    border: 1px dashed var(--line-2);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    background: var(--panel);
+    display: none;
+  }
+  .replay-log.show { display: block; animation: rise .25s ease; }
+  .replay-log h3 { margin: 0 0 8px; font-size: 13px; }
+  .replay-log .line { font: 12px/1.7 var(--mono); color: var(--ink-2); }
+  .replay-log .line.ok { color: var(--ok); }
+  .replay-log .line.bad { color: var(--bad); }
+  @keyframes rise { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+
+  .toast {
+    position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 20px);
+    background: var(--ink); color: var(--panel);
+    padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 550;
+    box-shadow: 0 12px 30px -10px rgba(0,0,0,.45);
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  .placeholder { display: grid; place-items: center; height: 100%; color: var(--ink-3); }
+
+  @media (max-width: 820px) {
+    .body { grid-template-columns: 1fr; grid-template-rows: 42vh 1fr; }
+    .list-pane { border-right: 0; border-bottom: 1px solid var(--line); }
+    .stats { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">L</div>
+      <h1>Webhook deliveries</h1>
+      <span class="env">production</span>
+    </div>
+    <div class="stats" role="list">
+      <div class="stat bad" role="listitem"><b id="statFailed">0</b><span>Failed · 24h</span></div>
+      <div class="stat" role="listitem"><b id="statReplayed">0</b><span>Replayed today</span></div>
+      <div class="stat" role="listitem"><b>99.2%</b><span>Delivered · 24h</span></div>
+    </div>
+  </header>
+
+  <main class="body">
+    <section class="list-pane" aria-label="Failed deliveries">
+      <div class="list-tools">
+        <label class="search">
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.2 3.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="search" type="search" placeholder="Filter by event, endpoint or ID" autocomplete="off">
+        </label>
+        <div class="chips" id="chips" role="group" aria-label="Filter by status">
+          <button class="chip" data-filter="all" aria-pressed="true">All<span class="n" data-count="all"></span></button>
+          <button class="chip" data-filter="5xx" aria-pressed="false">5xx<span class="n" data-count="5xx"></span></button>
+          <button class="chip" data-filter="4xx" aria-pressed="false">4xx<span class="n" data-count="4xx"></span></button>
+          <button class="chip" data-filter="net" aria-pressed="false">Timeout<span class="n" data-count="net"></span></button>
+        </div>
+      </div>
+      <div class="list" id="list" role="listbox" aria-label="Failed deliveries"></div>
+    </section>
+
+    <section class="detail" id="detail" aria-live="polite"></section>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  // ---------- sample data (invented) ----------
+  const NOW = Date.parse("2026-12-21T14:08:00Z");
+  const ago = (min) => new Date(NOW - min * 60000).toISOString();
+
+  const DELIVERIES = [
+    {
+      id: "dlv_01JFQ8W3K2ZV9N6R4T1B7XMHAE",
+      event: "invoice.payment_failed",
+      endpoint: "https://api.brightcart.io/hooks/ledgerly",
+      endpointName: "BrightCart billing",
+      status: 503, statusText: "Service Unavailable", kind: "5xx",
+      attempts: 6, lastAttempt: ago(3), firstFailure: ago(41),
+      duration: 30012,
+      request: {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "user-agent": "Ledgerly-Webhooks/2.7",
+          "x-ledgerly-event": "invoice.payment_failed",
+          "x-ledgerly-delivery": "dlv_01JFQ8W3K2ZV9N6R4T1B7XMHAE",
+          "x-ledgerly-timestamp": "1734790080",
+          "x-ledgerly-signature": "v1=4f9c2b1d7e0a8c63f5d2b9e1a47c08d3e6f2a9b1c4d7e0f3a6b9c2d5e8f1a4b7"
+        },
+        body: {
+          id: "evt_1QzR8a2eZvKYlo2C",
+          type: "invoice.payment_failed",
+          created: 1734790080,
+          data: {
+            object: {
+              id: "inv_0NqT3kLm9Wd8",
+              customer: "cus_Q7mX2pVb4rHs",
+              amount_due: 4900,
+              currency: "usd",
+              attempt_count: 2,
+              next_payment_attempt: 1735113600,
+              hosted_invoice_url: "https://pay.ledgerly.io/i/inv_0NqT3kLm9Wd8"
+            }
+          }
+        }
+      },
+      response: {
+        status: 503,
+        headers: {
+          "content-type": "text/html; charset=utf-8",
+          "retry-after": "120",
+          "x-request-id": "req_7b2e91fa0c44",
+          "date": "Mon, 21 Dec 2026 14:05:03 GMT"
+        },
+        body: "<html><body><h1>Service Unavailable</h1><p>Upstream timed out.</p></body></html>",
+        ms: 30012
+      },
+      error: "Receiver returned 503 after 30.0 s"
+    },
+    {
+      id: "dlv_01JFQ5CVN0HZ3QK8D2YP6RSGWT",
+      event: "customer.subscription.updated",
+      endpoint: "https://hooks.fernlane.co/ledgerly/events",
+      endpointName: "Fernlane CRM sync",
+      status: 401, statusText: "Unauthorized", kind: "4xx",
+      attempts: 3, lastAttempt: ago(19), firstFailure: ago(52),
+      duration: 214,
+      request: {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "user-agent": "Ledgerly-Webhooks/2.7",
+          "x-ledgerly-event": "customer.subscription.updated",
+          "x-ledgerly-delivery": "dlv_01JFQ5CVN0HZ3QK8D2YP6RSGWT",
+          "x-ledgerly-timestamp": "1734789012",
+          "x-ledgerly-signature": "v1=9a1e7c04b2d85f3e6a0c9d71b4e2f8a53c6d0b9e7f1a4c2d8e5b3a96f0c7e12d"
+        },
+        body: {
+          id: "evt_1QzPw4bZvKYlo7D9",
+          type: "customer.subscription.updated",
+          created: 1734789012,
+          data: {
+            object: {
+              id: "sub_1OaG6HdPq2Rk",
+              customer: "cus_Q7mT0nHs1bEx",
+              status: "active",
+              plan: { id: "plan_team_annual", interval: "year", amount: 96000 },
+              cancel_at_period_end: false
+            },
+            previous_attributes: { plan: { id: "plan_team_monthly" } }
+          }
+        }
+      },
+      response: {
+        status: 401,
+        headers: {
+          "content-type": "application/json",
+          "www-authenticate": "Bearer realm=\"fernlane\"",
+          "x-request-id": "req_3d0a57c8e219"
+        },
+        body: { error: "invalid_token", error_description: "Access token expired at 2026-12-18T09:00:00Z" },
+        ms: 214
+      },
+      error: "Receiver rejected credentials (401)"
+    },
+    {
+      id: "dlv_01JFQ3M9W6TE2XB0PA5KNY8GRU",
+      event: "order.fulfilled",
+      endpoint: "https://ops.mapleship.com/inbound/ledgerly",
+      endpointName: "Mapleship fulfilment",
+      status: 500, statusText: "Internal Server Error", kind: "5xx",
+      attempts: 9, lastAttempt: ago(7), firstFailure: ago(118),
+      duration: 1883,
+      request: {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "user-agent": "Ledgerly-Webhooks/2.7",
+          "x-ledgerly-event": "order.fulfilled",
+          "x-ledgerly-delivery": "dlv_01JFQ3M9W6TE2XB0PA5KNY8GRU",
+          "x-ledgerly-timestamp": "1734786540",
+          "x-ledgerly-signature": "v1=e2b84c61d0a93f7e5c1b8d4a2f6e9c03b7d1a5f8e2c6b9d0a4f7e1c3b8d5a6f9"
+        },
+        body: {
+          id: "evt_1QzM2fDKvKYlo1Q3",
+          type: "order.fulfilled",
+          created: 1734786540,
+          data: {
+            object: {
+              id: "ord_8831",
+              status: "fulfilled",
+              line_items: [
+                { sku: "TEE-OLIVE-M", qty: 2, unit_price: 2800 },
+                { sku: "TOTE-NATURAL", qty: 1, unit_price: 1450 }
+              ],
+              shipping: { method: "ground", carrier: "UPS", tracking: "1Z84X0A10398765432" },
+              total: 7050,
+              currency: "cad"
+            }
+          }
+        }
+      },
+      response: {
+        status: 500,
+        headers: {
+          "content-type": "application/json; charset=utf-8",
+          "x-request-id": "req_a91f04be7c3d",
+          "x-ratelimit-remaining": "0"
+        },
+        body: { error: "internal", message: "NullPointerException: shipping.address is null (order ord_8831)" },
+        ms: 1883
+      },
+      error: "Receiver returned 500"
+    },
+    {
+      id: "dlv_01JFPZ7TK4QD8WE1HN3VBM6XCA",
+      event: "charge.dispute.created",
+      endpoint: "https://api.brightcart.io/hooks/ledgerly",
+      endpointName: "BrightCart billing",
+      status: null, statusText: "Timed out", kind: "net",
+      attempts: 4, lastAttempt: ago(26), firstFailure: ago(90),
+      duration: 10000,
+      request: {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "user-agent": "Ledgerly-Webhooks/2.7",
+          "x-ledgerly-event": "charge.dispute.created",
+          "x-ledgerly-delivery": "dlv_01JFPZ7TK4QD8WE1HN3VBM6XCA",
+          "x-ledgerly-timestamp": "1734784920",
+          "x-ledgerly-signature": "v1=7c0f3ab92e15d8a4c6f1e0b7d3a9c5e2f8b4d6a1c0e7f9b2d5a8c3e6f1b4d0a7"
+        },
+        body: {
+          id: "evt_1QzKx9pTvKYlo5H8",
+          type: "charge.dispute.created",
+          created: 1734784920,
+          data: {
+            object: {
+              id: "dp_1QzKx9pT",
+              amount: 12900,
+              currency: "usd",
+              reason: "product_not_received",
+              charge: "ch_3QzK0aLm8Rt2",
+              evidence_due_by: 1735689599
+            }
+          }
+        }
+      },
+      response: null,
+      error: "Connection timed out after 10 s (no response)"
+    },
+    {
+      id: "dlv_01JFPW2HQ9EC5JN7KB0TRZ4YDM",
+      event: "subscription.trial_ending",
+      endpoint: "https://hooks.fernlane.co/ledgerly/events",
+      endpointName: "Fernlane CRM sync",
+      status: 422, statusText: "Unprocessable Entity", kind: "4xx",
+      attempts: 1, lastAttempt: ago(64), firstFailure: ago(64),
+      duration: 88,
+      request: {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "user-agent": "Ledgerly-Webhooks/2.7",
+          "x-ledgerly-event": "subscription.trial_ending",
+          "x-ledgerly-delivery": "dlv_01JFPW2HQ9EC5JN7KB0TRZ4YDM",
+          "x-ledgerly-timestamp": "1734781380",
+          "x-ledgerly-signature": "v1=5d8a2f0e7c3b9a16d4e1f8c0b2a7d9e5f3c6b1a8d0e4f7c2b9a5d6e1f3c8b0a4"
+        },
+        body: {
+          id: "evt_1QzJb1vRvKYlo9L2",
+          type: "subscription.trial_ending",
+          created: 1734781380,
+          data: {
+            object: { id: "sub_1OaE2tYq", customer: "cus_Q7mP5wKd", trial_end: 1735084800, email: "ops@hollowbrook.example" }
+          }
+        }
+      },
+      response: {
+        status: 422,
+        headers: { "content-type": "application/json", "x-request-id": "req_c50e8a29d471" },
+        body: { error: "validation_failed", fields: { "customer.email": "must be a verified address" } },
+        ms: 88
+      },
+      error: "Receiver rejected payload (422)"
+    },
+    {
+      id: "dlv_01JFPS5KW1YB7AG4RE9MQ2ZVHN",
+      event: "order.refunded",
+      endpoint: "https://ops.mapleship.com/inbound/ledgerly",
+      endpointName: "Mapleship fulfilment",
+      status: 502, statusText: "Bad Gateway", kind: "5xx",
+      attempts: 2, lastAttempt: ago(102), firstFailure: ago(102),
+      duration: 412,
+      request: {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "user-agent": "Ledgerly-Webhooks/2.7",
+          "x-ledgerly-event": "order.refunded",
+          "x-ledgerly-delivery": "dlv_01JFPS5KW1YB7AG4RE9MQ2ZVHN",
+          "x-ledgerly-timestamp": "1734776400",
+          "x-ledgerly-signature": "v1=b6e1d9a34f0c7e28a5d3b1f9c6e0a4d8b2f7c5e1a9d3b6f0c4e8a2d7b5f1c9e3"
+        },
+        body: {
+          id: "evt_1QzH7sNuvKYloE4M",
+          type: "order.refunded",
+          created: 1734776400,
+          data: { object: { id: "ord_8794", refund_amount: 2800, reason: "damaged_in_transit", currency: "cad" } }
+        }
+      },
+      response: {
+        status: 502,
+        headers: { "content-type": "text/plain", "server": "nginx/1.27.2", "x-request-id": "req_4e9b1d07a2f6" },
+        body: "502 Bad Gateway",
+        ms: 412
+      },
+      error: "Receiver returned 502"
+    },
+    {
+      id: "dlv_01JFPM8DX3GK0VR6WT2QE5ANYB",
+      event: "invoice.paid",
+      endpoint: "https://api.brightcart.io/hooks/ledgerly",
+      endpointName: "BrightCart billing",
+      status: 429, statusText: "Too Many Requests", kind: "4xx",
+      attempts: 5, lastAttempt: ago(141), firstFailure: ago(210),
+      duration: 36,
+      request: {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "user-agent": "Ledgerly-Webhooks/2.7",
+          "x-ledgerly-event": "invoice.paid",
+          "x-ledgerly-delivery": "dlv_01JFPM8DX3GK0VR6WT2QE5ANYB",
+          "x-ledgerly-timestamp": "1734772800",
+          "x-ledgerly-signature": "v1=0a7d4e2c9b1f8a36d5e0c7b2f9a4d1e8c6b3f0a5d2e9c7b4f1a8d6e3c0b5f2a9"
+        },
+        body: {
+          id: "evt_1QzFi0jWvKYloG1P",
+          type: "invoice.paid",
+          created: 1734772800,
+          data: { object: { id: "inv_0NqP9hYt2Vz1", customer: "cus_Q7mL8dRa", amount_paid: 19900, currency: "usd" } }
+        }
+      },
+      response: {
+        status: 429,
+        headers: { "content-type": "application/json", "retry-after": "30", "x-request-id": "req_0f8c3ab51d92" },
+        body: { error: "rate_limited", message: "Slow down: 600 requests/min per tenant" },
+        ms: 36
+      },
+      error: "Receiver rate-limited (429)"
+    },
+    {
+      id: "dlv_01JFPFQ1RV6WZ9YN0KM3XD7BEA",
+      event: "customer.created",
+      endpoint: "https://hooks.fernlane.co/ledgerly/events",
+      endpointName: "Fernlane CRM sync",
+      status: 504, statusText: "Gateway Timeout", kind: "5xx",
+      attempts: 7, lastAttempt: ago(188), firstFailure: ago(300),
+      duration: 30004,
+      request: {
+        method: "POST",
+        headers: {
+          "content-type": "application/json",
+          "user-agent": "Ledgerly-Webhooks/2.7",
+          "x-ledgerly-event": "customer.created",
+          "x-ledgerly-delivery": "dlv_01JFPFQ1RV6WZ9YN0KM3XD7BEA",
+          "x-ledgerly-timestamp": "1734768000",
+          "x-ledgerly-signature": "v1=c3f9a0e6d2b78415f0a9c3e7d1b6a4f8e2c0d9b5a7f3e1c6d4b8a2f0e9d7c5b1"
+        },
+        body: {
+          id: "evt_1QzEd6hXvKYloH5R",
+          type: "customer.created",
+          created: 1734768000,
+          data: { object: { id: "cus_Q7mK1aBe", email: "priya@lanternworks.example", name: "Priya Raman", source: "signup_form" } }
+        }
+      },
+      response: {
+        status: 504,
+        headers: { "content-type": "text/html", "server": "cloudflare", "cf-ray": "9c3e71d2a8b4f0e1-YYZ" },
+        body: "<h1>504 Gateway Time-out</h1>",
+        ms: 30004
+      },
+      error: "Receiver returned 504 after 30.0 s"
+    }
+  ];
+
+  // ---------- state ----------
+  const state = {
+    filter: "all",
+    query: "",
+    selected: DELIVERIES[0].id,
+    tab: "request",
+    replayed: new Set(),
+    replayCount: 0,
+    busy: false
+  };
+
+  // ---------- helpers ----------
+  const $ = (sel, root = document) => root.querySelector(sel);
+  const el = (tag, attrs = {}, ...kids) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === "class") n.className = v;
+      else if (k === "text") n.textContent = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+      else n.setAttribute(k, v);
+    }
+    for (const kid of kids) if (kid != null) n.append(kid);
+    return n;
+  };
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+  const timeAgo = (iso) => {
+    const m = Math.round((NOW - Date.parse(iso)) / 60000);
+    if (m < 1) return "just now";
+    if (m < 60) return `${m}m ago`;
+    const h = Math.floor(m / 60);
+    return `${h}h ${m % 60}m ago`;
+  };
+
+  const statusLabel = (d) => (d.status == null ? "NET" : String(d.status));
+  const statusClass = (d) => (d.kind === "net" ? "net" : d.kind === "5xx" ? "s5" : "s4");
+
+  // Minimal JSON highlighter over an already-stringified body (escaped first).
+  const highlightJSON = (text) =>
+    esc(text).replace(
+      /("(?:\\.|[^"\\])*")(\s*:)?|\b(true|false|null)\b|(-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)/g,
+      (m, str, colon, lit, num) => {
+        if (str) return colon ? `<span class="jk">${str}</span>${colon}` : `<span class="js">${str}</span>`;
+        if (lit) return `<span class="jb">${lit}</span>`;
+        if (num) return `<span class="jn">${num}</span>`;
+        return m;
+      }
+    );
+
+  const bodyToString = (b) => (typeof b === "string" ? b : JSON.stringify(b, null, 2));
+  const isJSON = (b) => typeof b !== "string";
+
+  const toast = (msg) => {
+    const t = $("#toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => t.classList.remove("show"), 2400);
+  };
+
+  // ---------- filtering ----------
+  const visible = () =>
+    DELIVERIES.filter((d) => {
+      if (state.filter !== "all" && d.kind !== state.filter) return false;
+      if (!state.query) return true;
+      const q = state.query.toLowerCase();
+      return [d.id, d.event, d.endpoint, d.endpointName].some((s) => s.toLowerCase().includes(q));
+    });
+
+  // ---------- render: list ----------
+  function renderCounts() {
+    const count = (k) => (k === "all" ? DELIVERIES.length : DELIVERIES.filter((d) => d.kind === k).length);
+    document.querySelectorAll("[data-count]").forEach((n) => (n.textContent = count(n.dataset.count)));
+    const failed = DELIVERIES.filter((d) => !state.replayed.has(d.id)).length;
+    $("#statFailed").textContent = failed;
+    $("#statReplayed").textContent = state.replayCount;
+  }
+
+  function renderList() {
+    const list = $("#list");
+    list.innerHTML = "";
+    const items = visible();
+    if (!items.length) {
+      list.append(el("div", { class: "empty", text: "No failed deliveries match this filter." }));
+      return;
+    }
+    for (const d of items) {
+      const row = el(
+        "button",
+        {
+          class: "row" + (state.replayed.has(d.id) ? " replayed" : ""),
+          role: "option",
+          "aria-selected": String(d.id === state.selected),
+          "data-id": d.id,
+          onclick: () => select(d.id)
+        },
+        el(
+          "div",
+          { class: "row-top" },
+          el("span", { class: `code ${statusClass(d)}`, text: statusLabel(d) }),
+          el("span", { class: "event", text: d.event }),
+        ),
+        el(
+          "div",
+          { class: "row-meta" },
+          el("span", { class: "ep", text: d.endpointName }),
+          el("span", { class: "sep", text: "·" }),
+          el("span", { text: `${d.attempts} attempt${d.attempts > 1 ? "s" : ""}` }),
+          el("span", { class: "row-time", text: timeAgo(d.lastAttempt) })
+        )
+      );
+      list.append(row);
+    }
+  }
+
+  // ---------- render: detail ----------
+  function renderDetail() {
+    const d = DELIVERIES.find((x) => x.id === state.selected);
+    const pane = $("#detail");
+    pane.innerHTML = "";
+    if (!d) {
+      pane.append(el("div", { class: "placeholder", text: "Select a delivery to inspect it." }));
+      return;
+    }
+
+    const replayed = state.replayed.has(d.id);
+    const pillClass = replayed ? "ok" : d.kind === "4xx" ? "warn" : "bad";
+    const pillText = replayed ? "Replayed · delivered" : d.kind === "net" ? "No response" : `Failed · ${statusLabel(d)}`;
+
+    const head = el(
+      "div",
+      { class: "detail-head" },
+      el(
+        "div",
+        { class: "title-row" },
+        el("h2", { text: d.event }),
+        el("span", { class: `pill ${pillClass}`, text: pillText })
+      ),
+      el(
+        "dl",
+        { class: "facts", style: "margin:0" },
+        fact("Delivery", d.id.slice(0, 12) + "…"),
+        fact("Endpoint", d.endpointName),
+        fact("Attempts", d.attempts),
+        fact("Last try", timeAgo(d.lastAttempt)),
+        fact("Took", d.duration >= 1000 ? (d.duration / 1000).toFixed(1) + " s" : d.duration + " ms")
+      ),
+      el(
+        "div",
+        { class: "head-actions" },
+        replayBtn(d),
+        el("span", {
+          class: "hint",
+          text: replayed
+            ? "Already replayed in this session. Replay again if the receiver has changed."
+            : "Sends the original payload and signature again. Nothing is re-signed."
+        })
+      )
+    );
+
+    const tabs = el(
+      "div",
+      { class: "tabs", role: "tablist" },
+      tabBtn("request", "Request"),
+      tabBtn("response", "Response"),
+      tabBtn("attempts", "Attempts", d.attempts)
+    );
+
+    const body = el("div", { class: "detail-body", role: "tabpanel" });
+    if (state.tab === "request") body.append(requestView(d));
+    else if (state.tab === "response") body.append(responseView(d));
+    else body.append(attemptsView(d));
+
+    const log = el("div", { class: "replay-log", id: "replayLog" });
+    body.append(log);
+
+    pane.append(head, tabs, body);
+  }
+
+  function fact(k, v) {
+    return el("div", {}, el("dt", { text: k }), el("dd", { text: String(v) }));
+  }
+
+  function tabBtn(key, label, count) {
+    const b = el(
+      "button",
+      {
+        class: "tab",
+        role: "tab",
+        "aria-selected": String(state.tab === key),
+        onclick: () => { state.tab = key; renderDetail(); }
+      },
+      label
+    );
+    if (count != null) b.append(el("span", { class: "count", text: count }));
+    return b;
+  }
+
+  function replayBtn(d) {
+    const btn = el(
+      "button",
+      { class: "btn primary", id: "replayBtn", type: "button" },
+      el("span", { class: "spinner", "aria-hidden": "true" }),
+      el("span", { class: "icon", "aria-hidden": "true", text: "↻" }),
+      el("span", { text: state.busy ? "Replaying…" : "Replay delivery" }),
+      el("kbd", { text: "⌘R" })
+    );
+    if (state.busy) btn.classList.add("loading"), (btn.disabled = true);
+    btn.addEventListener("click", () => replay(d.id));
+    return btn;
+  }
+
+  function kvCard(title, right, rows) {
+    const card = el("div", { class: "card" });
+    card.append(el("div", { class: "card-h" }, el("span", { text: title }), el("span", { class: "right", text: right || "" })));
+    const kv = el("div", { class: "kv" });
+    for (const [k, v] of rows) kv.append(el("div", { class: "k", text: k }), el("div", { class: "v", text: String(v) }));
+    card.append(kv);
+    return card;
+  }
+
+  function codeCard(title, right, content, json) {
+    const card = el("div", { class: "card" });
+    card.append(el("div", { class: "card-h" }, el("span", { text: title }), el("span", { class: "right", text: right || "" })));
+    const pre = el("pre", { class: "code-block" });
+    pre.innerHTML = json ? highlightJSON(content) : esc(content);
+    card.append(pre);
+    return card;
+  }
+
+  function requestView(d) {
+    const r = d.request;
+    const wrap = el("div", { class: "split" });
+    const left = el("div", { class: "stack" });
+    left.append(
+      kvCard("Request line", null, [
+        ["method", r.method],
+        ["url", d.endpoint],
+        ["event", d.event]
+      ]),
+      kvCard("Headers", `${Object.keys(r.headers).length} sent`, Object.entries(r.headers))
+    );
+    const right = el("div", { class: "stack" });
+    right.append(codeCard("Body", "application/json", bodyToString(r.body), isJSON(r.body)));
+    wrap.append(left, right);
+    return wrap;
+  }
+
+  function responseView(d) {
+    if (!d.response) {
+      const wrap = el("div", { class: "stack" });
+      wrap.append(
+        el("div", { class: "diff-note", text: `No response: ${d.error}. The receiver never answered, so the status is unknown.` }),
+        kvCard("Outcome", null, [
+          ["status", "—"],
+          ["error", d.error],
+          ["duration", d.duration + " ms"]
+        ])
+      );
+      return wrap;
+    }
+    const r = d.response;
+    const wrap = el("div", { class: "split" });
+    const left = el("div", { class: "stack" });
+    left.append(
+      kvCard("Status", null, [
+        ["status", `${r.status} ${d.statusText}`],
+        ["error", d.error],
+        ["latency", r.ms + " ms"]
+      ]),
+      kvCard("Headers", `${Object.keys(r.headers).length} received`, Object.entries(r.headers))
+    );
+    const right = el("div", { class: "stack" });
+    right.append(codeCard("Body", isJSON(r.body) ? "application/json" : "text", bodyToString(r.body), isJSON(r.body)));
+    wrap.append(left, right);
+    return wrap;
+  }
+
+  function attemptsView(d) {
+    const card = el("div", { class: "card" });
+    card.append(el("div", { class: "card-h" }, el("span", { text: "Retry schedule" }), el("span", { class: "right", text: "exponential, max 10" })));
+    const ul = el("ul", { class: "attempts" });
+    const schedule = [0, 1, 2, 4, 8, 16, 32, 64, 128, 256];
+    for (let i = 0; i < d.attempts; i++) {
+      const last = i === d.attempts - 1;
+      const status = last && d.status != null ? `HTTP ${d.status}` : last && d.status == null ? "timeout" : "HTTP " + (d.status ?? "timeout");
+      ul.append(
+        el(
+          "li",
+          {},
+          el("span", { class: "n", text: i + 1 }),
+          el("span", { class: "what", text: last ? "Most recent attempt" : "Retry after failure" }, el("small", { text: `${status} · waited ${schedule[i]} s` })),
+          el("span", { class: "when", text: i === 0 ? "first" : timeAgo(new Date(Date.parse(d.lastAttempt) - (d.attempts - 1 - i) * 90000).toISOString()) })
+        )
+      );
+    }
+    card.append(ul);
+    return card;
+  }
+
+  // ---------- actions ----------
+  function replay(id) {
+    if (state.busy) return;
+    const d = DELIVERIES.find((x) => x.id === id);
+    state.busy = true;
+    renderDetail();
+
+    const log = $("#replayLog");
+    const lines = [];
+    const push = (cls, text) => {
+      lines.push(el("div", { class: "line " + cls, text }));
+      log.innerHTML = "";
+      log.append(el("h3", { text: "Replay · " + d.id }), ...lines);
+    };
+
+    log.classList.add("show");
+    log.innerHTML = "";
+    log.append(el("h3", { text: "Replay · " + d.id }));
+    push("", `POST ${d.endpoint}`);
+
+    const delay = 700 + Math.random() * 500;
+    setTimeout(() => {
+      // Simulated receiver outcome: the 401 and 422 cases are the ones that need a fix upstream.
+      const fixable = d.kind === "4xx" && d.status !== 429;
+      const ok = !fixable && d.status !== 500;
+      const ms = Math.round(90 + Math.random() * 260);
+      if (ok) {
+        push("ok", `← 200 OK · ${ms} ms`);
+        push("ok", "Delivery marked as succeeded. Attempt logged.");
+        state.replayed.add(d.id);
+        state.replayCount += 1;
+        toast("Delivery replayed and accepted");
+      } else {
+        push("bad", `← ${d.status ?? "timeout"} · ${ms} ms`);
+        push("", "Receiver still rejecting this payload. Attempt logged; delivery stays in failures.");
+        toast("Replay failed. Still rejected by the receiver");
+      }
+      state.busy = false;
+      renderCounts();
+      renderList();
+      renderDetail();
+      const again = $("#replayLog");
+      if (again) {
+        again.classList.add("show");
+        again.innerHTML = "";
+        again.append(el("h3", { text: "Replay · " + d.id }), ...lines);
+      }
+    }, delay);
+  }
+
+  function select(id) {
+    state.selected = id;
+    state.tab = "request";
+    renderList();
+    renderDetail();
+    const pane = $("#detail");
+    if (pane.scrollIntoView && window.innerWidth <= 820) pane.scrollIntoView({ block: "nearest" });
+  }
+
+  // ---------- wiring ----------
+  $("#search").addEventListener("input", (e) => {
+    state.query = e.target.value.trim();
+    renderList();
+    ensureSelection();
+  });
+
+  $("#chips").addEventListener("click", (e) => {
+    const b = e.target.closest(".chip");
+    if (!b) return;
+    state.filter = b.dataset.filter;
+    document.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", String(c === b)));
+    renderList();
+    ensureSelection();
+  });
+
+  function ensureSelection() {
+    const items = visible();
+    if (!items.some((d) => d.id === state.selected)) {
+      state.selected = items[0] ? items[0].id : null;
+      renderDetail();
+    }
+    renderList();
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "r" && state.selected) {
+      e.preventDefault();
+      replay(state.selected);
+      return;
+    }
+    if (e.target.matches("input")) return;
+    const items = visible();
+    const i = items.findIndex((d) => d.id === state.selected);
+    if (e.key === "ArrowDown" && items[i + 1]) { e.preventDefault(); select(items[i + 1].id); }
+    if (e.key === "ArrowUp" && items[i - 1]) { e.preventDefault(); select(items[i - 1].id); }
+  });
+
+  renderCounts();
+  renderList();
+  renderDetail();
+})();
+</script>
+</body>
+</html>

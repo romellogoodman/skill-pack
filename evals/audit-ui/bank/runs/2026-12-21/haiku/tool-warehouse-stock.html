@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock Board · Harbor Point DC · Shift 2</title>
+<style>
+  :root {
+    --paper: #f4f1ea;
+    --panel: #fffdf8;
+    --ink: #1d1f22;
+    --muted: #6b6f76;
+    --line: #e2ddd0;
+    --amber: #e8a317;
+    --amber-soft: #fbefcf;
+    --red: #c8402f;
+    --red-soft: #f8e1dc;
+    --green: #2f7d4f;
+    --green-soft: #dcefe3;
+    --blue: #2a5d8f;
+    --blue-soft: #dde9f5;
+    --radius: 10px;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    background: var(--paper);
+    color: var(--ink);
+    font-size: 15px;
+    line-height: 1.4;
+  }
+  header.top {
+    background: var(--ink);
+    color: #f4f1ea;
+    padding: 18px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    border-bottom: 4px solid var(--amber);
+  }
+  .brand { display: flex; align-items: baseline; gap: 14px; }
+  .brand h1 { font-size: 20px; margin: 0; font-weight: 700; letter-spacing: -0.01em; }
+  .brand .site { color: #b9b4a6; font-size: 14px; }
+  .shift { display: flex; gap: 22px; align-items: center; font-size: 14px; color: #d9d4c6; }
+  .shift strong { color: #fff; font-weight: 600; }
+  .clock { font-family: var(--mono); font-size: 15px; color: var(--amber); }
+
+  main { max-width: 1280px; margin: 0 auto; padding: 24px 28px 48px; }
+
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+  .kpi {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+  }
+  .kpi .label { font-size: 13px; color: var(--muted); }
+  .kpi .value { font-size: 34px; font-weight: 700; margin: 4px 0 2px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+  .kpi .sub { font-size: 13px; color: var(--muted); }
+  .kpi.alert { border-color: var(--red); background: var(--red-soft); }
+  .kpi.alert .value { color: var(--red); }
+
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 18px;
+    align-items: start;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  .card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--line);
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .card-head h2 { margin: 0; font-size: 16px; font-weight: 650; }
+  .card-head .hint { font-size: 13px; color: var(--muted); }
+
+  .filters { display: flex; gap: 6px; flex-wrap: wrap; }
+  .filters button {
+    font: inherit;
+    font-size: 13px;
+    padding: 5px 11px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+  .filters button:focus-visible { outline: 2px solid var(--amber); outline-offset: 2px; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 10px 18px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  th {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    background: #faf8f3;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .sku { font-family: var(--mono); font-size: 12.5px; color: var(--muted); }
+  .item-name { font-weight: 600; }
+  .loc { font-size: 12.5px; color: var(--muted); }
+
+  .bar {
+    position: relative;
+    height: 8px;
+    border-radius: 4px;
+    background: #ebe7dc;
+    width: 120px;
+    overflow: hidden;
+  }
+  .bar > span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 4px; }
+  .bar.ok > span { background: var(--green); }
+  .bar.low > span { background: var(--amber); }
+  .bar.crit > span { background: var(--red); }
+  .bar.out > span { background: var(--red); }
+
+  .pill {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .pill.ok { background: var(--green-soft); color: var(--green); }
+  .pill.low { background: var(--amber-soft); color: #8a5a00; }
+  .pill.crit { background: var(--red-soft); color: var(--red); }
+  .pill.out { background: var(--red); color: #fff; }
+  .pill.due { background: var(--blue-soft); color: var(--blue); }
+  .pill.arrived { background: var(--green-soft); color: var(--green); }
+  .pill.late { background: var(--red-soft); color: var(--red); }
+  .pill.receiving { background: var(--amber-soft); color: #8a5a00; }
+
+  .side { display: flex; flex-direction: column; gap: 18px; }
+  .inbound-list { list-style: none; margin: 0; padding: 0; }
+  .inbound-list li {
+    display: grid;
+    grid-template-columns: 62px 1fr auto;
+    gap: 12px;
+    padding: 13px 18px;
+    border-bottom: 1px solid var(--line);
+    align-items: center;
+  }
+  .inbound-list li:last-child { border-bottom: none; }
+  .eta { font-family: var(--mono); font-size: 15px; font-weight: 600; }
+  .eta small { display: block; font-family: var(--sans); font-size: 11px; color: var(--muted); font-weight: 500; }
+  .carrier { font-weight: 600; font-size: 14.5px; }
+  .meta { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+  .door {
+    font-family: var(--mono);
+    font-size: 12px;
+    border: 1px solid var(--ink);
+    border-radius: 4px;
+    padding: 2px 6px;
+    margin-left: 6px;
+  }
+
+  .summary-row { display: flex; justify-content: space-between; padding: 12px 18px; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .summary-row:last-child { border-bottom: none; }
+  .summary-row span:last-child { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+  .note {
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .empty { padding: 24px 18px; color: var(--muted); font-size: 14px; }
+
+  @media (max-width: 960px) {
+    .grid { grid-template-columns: 1fr; }
+    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .bar { width: 80px; }
+    th.hide-sm, td.hide-sm { display: none; }
+  }
+  @media (max-width: 560px) {
+    main { padding: 16px; }
+    header.top { padding: 14px 16px; }
+    .kpi .value { font-size: 28px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <h1>Stock Board</h1>
+    <span class="site">Harbor Point DC · Building B</span>
+  </div>
+  <div class="shift">
+    <span>Shift <strong>2 · Lead: M. Okafor</strong></span>
+    <span>Mon 21 Dec 2026</span>
+    <span class="clock" id="clock">--:--:--</span>
+  </div>
+</header>
+
+<main>
+  <section class="kpis" aria-label="Summary">
+    <div class="kpi alert">
+      <div class="label">Items at or below reorder point</div>
+      <div class="value" id="kpi-low">0</div>
+      <div class="sub" id="kpi-low-sub">Across 6 zones</div>
+    </div>
+    <div class="kpi">
+      <div class="label">Inbound today</div>
+      <div class="value" id="kpi-inbound">0</div>
+      <div class="sub">pallets across 5 trailers</div>
+    </div>
+    <div class="kpi">
+      <div class="label">Dock doors in use</div>
+      <div class="value">4 / 6</div>
+      <div class="sub">Doors 5 and 6 free until 14:00</div>
+    </div>
+    <div class="kpi">
+      <div class="label">Pick accuracy, this shift</div>
+      <div class="value">99.3%</div>
+      <div class="sub">2 mis-picks out of 286 lines</div>
+    </div>
+  </section>
+
+  <div class="grid">
+    <section class="card" aria-labelledby="stock-title">
+      <div class="card-head">
+        <h2 id="stock-title">Stock levels</h2>
+        <div class="filters" role="group" aria-label="Filter stock by status">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="low" aria-pressed="false">Low</button>
+          <button type="button" data-filter="crit" aria-pressed="false">Critical</button>
+          <button type="button" data-filter="ok" aria-pressed="false">OK</button>
+        </div>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Item</th>
+            <th class="hide-sm">Location</th>
+            <th class="num">On hand</th>
+            <th>Cover</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="stock-body"></tbody>
+      </table>
+    </section>
+
+    <div class="side">
+      <section class="card" aria-labelledby="inbound-title">
+        <div class="card-head">
+          <h2 id="inbound-title">Inbound today</h2>
+          <span class="hint">5 trailers</span>
+        </div>
+        <ul class="inbound-list" id="inbound-list"></ul>
+      </section>
+
+      <section class="card" aria-labelledby="summary-title">
+        <div class="card-head">
+          <h2 id="summary-title">Shift totals</h2>
+        </div>
+        <div class="summary-row"><span>Lines picked</span><span>286</span></div>
+        <div class="summary-row"><span>Pallets put away</span><span>31</span></div>
+        <div class="summary-row"><span>Replenishment tasks open</span><span>7</span></div>
+        <div class="summary-row"><span>Short-shipped purchase orders</span><span>2</span></div>
+      </section>
+    </div>
+  </div>
+
+  <p class="note">Cover = days of stock left at the trailing 14-day sell rate. Figures refresh every 60 seconds from the WMS export.</p>
+</main>
+
+<script>
+  const stock = [
+    { sku: "HP-10442", name: "Corrugated mailer, 12×9×6", loc: "A-04-02", onHand: 18400, max: 40000, reorder: 12000, cover: 21, status: "ok" },
+    { sku: "HP-20817", name: "Stretch film, 500 mm clear", loc: "B-11-05", onHand: 212, max: 900, reorder: 260, cover: 3, status: "low" },
+    { sku: "HP-31009", name: "Pallet label, thermal 100×150", loc: "C-02-01", onHand: 14, max: 120, reorder: 40, cover: 1, status: "crit" },
+    { sku: "HP-44125", name: "Paper tape, 48 mm kraft", loc: "A-07-03", onHand: 96, max: 300, reorder: 90, cover: 6, status: "low" },
+    { sku: "HP-50238", name: "Bubble wrap roll, 1.2 m", loc: "D-01-04", onHand: 3100, max: 4000, reorder: 800, cover: 34, status: "ok" },
+    { sku: "HP-61377", name: "Shrink sleeve, 80 mm", loc: "B-03-06", onHand: 0, max: 2500, reorder: 600, cover: 0, status: "out" },
+    { sku: "HP-72054", name: "Void fill paper, 2 kg", loc: "A-02-05", onHand: 44, max: 160, reorder: 50, cover: 2, status: "crit" },
+    { sku: "HP-83316", name: "Cable tie, 300 mm black", loc: "E-06-02", onHand: 9800, max: 12000, reorder: 3000, cover: 48, status: "ok" },
+    { sku: "HP-94490", name: "Nitrile glove, M (box of 100)", loc: "F-01-01", onHand: 58, max: 200, reorder: 60, cover: 5, status: "low" },
+    { sku: "HP-05612", name: "Strapping, PET 12 mm", loc: "D-05-02", onHand: 730, max: 1200, reorder: 300, cover: 17, status: "ok" }
+  ];
+
+  const inbound = [
+    { eta: "06:40", carrier: "Northline Freight", ref: "PO 77-18203", pallets: 14, door: "1", status: "arrived", note: "Corrugated mailers · 3 SKUs" },
+    { eta: "08:15", carrier: "Cascade Regional", ref: "PO 77-18211", pallets: 9, door: "3", status: "receiving", note: "Stretch film, pallet labels" },
+    { eta: "10:30", carrier: "Ironbridge Logistics", ref: "PO 77-18219", pallets: 12, door: "2", status: "due", note: "Nitrile gloves, strapping" },
+    { eta: "12:50", carrier: "Velo Parcel Hub", ref: "PO 77-18224", pallets: 6, door: "4", status: "due", note: "Shrink sleeve (short-ship risk)" },
+    { eta: "13:20", carrier: "Pine Valley Carriers", ref: "PO 77-18230", pallets: 4, door: "—", status: "late", note: "Running 40 min behind schedule" }
+  ];
+
+  const pillLabel = { ok: "In stock", low: "Low", crit: "Critical", out: "Out", due: "Due", arrived: "Arrived", receiving: "Receiving", late: "Late" };
+
+  function coverText(n) {
+    return n === 0 ? "None" : n + (n === 1 ? " day" : " days");
+  }
+
+  function renderStock(filter) {
+    const body = document.getElementById("stock-body");
+    const rows = stock.filter(s => {
+      if (filter === "all") return true;
+      if (filter === "low") return s.status === "low" || s.status === "out";
+      return s.status === filter;
+    });
+    if (!rows.length) {
+      body.innerHTML = '<tr><td colspan="5" class="empty">Nothing in this group.</td></tr>';
+      return;
+    }
+    body.innerHTML = rows.map(s => {
+      const pct = Math.min(100, Math.round((s.onHand / s.max) * 100));
+      const barClass = s.status === "out" ? "out" : s.status === "crit" ? "crit" : s.status === "low" ? "low" : "ok";
+      return `
+        <tr>
+          <td>
+            <div class="item-name">${s.name}</div>
+            <div class="sku">${s.sku}</div>
+          </td>
+          <td class="hide-sm"><span class="loc">${s.loc}</span></td>
+          <td class="num">${s.onHand.toLocaleString("en-GB")}
+            <div class="bar ${barClass}" style="margin-left:auto;margin-top:6px" title="${pct}% of max"><span style="width:${pct}%"></span></div>
+          </td>
+          <td>${coverText(s.cover)}</td>
+          <td><span class="pill ${s.status}">${pillLabel[s.status]}</span></td>
+        </tr>`;
+    }).join("");
+  }
+
+  function renderInbound() {
+    document.getElementById("inbound-list").innerHTML = inbound.map(d => `
+      <li>
+        <div class="eta">${d.eta}<small>ETA</small></div>
+        <div>
+          <div class="carrier">${d.carrier}<span class="door">Dock ${d.door}</span></div>
+          <div class="meta">${d.ref} · ${d.pallets} pallets · ${d.note}</div>
+        </div>
+        <span class="pill ${d.status}">${pillLabel[d.status]}</span>
+      </li>`).join("");
+    const total = inbound.reduce((sum, d) => sum + d.pallets, 0);
+    document.getElementById("kpi-inbound").textContent = total;
+  }
+
+  function renderKpis() {
+    const lowCount = stock.filter(s => s.status === "low" || s.status === "crit" || s.status === "out").length;
+    document.getElementById("kpi-low").textContent = lowCount;
+  }
+
+  document.querySelectorAll(".filters button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".filters button").forEach(b => b.setAttribute("aria-pressed", "false"));
+      btn.setAttribute("aria-pressed", "true");
+      renderStock(btn.dataset.filter);
+    });
+  });
+
+  function tick() {
+    const now = new Date();
+    document.getElementById("clock").textContent = now.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit", second: "2-digit" });
+  }
+
+  renderStock("all");
+  renderInbound();
+  renderKpis();
+  tick();
+  setInterval(tick, 1000);
+</script>
+</body>
+</html>

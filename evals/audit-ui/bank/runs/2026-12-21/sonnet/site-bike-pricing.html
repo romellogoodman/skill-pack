@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plans & Pricing — Spoke & Chain Bike Repair</title>
+<style>
+  :root {
+    --bg: #f6f1e7;
+    --ink: #1d2a24;
+    --muted: #5d6a63;
+    --green: #1f4d3a;
+    --green-dark: #153628;
+    --orange: #e8622c;
+    --card: #fffdf8;
+    --line: #ded6c4;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.55;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+  header.top { border-bottom: 1px solid var(--line); }
+  header.top .wrap { display: flex; justify-content: space-between; align-items: center; height: 68px; }
+  .logo { font-family: Georgia, serif; font-size: 22px; font-weight: bold; text-decoration: none; color: var(--green); }
+  nav a { margin-left: 24px; text-decoration: none; font-size: 15px; }
+  nav a:hover { text-decoration: underline; }
+  nav a.book { background: var(--green); color: #fff; padding: 9px 16px; border-radius: 6px; }
+  nav a.book:hover { background: var(--green-dark); text-decoration: none; }
+
+  .intro { padding: 72px 0 40px; max-width: 640px; }
+  h1 { font-family: Georgia, serif; font-size: clamp(34px, 5vw, 52px); line-height: 1.1; margin: 0 0 16px; color: var(--green); }
+  .intro p { font-size: 18px; color: var(--muted); margin: 0; }
+
+  .toggle { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; background: var(--card); padding: 3px; margin: 8px 0 32px; }
+  .toggle button {
+    border: 0; background: none; font: inherit; font-size: 15px; padding: 8px 18px; border-radius: 6px; cursor: pointer; color: var(--muted);
+  }
+  .toggle button[aria-pressed="true"] { background: var(--green); color: #fff; }
+  .toggle button:focus-visible, .btn:focus-visible, summary:focus-visible, nav a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+  .plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+  .plan { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 28px; display: flex; flex-direction: column; }
+  .plan.featured { border: 2px solid var(--green); position: relative; }
+  .flag { position: absolute; top: -13px; left: 24px; background: var(--orange); color: #fff; font-size: 13px; font-weight: bold; padding: 3px 12px; border-radius: 20px; }
+  .plan h2 { font-family: Georgia, serif; font-size: 26px; margin: 0 0 4px; }
+  .plan .for { color: var(--muted); font-size: 15px; margin: 0 0 20px; min-height: 46px; }
+  .price { font-size: 44px; font-weight: bold; color: var(--green); line-height: 1; }
+  .price small { font-size: 16px; font-weight: normal; color: var(--muted); }
+  .billed { font-size: 14px; color: var(--muted); margin: 6px 0 22px; min-height: 22px; }
+  .plan ul { list-style: none; margin: 0 0 28px; padding: 0; flex: 1; }
+  .plan li { padding: 9px 0 9px 26px; border-top: 1px solid var(--line); position: relative; font-size: 15px; }
+  .plan li::before { content: "✓"; position: absolute; left: 2px; color: var(--green); font-weight: bold; }
+  .btn { display: block; text-align: center; padding: 13px; border-radius: 6px; text-decoration: none; font-weight: bold; border: 2px solid var(--green); color: var(--green); }
+  .btn:hover { background: var(--green); color: #fff; }
+  .featured .btn { background: var(--green); color: #fff; }
+  .featured .btn:hover { background: var(--green-dark); }
+
+  .compare { margin: 72px 0 0; }
+  .compare h2, .faq h2 { font-family: Georgia, serif; font-size: 30px; color: var(--green); margin: 0 0 20px; }
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); min-width: 560px; }
+  th, td { padding: 13px 16px; text-align: left; border-bottom: 1px solid var(--line); font-size: 15px; }
+  thead th { background: var(--green); color: #fff; }
+  tbody th { font-weight: normal; }
+
+  .faq { margin: 72px 0 0; max-width: 720px; }
+  details { border-top: 1px solid var(--line); padding: 16px 0; }
+  details:last-child { border-bottom: 1px solid var(--line); }
+  summary { cursor: pointer; font-weight: bold; }
+  details p { margin: 10px 0 0; color: var(--muted); }
+
+  footer { margin-top: 88px; background: var(--green-dark); color: #d9e4dd; padding: 40px 0; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+  footer strong { color: #fff; }
+
+  @media (max-width: 820px) {
+    .plans { grid-template-columns: 1fr; }
+    .plan .for, .billed { min-height: 0; }
+    nav a:not(.book) { display: none; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Spoke &amp; Chain</a>
+    <nav>
+      <a href="#">Repairs</a>
+      <a href="#">Plans</a>
+      <a href="#">Our shop</a>
+      <a class="book" href="#">Book a tune-up</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>Keep your commute rolling for less than a coffee a week.</h1>
+    <p>Pick a monthly plan and we'll handle the adjusting, lubing and fixing. Pause or cancel any time, no fees.</p>
+  </section>
+
+  <div class="toggle" role="group" aria-label="Billing period">
+    <button type="button" id="monthly" aria-pressed="true">Monthly</button>
+    <button type="button" id="yearly" aria-pressed="false">Yearly (2 months free)</button>
+  </div>
+
+  <section class="plans">
+    <article class="plan">
+      <h2>Basic</h2>
+      <p class="for">For riders who mostly need a check-up now and then.</p>
+      <div class="price"><span data-m="12" data-y="10">$12</span><small> /mo</small></div>
+      <div class="billed" data-m="Billed monthly" data-y="Billed $120 yearly">Billed monthly</div>
+      <ul>
+        <li>One safety check each quarter</li>
+        <li>Free tire inflation, any time</li>
+        <li>Chain lube at every visit</li>
+        <li>10% off parts</li>
+      </ul>
+      <a class="btn" href="#">Choose Basic</a>
+    </article>
+
+    <article class="plan featured">
+      <span class="flag">Most popular</span>
+      <h2>Commuter</h2>
+      <p class="for">For daily riders who put on 50+ miles a week.</p>
+      <div class="price"><span data-m="24" data-y="20">$24</span><small> /mo</small></div>
+      <div class="billed" data-m="Billed monthly" data-y="Billed $240 yearly">Billed monthly</div>
+      <ul>
+        <li>Full tune-up every 3 months</li>
+        <li>Brake and gear adjustments, unlimited</li>
+        <li>Flat repair included (tube on us)</li>
+        <li>20% off parts and labor</li>
+        <li>Next-day turnaround on most work</li>
+      </ul>
+      <a class="btn" href="#">Choose Commuter</a>
+    </article>
+
+    <article class="plan">
+      <h2>Year-Round</h2>
+      <p class="for">For winter riders and cargo or e-bike owners.</p>
+      <div class="price"><span data-m="39" data-y="32.50">$39</span><small> /mo</small></div>
+      <div class="billed" data-m="Billed monthly" data-y="Billed $390 yearly">Billed monthly</div>
+      <ul>
+        <li>Everything in Commuter</li>
+        <li>Drivetrain deep clean each season</li>
+        <li>Loaner bike during longer repairs</li>
+        <li>Free pickup within 3 miles</li>
+        <li>30% off parts and labor</li>
+      </ul>
+      <a class="btn" href="#">Choose Year-Round</a>
+    </article>
+  </section>
+
+  <section class="compare">
+    <h2>What's in each plan</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>&nbsp;</th><th>Basic</th><th>Commuter</th><th>Year-Round</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Scheduled service</th><td>Safety check, quarterly</td><td>Full tune-up, quarterly</td><td>Full tune-up + seasonal clean</td></tr>
+          <tr><th scope="row">Flat repair</th><td>Labor only</td><td>Labor + tube</td><td>Labor + tube</td></tr>
+          <tr><th scope="row">Parts and labor discount</th><td>10% parts</td><td>20%</td><td>30%</td></tr>
+          <tr><th scope="row">Turnaround</th><td>3–4 days</td><td>Next day</td><td>Next day, loaner offered</td></tr>
+          <tr><th scope="row">Pickup and drop-off</th><td>—</td><td>$8 per trip</td><td>Free within 3 miles</td></tr>
+          <tr><th scope="row">E-bikes and cargo bikes</th><td>—</td><td>Surcharge $6/mo</td><td>Included</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Questions people ask</h2>
+    <details>
+      <summary>Can I cancel whenever I want?</summary>
+      <p>Yes. Cancel from your account or tell us at the counter. Monthly plans end at the close of the billing month, and yearly plans refund unused full months.</p>
+    </details>
+    <details>
+      <summary>What if I have more than one bike?</summary>
+      <p>Add a second bike to any plan for half the monthly price. Both bikes get the same benefits.</p>
+    </details>
+    <details>
+      <summary>Do you work on bikes bought elsewhere?</summary>
+      <p>Absolutely. We service everything with two wheels and a chain, though we can't take on carbon frames with visible cracks.</p>
+    </details>
+    <details>
+      <summary>Where are you?</summary>
+      <p>418 Alder Street, open Monday to Saturday, 7:30 am to 6:30 pm. Early drop-off starts at 7 for commuters.</p>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>Spoke &amp; Chain</strong><br>418 Alder Street<br>(503) 555-0142</div>
+    <div>Mon–Sat 7:30 am – 6:30 pm<br>hello@spokeandchain.example</div>
+    <div>© 2026 Spoke &amp; Chain Bike Repair</div>
+  </div>
+</footer>
+
+<script>
+  const buttons = { monthly: document.getElementById('monthly'), yearly: document.getElementById('yearly') };
+  function setPeriod(period) {
+    const key = period === 'yearly' ? 'y' : 'm';
+    for (const [name, btn] of Object.entries(buttons)) btn.setAttribute('aria-pressed', String(name === period));
+    document.querySelectorAll('.price span').forEach(el => {
+      const v = Number(el.dataset[key]);
+      el.textContent = '$' + (Number.isInteger(v) ? v : v.toFixed(2));
+    });
+    document.querySelectorAll('.billed').forEach(el => { el.textContent = el.dataset[key]; });
+  }
+  buttons.monthly.addEventListener('click', () => setPeriod('monthly'));
+  buttons.yearly.addEventListener('click', () => setPeriod('yearly'));
+</script>
+</body>
+</html>

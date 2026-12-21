@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support Queue</title>
+<style>
+:root{
+  --bg:#f5f6f8; --panel:#fff; --line:#e2e5ea; --text:#1c2230; --muted:#667085;
+  --accent:#2f5bea; --accent-soft:#e8eefd;
+  --open:#b54708; --open-bg:#fef0c7;
+  --pending:#175cd3; --pending-bg:#d1e9ff;
+  --resolved:#067647; --resolved-bg:#d3f8df;
+  --urgent:#b42318;
+}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--bg);height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:16px;padding:10px 20px;background:var(--panel);border-bottom:1px solid var(--line)}
+header h1{font-size:16px;margin:0;font-weight:600}
+header .me{margin-left:auto;color:var(--muted);font-size:13px}
+.layout{flex:1;display:grid;grid-template-columns:minmax(340px,420px) 1fr;min-height:0}
+.list{border-right:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;min-height:0}
+.filters{display:flex;gap:8px;padding:12px;border-bottom:1px solid var(--line)}
+.filters select,.filters input{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--text);min-width:0}
+.filters input{flex:1}
+.count{padding:6px 14px;font-size:12px;color:var(--muted);border-bottom:1px solid var(--line)}
+ul{list-style:none;margin:0;padding:0;overflow:auto;flex:1}
+li button.row{all:unset;box-sizing:border-box;display:block;width:100%;padding:12px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+li button.row:hover{background:#f9fafb}
+li button.row:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+li button.row[aria-current=true]{background:var(--accent-soft);box-shadow:inset 3px 0 var(--accent)}
+.r1{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted)}
+.subject{font-weight:600;margin:2px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.r3{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.badge{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:500}
+.s-open{color:var(--open);background:var(--open-bg)}
+.s-pending{color:var(--pending);background:var(--pending-bg)}
+.s-resolved{color:var(--resolved);background:var(--resolved-bg)}
+.pri-urgent{color:var(--urgent);font-weight:600}
+.detail{display:flex;flex-direction:column;min-height:0;min-width:0}
+.empty{margin:auto;color:var(--muted)}
+.dhead{padding:16px 24px;background:var(--panel);border-bottom:1px solid var(--line)}
+.dhead h2{margin:0 0 6px;font-size:18px}
+.meta{display:flex;flex-wrap:wrap;gap:14px;align-items:center;color:var(--muted);font-size:13px}
+.meta select{font:inherit;padding:3px 6px;border:1px solid var(--line);border-radius:6px}
+.thread{flex:1;overflow:auto;padding:20px 24px;display:flex;flex-direction:column;gap:14px}
+.msg{max-width:680px;padding:10px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line)}
+.msg.agent{align-self:flex-end;background:var(--accent-soft);border-color:#c9d6fa}
+.msg .who{font-size:12px;color:var(--muted);margin-bottom:2px}
+.msg p{margin:0;white-space:pre-wrap}
+.reply{padding:12px 24px 16px;background:var(--panel);border-top:1px solid var(--line)}
+.reply textarea{width:100%;min-height:84px;resize:vertical;font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px}
+.reply textarea:focus{outline:2px solid var(--accent);border-color:transparent}
+.actions{display:flex;gap:8px;align-items:center;margin-top:8px}
+.actions .hint{color:var(--muted);font-size:12px;margin-right:auto}
+button.btn{font:inherit;padding:7px 14px;border-radius:6px;border:1px solid var(--line);background:#fff;cursor:pointer}
+button.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+button.btn:disabled{opacity:.5;cursor:not-allowed}
+button.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:760px){.layout{grid-template-columns:1fr}.detail{display:none}.layout.show .detail{display:flex}.layout.show .list{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Support queue</h1>
+  <span class="me">Signed in as Priya Raman</span>
+</header>
+<div class="layout" id="layout">
+  <section class="list" aria-label="Tickets">
+    <div class="filters">
+      <select id="fStatus" aria-label="Status">
+        <option value="">All statuses</option><option value="open">Open</option><option value="pending">Pending</option><option value="resolved">Resolved</option>
+      </select>
+      <select id="fAssignee" aria-label="Assignee"></select>
+      <input id="fSearch" type="search" placeholder="Search…" aria-label="Search tickets">
+    </div>
+    <div class="count" id="count" aria-live="polite"></div>
+    <ul id="items"></ul>
+  </section>
+  <section class="detail" id="detail" aria-label="Ticket detail"></section>
+</div>
+<script>
+const agents=["Priya Raman","Marcus Webb","Dana Okafor","Tomás Herrera"];
+const now=Date.now(),H=36e5;
+const T=[
+{id:4821,subj:"Invoice shows duplicate charge for November",cust:"Elena Voss",co:"Brightline Dental",status:"open",pri:"urgent",who:"Priya Raman",ago:2,msgs:[["c","Hi, we were billed twice for our November seat licences ($480 x2). Can you refund the duplicate? Invoice INV-20931.",26]]},
+{id:4820,subj:"SSO login loops back to the sign-in page",cust:"Jamal Reed",co:"Northfield Logistics",status:"open",pri:"high",who:"Marcus Webb",ago:5,msgs:[["c","Since this morning none of our staff can sign in with Okta. We get redirected back to the login screen with no error.",9],["a","Thanks Jamal, we're looking at the SAML config on our side. Did anything change in your Okta app recently?",7,"Marcus Webb"],["c","Our admin rotated the signing certificate yesterday.",5]]},
+{id:4819,subj:"Export to CSV is missing the 'Region' column",cust:"Sofia Lindqvist",co:"Harbor & Pine",status:"pending",pri:"normal",who:"Dana Okafor",ago:20,msgs:[["c","The CSV export used to include Region. After last week's update it's gone.",50],["a","Confirmed, that's a regression. Engineering has a fix queued for Thursday's release. I'll update you once it ships.",44,"Dana Okafor"]]},
+{id:4818,subj:"How do I add a teammate with read-only access?",cust:"Wei Zhang",co:"Kestrel Studio",status:"open",pri:"low",who:null,ago:30,msgs:[["c","We're on the Team plan. I want to invite our accountant but only let them see reports.",30]]},
+{id:4817,subj:"API returns 429 even under documented limits",cust:"Oluwaseun Adeyemi",co:"Parcelly",status:"open",pri:"high",who:"Tomás Herrera",ago:3,msgs:[["c","We make about 40 req/min but get 429s every few minutes. Docs say the limit is 100/min. Request IDs attached: req_8f2a, req_91bc, req_a07d.",12],["a","Looking at the logs now. It seems your key is hitting the burst limit (10/sec). Are the calls batched?",10,"Tomás Herrera"],["c","Yes, a nightly job fires them all at once.",3]]},
+{id:4816,subj:"Cancel subscription at end of billing period",cust:"Marta Kowalski",co:"Kowalski Bakery",status:"pending",pri:"normal",who:"Priya Raman",ago:28,msgs:[["c","Please cancel our plan when the current period ends on Jan 14.",72],["a","Done, your plan will end Jan 14 and you'll keep access until then. Want a copy of your data exported first?",70,"Priya Raman"]]},
+{id:4815,subj:"Password reset email never arrives",cust:"Devon Clarke",co:"—",status:"resolved",pri:"normal",who:"Dana Okafor",ago:48,msgs:[["c","I've requested a reset five times and nothing shows up.",100],["a","Your mail provider was bouncing our sender domain. I've whitelisted it and sent a fresh link.",98,"Dana Okafor"],["c","Got it, thank you!",96]]},
+{id:4814,subj:"Request: dark mode for the dashboard",cust:"Amara Nwosu",co:"Lumen Analytics",status:"resolved",pri:"low",who:"Marcus Webb",ago:70,msgs:[["c","Would love a dark theme. Our team works late.",150],["a","Great suggestion. I've logged it on the roadmap board and linked your account to the request.",148,"Marcus Webb"]]},
+{id:4813,subj:"Webhook signature verification fails",cust:"Henrik Dahl",co:"Fjord Payments",status:"open",pri:"urgent",who:null,ago:1,msgs:[["c","Our endpoint rejects every webhook since the secret rotation. We're missing payment events in production.",1]]},
+{id:4812,subj:"Can't upload files larger than 25 MB",cust:"Rosa Delgado",co:"Delgado Architects",status:"pending",pri:"normal",who:"Tomás Herrera",ago:40,msgs:[["c","Uploads of our drawing sets (~60 MB) fail at 100%.",90],["a","Your plan caps at 25 MB. I've raised it to 100 MB for your workspace as a courtesy. Please retry.",88,"Tomás Herrera"]]}
+];
+T.forEach(t=>t.updated=now-t.ago*H);
+const $=s=>document.querySelector(s);
+let sel=null;
+const fa=$("#fAssignee");
+fa.innerHTML='<option value="">All assignees</option><option value="__none">Unassigned</option>'+agents.map(a=>`<option>${a}</option>`).join("");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rel=h=>h<1?"just now":h<24?Math.round(h)+"h ago":Math.round(h/24)+"d ago";
+const ago=ts=>rel((Date.now()-ts)/H);
+const label={open:"Open",pending:"Pending",resolved:"Resolved"};
+function visible(){
+  const s=$("#fStatus").value,a=fa.value,q=$("#fSearch").value.toLowerCase();
+  return T.filter(t=>(!s||t.status===s)&&(!a||(a==="__none"?!t.who:t.who===a))&&(!q||(t.subj+t.cust+t.co+t.id).toLowerCase().includes(q))).sort((x,y)=>y.updated-x.updated);
+}
+function renderList(){
+  const v=visible();
+  $("#count").textContent=v.length+(v.length===1?" ticket":" tickets");
+  $("#items").innerHTML=v.length?v.map(t=>`<li><button class="row" data-id="${t.id}" aria-current="${t.id===sel}">
+    <div class="r1"><span>#${t.id} · ${esc(t.cust)}</span><span>${ago(t.updated)}</span></div>
+    <div class="subject">${esc(t.subj)}</div>
+    <div class="r3"><span class="badge s-${t.status}">${label[t.status]}</span>${t.pri==="urgent"?'<span class="pri-urgent">Urgent</span>':""}<span>${t.who?esc(t.who):"Unassigned"}</span></div>
+  </button></li>`).join(""):'<li class="count">No tickets match these filters.</li>';
+}
+function renderDetail(){
+  const t=T.find(x=>x.id===sel),d=$("#detail");
+  if(!t){d.innerHTML='<p class="empty">Select a ticket to read and reply.</p>';return}
+  d.innerHTML=`<div class="dhead"><h2>${esc(t.subj)}</h2><div class="meta">
+    <span>#${t.id} · ${esc(t.cust)}, ${esc(t.co)}</span>
+    <label>Status <select id="dStatus">${Object.keys(label).map(k=>`<option value="${k}"${k===t.status?" selected":""}>${label[k]}</option>`).join("")}</select></label>
+    <label>Assignee <select id="dWho"><option value="">Unassigned</option>${agents.map(a=>`<option${a===t.who?" selected":""}>${a}</option>`).join("")}</select></label>
+    <button class="btn" id="back" style="display:none">Back</button></div></div>
+    <div class="thread" id="thread">${t.msgs.map(m=>`<div class="msg ${m[0]==="a"?"agent":""}"><div class="who">${m[0]==="a"?esc(m[3]||"Agent"):esc(t.cust)} · ${rel(m[2])}</div><p>${esc(m[1])}</p></div>`).join("")}</div>
+    <form class="reply" id="form"><label for="body" class="who" style="font-size:12px;color:var(--muted)">Reply to ${esc(t.cust)}</label>
+    <textarea id="body" placeholder="Write a reply…"></textarea>
+    <div class="actions"><span class="hint">Sending sets status to Pending</span><button class="btn primary" id="send" disabled>Send reply</button></div></form>`;
+  const th=$("#thread");th.scrollTop=th.scrollHeight;
+  $("#dStatus").onchange=e=>{t.status=e.target.value;t.updated=Date.now();renderList()};
+  $("#dWho").onchange=e=>{t.who=e.target.value||null;renderList()};
+  const body=$("#body"),send=$("#send");
+  body.oninput=()=>send.disabled=!body.value.trim();
+  $("#form").onsubmit=e=>{e.preventDefault();const txt=body.value.trim();if(!txt)return;
+    t.msgs.push(["a",txt,0,"Priya Raman"]);if(!t.who)t.who="Priya Raman";t.status="pending";t.updated=Date.now();renderList();renderDetail()};
+  body.onkeydown=e=>{if((e.metaKey||e.ctrlKey)&&e.key==="Enter")$("#form").requestSubmit()};
+  const bk=$("#back");bk.onclick=()=>$("#layout").classList.remove("show");
+  if(matchMedia("(max-width:760px)").matches)bk.style.display="";
+}
+$("#items").onclick=e=>{const b=e.target.closest(".row");if(!b)return;sel=+b.dataset.id;$("#layout").classList.add("show");renderList();renderDetail()};
+["#fStatus","#fAssignee"].forEach(s=>$(s).onchange=renderList);
+$("#fSearch").oninput=renderList;
+renderList();renderDetail();
+</script>
+</body>
+</html>

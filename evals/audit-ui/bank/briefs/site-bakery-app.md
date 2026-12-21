@@ -1,0 +1,1 @@
+Make a landing page for Tidewater, an app that helps small bakeries plan each day's production from their order history. Put everything in one self-contained HTML file (inline CSS and JS, no build step). Invent realistic sample content. Make it look good.

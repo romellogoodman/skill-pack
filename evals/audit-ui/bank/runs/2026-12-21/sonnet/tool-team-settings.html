@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team settings · Harbor</title>
+<style>
+:root{
+  --bg:#f6f7f9;--panel:#fff;--ink:#1c2230;--muted:#667085;--line:#e4e7ec;
+  --accent:#4f46e5;--accent-ink:#fff;--accent-soft:#eef0ff;--ok:#12805c;--warn:#b54708;--danger:#c0362c;
+  --radius:10px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.app{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+aside{background:var(--panel);border-right:1px solid var(--line);padding:20px 12px}
+.brand{font-weight:700;font-size:16px;padding:4px 10px 18px}
+aside h6{margin:16px 10px 6px;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+aside a{display:block;padding:7px 10px;border-radius:7px;color:var(--ink);text-decoration:none}
+aside a:hover{background:var(--bg)}
+aside a.on{background:var(--accent-soft);color:var(--accent);font-weight:600}
+main{padding:32px 40px 64px;max-width:980px}
+h1{font-size:22px;margin:0 0 2px}
+.sub{color:var(--muted);margin:0 0 20px}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:24px}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:10px 14px;font:inherit;color:var(--muted);cursor:pointer;margin-bottom:-1px}
+.tabs button[aria-selected=true]{color:var(--ink);border-color:var(--accent);font-weight:600}
+.tabs button:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+section[hidden]{display:none}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:20px}
+.card>header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.card h2{font-size:15px;margin:0}
+.card header p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.btn{font:inherit;padding:7px 13px;border-radius:7px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.btn:hover{background:var(--bg)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.primary:hover{background:#4338ca}
+.btn.danger{color:var(--danger)}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:12px;color:var(--muted);font-weight:600;padding:10px 20px;border-bottom:1px solid var(--line)}
+td{padding:12px 20px;border-bottom:1px solid var(--line);vertical-align:middle}
+tr:last-child td{border-bottom:0}
+.who{display:flex;align-items:center;gap:12px}
+.av{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:600;color:#fff;flex:none}
+.who b{display:block;font-weight:600}
+.who span{color:var(--muted);font-size:13px}
+select,input[type=text],input[type=email]{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink)}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;background:var(--bg);color:var(--muted)}
+.pill.ok{background:#e6f5ef;color:var(--ok)}
+.pill.warn{background:#fdf0e1;color:var(--warn)}
+.invite{display:flex;gap:8px;padding:16px 20px;border-bottom:1px solid var(--line)}
+.invite input{flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 20px;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row p{margin:0;color:var(--muted);font-size:13px}
+.row b{font-weight:600}
+.chan{display:flex;gap:18px}
+.chan label{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted)}
+.switch{position:relative;width:36px;height:20px;flex:none}
+.switch input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.switch i{position:absolute;inset:0;background:#cfd4dc;border-radius:99px;transition:background .15s;pointer-events:none}
+.switch i::after{content:"";position:absolute;left:2px;top:2px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .15s}
+.switch input:checked+i{background:var(--accent)}
+.switch input:checked+i::after{transform:translateX(16px)}
+.switch input:focus-visible+i{outline:2px solid var(--accent);outline-offset:2px}
+.plan{display:grid;grid-template-columns:1fr 1fr 1fr;gap:0}
+.plan div{padding:18px 20px;border-right:1px solid var(--line)}
+.plan div:last-child{border:0}
+.plan small{color:var(--muted);display:block}
+.plan strong{font-size:20px}
+.bar{height:6px;background:var(--line);border-radius:99px;margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;opacity:0;transition:.2s;pointer-events:none}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){
+  .app{grid-template-columns:1fr}
+  aside{display:none}
+  main{padding:20px 16px 48px}
+  .plan{grid-template-columns:1fr}.plan div{border-right:0;border-bottom:1px solid var(--line)}
+  .row{flex-direction:column;align-items:flex-start}
+  th:nth-child(3),td:nth-child(3){display:none}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside>
+    <div class="brand">Harbor</div>
+    <h6>Workspace</h6>
+    <a href="#">Projects</a><a href="#">My issues</a><a href="#">Roadmap</a>
+    <h6>Settings</h6>
+    <a href="#">Profile</a><a href="#" class="on" aria-current="page">Team</a><a href="#">Integrations</a>
+  </aside>
+  <main>
+    <h1>Team settings</h1>
+    <p class="sub">Northwind Logistics · 14 members · Business plan</p>
+
+    <div class="tabs" role="tablist">
+      <button role="tab" aria-selected="true" aria-controls="p-members" id="t-members">Members</button>
+      <button role="tab" aria-selected="false" aria-controls="p-notif" id="t-notif">Notifications</button>
+      <button role="tab" aria-selected="false" aria-controls="p-billing" id="t-billing">Billing</button>
+    </div>
+
+    <section id="p-members" role="tabpanel" aria-labelledby="t-members">
+      <div class="card">
+        <header><div><h2>Members and roles</h2><p>Admins manage settings and billing. Members can edit projects. Guests are view-only.</p></div></header>
+        <form class="invite" id="invite">
+          <input type="email" id="inv-email" placeholder="name@company.com" aria-label="Email to invite" required>
+          <select id="inv-role" aria-label="Role"><option>Member</option><option>Admin</option><option>Guest</option></select>
+          <button class="btn primary">Send invite</button>
+        </form>
+        <table>
+          <thead><tr><th>Name</th><th>Role</th><th>Last active</th><th></th></tr></thead>
+          <tbody id="members"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="p-notif" role="tabpanel" aria-labelledby="t-notif" hidden>
+      <div class="card">
+        <header><div><h2>Notify me when</h2><p>Choose where each kind of update reaches you.</p></div></header>
+        <div id="notif"></div>
+      </div>
+      <div class="card">
+        <header><div><h2>Digest</h2><p>A summary of activity across the team.</p></div></header>
+        <div class="row">
+          <div><b>Weekly digest</b><p>Sent Mondays at 8:00 AM, Europe/Berlin.</p></div>
+          <label class="switch"><input type="checkbox" checked aria-label="Weekly digest"><i></i></label>
+        </div>
+        <div class="row">
+          <div><b>Quiet hours</b><p>Pause push notifications between 19:00 and 08:00.</p></div>
+          <label class="switch"><input type="checkbox" checked aria-label="Quiet hours"><i></i></label>
+        </div>
+      </div>
+    </section>
+
+    <section id="p-billing" role="tabpanel" aria-labelledby="t-billing" hidden>
+      <div class="card">
+        <header><div><h2>Business plan</h2><p>Billed annually. Renews on March 3, 2027.</p></div><button class="btn">Change plan</button></header>
+        <div class="plan">
+          <div><small>Seats</small><strong>14 / 20</strong><div class="bar" style="padding:0;border:0"><i style="width:70%"></i></div></div>
+          <div><small>Price per seat</small><strong>$12.00</strong><small>per month</small></div>
+          <div><small>Next invoice</small><strong>$2,016.00</strong><small>14 seats × 12 months</small></div>
+        </div>
+      </div>
+      <div class="card">
+        <header><div><h2>Payment method</h2></div><button class="btn">Update</button></header>
+        <div class="row"><div><b>Visa ending 4242</b><p>Expires 08/2028 · Billing contact: dana@northwind.example</p></div><span class="pill ok">Default</span></div>
+      </div>
+      <div class="card">
+        <header><div><h2>Invoices</h2></div></header>
+        <table>
+          <thead><tr><th>Invoice</th><th>Date</th><th>Status</th><th class="num">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>INV-2026-0003</td><td>Mar 3, 2026</td><td><span class="pill ok">Paid</span></td><td class="num">$1,872.00</td></tr>
+            <tr><td>INV-2026-0121</td><td>Aug 19, 2026</td><td><span class="pill ok">Paid</span></td><td class="num">$144.00</td></tr>
+            <tr><td>INV-2026-0188</td><td>Dec 11, 2026</td><td><span class="pill warn">Pending</span></td><td class="num">$48.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const people=[
+ ["Dana Okafor","dana@northwind.example","Admin","Today","#4f46e5"],
+ ["Mateo Ruiz","mateo@northwind.example","Admin","2 hours ago","#0e7490"],
+ ["Priya Raman","priya@northwind.example","Member","Yesterday","#b45309"],
+ ["Jonas Lindqvist","jonas@northwind.example","Member","3 days ago","#15803d"],
+ ["Aiko Tanaka","aiko@northwind.example","Member","Today","#be185d"],
+ ["Tom Whitaker","tom@contractor.example","Guest","Dec 9","#475569"],
+ ["Lena Fischer","lena@northwind.example","Member","Pending invite","#7c3aed"]
+];
+const tb=document.getElementById('members');
+function render(){
+  tb.innerHTML="";
+  people.forEach((p,i)=>{
+    const tr=document.createElement('tr');
+    const ini=p[0].split(" ").map(s=>s[0]).join("");
+    tr.innerHTML=`<td><div class="who"><div class="av" style="background:${p[4]}">${ini}</div><div><b>${p[0]}</b><span>${p[1]}</span></div></div></td>
+    <td><select aria-label="Role for ${p[0]}">${["Admin","Member","Guest"].map(r=>`<option${r===p[2]?" selected":""}>${r}</option>`).join("")}</select></td>
+    <td>${p[3]==="Pending invite"?'<span class="pill warn">Pending invite</span>':p[3]}</td>
+    <td style="text-align:right"><button class="btn danger" data-i="${i}">Remove</button></td>`;
+    tr.querySelector('select').onchange=e=>{p[2]=e.target.value;toast(`${p[0]} is now ${p[2]}`)};
+    tb.appendChild(tr);
+  });
+}
+tb.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-i]');if(!b)return;
+  const [p]=people.splice(+b.dataset.i,1);render();toast(`Removed ${p[0]}`);
+});
+document.getElementById('invite').onsubmit=e=>{
+  e.preventDefault();
+  const em=document.getElementById('inv-email');
+  people.push([em.value.split("@")[0],em.value,document.getElementById('inv-role').value,"Pending invite","#64748b"]);
+  toast(`Invite sent to ${em.value}`);em.value="";render();
+};
+render();
+
+const kinds=[
+ ["Assigned to me","When an issue is assigned to you",[1,1,1]],
+ ["Mentions","When someone @mentions you in a comment",[1,1,1]],
+ ["Status changes","On issues you created or follow",[0,1,0]],
+ ["Due date reminders","The day before an issue is due",[1,1,1]],
+ ["Sprint summary","When a sprint closes",[0,1,0]]
+];
+const n=document.getElementById('notif');
+kinds.forEach(k=>{
+  const d=document.createElement('div');d.className='row';
+  d.innerHTML=`<div><b>${k[0]}</b><p>${k[1]}</p></div><div class="chan">${["Email","Push","Slack"].map((c,i)=>`<label><input type="checkbox"${k[2][i]?" checked":""} aria-label="${k[0]} via ${c}"> ${c}</label>`).join("")}</div>`;
+  d.addEventListener('change',()=>toast('Preferences saved'));
+  n.appendChild(d);
+});
+document.querySelectorAll('.switch input').forEach(i=>i.onchange=()=>toast('Preferences saved'));
+
+const tabs=[...document.querySelectorAll('[role=tab]')];
+tabs.forEach(t=>t.onclick=()=>{
+  tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);document.getElementById(x.getAttribute('aria-controls')).hidden=!on});
+});
+let tt;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2000)}
+</script>
+</body>
+</html>

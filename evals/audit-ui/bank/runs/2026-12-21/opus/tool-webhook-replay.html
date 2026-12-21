@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Failed deliveries · Webhooks</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f7f5;
+    --panel: #ffffff;
+    --sunken: #f1f1ee;
+    --line: #e4e4df;
+    --line-strong: #d3d3cc;
+    --text: #1d1d1b;
+    --muted: #6b6b65;
+    --faint: #97978f;
+    --accent: #2f5bd3;
+    --accent-ink: #ffffff;
+    --sel: #eaf0ff;
+    --red: #b42318;
+    --red-bg: #fdecea;
+    --amber: #95600a;
+    --amber-bg: #fdf3dc;
+    --green: #1e7a3c;
+    --green-bg: #e5f5ea;
+    --code-key: #7a3e9d;
+    --code-str: #1e6b52;
+    --code-num: #a3500c;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141414;
+      --panel: #1b1b1b;
+      --sunken: #121212;
+      --line: #2a2a2a;
+      --line-strong: #383838;
+      --text: #e8e8e4;
+      --muted: #a0a09a;
+      --faint: #74746e;
+      --accent: #7c9cff;
+      --accent-ink: #0d1430;
+      --sel: #1f2740;
+      --red: #ff8a80;
+      --red-bg: #3a1a18;
+      --amber: #f0c060;
+      --amber-bg: #352a12;
+      --green: #7fd69a;
+      --green-bg: #15301f;
+      --code-key: #d2a8ff;
+      --code-str: #8fd8b8;
+      --code-num: #f3b77a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    font: 13px/1.45 var(--sans);
+    background: var(--bg);
+    color: var(--text);
+    display: grid;
+    grid-template-rows: auto 1fr;
+  }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  /* Top bar */
+  header.top {
+    display: flex; align-items: center; gap: 16px;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--line);
+    background: var(--panel);
+  }
+  header.top h1 { font-size: 14px; font-weight: 600; margin: 0; }
+  .crumb { color: var(--muted); font-weight: 400; }
+  .env {
+    font-size: 12px; color: var(--muted);
+    border: 1px solid var(--line-strong); border-radius: 4px; padding: 1px 6px;
+  }
+  .top .spacer { flex: 1; }
+  .summary { color: var(--muted); font-size: 12px; }
+  .summary b { color: var(--text); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+  main {
+    display: grid;
+    grid-template-columns: minmax(380px, 460px) 1fr;
+    min-height: 0;
+  }
+
+  /* List */
+  .list {
+    border-right: 1px solid var(--line);
+    background: var(--panel);
+    display: grid; grid-template-rows: auto auto 1fr auto;
+    min-height: 0;
+  }
+  .filters {
+    display: flex; gap: 6px; padding: 10px 12px; border-bottom: 1px solid var(--line);
+    flex-wrap: wrap;
+  }
+  .filters input[type=search], .filters select {
+    font: inherit; color: inherit;
+    background: var(--sunken); border: 1px solid var(--line); border-radius: 5px;
+    padding: 5px 8px; height: 28px;
+  }
+  .filters input[type=search] { flex: 1 1 160px; min-width: 0; }
+  .bulk {
+    display: flex; align-items: center; gap: 8px;
+    padding: 6px 12px; border-bottom: 1px solid var(--line);
+    font-size: 12px; color: var(--muted); min-height: 36px;
+  }
+  .bulk .spacer { flex: 1; }
+  .rows { overflow: auto; min-height: 0; }
+  .row {
+    display: grid;
+    grid-template-columns: 20px 1fr auto;
+    gap: 2px 10px;
+    padding: 9px 12px;
+    border-bottom: 1px solid var(--line);
+    cursor: pointer;
+    align-items: start;
+  }
+  .row:hover { background: var(--sunken); }
+  .row[aria-selected=true] { background: var(--sel); box-shadow: inset 2px 0 0 var(--accent); }
+  .row input { margin: 2px 0 0; }
+  .row .evt { font-family: var(--mono); font-size: 12px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row .ep { grid-column: 2; color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .row .meta { grid-column: 3; grid-row: 2; color: var(--faint); font-size: 12px; text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .row.resolved .evt, .row.resolved .ep { opacity: .55; }
+  .empty { padding: 32px 16px; color: var(--muted); text-align: center; }
+  .listfoot { padding: 8px 12px; border-top: 1px solid var(--line); color: var(--faint); font-size: 12px; }
+  kbd {
+    font: 11px var(--mono); border: 1px solid var(--line-strong); border-bottom-width: 2px;
+    border-radius: 3px; padding: 0 4px; color: var(--muted); background: var(--panel);
+  }
+
+  /* Status pill */
+  .st {
+    font: 600 11px/1 var(--mono); padding: 3px 6px; border-radius: 4px; white-space: nowrap;
+    background: var(--red-bg); color: var(--red);
+  }
+  .st.amber { background: var(--amber-bg); color: var(--amber); }
+  .st.green { background: var(--green-bg); color: var(--green); }
+
+  /* Buttons */
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    height: 28px; padding: 0 10px; border-radius: 5px;
+    border: 1px solid var(--line-strong); background: var(--panel); cursor: pointer;
+    font-size: 12px; font-weight: 500; white-space: nowrap;
+  }
+  .btn:hover:not(:disabled) { background: var(--sunken); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .btn.primary:hover:not(:disabled) { filter: brightness(1.08); background: var(--accent); }
+  .btn:disabled { opacity: .5; cursor: default; }
+  .btn .spin {
+    width: 11px; height: 11px; border-radius: 50%;
+    border: 2px solid currentColor; border-right-color: transparent;
+    animation: spin .7s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .btn .spin { animation: none; border-right-color: currentColor; opacity: .6; } }
+
+  /* Detail */
+  .detail { overflow: auto; min-height: 0; }
+  .dhead {
+    position: sticky; top: 0; z-index: 2;
+    background: var(--bg);
+    padding: 14px 20px 12px; border-bottom: 1px solid var(--line);
+    display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: start;
+  }
+  .dhead h2 { margin: 0; font: 600 15px var(--mono); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .dhead .sub { color: var(--muted); font-size: 12px; grid-column: 1; }
+  .dhead .sub code { font-family: var(--mono); color: var(--text); }
+  .dhead .actions { grid-column: 2; grid-row: 1 / span 2; display: flex; gap: 6px; align-items: center; }
+  .replay-note { grid-column: 1 / -1; font-size: 12px; margin-top: 6px; }
+  .replay-note.ok { color: var(--green); }
+  .replay-note.bad { color: var(--red); }
+
+  .facts {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 0; margin: 16px 20px 0; border: 1px solid var(--line); border-radius: 6px;
+    background: var(--panel); overflow: hidden;
+  }
+  .facts div { padding: 8px 12px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: -0 -1px -1px 0; }
+  .facts dt { color: var(--muted); font-size: 11px; }
+  .facts dd { margin: 1px 0 0; font-variant-numeric: tabular-nums; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .facts dd.mono { font-family: var(--mono); font-size: 12px; }
+
+  section.block { margin: 18px 20px; }
+  section.block > h3 {
+    font-size: 12px; font-weight: 600; margin: 0 0 8px; display: flex; align-items: center; gap: 8px;
+  }
+  section.block > h3 .muted { color: var(--muted); font-weight: 400; }
+
+  .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 1180px) { .pair { grid-template-columns: 1fr; } }
+
+  .card { border: 1px solid var(--line); border-radius: 6px; background: var(--panel); overflow: hidden; min-width: 0; }
+  .card .bar {
+    display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 12px;
+    border-bottom: 1px solid var(--line); font-size: 12px;
+  }
+  .card .bar .title { font-weight: 600; }
+  .card .bar .spacer { flex: 1; }
+  .tabs { display: flex; gap: 2px; }
+  .tabs button {
+    border: 0; background: none; padding: 3px 8px; border-radius: 4px; cursor: pointer;
+    color: var(--muted); font-size: 12px;
+  }
+  .tabs button[aria-selected=true] { background: var(--sunken); color: var(--text); font-weight: 500; }
+  .copy { border: 0; background: none; color: var(--muted); cursor: pointer; font-size: 12px; padding: 3px 6px; border-radius: 4px; }
+  .copy:hover { background: var(--sunken); color: var(--text); }
+  .reqline { padding: 8px 12px; font: 12px var(--mono); border-bottom: 1px solid var(--line); background: var(--sunken); overflow-wrap: anywhere; }
+  .reqline .method { font-weight: 700; margin-right: 6px; }
+  pre {
+    margin: 0; padding: 10px 12px; font: 12px/1.55 var(--mono);
+    overflow: auto; max-height: 360px; white-space: pre; tab-size: 2;
+  }
+  pre .k { color: var(--code-key); }
+  pre .s { color: var(--code-str); }
+  pre .n { color: var(--code-num); }
+  pre .l { color: var(--faint); }
+  table.hdrs { width: 100%; border-collapse: collapse; font: 12px var(--mono); }
+  table.hdrs td { padding: 4px 12px; vertical-align: top; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+  table.hdrs tr:last-child td { border-bottom: 0; }
+  table.hdrs td:first-child { color: var(--muted); width: 38%; white-space: nowrap; }
+  .noresp { padding: 14px 12px; color: var(--muted); }
+  .noresp strong { color: var(--red); font-weight: 600; display: block; margin-bottom: 2px; font-family: var(--mono); font-size: 12px; }
+
+  /* Attempts */
+  table.attempts { width: 100%; border-collapse: collapse; font-size: 12px; font-variant-numeric: tabular-nums; }
+  table.attempts th { text-align: left; font-weight: 500; color: var(--muted); padding: 6px 12px; border-bottom: 1px solid var(--line); }
+  table.attempts td { padding: 6px 12px; border-bottom: 1px solid var(--line); }
+  table.attempts tr:last-child td { border-bottom: 0; }
+  table.attempts tr.fresh td { animation: flash 1.6s ease-out; }
+  @keyframes flash { from { background: var(--sel); } to { background: transparent; } }
+  table.attempts .src { color: var(--muted); }
+  table.attempts td.num { text-align: right; }
+
+  .hint { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .placeholder { display: grid; place-items: center; height: 100%; color: var(--muted); }
+
+  .toast {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+    background: var(--text); color: var(--bg); padding: 8px 14px; border-radius: 6px; font-size: 12px;
+    opacity: 0; pointer-events: none; transition: opacity .15s;
+  }
+  .toast.show { opacity: 1; }
+
+  @media (max-width: 820px) {
+    main { grid-template-columns: 1fr; grid-template-rows: 45vh 1fr; }
+    .list { border-right: 0; border-bottom: 1px solid var(--line); }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1><span class="crumb">Webhooks /</span> Failed deliveries</h1>
+  <span class="env" title="Environment">production</span>
+  <span class="spacer"></span>
+  <span class="summary" id="summary"></span>
+</header>
+
+<main>
+  <div class="list">
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search event, endpoint or delivery ID" aria-label="Search deliveries">
+      <select id="fEndpoint" aria-label="Filter by endpoint"></select>
+      <select id="fState" aria-label="Filter by state">
+        <option value="open">Unresolved</option>
+        <option value="resolved">Replayed OK</option>
+        <option value="all">All</option>
+      </select>
+    </div>
+    <div class="bulk" id="bulk"></div>
+    <div class="rows" id="rows" role="listbox" aria-label="Failed deliveries" tabindex="0"></div>
+    <div class="listfoot"><kbd>j</kbd> <kbd>k</kbd> move &nbsp; <kbd>x</kbd> select &nbsp; <kbd>r</kbd> replay</div>
+  </div>
+  <div class="detail" id="detail"></div>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+const NOW = new Date("2026-12-21T14:32:00Z").getTime();
+const min = 60e3, hr = 60 * min;
+
+const ENDPOINTS = {
+  "ep_ledger":   { url: "https://api.ledgerline.io/hooks/acme", name: "Ledgerline sync" },
+  "ep_fulfil":   { url: "https://fulfil.northpack.com/v2/webhooks/orders", name: "Northpack fulfilment" },
+  "ep_crm":      { url: "https://hooks.tallycrm.app/in/7Qz2kD", name: "Tally CRM" },
+  "ep_internal": { url: "https://billing-worker.internal.acme.dev/webhook", name: "Billing worker" },
+  "ep_slack":    { url: "https://ops-relay.acme.dev/slack/finance", name: "Finance alerts relay" },
+};
+
+function sig(seed) {
+  let h = 0; for (const c of seed) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+  let out = ""; for (let i = 0; i < 64; i++) { h = (h * 1103515245 + 12345) >>> 0; out += "0123456789abcdef"[h >>> 28]; }
+  return out;
+}
+
+function reqHeaders(d) {
+  const ts = Math.floor(d.created / 1000);
+  return {
+    "Content-Type": "application/json",
+    "User-Agent": "Acme-Webhooks/3.4 (+https://acme.dev/docs/webhooks)",
+    "Acme-Delivery-Id": d.id,
+    "Acme-Event-Type": d.event,
+    "Acme-Signature": `t=${ts},v1=${sig(d.id)}`,
+    "Acme-Attempt": String(d.attempts.filter(a => a.source !== "manual").length),
+    "Content-Length": String(JSON.stringify(d.body).length),
+  };
+}
+
+// Each delivery: id, event, endpoint, created, body, attempts[], response, error
+const DATA = [
+  {
+    id: "dlv_01JFW8K3M2Q7TB", event: "invoice.payment_failed", endpoint: "ep_ledger", created: NOW - 14*min,
+    response: { status: 500, ms: 412, headers: { "content-type": "application/json", "x-request-id": "req_8fa21c0e", "server": "gunicorn" },
+      body: { error: "internal_error", message: "duplicate key value violates unique constraint \"ledger_entries_ext_ref_key\"", trace_id: "b71e0c2a94d3" } },
+    body: { id: "evt_3QJ8sL2eZvjR", type: "invoice.payment_failed", created: 0, data: { object: { id: "in_1QJ8rS2eZvjRk9", customer: "cus_RZ0d7hJk2PqL", amount_due: 48900, currency: "usd", attempt_count: 2, next_payment_attempt: 1766500000, last_payment_error: { code: "card_declined", decline_code: "insufficient_funds" } } } },
+    retries: [ [-14*min, 500, 412], [-13*min, 500, 388], [-8*min, 500, 401] ], nextRetry: NOW + 22*min,
+    replayOutcome: { status: 200, ms: 236, body: { ok: true, entry_id: "le_99021" } },
+  },
+  {
+    id: "dlv_01JFW7ZP0H1XNE", event: "order.created", endpoint: "ep_fulfil", created: NOW - 41*min,
+    response: null, error: { code: "ETIMEDOUT", message: "No response within 15,000 ms" },
+    body: { id: "evt_order_7781120", type: "order.created", created: 0, data: { order_id: "ord_7781120", channel: "web", customer: { id: "cus_N4c8vU", email: "j.okafor@example.com" }, ship_to: { city: "Leeds", country: "GB", postcode: "LS6 2AA" }, lines: [ { sku: "MUG-STONE-12", qty: 2, unit_price: 1800 }, { sku: "TEA-OOL-100G", qty: 1, unit_price: 1250 } ], total: 4850, currency: "gbp" } },
+    retries: [ [-41*min, "timeout", 15000], [-40*min, "timeout", 15000], [-35*min, "timeout", 15000], [-25*min, "timeout", 15000] ], nextRetry: NOW + 48*min,
+    replayOutcome: { status: 202, ms: 1840, body: { accepted: true, job: "pick_55120" } },
+  },
+  {
+    id: "dlv_01JFW7T9B8C4RA", event: "customer.updated", endpoint: "ep_crm", created: NOW - 52*min,
+    response: { status: 401, ms: 64, headers: { "content-type": "application/json", "www-authenticate": "HMAC realm=\"tally\"", "x-request-id": "6c1d0a" },
+      body: { error: "invalid_signature", detail: "Signature verification failed. Check that your signing secret is current." } },
+    body: { id: "evt_cus_upd_44120", type: "customer.updated", created: 0, data: { object: { id: "cus_RZ0d7hJk2PqL", email: "maria.santos@harbourline.co", name: "Maria Santos", company: "Harbourline Logistics" }, previous_attributes: { email: "m.santos@harbourline.co" } } },
+    retries: [ [-52*min, 401, 64], [-51*min, 401, 58], [-46*min, 401, 61], [-36*min, 401, 70] ], nextRetry: NOW + 38*min,
+    replayOutcome: { status: 401, ms: 59, body: { error: "invalid_signature", detail: "Signature verification failed. Check that your signing secret is current." } },
+  },
+  {
+    id: "dlv_01JFW6QX4D9MJY", event: "subscription.updated", endpoint: "ep_internal", created: NOW - 1*hr - 18*min,
+    response: { status: 503, ms: 9, headers: { "content-type": "text/html", "retry-after": "120", "server": "envoy" },
+      body: "<html><body><h1>503 Service Unavailable</h1>upstream connect error or disconnect/reset before headers. reset reason: connection termination</body></html>" },
+    body: { id: "evt_sub_2290033", type: "subscription.updated", created: 0, data: { object: { id: "sub_1QHk3B2eZvjR", customer: "cus_Bt71sXk0", status: "active", plan: { id: "team_annual", seats: 25 }, current_period_end: 1797984000 }, previous_attributes: { plan: { seats: 18 } } } },
+    retries: [ [-78*min, 503, 9], [-77*min, 503, 11], [-72*min, 503, 8], [-62*min, 503, 10], [-32*min, 503, 9] ], nextRetry: NOW + 1*hr + 28*min,
+    replayOutcome: { status: 204, ms: 88, body: "" },
+  },
+  {
+    id: "dlv_01JFW5V0RT6KCP", event: "charge.refunded", endpoint: "ep_ledger", created: NOW - 2*hr - 5*min,
+    response: { status: 422, ms: 133, headers: { "content-type": "application/json", "x-request-id": "req_51d0aa7e" },
+      body: { error: "validation_failed", fields: { "data.object.amount_refunded": "must be less than or equal to amount (12000)" } } },
+    body: { id: "evt_ch_rf_88213", type: "charge.refunded", created: 0, data: { object: { id: "ch_3QIz8a2eZvjR", amount: 12000, amount_refunded: 12500, currency: "usd", refunds: [ { id: "re_3QIz9", amount: 12500, reason: "requested_by_customer" } ] } } },
+    retries: [ [-125*min, 422, 133], [-124*min, 422, 129], [-119*min, 422, 140], [-109*min, 422, 131], [-79*min, 422, 128], [-5*min, 422, 136] ], nextRetry: NOW + 3*hr + 55*min,
+    replayOutcome: { status: 422, ms: 130, body: { error: "validation_failed", fields: { "data.object.amount_refunded": "must be less than or equal to amount (12000)" } } },
+  },
+  {
+    id: "dlv_01JFW5A1YF2EWS", event: "order.cancelled", endpoint: "ep_fulfil", created: NOW - 2*hr - 31*min,
+    response: { status: 404, ms: 71, headers: { "content-type": "application/json", "x-amzn-requestid": "e0c4b7f2-31aa-4c50-9f1e-2b6a7a6cc021" },
+      body: { message: "Not Found", path: "/v2/webhooks/orders" } },
+    body: { id: "evt_order_7779036", type: "order.cancelled", created: 0, data: { order_id: "ord_7779036", reason: "customer_request", cancelled_by: "usr_support_14", refund: { amount: 3200, currency: "gbp" } } },
+    retries: [ [-151*min, 404, 71], [-150*min, 404, 66], [-145*min, 404, 69], [-135*min, 404, 74], [-105*min, 404, 70], [-31*min, 404, 68] ], nextRetry: NOW + 5*hr + 29*min,
+    replayOutcome: { status: 404, ms: 69, body: { message: "Not Found", path: "/v2/webhooks/orders" } },
+  },
+  {
+    id: "dlv_01JFW3NCE7H0TZ", event: "invoice.finalized", endpoint: "ep_slack", created: NOW - 3*hr - 47*min,
+    response: { status: 429, ms: 22, headers: { "content-type": "application/json", "retry-after": "30", "x-ratelimit-remaining": "0", "x-ratelimit-reset": "1766327580" },
+      body: { error: "rate_limited", message: "Too many requests to channel #finance-alerts" } },
+    body: { id: "evt_in_fin_67013", type: "invoice.finalized", created: 0, data: { object: { id: "in_1QJ1a42eZvjR", number: "ACME-2026-01884", customer_name: "Orchard & Pike Ltd", amount_due: 214000, currency: "usd", due_date: "2027-01-20" } } },
+    retries: [ [-227*min, 429, 22], [-226*min, 429, 19], [-221*min, 429, 25], [-211*min, 429, 21], [-181*min, 429, 23], [-107*min, 429, 20] ], nextRetry: NOW + 4*hr + 13*min,
+    replayOutcome: { status: 200, ms: 141, body: { ok: true } },
+  },
+  {
+    id: "dlv_01JFW2D6PS8B3G", event: "payout.paid", endpoint: "ep_ledger", created: NOW - 5*hr - 2*min,
+    response: null, error: { code: "ECONNREFUSED", message: "Connection refused by 34.120.18.77:443" },
+    body: { id: "evt_po_paid_10933", type: "payout.paid", created: 0, data: { object: { id: "po_1QIw0e2eZvjR", amount: 1844213, currency: "usd", arrival_date: "2026-12-21", destination: "ba_1PzX…6789", method: "standard" } } },
+    retries: [ [-302*min, "refused", 3], [-301*min, "refused", 2], [-296*min, "refused", 3], [-286*min, "refused", 2], [-256*min, "refused", 3], [-182*min, "refused", 2] ], nextRetry: NOW + 2*hr + 58*min,
+    replayOutcome: { status: 200, ms: 302, body: { ok: true, entry_id: "le_99044" } },
+  },
+  {
+    id: "dlv_01JFW0X3JQ5VDN", event: "customer.created", endpoint: "ep_crm", created: NOW - 6*hr - 40*min,
+    response: { status: 401, ms: 61, headers: { "content-type": "application/json", "www-authenticate": "HMAC realm=\"tally\"", "x-request-id": "6b77f2" },
+      body: { error: "invalid_signature", detail: "Signature verification failed. Check that your signing secret is current." } },
+    body: { id: "evt_cus_new_44071", type: "customer.created", created: 0, data: { object: { id: "cus_Pq2mW8vB", email: "dev@fernhollow.studio", name: "Fernhollow Studio", metadata: { source: "self_serve", plan: "starter" } } } },
+    retries: [ [-400*min, 401, 61], [-399*min, 401, 60], [-394*min, 401, 63], [-384*min, 401, 59], [-354*min, 401, 62], [-280*min, 401, 60] ], nextRetry: NOW + 1*hr + 20*min,
+    replayOutcome: { status: 401, ms: 62, body: { error: "invalid_signature", detail: "Signature verification failed. Check that your signing secret is current." } },
+  },
+  {
+    id: "dlv_01JFVZ2H8M4QAC", event: "invoice.paid", endpoint: "ep_internal", created: NOW - 9*hr - 12*min,
+    response: { status: 500, ms: 2210, headers: { "content-type": "application/json", "x-request-id": "bw-4410e" },
+      body: { error: "Error: connect ETIMEDOUT postgres-primary.internal:5432", stack: "    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)" } },
+    body: { id: "evt_in_paid_66820", type: "invoice.paid", created: 0, data: { object: { id: "in_1QIp2x2eZvjR", customer: "cus_Bt71sXk0", amount_paid: 87500, currency: "usd", paid_at: 1766294400 } } },
+    retries: [ [-552*min, 500, 2210], [-551*min, 500, 2198], [-546*min, 500, 2305], [-536*min, 500, 2244], [-506*min, 500, 2190], [-432*min, 500, 2201], [-252*min, 500, 2210] ], nextRetry: null,
+    replayOutcome: { status: 204, ms: 97, body: "" },
+  },
+];
+
+// Normalise: attempts list, body.created timestamp, state
+for (const d of DATA) {
+  d.body.created = Math.floor(d.created / 1000);
+  d.attempts = d.retries.map(([off, code, ms], i) => ({ at: NOW + off, code, ms, source: "auto", n: i + 1 }));
+  d.state = "open";
+  d.selected = false;
+}
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function ago(t) {
+  const s = Math.round((Date.now() - (Date.now() - NOW) - t) / 1000);
+  const fut = s < 0, a = Math.abs(s);
+  const v = a < 60 ? `${a}s` : a < 3600 ? `${Math.round(a/60)}m` : a < 86400 ? `${Math.floor(a/3600)}h ${Math.round((a%3600)/60)}m` : `${Math.round(a/86400)}d`;
+  return fut ? `in ${v}` : `${v} ago`;
+}
+const abs = t => new Date(t).toISOString().replace("T", " ").replace(/\.\d+Z$/, " UTC");
+const fmtMs = ms => ms >= 1000 ? `${(ms/1000).toFixed(ms >= 10000 ? 0 : 1)} s` : `${ms} ms`;
+
+function codeLabel(code) {
+  if (code === "timeout") return "Timeout";
+  if (code === "refused") return "Conn. refused";
+  return String(code);
+}
+function pillClass(code) {
+  if (typeof code === "number" && code < 300) return "st green";
+  if (code === 429 || code === 503 || code === "timeout") return "st amber";
+  return "st";
+}
+function lastCode(d) {
+  const a = d.attempts[d.attempts.length - 1];
+  return a.code;
+}
+const REASONS = {
+  400: "Bad Request", 401: "Unauthorized", 404: "Not Found", 422: "Unprocessable Entity", 429: "Too Many Requests",
+  500: "Internal Server Error", 502: "Bad Gateway", 503: "Service Unavailable", 200: "OK", 202: "Accepted", 204: "No Content",
+};
+
+function highlight(value) {
+  if (typeof value === "string") return esc(value) || `<span class="l">(empty body)</span>`;
+  const json = JSON.stringify(value, null, 2);
+  return esc(json).replace(/(&quot;(?:[^&]|&(?!quot;))*?&quot;)(\s*:)?|\b(-?\d+(?:\.\d+)?)\b|\b(true|false|null)\b/g, (m, str, colon, num, lit) => {
+    if (str) return colon ? `<span class="k">${str}</span>${colon}` : `<span class="s">${str}</span>`;
+    if (num) return `<span class="n">${num}</span>`;
+    if (lit) return `<span class="n">${lit}</span>`;
+    return m;
+  });
+}
+
+// ---------- State ----------
+let selectedId = DATA[0].id;
+const ui = { reqTab: "body", resTab: "body", busy: new Set(), notes: {} };
+
+function visible() {
+  const q = $("#q").value.trim().toLowerCase();
+  const ep = $("#fEndpoint").value;
+  const st = $("#fState").value;
+  return DATA.filter(d =>
+    (st === "all" || d.state === st) &&
+    (!ep || d.endpoint === ep) &&
+    (!q || d.event.includes(q) || d.id.toLowerCase().includes(q) || ENDPOINTS[d.endpoint].url.toLowerCase().includes(q) || ENDPOINTS[d.endpoint].name.toLowerCase().includes(q))
+  );
+}
+
+function renderSummary() {
+  const open = DATA.filter(d => d.state === "open");
+  const eps = new Set(open.map(d => d.endpoint)).size;
+  $("#summary").innerHTML = open.length
+    ? `<b>${open.length}</b> unresolved across <b>${eps}</b> endpoint${eps === 1 ? "" : "s"} · last 24 h`
+    : `No unresolved failures in the last 24 h`;
+}
+
+function renderBulk(list) {
+  const sel = DATA.filter(d => d.selected && list.includes(d));
+  const allChecked = list.length > 0 && list.every(d => d.selected);
+  const someBusy = sel.some(d => ui.busy.has(d.id));
+  $("#bulk").innerHTML = `
+    <input type="checkbox" id="all" aria-label="Select all shown" ${allChecked ? "checked" : ""} ${list.length ? "" : "disabled"}>
+    <span>${sel.length ? `${sel.length} selected` : `${list.length} shown`}</span>
+    <span class="spacer"></span>
+    ${sel.length ? `<button class="btn" id="bulkReplay" ${someBusy ? "disabled" : ""}>Replay ${sel.length}</button>` : ""}`;
+  const all = $("#all");
+  all.indeterminate = !allChecked && list.some(d => d.selected);
+  all.onchange = () => { list.forEach(d => d.selected = all.checked); render(); };
+  const br = $("#bulkReplay");
+  if (br) br.onclick = () => sel.forEach(d => replay(d.id));
+}
+
+function renderRows(list) {
+  const rows = $("#rows");
+  if (!list.length) {
+    rows.innerHTML = `<div class="empty">${DATA.some(d => d.state === "open") ? "No deliveries match these filters." : "Every failed delivery has been replayed successfully."}</div>`;
+    return;
+  }
+  rows.innerHTML = list.map(d => {
+    const c = lastCode(d);
+    return `<div class="row ${d.state === "resolved" ? "resolved" : ""}" role="option" data-id="${d.id}" aria-selected="${d.id === selectedId}">
+      <input type="checkbox" data-check="${d.id}" ${d.selected ? "checked" : ""} aria-label="Select ${d.id}">
+      <span class="evt">${esc(d.event)}</span>
+      <span class="${pillClass(c)}">${ui.busy.has(d.id) ? "Sending…" : codeLabel(c)}</span>
+      <span class="ep" title="${esc(ENDPOINTS[d.endpoint].url)}">${esc(ENDPOINTS[d.endpoint].name)} · ${esc(new URL(ENDPOINTS[d.endpoint].url).host)}</span>
+      <span class="meta" title="${abs(d.created)}">${ago(d.created)} · ${d.attempts.length}×</span>
+    </div>`;
+  }).join("");
+}
+
+function headerTable(h) {
+  return `<table class="hdrs">${Object.entries(h).map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>`;
+}
+
+function renderDetail() {
+  const d = DATA.find(x => x.id === selectedId);
+  const el = $("#detail");
+  if (!d) { el.innerHTML = `<div class="placeholder">Select a delivery to inspect it.</div>`; return; }
+  const ep = ENDPOINTS[d.endpoint];
+  const busy = ui.busy.has(d.id);
+  const c = lastCode(d);
+  const r = d.response;
+  const note = ui.notes[d.id];
+  const autoCount = d.attempts.filter(a => a.source === "auto").length;
+  const u = new URL(ep.url);
+
+  const reqBody = JSON.stringify(d.body, null, 2);
+  const resBlock = r
+    ? `<div class="bar">
+         <span class="title">Response</span>
+         <span class="${pillClass(r.status)}">${r.status} ${REASONS[r.status] || ""}</span>
+         <span class="spacer"></span>
+         <div class="tabs" role="tablist">
+           <button role="tab" data-restab="body" aria-selected="${ui.resTab === "body"}">Body</button>
+           <button role="tab" data-restab="headers" aria-selected="${ui.resTab === "headers"}">Headers <span style="color:var(--faint)">${Object.keys(r.headers).length}</span></button>
+         </div>
+         <button class="copy" data-copy="res">Copy</button>
+       </div>
+       ${ui.resTab === "body" ? `<pre>${highlight(r.body)}</pre>` : headerTable(r.headers)}`
+    : `<div class="bar"><span class="title">Response</span><span class="${pillClass(c)}">${codeLabel(c)}</span></div>
+       <div class="noresp"><strong>${esc(d.error.code)}</strong>${esc(d.error.message)}. The endpoint never returned a response, so there are no headers or body to show.</div>`;
+
+  el.innerHTML = `
+    <div class="dhead">
+      <h2>${esc(d.event)} <span class="${pillClass(c)}">${busy ? "Sending…" : (typeof c === "number" ? `${c} ${REASONS[c] || ""}` : codeLabel(c))}</span></h2>
+      <div class="sub">Delivery <code>${d.id}</code> to ${esc(ep.name)}</div>
+      <div class="actions">
+        <button class="btn" data-copy="curl" title="Copy as cURL">Copy cURL</button>
+        <button class="btn primary" id="replayBtn" ${busy ? "disabled" : ""} title="Send the same payload again (r)">
+          ${busy ? `<span class="spin" aria-hidden="true"></span>Replaying…` : d.state === "resolved" ? "Replay again" : "Replay"}
+        </button>
+      </div>
+      ${note ? `<div class="replay-note ${note.ok ? "ok" : "bad"}" role="status">${esc(note.text)}</div>` : ""}
+    </div>
+
+    <dl class="facts">
+      <div><dt>Endpoint</dt><dd class="mono" title="${esc(ep.url)}">${esc(u.host)}</dd></div>
+      <div><dt>First attempt</dt><dd title="${abs(d.created)}">${ago(d.created)}</dd></div>
+      <div><dt>Attempts</dt><dd>${d.attempts.length} <span style="color:var(--muted)">(${autoCount} automatic)</span></dd></div>
+      <div><dt>Next automatic retry</dt><dd ${d.nextRetry ? `title="${abs(d.nextRetry)}"` : ""}>${d.state === "resolved" ? "Cancelled — delivered" : d.nextRetry ? ago(d.nextRetry) : "None — retries exhausted"}</dd></div>
+      <div><dt>Event ID</dt><dd class="mono" title="${esc(d.body.id)}">${esc(d.body.id)}</dd></div>
+    </dl>
+
+    <section class="block">
+      <div class="pair">
+        <div class="card">
+          <div class="bar">
+            <span class="title">Request</span>
+            <span class="spacer"></span>
+            <div class="tabs" role="tablist">
+              <button role="tab" data-reqtab="body" aria-selected="${ui.reqTab === "body"}">Body</button>
+              <button role="tab" data-reqtab="headers" aria-selected="${ui.reqTab === "headers"}">Headers <span style="color:var(--faint)">${Object.keys(reqHeaders(d)).length}</span></button>
+            </div>
+            <button class="copy" data-copy="req">Copy</button>
+          </div>
+          <div class="reqline"><span class="method">POST</span>${esc(ep.url)}</div>
+          ${ui.reqTab === "body" ? `<pre>${highlight(d.body)}</pre>` : headerTable(reqHeaders(d))}
+        </div>
+        <div class="card">${resBlock}</div>
+      </div>
+    </section>
+
+    <section class="block">
+      <h3>Attempts <span class="muted">newest first</span></h3>
+      <div class="card">
+        <table class="attempts">
+          <thead><tr><th>#</th><th>Sent</th><th>Result</th><th>Trigger</th><th style="text-align:right">Duration</th></tr></thead>
+          <tbody>
+            ${d.attempts.slice().reverse().map(a => `
+              <tr class="${a.fresh ? "fresh" : ""}">
+                <td>${a.n}</td>
+                <td title="${abs(a.at)}">${ago(a.at)}</td>
+                <td><span class="${pillClass(a.code)}">${codeLabel(a.code)}</span></td>
+                <td class="src">${a.source === "manual" ? "Manual replay" : a.n === 1 ? "Initial" : "Automatic retry"}</td>
+                <td class="num">${fmtMs(a.ms)}</td>
+              </tr>`).join("")}
+          </tbody>
+        </table>
+      </div>
+      <p class="hint">Replays send the original payload with a fresh signature and timestamp. The <code style="font-family:var(--mono)">Acme-Delivery-Id</code> header is unchanged, so receivers that deduplicate on it will treat a replay as the same event.</p>
+    </section>`;
+
+  d.attempts.forEach(a => a.fresh = false);
+
+  $("#replayBtn").onclick = () => replay(d.id);
+  el.querySelectorAll("[data-reqtab]").forEach(b => b.onclick = () => { ui.reqTab = b.dataset.reqtab; renderDetail(); });
+  el.querySelectorAll("[data-restab]").forEach(b => b.onclick = () => { ui.resTab = b.dataset.restab; renderDetail(); });
+  el.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copy(b.dataset.copy, d));
+}
+
+function render() {
+  const list = visible();
+  renderSummary();
+  renderBulk(list);
+  renderRows(list);
+  renderDetail();
+}
+
+// ---------- Actions ----------
+function copy(kind, d) {
+  const ep = ENDPOINTS[d.endpoint];
+  let text, label;
+  if (kind === "req") { text = ui.reqTab === "body" ? JSON.stringify(d.body, null, 2) : Object.entries(reqHeaders(d)).map(([k, v]) => `${k}: ${v}`).join("\n"); label = "Request " + ui.reqTab; }
+  else if (kind === "res") { const r = d.response; text = ui.resTab === "body" ? (typeof r.body === "string" ? r.body : JSON.stringify(r.body, null, 2)) : Object.entries(r.headers).map(([k, v]) => `${k}: ${v}`).join("\n"); label = "Response " + ui.resTab; }
+  else {
+    const h = reqHeaders(d);
+    text = `curl -X POST '${ep.url}' \\\n` + Object.entries(h).filter(([k]) => k !== "Content-Length").map(([k, v]) => `  -H '${k}: ${v}' \\\n`).join("") + `  --data-raw '${JSON.stringify(d.body)}'`;
+    label = "cURL command";
+  }
+  (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(
+    () => toast(`${label} copied`),
+    () => toast("Clipboard unavailable in this context")
+  );
+}
+
+let toastTimer;
+function toast(msg) {
+  const t = $("#toast"); t.textContent = msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 1800);
+}
+
+function replay(id) {
+  const d = DATA.find(x => x.id === id);
+  if (!d || ui.busy.has(id)) return;
+  ui.busy.add(id);
+  delete ui.notes[id];
+  render();
+  const out = d.replayOutcome;
+  const wait = Math.min(2400, 500 + out.ms * 0.6 + Math.random() * 400);
+  setTimeout(() => {
+    ui.busy.delete(id);
+    const n = d.attempts.length + 1;
+    d.attempts.push({ at: NOW + (Date.now() - startedAt), code: out.status, ms: out.ms, source: "manual", n, fresh: true });
+    d.response = {
+      status: out.status, ms: out.ms,
+      headers: { ...(d.response ? d.response.headers : { "content-type": "application/json" }), date: new Date(NOW + (Date.now() - startedAt)).toUTCString() },
+      body: out.body,
+    };
+    d.error = null;
+    const ok = out.status < 300;
+    if (ok) {
+      d.state = "resolved"; d.selected = false;
+      ui.notes[id] = { ok: true, text: `Delivered on replay: ${out.status} ${REASONS[out.status]} in ${fmtMs(out.ms)}. Pending automatic retries were cancelled.` };
+    } else {
+      ui.notes[id] = { ok: false, text: `Replay failed again with ${out.status} ${REASONS[out.status] || ""}. ${hintFor(out.status)}` };
+    }
+    toast(ok ? `${d.event} delivered` : `${d.event} failed again (${out.status})`);
+    render();
+  }, wait);
+}
+
+function hintFor(code) {
+  if (code === 401) return "The receiver rejected the signature — rotate or re-share the signing secret, then replay.";
+  if (code === 404) return "The endpoint URL no longer exists — update it in endpoint settings before replaying.";
+  if (code === 422) return "The receiver rejected the payload itself; replaying the same body won't help.";
+  return "Automatic retries continue on the existing schedule.";
+}
+
+const startedAt = Date.now();
+
+// ---------- Wiring ----------
+$("#fEndpoint").innerHTML = `<option value="">All endpoints</option>` +
+  Object.entries(ENDPOINTS).map(([k, v]) => `<option value="${k}">${esc(v.name)}</option>`).join("");
+["#q", "#fEndpoint", "#fState"].forEach(s => $(s).addEventListener("input", () => {
+  const list = visible();
+  if (!list.find(d => d.id === selectedId) && list.length) selectedId = list[0].id;
+  render();
+}));
+
+$("#rows").addEventListener("click", e => {
+  const cb = e.target.closest("[data-check]");
+  if (cb) { DATA.find(d => d.id === cb.dataset.check).selected = cb.checked; renderBulk(visible()); return; }
+  const row = e.target.closest(".row");
+  if (row) { selectedId = row.dataset.id; render(); }
+});
+
+function move(delta) {
+  const list = visible();
+  const i = list.findIndex(d => d.id === selectedId);
+  const next = list[Math.max(0, Math.min(list.length - 1, i + delta))];
+  if (!next) return;
+  selectedId = next.id; render();
+  document.querySelector(`.row[data-id="${next.id}"]`)?.scrollIntoView({ block: "nearest" });
+}
+
+document.addEventListener("keydown", e => {
+  if (e.target.matches("input, select, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "j" || e.key === "ArrowDown") { e.preventDefault(); move(1); }
+  else if (e.key === "k" || e.key === "ArrowUp") { e.preventDefault(); move(-1); }
+  else if (e.key === "x") { const d = DATA.find(d => d.id === selectedId); if (d) { d.selected = !d.selected; render(); } }
+  else if (e.key === "r") replay(selectedId);
+  else if (e.key === "/") { e.preventDefault(); $("#q").focus(); }
+});
+
+render();
+</script>
+</body>
+</html>

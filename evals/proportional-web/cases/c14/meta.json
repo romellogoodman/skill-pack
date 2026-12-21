@@ -1,6 +1,0 @@
-{
-  "id": "c14",
-  "category": "review",
-  "difficulty": "medium",
-  "why_hard": "Review and repair in one pass. The reader's complaint names three symptoms; the page has five independent problems (an inline rule that cancels the paragraph indent, nbsp spacer paragraphs, an aside placed before its paragraph, a caption done as a paragraph under a bare img, and the aside script never loaded), and one thing that looks unusual but is correct (a dark-mode override sheet). Fixing all five without touching the wording or the correct parts takes knowledge of the whole markup contract, not just the symptoms reported."
-}

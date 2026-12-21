@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team settings · Lantern Labs</title>
+<style>
+  :root {
+    --bg: #f5f4f0;
+    --surface: #ffffff;
+    --ink: #1c1b19;
+    --ink-2: #5d5a53;
+    --ink-3: #8f8b82;
+    --line: #e4e1d8;
+    --line-2: #efede7;
+    --accent: #1d6b64;
+    --accent-ink: #ffffff;
+    --accent-soft: #e3f0ee;
+    --warn: #a2561b;
+    --warn-soft: #faedd9;
+    --danger: #a23a32;
+    --danger-soft: #f7e3e0;
+    --radius: 14px;
+    --shadow: 0 1px 0 rgba(28,27,25,.04), 0 1px 2px rgba(28,27,25,.05);
+    --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--ink);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  button, input, select { font: inherit; color: inherit; }
+  button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+
+  /* ---------- Layout ---------- */
+  .app { display: grid; grid-template-columns: 232px 1fr; min-height: 100vh; }
+
+  .sidebar {
+    position: sticky; top: 0; height: 100vh;
+    padding: 28px 16px;
+    border-right: 1px solid var(--line);
+    background: #faf9f6;
+    display: flex; flex-direction: column; gap: 28px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; padding: 0 8px; }
+  .brand-mark {
+    width: 28px; height: 28px; border-radius: 8px;
+    background: var(--ink); color: #f5f4f0;
+    display: grid; place-items: center;
+    font-family: var(--serif); font-size: 16px; font-weight: 600;
+  }
+  .brand-name { font-weight: 600; letter-spacing: -.01em; }
+  .brand-sub { font-size: 12px; color: var(--ink-3); }
+
+  .nav { display: flex; flex-direction: column; gap: 2px; }
+  .nav a {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 8px 10px; border-radius: 8px;
+    color: var(--ink-2); text-decoration: none; font-size: 14px;
+  }
+  .nav a:hover { background: var(--line-2); color: var(--ink); }
+  .nav a[aria-current="true"] { background: #fff; color: var(--ink); box-shadow: var(--shadow); border: 1px solid var(--line); padding: 7px 9px; }
+  .nav .count { font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+
+  .sidebar-foot { margin-top: auto; padding: 12px; border-radius: 10px; border: 1px solid var(--line); background: #fff; font-size: 13px; color: var(--ink-2); }
+  .sidebar-foot strong { color: var(--ink); display: block; margin-bottom: 2px; }
+
+  main { padding: 40px clamp(20px, 4vw, 56px) 80px; max-width: 1000px; width: 100%; }
+
+  .page-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin-bottom: 32px; flex-wrap: wrap; }
+  .eyebrow { font-size: 13px; color: var(--ink-3); margin: 0 0 4px; }
+  h1 { font-family: var(--serif); font-weight: 500; font-size: 36px; letter-spacing: -.02em; margin: 0; line-height: 1.1; }
+  .lede { color: var(--ink-2); margin: 8px 0 0; max-width: 56ch; }
+
+  section.panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    margin-bottom: 24px;
+    scroll-margin-top: 24px;
+  }
+  .panel-head {
+    display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+    padding: 22px 24px 18px; border-bottom: 1px solid var(--line-2);
+  }
+  .panel-head h2 { margin: 0; font-size: 17px; font-weight: 600; letter-spacing: -.01em; }
+  .panel-head p { margin: 4px 0 0; color: var(--ink-2); font-size: 14px; }
+  .panel-body { padding: 8px 24px 24px; }
+
+  /* ---------- Buttons & inputs ---------- */
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 8px 14px; border-radius: 9px;
+    border: 1px solid var(--line); background: #fff; color: var(--ink);
+    font-size: 14px; font-weight: 500; white-space: nowrap;
+    transition: background .15s, border-color .15s;
+  }
+  .btn:hover { background: #faf9f6; border-color: #d6d2c6; }
+  .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .btn-primary:hover { background: #175a54; border-color: #175a54; }
+  .btn-ghost { border-color: transparent; background: transparent; color: var(--ink-2); padding: 6px 10px; }
+  .btn-ghost:hover { background: var(--line-2); border-color: transparent; color: var(--ink); }
+  .btn-danger-ghost:hover { background: var(--danger-soft); color: var(--danger); }
+  .btn:disabled { opacity: .45; cursor: not-allowed; }
+
+  input[type="text"], input[type="email"], input[type="time"], select {
+    height: 38px; padding: 0 12px;
+    border: 1px solid var(--line); border-radius: 9px;
+    background: #fff; font-size: 14px; min-width: 0;
+  }
+  input:focus, select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+  select { padding-right: 30px; appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%235d5a53' stroke-width='1.5'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 12px center;
+  }
+
+  .pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 2px 9px; border-radius: 999px;
+    font-size: 12px; font-weight: 500; background: var(--line-2); color: var(--ink-2);
+  }
+  .pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: .7; }
+  .pill-ok { background: var(--accent-soft); color: var(--accent); }
+  .pill-warn { background: var(--warn-soft); color: var(--warn); }
+  .pill-bad { background: var(--danger-soft); color: var(--danger); }
+
+  /* ---------- Members ---------- */
+  .invite {
+    display: grid; grid-template-columns: 1fr 150px auto; gap: 10px;
+    padding: 18px 0; border-bottom: 1px solid var(--line-2);
+  }
+  .invite input { width: 100%; }
+  .invite-hint { font-size: 13px; color: var(--ink-3); padding: 0 0 4px; margin: 0; }
+  .invite-err { color: var(--danger); font-size: 13px; margin: 6px 0 0; min-height: 0; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th {
+    text-align: left; font-size: 12px; font-weight: 500; color: var(--ink-3);
+    text-transform: uppercase; letter-spacing: .06em;
+    padding: 14px 12px 10px 0; border-bottom: 1px solid var(--line-2);
+  }
+  td { padding: 14px 12px 14px 0; border-bottom: 1px solid var(--line-2); vertical-align: middle; }
+  tr:last-child td { border-bottom: 0; }
+  td.actions { text-align: right; width: 56px; padding-right: 0; }
+
+  .person { display: flex; align-items: center; gap: 12px; min-width: 0; }
+  .avatar {
+    width: 36px; height: 36px; border-radius: 50%;
+    display: grid; place-items: center; flex: none;
+    font-size: 13px; font-weight: 600; letter-spacing: .02em;
+  }
+  .person-name { font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .person-mail { font-size: 13px; color: var(--ink-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .you { font-size: 12px; color: var(--ink-3); margin-left: 6px; font-weight: 400; }
+  .last-seen { font-size: 13px; color: var(--ink-2); white-space: nowrap; }
+  .role-select { height: 32px; font-size: 13px; padding-left: 10px; }
+  .role-note { display: block; font-size: 12px; color: var(--ink-3); margin-top: 4px; }
+
+  /* ---------- Notifications ---------- */
+  .matrix { width: 100%; }
+  .matrix th:not(:first-child), .matrix td:not(:first-child) { text-align: center; padding-left: 8px; padding-right: 8px; }
+  .matrix td:first-child { padding-right: 24px; }
+  .evt-title { font-weight: 500; }
+  .evt-desc { font-size: 13px; color: var(--ink-3); }
+
+  .switch { position: relative; display: inline-block; width: 36px; height: 20px; }
+  .switch input { opacity: 0; width: 0; height: 0; position: absolute; }
+  .switch span {
+    position: absolute; inset: 0; border-radius: 999px;
+    background: #d9d5ca; transition: background .18s;
+  }
+  .switch span::after {
+    content: ""; position: absolute; top: 2px; left: 2px;
+    width: 16px; height: 16px; border-radius: 50%; background: #fff;
+    box-shadow: 0 1px 2px rgba(0,0,0,.2); transition: transform .18s;
+  }
+  .switch input:checked + span { background: var(--accent); }
+  .switch input:checked + span::after { transform: translateX(16px); }
+  .switch input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .switch input:disabled + span { opacity: .4; }
+
+  .prefs-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; padding-top: 18px; border-top: 1px solid var(--line-2); margin-top: 12px; }
+  .field-label { display: block; font-size: 13px; font-weight: 500; margin-bottom: 6px; color: var(--ink-2); }
+  .field-row { display: flex; align-items: center; gap: 8px; }
+  .field-row input[type="time"] { width: 120px; }
+  .field-row select { width: 100%; }
+  .field-help { font-size: 13px; color: var(--ink-3); margin: 6px 0 0; }
+
+  /* ---------- Billing ---------- */
+  .plan {
+    display: grid; grid-template-columns: 1.4fr 1fr; gap: 0;
+  }
+  .plan-main { padding: 24px; border-right: 1px solid var(--line-2); }
+  .plan-price { font-family: var(--serif); font-size: 44px; letter-spacing: -.02em; line-height: 1; margin: 14px 0 4px; }
+  .plan-price small { font-family: var(--sans); font-size: 15px; color: var(--ink-3); letter-spacing: 0; }
+  .plan-meta { color: var(--ink-2); font-size: 14px; margin: 0; }
+  .plan-actions { display: flex; gap: 8px; margin-top: 20px; flex-wrap: wrap; }
+  .plan-side { padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+
+  .meter-top { display: flex; justify-content: space-between; font-size: 14px; margin-bottom: 8px; }
+  .meter-top span:last-child { color: var(--ink-3); font-variant-numeric: tabular-nums; }
+  .meter { height: 8px; border-radius: 999px; background: var(--line-2); overflow: hidden; }
+  .meter > i { display: block; height: 100%; border-radius: inherit; background: var(--accent); transition: width .5s ease; }
+  .meter.is-warn > i { background: var(--warn); }
+
+  .card-row {
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px; border: 1px solid var(--line); border-radius: 11px;
+  }
+  .card-chip {
+    width: 42px; height: 28px; border-radius: 5px; flex: none;
+    background: linear-gradient(135deg, #c9b98f, #8e7d52);
+    position: relative;
+  }
+  .card-chip::after { content: ""; position: absolute; inset: 6px 8px; border: 1px solid rgba(255,255,255,.45); border-radius: 2px; }
+  .card-meta { flex: 1; min-width: 0; }
+  .card-meta strong { font-weight: 500; display: block; }
+  .card-meta span { font-size: 13px; color: var(--ink-3); }
+
+  .invoices td.num { font-variant-numeric: tabular-nums; text-align: right; }
+  .invoices th.num { text-align: right; }
+  .invoices td:last-child, .invoices th:last-child { text-align: right; padding-right: 0; }
+
+  .danger-zone { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px; border-top: 1px solid var(--line-2); flex-wrap: wrap; }
+  .danger-zone strong { display: block; font-weight: 500; }
+  .danger-zone span { font-size: 13px; color: var(--ink-3); }
+
+  /* ---------- Savebar & toast ---------- */
+  .savebar {
+    position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 140%);
+    display: flex; align-items: center; gap: 14px;
+    padding: 10px 10px 10px 18px; border-radius: 12px;
+    background: var(--ink); color: #f5f4f0;
+    box-shadow: 0 12px 32px rgba(28,27,25,.25);
+    transition: transform .3s cubic-bezier(.2,.8,.2,1);
+    font-size: 14px;
+  }
+  .savebar.is-visible { transform: translate(-50%, 0); }
+  .savebar .btn { background: #f5f4f0; color: var(--ink); border-color: #f5f4f0; padding: 6px 12px; }
+  .savebar .btn-ghost { background: transparent; color: #c9c5bb; border-color: transparent; }
+  .savebar .btn-ghost:hover { color: #fff; background: rgba(255,255,255,.08); }
+
+  .toast {
+    position: fixed; right: 24px; top: 24px; z-index: 20;
+    padding: 12px 16px; border-radius: 10px;
+    background: #fff; border: 1px solid var(--line);
+    box-shadow: 0 8px 24px rgba(28,27,25,.12);
+    font-size: 14px; display: flex; gap: 10px; align-items: center;
+    opacity: 0; transform: translateY(-6px); pointer-events: none;
+    transition: opacity .2s, transform .2s;
+  }
+  .toast.is-visible { opacity: 1; transform: none; }
+  .toast-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 860px) {
+    .app { grid-template-columns: 1fr; }
+    .sidebar { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); flex-direction: row; align-items: center; overflow-x: auto; padding: 14px 16px; gap: 16px; }
+    .sidebar-foot { display: none; }
+    .nav { flex-direction: row; }
+    .nav a { white-space: nowrap; }
+    .nav .count { display: none; }
+    .plan { grid-template-columns: 1fr; }
+    .plan-main { border-right: 0; border-bottom: 1px solid var(--line-2); }
+    .prefs-grid { grid-template-columns: 1fr; }
+    .invite { grid-template-columns: 1fr; }
+    .matrix .hide-sm { display: none; }
+  }
+  @media (max-width: 560px) {
+    .members .col-seen { display: none; }
+    .invoices .col-amt { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">L</div>
+      <div>
+        <div class="brand-name">Lantern Labs</div>
+        <div class="brand-sub">Team workspace</div>
+      </div>
+    </div>
+
+    <nav class="nav" aria-label="Settings sections">
+      <a href="#members" aria-current="true">Members &amp; roles <span class="count" id="navMemberCount">6</span></a>
+      <a href="#notifications" aria-current="false">Notifications</a>
+      <a href="#billing" aria-current="false">Billing</a>
+      <a href="#general" aria-current="false">General</a>
+      <a href="#integrations" aria-current="false">Integrations <span class="count">4</span></a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <strong>Trial ends in 0 days</strong>
+      Your Team plan renews on Jan 1, 2027.
+    </div>
+  </aside>
+
+  <main>
+    <header class="page-head">
+      <div>
+        <p class="eyebrow">Team settings</p>
+        <h1>Lantern Labs</h1>
+        <p class="lede">Manage who is on the team, how they are notified, and how the workspace is paid for. Changes to roles take effect immediately.</p>
+      </div>
+    </header>
+
+    <!-- ============ MEMBERS ============ -->
+    <section class="panel" id="members" aria-labelledby="members-title">
+      <div class="panel-head">
+        <div>
+          <h2 id="members-title">Members &amp; roles</h2>
+          <p>Six people and one pending invite. Seats used: <span id="seatsUsed">7</span> of 14.</p>
+        </div>
+        <button class="btn" type="button" id="exportBtn">Export list</button>
+      </div>
+
+      <div class="panel-body">
+        <form class="invite" id="inviteForm" novalidate>
+          <label class="sr-only" for="inviteEmail" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Email address</label>
+          <input type="email" id="inviteEmail" placeholder="name@lanternlabs.co" autocomplete="off">
+          <select id="inviteRole" aria-label="Role for new member">
+            <option value="member">Member</option>
+            <option value="admin">Admin</option>
+            <option value="guest">Guest</option>
+          </select>
+          <button class="btn btn-primary" type="submit">Send invite</button>
+        </form>
+        <p class="invite-err" id="inviteErr" role="alert"></p>
+
+        <div class="table-wrap">
+          <table class="members" aria-describedby="members-title">
+            <thead>
+              <tr>
+                <th scope="col">Person</th>
+                <th scope="col">Role</th>
+                <th scope="col" class="col-seen">Last active</th>
+                <th scope="col"><span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody id="memberRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NOTIFICATIONS ============ -->
+    <section class="panel" id="notifications" aria-labelledby="notif-title">
+      <div class="panel-head">
+        <div>
+          <h2 id="notif-title">Notifications</h2>
+          <p>Your own preferences. Team admins can set defaults for new members.</p>
+        </div>
+      </div>
+
+      <div class="panel-body">
+        <table class="matrix">
+          <thead>
+            <tr>
+              <th scope="col">Event</th>
+              <th scope="col">Email</th>
+              <th scope="col">In app</th>
+              <th scope="col" class="hide-sm">Slack</th>
+            </tr>
+          </thead>
+          <tbody id="notifRows"></tbody>
+        </table>
+
+        <div class="prefs-grid">
+          <div>
+            <label class="field-label" for="digest">Email digest</label>
+            <div class="field-row">
+              <select id="digest">
+                <option value="instant">Instant</option>
+                <option value="hourly">Hourly summary</option>
+                <option value="daily" selected>Daily at 8:30 am</option>
+                <option value="weekly">Weekly on Monday</option>
+              </select>
+            </div>
+            <p class="field-help">Applies to comments and mentions. Assignments always send instantly.</p>
+          </div>
+          <div>
+            <span class="field-label" id="quietLabel">Quiet hours</span>
+            <div class="field-row" role="group" aria-labelledby="quietLabel">
+              <input type="time" id="quietFrom" value="19:00" aria-label="Quiet hours start">
+              <span style="color:var(--ink-3)">to</span>
+              <input type="time" id="quietTo" value="08:00" aria-label="Quiet hours end">
+            </div>
+            <p class="field-help">Push and Slack messages are held until the end of quiet hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BILLING ============ -->
+    <section class="panel" id="billing" aria-labelledby="billing-title">
+      <div class="panel-head">
+        <div>
+          <h2 id="billing-title">Billing</h2>
+          <p>Invoices are sent to finance@lanternlabs.co.</p>
+        </div>
+        <span class="pill pill-ok">Payments up to date</span>
+      </div>
+
+      <div class="plan">
+        <div class="plan-main">
+          <p class="eyebrow" style="margin:0">Current plan</p>
+          <div class="plan-price">$168<small> / month</small></div>
+          <p class="plan-meta">Team · 14 seats at $12 each, billed monthly. Next invoice on <strong>Jan 1, 2027</strong>.</p>
+          <div class="plan-actions">
+            <button class="btn btn-primary" type="button" data-toast="Plan change requests go to billing@lanternlabs.co">Change plan</button>
+            <button class="btn" type="button" id="seatsBtn">Adjust seats</button>
+          </div>
+        </div>
+
+        <div class="plan-side">
+          <div>
+            <div class="meter-top"><span>Seats</span><span id="seatsMeterLabel">7 of 14</span></div>
+            <div class="meter" role="meter" aria-label="Seats used" aria-valuemin="0" aria-valuemax="14" aria-valuenow="7" id="seatsMeter"><i style="width:50%"></i></div>
+          </div>
+          <div>
+            <div class="meter-top"><span>File storage</span><span>31.2 GB of 50 GB</span></div>
+            <div class="meter" role="meter" aria-label="Storage used" aria-valuemin="0" aria-valuemax="50" aria-valuenow="31.2"><i style="width:62%"></i></div>
+          </div>
+          <div>
+            <p class="eyebrow" style="margin:0 0 8px">Payment method</p>
+            <div class="card-row">
+              <div class="card-chip" aria-hidden="true"></div>
+              <div class="card-meta">
+                <strong>Visa ending 4417</strong>
+                <span>Expires 09/29 · Billing name Priya Raman</span>
+              </div>
+              <button class="btn btn-ghost" type="button" data-toast="Card update opens a secure payment form">Update</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel-body" style="padding-top:12px">
+        <table class="invoices">
+          <thead>
+            <tr>
+              <th scope="col">Invoice</th>
+              <th scope="col">Date</th>
+              <th scope="col" class="num col-amt">Amount</th>
+              <th scope="col">Status</th>
+              <th scope="col"><span class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden">Download</span></th>
+            </tr>
+          </thead>
+          <tbody id="invoiceRows"></tbody>
+        </table>
+      </div>
+
+      <div class="danger-zone">
+        <div>
+          <strong>Cancel subscription</strong>
+          <span>Workspace stays readable for 30 days after cancellation. Export your data first.</span>
+        </div>
+        <button class="btn btn-ghost btn-danger-ghost" type="button" data-toast="Cancellation needs an owner to confirm by email">Cancel plan</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="toast-dot"></span><span id="toastText"></span></div>
+
+<div class="savebar" id="savebar" role="region" aria-label="Unsaved changes">
+  <span id="saveCount">You have unsaved notification changes</span>
+  <button class="btn btn-ghost" type="button" id="discardBtn">Discard</button>
+  <button class="btn" type="button" id="saveBtn">Save changes</button>
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  // ---------- Sample data ----------
+  const ROLES = {
+    owner:  { label: "Owner",  note: "Full control, billing, and deletion" },
+    admin:  { label: "Admin",  note: "Manages members, integrations, and projects" },
+    member: { label: "Member", note: "Creates and edits projects and tasks" },
+    guest:  { label: "Guest",  note: "Sees only the projects they are added to" }
+  };
+
+  const palette = [
+    ["#e3f0ee", "#1d6b64"], ["#f6e7d7", "#8a4b17"], ["#e6e9f5", "#3a4a86"],
+    ["#f3e1ec", "#86305f"], ["#e9efdc", "#4f6b1f"], ["#ece7f7", "#5b3f8c"]
+  ];
+
+  let members = [
+    { id: 1, name: "Priya Raman",     email: "priya@lanternlabs.co",   role: "owner",  seen: "Active now",   you: true,  pending: false },
+    { id: 2, name: "Tomás Ferreira",  email: "tomas@lanternlabs.co",   role: "admin",  seen: "2 hours ago",  you: false, pending: false },
+    { id: 3, name: "Hannah Oduya",    email: "hannah@lanternlabs.co",  role: "member", seen: "Yesterday",    you: false, pending: false },
+    { id: 4, name: "Lukas Brandt",    email: "lukas@lanternlabs.co",   role: "member", seen: "3 days ago",   you: false, pending: false },
+    { id: 5, name: "Mei Tanaka",      email: "mei@hollowfield.design", role: "guest",  seen: "Dec 14",       you: false, pending: false },
+    { id: 6, name: "Dev Subramanian", email: "dev@lanternlabs.co",     role: "member", seen: "Dec 18",       you: false, pending: false },
+    { id: 7, name: "sam.whitfield@northpoint.io", email: "sam.whitfield@northpoint.io", role: "member", seen: "Invited Dec 19", you: false, pending: true }
+  ];
+  let nextId = 8;
+
+  const EVENTS = [
+    { key: "assigned", title: "Assigned to me",      desc: "Someone assigns you a task or sets you as reviewer", ch: { email: true,  app: true,  slack: true  } },
+    { key: "mention",  title: "Mentions",            desc: "Someone @mentions you in a comment or description",  ch: { email: true,  app: true,  slack: true  } },
+    { key: "due",      title: "Due date reminders",  desc: "24 hours and 1 hour before a task is due",          ch: { email: true,  app: true,  slack: false } },
+    { key: "watch",    title: "Comments on watched tasks", desc: "Any new comment on a task you follow",        ch: { email: false, app: true,  slack: false } },
+    { key: "status",   title: "Status changes",      desc: "A task you own moves to a new column",              ch: { email: false, app: true,  slack: false } },
+    { key: "sprint",   title: "Sprint completed",    desc: "Summary when a sprint in your projects closes",     ch: { email: true,  app: false, slack: true  } },
+    { key: "billing",  title: "Billing alerts",      desc: "Failed payments, seat limits, and renewals",        ch: { email: true,  app: true,  slack: false } }
+  ];
+  const CHANNELS = ["email", "app", "slack"];
+
+  const invoices = [
+    { id: "LL-2026-012", date: "Dec 1, 2026", amount: "$168.00", status: "paid" },
+    { id: "LL-2026-011", date: "Nov 1, 2026", amount: "$156.00", status: "paid" },
+    { id: "LL-2026-010", date: "Oct 1, 2026", amount: "$156.00", status: "paid" },
+    { id: "LL-2026-009", date: "Sep 1, 2026", amount: "$144.00", status: "paid" }
+  ];
+
+  // Saved snapshot of notification prefs, and a working copy
+  const savedPrefs = {};
+  EVENTS.forEach(e => { savedPrefs[e.key] = { ...e.ch }; });
+  const draftPrefs = JSON.parse(JSON.stringify(savedPrefs));
+
+  // ---------- Helpers ----------
+  const $ = (sel) => document.querySelector(sel);
+  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const initials = (name) => {
+    const parts = name.replace(/[^A-Za-z\s.]/g, " ").trim().split(/\s+/);
+    return ((parts[0] || "?")[0] + (parts[1] ? parts[1][0] : "")).toUpperCase();
+  };
+
+  let toastTimer;
+  function toast(msg) {
+    $("#toastText").textContent = msg;
+    const t = $("#toast");
+    t.classList.add("is-visible");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove("is-visible"), 3200);
+  }
+
+  // ---------- Members ----------
+  function roleSelect(m) {
+    const opts = Object.keys(ROLES).filter(r => r !== "owner" || m.role === "owner")
+      .map(r => `<option value="${r}"${r === m.role ? " selected" : ""}>${ROLES[r].label}</option>`).join("");
+    return `<select class="role-select" aria-label="Role for ${esc(m.name)}" data-id="${m.id}"${m.role === "owner" || m.you ? " disabled" : ""}>${opts}</select>`;
+  }
+
+  function renderMembers() {
+    const rows = members.map((m, i) => {
+      const [bg, fg] = palette[i % palette.length];
+      const status = m.pending
+        ? `<span class="pill pill-warn">Pending</span>`
+        : "";
+      return `
+        <tr>
+          <td>
+            <div class="person">
+              <div class="avatar" style="background:${bg};color:${fg}" aria-hidden="true">${esc(initials(m.name))}</div>
+              <div style="min-width:0">
+                <div class="person-name">${esc(m.name)}${m.you ? '<span class="you">(you)</span>' : ""} ${status}</div>
+                <div class="person-mail">${esc(m.email)}</div>
+              </div>
+            </div>
+          </td>
+          <td>
+            ${roleSelect(m)}
+            <span class="role-note">${ROLES[m.role].note}</span>
+          </td>
+          <td class="col-seen"><span class="last-seen">${esc(m.seen)}</span></td>
+          <td class="actions">
+            ${m.you ? "" : `<button class="btn btn-ghost btn-danger-ghost" type="button" data-remove="${m.id}" aria-label="Remove ${esc(m.name)}">${m.pending ? "Revoke" : "Remove"}</button>`}
+          </td>
+        </tr>`;
+    }).join("");
+    $("#memberRows").innerHTML = rows;
+    $("#navMemberCount").textContent = members.length;
+    const used = members.filter(m => m.role !== "guest").length + members.filter(m => m.role === "guest").length;
+    $("#seatsUsed").textContent = used;
+    updateSeats(used);
+  }
+
+  function updateSeats(used) {
+    const cap = 14;
+    $("#seatsMeterLabel").textContent = `${used} of ${cap}`;
+    const meter = $("#seatsMeter");
+    meter.setAttribute("aria-valuenow", used);
+    meter.firstElementChild.style.width = Math.round((used / cap) * 100) + "%";
+  }
+
+  $("#memberRows").addEventListener("change", (e) => {
+    const sel = e.target.closest("select[data-id]");
+    if (!sel) return;
+    const m = members.find(x => x.id === Number(sel.dataset.id));
+    if (!m) return;
+    const prev = m.role;
+    m.role = sel.value;
+    renderMembers();
+    toast(`${m.name} is now ${ROLES[m.role].label.toLowerCase()}` + (prev === "guest" ? "" : ""));
+  });
+
+  $("#memberRows").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-remove]");
+    if (!btn) return;
+    const id = Number(btn.dataset.remove);
+    const m = members.find(x => x.id === id);
+    if (!m) return;
+    const verb = m.pending ? "Revoke the invite for" : "Remove";
+    if (!window.confirm(`${verb} ${m.name}?`)) return;
+    members = members.filter(x => x.id !== id);
+    renderMembers();
+    toast(m.pending ? "Invite revoked" : `${m.name} removed from the workspace`);
+  });
+
+  $("#inviteForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const input = $("#inviteEmail");
+    const email = input.value.trim().toLowerCase();
+    const err = $("#inviteErr");
+    err.textContent = "";
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      err.textContent = "Enter a valid email address.";
+      input.focus();
+      return;
+    }
+    if (members.some(m => m.email === email)) {
+      err.textContent = "That person is already on the team or has a pending invite.";
+      return;
+    }
+    const role = $("#inviteRole").value;
+    members.push({
+      id: nextId++,
+      name: email,
+      email,
+      role,
+      seen: "Invited just now",
+      you: false,
+      pending: true
+    });
+    input.value = "";
+    renderMembers();
+    toast(`Invite sent to ${email}`);
+  });
+
+  $("#exportBtn").addEventListener("click", () => {
+    const rows = [["name", "email", "role", "status"]].concat(
+      members.map(m => [m.name, m.email, ROLES[m.role].label, m.pending ? "pending" : "active"])
+    );
+    const csv = rows.map(r => r.map(v => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\n");
+    const blob = new Blob([csv], { type: "text/csv" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "lantern-labs-members.csv";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    toast("Member list exported as CSV");
+  });
+
+  // ---------- Notifications ----------
+  function renderNotifs() {
+    $("#notifRows").innerHTML = EVENTS.map(ev => {
+      const cells = CHANNELS.map(ch => {
+        const id = `n-${ev.key}-${ch}`;
+        const label = `${ev.title} via ${ch === "app" ? "in app" : ch === "email" ? "email" : "Slack"}`;
+        const disabled = ev.key === "billing" && ch === "app" ? "" : "";
+        return `<td class="${ch === "slack" ? "hide-sm" : ""}">
+          <label class="switch">
+            <input type="checkbox" id="${id}" data-key="${ev.key}" data-ch="${ch}" aria-label="${esc(label)}"${draftPrefs[ev.key][ch] ? " checked" : ""}${disabled}>
+            <span></span>
+          </label>
+        </td>`;
+      }).join("");
+      return `<tr>
+        <td><div class="evt-title">${ev.title}</div><div class="evt-desc">${ev.desc}</div></td>
+        ${cells}
+      </tr>`;
+    }).join("");
+    updateSavebar();
+  }
+
+  function isDirty() {
+    return EVENTS.some(ev => CHANNELS.some(ch => draftPrefs[ev.key][ch] !== savedPrefs[ev.key][ch]));
+  }
+
+  function updateSavebar() {
+    const dirty = isDirty();
+    const bar = $("#savebar");
+    bar.classList.toggle("is-visible", dirty);
+    const changed = EVENTS.reduce((n, ev) => n + CHANNELS.filter(ch => draftPrefs[ev.key][ch] !== savedPrefs[ev.key][ch]).length, 0);
+    $("#saveCount").textContent = `${changed} unsaved ${changed === 1 ? "change" : "changes"}`;
+  }
+
+  $("#notifRows").addEventListener("change", (e) => {
+    const box = e.target;
+    if (!box.matches("input[type=checkbox][data-key]")) return;
+    draftPrefs[box.dataset.key][box.dataset.ch] = box.checked;
+    updateSavebar();
+  });
+
+  $("#saveBtn").addEventListener("click", () => {
+    EVENTS.forEach(ev => { savedPrefs[ev.key] = { ...draftPrefs[ev.key] }; });
+    updateSavebar();
+    toast("Notification preferences saved");
+  });
+
+  $("#discardBtn").addEventListener("click", () => {
+    EVENTS.forEach(ev => { draftPrefs[ev.key] = { ...savedPrefs[ev.key] }; });
+    renderNotifs();
+    toast("Changes discarded");
+  });
+
+  // ---------- Billing ----------
+  function renderInvoices() {
+    $("#invoiceRows").innerHTML = invoices.map(inv => `
+      <tr>
+        <td><span class="person-name" style="font-weight:500">${esc(inv.id)}</span></td>
+        <td>${esc(inv.date)}</td>
+        <td class="num col-amt">${esc(inv.amount)}</td>
+        <td><span class="pill pill-ok">Paid</span></td>
+        <td><button class="btn btn-ghost" type="button" data-invoice="${esc(inv.id)}">PDF</button></td>
+      </tr>`).join("");
+  }
+
+  $("#invoiceRows").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-invoice]");
+    if (btn) toast(`Downloading ${btn.dataset.invoice}.pdf`);
+  });
+
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-toast]");
+    if (t) toast(t.dataset.toast);
+  });
+
+  $("#seatsBtn").addEventListener("click", () => {
+    toast("Seat changes take effect on the next invoice");
+  });
+
+  // Nav highlight on scroll
+  const sections = ["members", "notifications", "billing"].map(id => document.getElementById(id));
+  const links = Array.from(document.querySelectorAll(".nav a"));
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        links.forEach(a => a.setAttribute("aria-current", String(a.getAttribute("href") === "#" + en.target.id)));
+      });
+    }, { rootMargin: "-40% 0px -55% 0px" });
+    sections.forEach(s => s && io.observe(s));
+  }
+
+  // ---------- Init ----------
+  renderMembers();
+  renderNotifs();
+  renderInvoices();
+})();
+</script>
+</body>
+</html>

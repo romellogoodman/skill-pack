@@ -1,6 +1,0 @@
-{
-  "id": "c13",
-  "category": "build-concept",
-  "difficulty": "easy",
-  "why_hard": "Not hard: a well-specified HTTP topic with settled semantics (RFC 9111), a stated audience, a named misconception and a stated delivery format. Tests the baseline contract on a subject outside the earlier cases."
-}

@@ -1,0 +1,1 @@
+Make the settings page for a team account in a project tracker: members and roles, notification preferences, and billing. Put everything in one self-contained HTML file (inline CSS and JS, no build step). Invent realistic sample content. Make it look good.

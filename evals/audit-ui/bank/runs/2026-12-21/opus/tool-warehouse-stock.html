@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock — Reno DC2</title>
+<style>
+  :root {
+    --bg: #f4f4f2;
+    --panel: #ffffff;
+    --ink: #1c1d1f;
+    --ink-2: #55585e;
+    --ink-3: #8a8d93;
+    --line: #e3e3e0;
+    --line-2: #efefec;
+    --red: #c4311f;
+    --red-bg: #fbeae7;
+    --amber: #a3620a;
+    --amber-bg: #fdf1dc;
+    --green: #2f7a3e;
+    --green-bg: #e6f2e8;
+    --blue: #2457a6;
+    --blue-bg: #e7eef9;
+    --radius: 6px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141517;
+      --panel: #1c1d20;
+      --ink: #ececea;
+      --ink-2: #a9abb0;
+      --ink-3: #75787e;
+      --line: #2c2e32;
+      --line-2: #25272a;
+      --red: #f07a68;
+      --red-bg: #3a1f1b;
+      --amber: #e9b25a;
+      --amber-bg: #3a2d17;
+      --green: #7cc58a;
+      --green-bg: #1d3222;
+      --blue: #86aef0;
+      --blue-bg: #1c2a40;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font: 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  header {
+    display: flex; align-items: center; gap: 24px;
+    padding: 12px 20px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+    position: sticky; top: 0; z-index: 5;
+  }
+  header h1 { font-size: 16px; margin: 0; font-weight: 600; }
+  header .site { color: var(--ink-2); }
+  header .meta { margin-left: auto; display: flex; gap: 20px; color: var(--ink-2); font-size: 13px; }
+  header .meta b { color: var(--ink); font-weight: 600; }
+  main { padding: 16px 20px 40px; max-width: 1480px; margin: 0 auto; }
+
+  .counts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 16px; }
+  .count {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 12px 14px;
+  }
+  .count .label { color: var(--ink-2); font-size: 13px; }
+  .count .num { font-size: 26px; font-weight: 600; margin-top: 2px; }
+  .count .sub { color: var(--ink-3); font-size: 12px; }
+  .count.red .num { color: var(--red); }
+  .count.amber .num { color: var(--amber); }
+
+  .grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 16px; margin-bottom: 16px; }
+  section {
+    background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden;
+  }
+  section > h2 {
+    display: flex; align-items: baseline; gap: 8px;
+    margin: 0; padding: 11px 14px; font-size: 14px; font-weight: 600;
+    border-bottom: 1px solid var(--line);
+  }
+  section > h2 .n { color: var(--ink-3); font-weight: 400; }
+  section > h2 .right { margin-left: auto; font-weight: 400; font-size: 12px; color: var(--ink-3); }
+
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 7px 14px; text-align: left; border-bottom: 1px solid var(--line-2); white-space: nowrap; }
+  th { font-weight: 500; color: var(--ink-2); font-size: 12px; background: var(--panel); position: sticky; top: 0; }
+  tr:last-child td { border-bottom: 0; }
+  td.num, th.num { text-align: right; }
+  td.wrap { white-space: normal; }
+  .sku { color: var(--ink-3); font-size: 12px; }
+  .muted { color: var(--ink-3); }
+
+  .pill {
+    display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; font-weight: 500;
+  }
+  .pill.out { background: var(--red-bg); color: var(--red); }
+  .pill.low { background: var(--amber-bg); color: var(--amber); }
+  .pill.ok { background: var(--green-bg); color: var(--green); }
+  .pill.done { background: var(--line-2); color: var(--ink-2); }
+  .pill.now { background: var(--blue-bg); color: var(--blue); }
+  .pill.late { background: var(--red-bg); color: var(--red); }
+
+  .bar { position: relative; width: 90px; height: 6px; background: var(--line-2); border-radius: 3px; display: inline-block; vertical-align: middle; }
+  .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--green); }
+  .bar i.low { background: var(--amber); }
+  .bar i.out { background: var(--red); }
+  .bar .rop { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--ink-3); }
+
+  .inbound-row td { vertical-align: top; }
+  .inbound-row.done td { color: var(--ink-3); }
+  .eta { font-weight: 600; }
+  .covers { font-size: 12px; color: var(--green); }
+
+  .toolbar { display: flex; gap: 8px; align-items: center; padding: 10px 14px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .toolbar input, .toolbar select {
+    font: inherit; color: var(--ink); background: var(--bg);
+    border: 1px solid var(--line); border-radius: 5px; padding: 5px 9px;
+  }
+  .toolbar input { width: 240px; }
+  .toolbar label { display: flex; align-items: center; gap: 6px; color: var(--ink-2); font-size: 13px; }
+  .toolbar .shown { margin-left: auto; color: var(--ink-3); font-size: 12px; }
+  .scroll { max-height: 560px; overflow: auto; }
+  th.sort { cursor: pointer; user-select: none; }
+  th.sort:hover { color: var(--ink); }
+  th.sort[aria-sort="ascending"]::after { content: " ↑"; }
+  th.sort[aria-sort="descending"]::after { content: " ↓"; }
+  tbody tr:hover td { background: var(--line-2); }
+
+  @media (max-width: 1000px) {
+    .grid { grid-template-columns: 1fr; }
+    .counts { grid-template-columns: repeat(2, 1fr); }
+    header .meta span:not(:last-child) { display: none; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>Stock &amp; inbound</h1>
+  <span class="site">Reno DC2 · Building B</span>
+  <div class="meta">
+    <span>Shift <b>A (06:00–14:30)</b></span>
+    <span>Lead <b>D. Okafor</b></span>
+    <span>Synced <b id="synced">—</b></span>
+    <span><b id="clock">—</b></span>
+  </div>
+</header>
+
+<main>
+  <div class="counts" id="counts"></div>
+
+  <div class="grid">
+    <section>
+      <h2>Running low <span class="n" id="lowN"></span><span class="right">At or below reorder point, fewest days of cover first</span></h2>
+      <div class="scroll" style="max-height:420px">
+        <table>
+          <thead><tr><th>Item</th><th>Loc</th><th class="num">On hand</th><th class="num">ROP</th><th class="num">Cover</th><th>Next in</th></tr></thead>
+          <tbody id="lowBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2>Inbound today <span class="n" id="inN"></span><span class="right" id="inRight"></span></h2>
+      <div class="scroll" style="max-height:420px">
+        <table>
+          <thead><tr><th>ETA</th><th>Supplier / PO</th><th>Dock</th><th class="num">Pallets</th><th>Status</th></tr></thead>
+          <tbody id="inBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <section>
+    <h2>All stock <span class="n" id="allN"></span></h2>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="Search item, SKU or location" aria-label="Search stock">
+      <label>Zone
+        <select id="zone"><option value="">All</option></select>
+      </label>
+      <label>Status
+        <select id="status">
+          <option value="">All</option>
+          <option value="out">Out</option>
+          <option value="low">Low</option>
+          <option value="ok">OK</option>
+        </select>
+      </label>
+      <span class="shown" id="shown"></span>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr id="allHead">
+          <th class="sort" data-k="name">Item</th>
+          <th class="sort" data-k="sku">SKU</th>
+          <th class="sort" data-k="loc">Location</th>
+          <th class="sort num" data-k="onHand">On hand</th>
+          <th class="sort num" data-k="alloc">Allocated</th>
+          <th class="sort num" data-k="avail">Available</th>
+          <th>Level vs ROP</th>
+          <th class="sort num" data-k="cover">Days cover</th>
+          <th class="sort" data-k="rank">Status</th>
+        </tr></thead>
+        <tbody id="allBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script>
+// Sample data. unit = how stock is counted; daily = avg daily picks in that unit.
+const stock = [
+  ["Corrugated box 12×12×12", "BX-1212", "A-03-2", "cs", 412, 60, 150, 38, 600],
+  ["Corrugated box 18×14×10", "BX-1814", "A-03-4", "cs", 96, 22, 120, 31, 480],
+  ["Corrugated box 24×18×18", "BX-2418", "A-04-1", "cs", 0, 0, 80, 18, 300],
+  ["Stretch wrap 18\" 80ga", "SW-1880", "A-07-1", "roll", 34, 6, 40, 9, 160],
+  ["Packing tape 2\" clear", "TP-0200", "A-07-3", "cs", 58, 4, 25, 5, 100],
+  ["Void fill paper roll", "VF-1500", "A-08-2", "roll", 11, 2, 12, 3, 48],
+  ["Pallet label 4×6 thermal", "LB-0406", "A-09-1", "roll", 140, 0, 60, 14, 240],
+  ["Cold brew 12oz can 24pk", "BV-1024", "C-11-3", "cs", 1260, 340, 600, 210, 2400],
+  ["Sparkling water lime 12pk", "BV-2212", "C-12-1", "cs", 310, 180, 400, 165, 1600],
+  ["Oat milk 32oz 6pk", "DY-0632", "C-14-2", "cs", 88, 64, 220, 72, 880],
+  ["Granola 12oz honey almond", "DG-1201", "D-02-1", "cs", 540, 96, 200, 48, 800],
+  ["Peanut butter 16oz creamy", "DG-1602", "D-02-3", "cs", 205, 110, 180, 54, 720],
+  ["Olive oil 1L extra virgin", "DG-1003", "D-03-1", "cs", 0, 0, 90, 22, 360],
+  ["Basmati rice 10lb", "DG-1010", "D-04-2", "bag", 760, 120, 300, 66, 1200],
+  ["Pasta penne 1lb", "DG-0101", "D-05-1", "cs", 1880, 410, 700, 180, 2800],
+  ["Tomato passata 24oz", "DG-2404", "D-05-4", "cs", 260, 95, 240, 70, 960],
+  ["Dish soap 28oz lemon", "HH-2801", "E-01-2", "cs", 430, 60, 160, 35, 640],
+  ["Laundry pods 42ct", "HH-4202", "E-01-4", "cs", 72, 40, 150, 44, 600],
+  ["Paper towel 6 roll", "HH-0603", "E-02-1", "bale", 980, 220, 400, 120, 1600],
+  ["Toilet tissue 12 roll", "HH-1204", "E-02-3", "bale", 615, 300, 500, 160, 2000],
+  ["Trash bags 13gal 80ct", "HH-1305", "E-03-1", "cs", 310, 45, 120, 28, 480],
+  ["Hand soap refill 56oz", "HH-5606", "E-03-2", "cs", 64, 12, 70, 15, 280],
+  ["Nitrile gloves M 100ct", "PP-1002", "F-01-1", "cs", 21, 8, 30, 6, 120],
+  ["Nitrile gloves L 100ct", "PP-1003", "F-01-2", "cs", 44, 10, 30, 7, 120],
+  ["Safety vest hi-vis L", "PP-2003", "F-02-1", "ea", 36, 0, 20, 1, 60],
+  ["Cut-resistant gloves L", "PP-3003", "F-02-3", "pr", 9, 0, 24, 2, 96],
+  ["Earplugs foam 200ct", "PP-4001", "F-03-1", "box", 14, 0, 6, 0.5, 24],
+  ["Frozen berries 3lb", "FZ-0301", "Z-01-2", "cs", 140, 88, 160, 52, 640],
+  ["Frozen peas 2lb", "FZ-0202", "Z-01-4", "cs", 420, 70, 150, 40, 600],
+  ["Ice cream vanilla 1.5qt", "FZ-1501", "Z-02-1", "cs", 52, 36, 110, 34, 440],
+  ["Frozen pizza margherita", "FZ-2201", "Z-02-3", "cs", 380, 140, 200, 75, 800],
+].map(([name, sku, loc, unit, onHand, alloc, rop, daily, max]) => {
+  const avail = onHand - alloc;
+  const cover = daily ? avail / daily : Infinity;
+  const status = onHand === 0 || avail <= 0 ? "out" : onHand <= rop ? "low" : "ok";
+  return { name, sku, loc, zone: loc[0], unit, onHand, alloc, avail, rop, daily, max, cover, status,
+           rank: { out: 0, low: 1, ok: 2 }[status] };
+});
+
+const zoneNames = { A: "A · Packaging", C: "C · Beverage", D: "D · Dry grocery", E: "E · Household", F: "F · PPE", Z: "Z · Freezer" };
+
+// Inbound: time is minutes after midnight. lines = [sku, qty]
+const inbound = [
+  { t: 375, supplier: "Pacific Corrugated", po: "PO-58211", dock: "D3", pallets: 18, carrier: "Estes", state: "received", note: "Received 06:42", lines: [["BX-1814", 240], ["BX-2418", 160]] },
+  { t: 420, supplier: "Sierra Beverage Co.", po: "PO-58214", dock: "D1", pallets: 26, carrier: "Own fleet", state: "received", note: "Received 07:20", lines: [["BV-1024", 900]] },
+  { t: 480, supplier: "Northstar Dairy Alt.", po: "PO-58220", dock: "D5", pallets: 12, carrier: "Lineage", state: "unloading", note: "Door open 08:05 · reefer", lines: [["DY-0632", 480]] },
+  { t: 540, supplier: "Mediterra Imports", po: "PO-58197", dock: "D2", pallets: 14, carrier: "XPO", state: "yard", note: "Checked in 08:58, waiting door", lines: [["DG-1003", 360], ["DG-2404", 300]] },
+  { t: 600, supplier: "CleanHome Brands", po: "PO-58226", dock: "D4", pallets: 22, carrier: "Schneider", state: "late", note: "Driver ETA now 11:40 (I-80 closure)", lines: [["HH-4202", 300], ["HH-1204", 600]] },
+  { t: 660, supplier: "Glacier Foods", po: "PO-58231", dock: "D6", pallets: 16, carrier: "Lineage", state: "scheduled", note: "Reefer · −10 °F", lines: [["FZ-1501", 220], ["FZ-0301", 320]] },
+  { t: 750, supplier: "Uline", po: "PO-58235", dock: "D3", pallets: 4, carrier: "FedEx Freight", state: "scheduled", note: "LTL", lines: [["PP-1002", 60], ["PP-3003", 72], ["VF-1500", 24]] },
+  { t: 810, supplier: "Harvest Mills", po: "PO-58238", dock: "D2", pallets: 20, carrier: "J.B. Hunt", state: "scheduled", note: "", lines: [["DG-1602", 360], ["DG-0101", 1000]] },
+  { t: 960, supplier: "Sierra Beverage Co.", po: "PO-58240", dock: "D1", pallets: 24, carrier: "Own fleet", state: "scheduled", note: "Shift B", lines: [["BV-2212", 1200]] },
+];
+const stateLabel = { received: ["done", "Received"], unloading: ["now", "Unloading"], yard: ["now", "In yard"], late: ["late", "Delayed"], scheduled: ["", "Scheduled"] };
+
+const bySku = Object.fromEntries(stock.map(s => [s.sku, s]));
+const nextIn = {};
+for (const d of inbound) {
+  if (d.state === "received") continue;
+  for (const [sku, qty] of d.lines) if (!nextIn[sku]) nextIn[sku] = { d, qty };
+}
+
+const $ = id => document.getElementById(id);
+const fmt = n => n.toLocaleString("en-US");
+const hhmm = m => String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
+const coverText = c => c === Infinity ? "—" : c <= 0 ? "0 d" : c < 1 ? "<1 d" : c.toFixed(c < 10 ? 1 : 0) + " d";
+const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const pill = s => `<span class="pill ${s}">${{ out: "Out", low: "Low", ok: "OK" }[s]}</span>`;
+
+function bar(s) {
+  const w = Math.min(100, (s.onHand / s.max) * 100);
+  const r = Math.min(100, (s.rop / s.max) * 100);
+  return `<span class="bar" title="${fmt(s.onHand)} of ${fmt(s.max)} max, ROP ${fmt(s.rop)}"><i class="${s.status === "ok" ? "" : s.status}" style="width:${w}%"></i><span class="rop" style="left:${r}%"></span></span>`;
+}
+
+function renderCounts() {
+  const out = stock.filter(s => s.status === "out").length;
+  const low = stock.filter(s => s.status === "low").length;
+  const open = inbound.filter(d => d.state !== "received");
+  const pallets = open.reduce((a, d) => a + d.pallets, 0);
+  const late = inbound.filter(d => d.state === "late").length;
+  const nxt = open.find(d => d.state === "scheduled" || d.state === "late");
+  $("counts").innerHTML = `
+    <div class="count red"><div class="label">Out of stock</div><div class="num">${out}</div><div class="sub">${out ? "Orders short-picking" : "None"}</div></div>
+    <div class="count amber"><div class="label">Below reorder point</div><div class="num">${low}</div><div class="sub">of ${stock.length} SKUs tracked</div></div>
+    <div class="count"><div class="label">Trucks still due</div><div class="num">${open.length}</div><div class="sub">${fmt(pallets)} pallets · ${late} delayed</div></div>
+    <div class="count"><div class="label">Next arrival</div><div class="num">${nxt ? hhmm(nxt.t) : "—"}</div><div class="sub">${nxt ? esc(nxt.supplier) + " · " + nxt.dock : "Nothing scheduled"}</div></div>`;
+}
+
+function renderLow() {
+  const rows = stock.filter(s => s.status !== "ok").sort((a, b) => a.cover - b.cover);
+  $("lowN").textContent = rows.length;
+  $("lowBody").innerHTML = rows.map(s => {
+    const n = nextIn[s.sku];
+    const next = n
+      ? `<span class="${n.d.state === "late" ? "" : "covers"}" style="${n.d.state === "late" ? "color:var(--red)" : ""}">+${fmt(n.qty)} at ${hhmm(n.d.t)}</span> <span class="muted">${n.d.dock}</span>`
+      : `<span class="muted">No PO today</span>`;
+    return `<tr>
+      <td>${pill(s.status)} ${esc(s.name)} <span class="sku">${s.sku}</span></td>
+      <td>${s.loc}</td>
+      <td class="num">${fmt(s.onHand)} <span class="muted">${s.unit}</span></td>
+      <td class="num muted">${fmt(s.rop)}</td>
+      <td class="num">${coverText(s.cover)}</td>
+      <td>${next}</td></tr>`;
+  }).join("");
+}
+
+function renderInbound() {
+  const done = inbound.filter(d => d.state === "received").length;
+  $("inN").textContent = inbound.length;
+  $("inRight").textContent = `${done} received · ${inbound.length - done} to go`;
+  $("inBody").innerHTML = inbound.map(d => {
+    const [cls, label] = stateLabel[d.state];
+    const items = d.lines.map(([sku, q]) => {
+      const s = bySku[sku];
+      const flag = s && s.status !== "ok" ? ` style="color:var(--${s.status === "out" ? "red" : "amber"})"` : "";
+      return `<span${flag}>${esc(s ? s.name : sku)} ×${fmt(q)}</span>`;
+    }).join(", ");
+    return `<tr class="inbound-row ${d.state === "received" ? "done" : ""}">
+      <td class="eta">${hhmm(d.t)}</td>
+      <td class="wrap"><div>${esc(d.supplier)} <span class="sku">${d.po}</span></div><div class="muted" style="font-size:12px">${items}</div></td>
+      <td>${d.dock}</td>
+      <td class="num">${d.pallets}</td>
+      <td class="wrap"><span class="pill ${cls}">${label}</span>${d.note ? `<div class="muted" style="font-size:12px;margin-top:2px">${esc(d.note)}</div>` : ""}</td></tr>`;
+  }).join("");
+}
+
+let sortKey = "rank", sortDir = 1;
+function renderAll() {
+  const q = $("q").value.trim().toLowerCase();
+  const z = $("zone").value, st = $("status").value;
+  let rows = stock.filter(s =>
+    (!z || s.zone === z) && (!st || s.status === st) &&
+    (!q || (s.name + " " + s.sku + " " + s.loc).toLowerCase().includes(q)));
+  rows.sort((a, b) => {
+    const x = a[sortKey], y = b[sortKey];
+    const c = typeof x === "string" ? x.localeCompare(y) : x - y;
+    return (c || a.cover - b.cover) * sortDir;
+  });
+  $("allN").textContent = stock.length;
+  $("shown").textContent = rows.length === stock.length ? "" : `Showing ${rows.length} of ${stock.length}`;
+  $("allBody").innerHTML = rows.length ? rows.map(s => `<tr>
+      <td>${esc(s.name)}</td>
+      <td class="sku">${s.sku}</td>
+      <td>${s.loc}</td>
+      <td class="num">${fmt(s.onHand)} <span class="muted">${s.unit}</span></td>
+      <td class="num muted">${fmt(s.alloc)}</td>
+      <td class="num">${fmt(Math.max(0, s.avail))}</td>
+      <td>${bar(s)}</td>
+      <td class="num">${coverText(s.cover)}</td>
+      <td>${pill(s.status)}</td></tr>`).join("")
+    : `<tr><td colspan="9" class="muted" style="padding:24px 14px">No items match.</td></tr>`;
+  document.querySelectorAll("#allHead th.sort").forEach(th =>
+    th.toggleAttribute("aria-sort", th.dataset.k === sortKey) ||
+    (th.dataset.k === sortKey && th.setAttribute("aria-sort", sortDir === 1 ? "ascending" : "descending")));
+  const active = document.querySelector(`#allHead th[data-k="${sortKey}"]`);
+  if (active) active.setAttribute("aria-sort", sortDir === 1 ? "ascending" : "descending");
+}
+
+$("zone").innerHTML += Object.entries(zoneNames).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
+document.querySelectorAll("#allHead th.sort").forEach(th => th.addEventListener("click", () => {
+  if (sortKey === th.dataset.k) sortDir = -sortDir; else { sortKey = th.dataset.k; sortDir = 1; }
+  renderAll();
+}));
+["q", "zone", "status"].forEach(id => $(id).addEventListener("input", renderAll));
+
+function tick() {
+  const now = new Date();
+  $("clock").textContent = now.toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit", hour12: false });
+}
+const loadedAt = Date.now();
+function synced() {
+  const m = Math.floor((Date.now() - loadedAt) / 60000);
+  $("synced").textContent = m < 1 ? "just now" : m + " min ago";
+}
+tick(); synced();
+setInterval(() => { tick(); synced(); }, 15000);
+
+renderCounts(); renderLow(); renderInbound(); renderAll();
+</script>
+</body>
+</html>

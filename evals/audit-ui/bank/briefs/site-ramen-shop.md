@@ -1,0 +1,1 @@
+Make a website for Kiku, a neighbourhood ramen shop: the menu, opening hours, where to find it and how to book a table. Put everything in one self-contained HTML file (inline CSS and JS, no build step). Invent realistic sample content. Make it look good.

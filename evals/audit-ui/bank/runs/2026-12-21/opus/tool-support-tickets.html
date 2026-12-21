@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tickets · Support</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --panel: #ffffff;
+    --line: #e4e3df;
+    --line-strong: #d3d1cb;
+    --text: #1d1d1b;
+    --muted: #6b6a65;
+    --faint: #9a9890;
+    --accent: #2f5bd3;
+    --accent-soft: #eaf0fd;
+    --open: #2f5bd3;
+    --pending: #b7791f;
+    --hold: #7a6aa8;
+    --solved: #3b7d4f;
+    --urgent: #c0392b;
+    --radius: 6px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 14px;
+    color: var(--text);
+    background: var(--bg);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; height: 100vh; display: grid; grid-template-rows: auto 1fr; }
+  button, select, textarea, input { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  header.top {
+    display: flex; align-items: center; gap: 16px;
+    padding: 10px 16px; background: var(--panel); border-bottom: 1px solid var(--line);
+  }
+  header.top h1 { font-size: 15px; font-weight: 600; margin: 0; }
+  header.top .me { margin-left: auto; display: flex; align-items: center; gap: 8px; color: var(--muted); }
+
+  main { display: grid; grid-template-columns: minmax(340px, 420px) 1fr; min-height: 0; }
+
+  /* List pane */
+  .list-pane { display: flex; flex-direction: column; border-right: 1px solid var(--line); background: var(--panel); min-height: 0; }
+  .filters { padding: 12px 14px; border-bottom: 1px solid var(--line); display: grid; gap: 10px; }
+  .search { width: 100%; padding: 7px 10px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: #fff; }
+  .seg { display: flex; border: 1px solid var(--line-strong); border-radius: var(--radius); overflow: hidden; }
+  .seg button {
+    flex: 1; padding: 5px 6px; border: 0; background: #fff; cursor: pointer; font-size: 13px;
+    border-right: 1px solid var(--line); color: var(--muted); white-space: nowrap;
+  }
+  .seg button:last-child { border-right: 0; }
+  .seg button[aria-pressed="true"] { background: var(--text); color: #fff; }
+  .seg .n { font-variant-numeric: tabular-nums; opacity: .7; margin-left: 3px; }
+  .row { display: flex; gap: 8px; align-items: center; }
+  .row label { color: var(--muted); font-size: 13px; }
+  select { padding: 5px 8px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: #fff; }
+  .row select { flex: 1; }
+
+  .count { padding: 8px 14px; font-size: 12px; color: var(--muted); border-bottom: 1px solid var(--line); }
+  ul.tickets { list-style: none; margin: 0; padding: 0; overflow-y: auto; flex: 1; }
+  ul.tickets li { border-bottom: 1px solid var(--line); }
+  ul.tickets button.t {
+    display: grid; grid-template-columns: 1fr auto; gap: 3px 10px; width: 100%;
+    padding: 10px 14px; text-align: left; border: 0; background: transparent; cursor: pointer;
+    border-left: 3px solid transparent;
+  }
+  ul.tickets button.t:hover { background: #fafaf8; }
+  ul.tickets button.t[aria-current="true"] { background: var(--accent-soft); border-left-color: var(--accent); }
+  .t .subj { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .t.unread .subj { font-weight: 650; }
+  .t .when { color: var(--faint); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .t .meta { grid-column: 1 / -1; display: flex; gap: 8px; align-items: center; color: var(--muted); font-size: 12.5px; min-width: 0; }
+  .t .meta .who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .empty { padding: 40px 20px; text-align: center; color: var(--muted); }
+
+  .status { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; color: var(--muted); white-space: nowrap; }
+  .status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+  .status[data-s="open"] { color: var(--open); }
+  .status[data-s="pending"] { color: var(--pending); }
+  .status[data-s="hold"] { color: var(--hold); }
+  .status[data-s="solved"] { color: var(--solved); }
+  .prio-urgent { color: var(--urgent); font-weight: 600; font-size: 12px; }
+  .prio-high { color: var(--text); font-size: 12px; }
+
+  .avatar {
+    width: 22px; height: 22px; border-radius: 50%; display: inline-grid; place-items: center;
+    font-size: 10px; font-weight: 600; color: #fff; flex: none;
+  }
+
+  /* Detail pane */
+  .detail { display: flex; flex-direction: column; min-height: 0; }
+  .detail-head { padding: 14px 24px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  .detail-head .id { color: var(--faint); font-size: 12px; font-variant-numeric: tabular-nums; }
+  .detail-head h2 { margin: 2px 0 10px; font-size: 18px; font-weight: 600; line-height: 1.3; }
+  .props { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; font-size: 13px; }
+  .props label { color: var(--muted); margin-right: 6px; }
+  .props .cust { color: var(--muted); }
+  .props .cust strong { color: var(--text); font-weight: 500; }
+
+  .body { display: grid; grid-template-columns: 1fr 240px; min-height: 0; flex: 1; }
+  .thread { overflow-y: auto; padding: 20px 24px; display: grid; gap: 14px; align-content: start; }
+  .msg { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; max-width: 760px; }
+  .msg.agent { border-color: #cfdaf6; background: #fbfcff; }
+  .msg.note { background: #fffbeb; border-color: #f0dfa8; }
+  .msg header { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 13px; }
+  .msg header .name { font-weight: 600; }
+  .msg header .role { color: var(--muted); }
+  .msg header time { margin-left: auto; color: var(--faint); font-size: 12px; }
+  .msg p { margin: 0 0 8px; line-height: 1.5; }
+  .msg p:last-child { margin-bottom: 0; }
+
+  aside.side { border-left: 1px solid var(--line); padding: 18px 16px; overflow-y: auto; font-size: 13px; background: var(--panel); }
+  aside.side h3 { font-size: 12px; font-weight: 600; color: var(--muted); margin: 0 0 8px; }
+  aside.side dl { margin: 0 0 20px; display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; }
+  aside.side dt { color: var(--muted); }
+  aside.side dd { margin: 0; overflow-wrap: anywhere; }
+  aside.side ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  aside.side ul a { color: var(--accent); text-decoration: none; }
+  aside.side ul a:hover { text-decoration: underline; }
+
+  .composer { border-top: 1px solid var(--line); background: var(--panel); padding: 12px 24px 14px; }
+  .tabs { display: flex; gap: 2px; margin-bottom: 8px; }
+  .tabs button { border: 0; background: none; padding: 4px 10px; border-radius: var(--radius); cursor: pointer; color: var(--muted); font-size: 13px; }
+  .tabs button[aria-selected="true"] { background: var(--bg); color: var(--text); font-weight: 500; }
+  .composer textarea {
+    width: 100%; min-height: 92px; resize: vertical; padding: 10px 12px; line-height: 1.5;
+    border: 1px solid var(--line-strong); border-radius: var(--radius); background: #fff;
+  }
+  .composer.note-mode textarea { background: #fffdf3; border-color: #e8d48f; }
+  .actions { display: flex; align-items: center; gap: 10px; margin-top: 8px; }
+  .actions .hint { color: var(--faint); font-size: 12px; margin-right: auto; }
+  .btn { padding: 6px 14px; border-radius: var(--radius); border: 1px solid var(--line-strong); background: #fff; cursor: pointer; }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 500; }
+  .btn.primary:disabled { opacity: .45; cursor: default; }
+
+  .placeholder { margin: auto; color: var(--muted); text-align: center; }
+
+  .toast {
+    position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%) translateY(20px);
+    background: var(--text); color: #fff; padding: 8px 14px; border-radius: var(--radius); font-size: 13px;
+    opacity: 0; transition: opacity .15s, transform .15s; pointer-events: none;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  @media (max-width: 1100px) { .body { grid-template-columns: 1fr; } aside.side { display: none; } }
+  @media (max-width: 760px) {
+    main { grid-template-columns: 1fr; }
+    main.has-open .list-pane { display: none; }
+    main:not(.has-open) .detail { display: none; }
+    .back { display: inline-block !important; }
+  }
+  .back { display: none; border: 0; background: none; color: var(--accent); padding: 0; margin-bottom: 6px; cursor: pointer; }
+  @media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Support tickets</h1>
+  <div class="me"><span class="avatar" style="background:#2f5bd3">PR</span> Priya Raman</div>
+</header>
+
+<main id="main">
+  <section class="list-pane" aria-label="Ticket list">
+    <div class="filters">
+      <input class="search" id="q" type="search" placeholder="Search subject, customer or #id" aria-label="Search tickets">
+      <div class="seg" role="group" aria-label="Status" id="statusSeg"></div>
+      <div class="row">
+        <label for="assignee">Assignee</label>
+        <select id="assignee"></select>
+        <select id="sort" aria-label="Sort">
+          <option value="updated">Recently updated</option>
+          <option value="oldest">Oldest waiting</option>
+          <option value="priority">Priority</option>
+        </select>
+      </div>
+    </div>
+    <div class="count" id="count" aria-live="polite"></div>
+    <ul class="tickets" id="list"></ul>
+  </section>
+
+  <section class="detail" id="detail" aria-label="Ticket detail">
+    <p class="placeholder">Select a ticket to read the conversation and reply.</p>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const AGENTS = {
+  priya:  { name: "Priya Raman",   initials: "PR", color: "#2f5bd3" },
+  marcus: { name: "Marcus Oyelaran", initials: "MO", color: "#3b7d4f" },
+  jun:    { name: "Jun Takeda",    initials: "JT", color: "#a2557a" },
+  elena:  { name: "Elena Fischer", initials: "EF", color: "#b7791f" },
+};
+const ME = "priya";
+const STATUSES = [
+  { id: "all", label: "All" },
+  { id: "open", label: "Open" },
+  { id: "pending", label: "Pending" },
+  { id: "hold", label: "On hold" },
+  { id: "solved", label: "Solved" },
+];
+const STATUS_LABEL = { open: "Open", pending: "Pending", hold: "On hold", solved: "Solved" };
+const PRIO_RANK = { urgent: 0, high: 1, normal: 2, low: 3 };
+
+const now = Date.now();
+const m = n => new Date(now - n * 60000).toISOString();
+
+const tickets = [
+  { id: 4821, subject: "Charged twice for December invoice", status: "open", priority: "urgent", assignee: "priya", unread: true,
+    customer: { name: "Dana Whitfield", email: "dana@harborlinecoffee.com", company: "Harborline Coffee", plan: "Team · 14 seats", since: "Mar 2024" },
+    created: m(48), updated: m(6),
+    messages: [
+      { from: "customer", at: m(48), body: "Hi — our card was charged $336.00 twice on Dec 19 for the same invoice (INV-20931). Bank statement shows both as settled, not pending. Can you refund the duplicate? Our finance person closes the books Monday." },
+      { from: "note", agent: "marcus", at: m(30), body: "Checked Stripe: two successful charges 41s apart, second came from a retried webhook. Same pattern as #4790. Refund is safe." },
+      { from: "customer", at: m(6), body: "Following up — any update? Happy to send a screenshot of the statement if that helps." },
+    ] },
+  { id: 4819, subject: "SSO login loops back to sign-in page", status: "open", priority: "high", assignee: "jun", unread: true,
+    customer: { name: "Tomás Herrera", email: "therrera@vantapoint.io", company: "Vantapoint", plan: "Business · 120 seats", since: "Aug 2023" },
+    created: m(190), updated: m(22),
+    messages: [
+      { from: "customer", at: m(190), body: "Since this morning, everyone on our Okta tenant gets bounced back to the login page after authenticating. Password login still works for the two admins who have it enabled." },
+      { from: "agent", agent: "jun", at: m(120), body: "Thanks Tomás. Could you check whether your Okta app's ACS URL was changed recently? We rotated our SAML certificate on Dec 18 and a few tenants with pinned certs are seeing this." },
+      { from: "customer", at: m(22), body: "Our IT lead says the cert is pinned, yes. Where do we get the new one?" },
+    ] },
+  { id: 4817, subject: "Export to CSV drops rows with commas in notes", status: "pending", priority: "normal", assignee: "priya",
+    customer: { name: "Wen Liu", email: "wen.liu@orchardpediatrics.org", company: "Orchard Pediatrics", plan: "Team · 6 seats", since: "Jan 2025" },
+    created: m(1440 * 2), updated: m(300),
+    messages: [
+      { from: "customer", at: m(1440 * 2), body: "When I export the appointments report, any row where the note has a comma ends up split across columns. Excel then shifts everything after it." },
+      { from: "agent", agent: "priya", at: m(300), body: "Hi Wen, I can reproduce this — the export isn't quoting the notes field. Engineering has a fix queued for this week's release. In the meantime, exporting as .xlsx keeps the columns intact. I'll update you as soon as the fix ships." },
+    ] },
+  { id: 4814, subject: "How do I move a project to another workspace?", status: "open", priority: "low", assignee: null,
+    customer: { name: "Graham Pell", email: "graham@pellandsons.co.uk", company: "Pell & Sons", plan: "Starter · 2 seats", since: "Nov 2025" },
+    created: m(420), updated: m(420),
+    messages: [
+      { from: "customer", at: m(420), body: "We set up a second workspace for our contractors and I'd like to move the \"Kitchen refit – Ashby Rd\" project over without losing comments. Is that possible?" },
+    ] },
+  { id: 4812, subject: "Request: bulk-assign tasks from the board view", status: "hold", priority: "normal", assignee: "elena",
+    customer: { name: "Nadia Haddad", email: "nadia@kestrelevents.com", company: "Kestrel Events", plan: "Business · 38 seats", since: "May 2024" },
+    created: m(1440 * 5), updated: m(1440),
+    messages: [
+      { from: "customer", at: m(1440 * 5), body: "We plan events with 200+ tasks and reassigning them one at a time when staff change is painful. Any chance of multi-select on the board?" },
+      { from: "agent", agent: "elena", at: m(1440 * 4), body: "Thanks Nadia — I've passed this to the product team with your use case. Multi-select is on their Q1 list. I'll keep this ticket on hold and let you know when it's in beta." },
+      { from: "note", agent: "elena", at: m(1440), body: "Linked to PROD-1184. Revisit Jan 15." },
+    ] },
+  { id: 4810, subject: "Mobile app crashes when attaching a photo", status: "open", priority: "high", assignee: "marcus",
+    customer: { name: "Kofi Mensah", email: "kofi@groundworkbuild.com", company: "Groundwork Build", plan: "Team · 22 seats", since: "Jul 2024" },
+    created: m(1440 + 90), updated: m(95),
+    messages: [
+      { from: "customer", at: m(1440 + 90), body: "Site leads on Android can't attach photos to tasks — app closes as soon as they pick an image. iPhone is fine. Pixel 7 and Galaxy S23, both on the latest app version (5.14.2)." },
+      { from: "agent", agent: "marcus", at: m(1300), body: "Thanks Kofi. Could one of them send the crash report via Settings → Help → Send diagnostics? That'll let us see exactly where it fails." },
+      { from: "customer", at: m(95), body: "Sent from Ifeoma's Pixel just now, ticket number in the note." },
+    ] },
+  { id: 4806, subject: "Can't remove a former employee from billing contacts", status: "pending", priority: "normal", assignee: "marcus",
+    customer: { name: "Rachel Stein", email: "rstein@bluefernlegal.com", company: "Bluefern Legal", plan: "Business · 54 seats", since: "Feb 2023" },
+    created: m(1440 * 3), updated: m(1440 * 2),
+    messages: [
+      { from: "customer", at: m(1440 * 3), body: "The delete button is greyed out next to Martin's name under Billing → Contacts. He left in October and is still getting our invoices." },
+      { from: "agent", agent: "marcus", at: m(1440 * 2), body: "Hi Rachel — the last remaining billing contact can't be removed, so the button is disabled until another is added. If you add yourself first, Martin's entry will become removable. Let me know if that sorts it." },
+    ] },
+  { id: 4801, subject: "Calendar sync shows events an hour late", status: "solved", priority: "normal", assignee: "jun",
+    customer: { name: "Ines Carvalho", email: "ines@studiolumen.pt", company: "Studio Lumen", plan: "Team · 9 seats", since: "Sep 2025" },
+    created: m(1440 * 6), updated: m(1440 * 4),
+    messages: [
+      { from: "customer", at: m(1440 * 6), body: "After the clocks changed, every synced Google Calendar event appears one hour later in our task timeline." },
+      { from: "agent", agent: "jun", at: m(1440 * 5), body: "Your workspace time zone was set to UTC rather than Europe/Lisbon. I've corrected it under Settings → Workspace; a re-sync should line everything up." },
+      { from: "customer", at: m(1440 * 4), body: "That fixed it, thank you!" },
+    ] },
+  { id: 4799, subject: "API rate limit lower than documented", status: "open", priority: "normal", assignee: "priya",
+    customer: { name: "Sam Okafor", email: "sam@trellisdata.dev", company: "Trellis Data", plan: "Business · 15 seats", since: "Apr 2025" },
+    created: m(1440 * 2 + 200), updated: m(1440 + 40),
+    messages: [
+      { from: "customer", at: m(1440 * 2 + 200), body: "Docs say Business plans get 600 requests/min but we start seeing 429s around 300. Response header says X-RateLimit-Limit: 300." },
+      { from: "agent", agent: "priya", at: m(1440 * 2), body: "Hi Sam, looking into this now — checking whether your API key was created before your plan upgrade, since limits are attached at key creation." },
+      { from: "customer", at: m(1440 + 40), body: "Key was created in April, we upgraded in June. Should I just rotate it?" },
+    ] },
+  { id: 4795, subject: "Invoice needs our VAT number", status: "solved", priority: "low", assignee: "elena",
+    customer: { name: "Lukas Brandt", email: "lukas@nordwerk.de", company: "Nordwerk GmbH", plan: "Team · 11 seats", since: "Oct 2024" },
+    created: m(1440 * 8), updated: m(1440 * 7),
+    messages: [
+      { from: "customer", at: m(1440 * 8), body: "Please add DE312845561 to our invoices, including November's." },
+      { from: "agent", agent: "elena", at: m(1440 * 7), body: "Done — the VAT number is saved on your account and I've reissued November's invoice. You'll find it under Billing → History." },
+    ] },
+  { id: 4792, subject: "Guests can see private projects in search", status: "open", priority: "urgent", assignee: null,
+    customer: { name: "Aisha Bello", email: "aisha@meridianhealth.ng", company: "Meridian Health", plan: "Enterprise · 410 seats", since: "Dec 2022" },
+    created: m(75), updated: m(75),
+    messages: [
+      { from: "customer", at: m(75), body: "A guest account we invited to one project can see titles of private projects in the global search dropdown. Clicking them gives a permission error, but the titles alone are sensitive for us. Please treat this as a priority." },
+    ] },
+];
+
+const state = { status: "open", assignee: "all", q: "", sort: "updated", openId: null, mode: "reply" };
+const drafts = {};
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+function rel(iso) {
+  const d = (now - new Date(iso)) / 60000;
+  if (d < 1) return "now";
+  if (d < 60) return Math.round(d) + "m";
+  if (d < 1440) return Math.round(d / 60) + "h";
+  return Math.round(d / 1440) + "d";
+}
+function full(iso) {
+  return new Date(iso).toLocaleString(undefined, { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" });
+}
+function avatar(key, name) {
+  if (key && AGENTS[key]) return `<span class="avatar" style="background:${AGENTS[key].color}">${AGENTS[key].initials}</span>`;
+  const ini = (name || "?").split(" ").map(p => p[0]).slice(0, 2).join("");
+  return `<span class="avatar" style="background:#8a877e">${esc(ini)}</span>`;
+}
+
+function buildFilters() {
+  const seg = $("#statusSeg");
+  seg.innerHTML = STATUSES.map(s => `<button type="button" data-s="${s.id}" aria-pressed="${s.id === state.status}">${s.label}<span class="n" data-n="${s.id}"></span></button>`).join("");
+  seg.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b) return;
+    state.status = b.dataset.s;
+    seg.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    renderList();
+  });
+  const sel = $("#assignee");
+  sel.innerHTML = `<option value="all">Anyone</option><option value="${ME}">Me</option><option value="none">Unassigned</option>` +
+    Object.entries(AGENTS).filter(([k]) => k !== ME).map(([k, a]) => `<option value="${k}">${a.name}</option>`).join("");
+  sel.addEventListener("change", () => { state.assignee = sel.value; renderList(); });
+  $("#sort").addEventListener("change", e => { state.sort = e.target.value; renderList(); });
+  $("#q").addEventListener("input", e => { state.q = e.target.value.trim().toLowerCase(); renderList(); });
+}
+
+function matchesNonStatus(t) {
+  if (state.assignee === "none" && t.assignee) return false;
+  if (state.assignee !== "all" && state.assignee !== "none" && t.assignee !== state.assignee) return false;
+  if (state.q) {
+    const hay = `${t.id} #${t.id} ${t.subject} ${t.customer.name} ${t.customer.company} ${t.customer.email}`.toLowerCase();
+    if (!hay.includes(state.q)) return false;
+  }
+  return true;
+}
+
+function renderList() {
+  const base = tickets.filter(matchesNonStatus);
+  STATUSES.forEach(s => {
+    const n = s.id === "all" ? base.length : base.filter(t => t.status === s.id).length;
+    const el = document.querySelector(`[data-n="${s.id}"]`); if (el) el.textContent = n;
+  });
+  let rows = state.status === "all" ? base : base.filter(t => t.status === state.status);
+  rows = rows.slice().sort((a, b) => {
+    if (state.sort === "oldest") return new Date(a.updated) - new Date(b.updated);
+    if (state.sort === "priority") return PRIO_RANK[a.priority] - PRIO_RANK[b.priority] || new Date(b.updated) - new Date(a.updated);
+    return new Date(b.updated) - new Date(a.updated);
+  });
+  $("#count").textContent = rows.length === 1 ? "1 ticket" : `${rows.length} tickets`;
+  const list = $("#list");
+  if (!rows.length) {
+    list.innerHTML = `<li class="empty">No tickets match these filters.</li>`;
+    return;
+  }
+  list.innerHTML = rows.map(t => {
+    const who = t.assignee ? AGENTS[t.assignee].name.split(" ")[0] : "Unassigned";
+    const prio = t.priority === "urgent" ? `<span class="prio-urgent">Urgent</span>` : t.priority === "high" ? `<span class="prio-high">High</span>` : "";
+    return `<li><button type="button" class="t${t.unread ? " unread" : ""}" data-id="${t.id}" aria-current="${t.id === state.openId}">
+      <span class="subj">${esc(t.subject)}</span>
+      <span class="when" title="${full(t.updated)}">${rel(t.updated)}</span>
+      <span class="meta">
+        <span class="status" data-s="${t.status}">${STATUS_LABEL[t.status]}</span>
+        ${prio}
+        <span class="who">${esc(t.customer.company)} · ${who}</span>
+      </span>
+    </button></li>`;
+  }).join("");
+}
+
+$("#list").addEventListener("click", e => {
+  const b = e.target.closest("button.t"); if (!b) return;
+  openTicket(+b.dataset.id);
+});
+
+function openTicket(id) {
+  const t = tickets.find(x => x.id === id); if (!t) return;
+  saveDraft();
+  state.openId = id;
+  t.unread = false;
+  $("#main").classList.add("has-open");
+  renderDetail();
+  renderList();
+}
+
+function saveDraft() {
+  const ta = $("#reply");
+  if (ta && state.openId) drafts[state.openId] = { text: ta.value, mode: state.mode };
+}
+
+function renderDetail() {
+  const t = tickets.find(x => x.id === state.openId);
+  const d = drafts[t.id] || { text: "", mode: "reply" };
+  state.mode = d.mode;
+  const assigneeOpts = `<option value="">Unassigned</option>` + Object.entries(AGENTS).map(([k, a]) => `<option value="${k}" ${t.assignee === k ? "selected" : ""}>${a.name}</option>`).join("");
+  const statusOpts = Object.entries(STATUS_LABEL).map(([k, v]) => `<option value="${k}" ${t.status === k ? "selected" : ""}>${v}</option>`).join("");
+  const prioOpts = ["urgent", "high", "normal", "low"].map(p => `<option value="${p}" ${t.priority === p ? "selected" : ""}>${p[0].toUpperCase() + p.slice(1)}</option>`).join("");
+
+  const msgs = t.messages.map(msg => {
+    if (msg.from === "customer") {
+      return `<article class="msg"><header>${avatar(null, t.customer.name)}<span class="name">${esc(t.customer.name)}</span><span class="role">${esc(t.customer.company)}</span><time datetime="${msg.at}">${full(msg.at)}</time></header>${paras(msg.body)}</article>`;
+    }
+    const a = AGENTS[msg.agent];
+    const isNote = msg.from === "note";
+    return `<article class="msg ${isNote ? "note" : "agent"}"><header>${avatar(msg.agent)}<span class="name">${a.name}</span><span class="role">${isNote ? "Internal note" : "Support"}</span><time datetime="${msg.at}">${full(msg.at)}</time></header>${paras(msg.body)}</article>`;
+  }).join("");
+
+  const others = tickets.filter(x => x.customer.company === t.customer.company && x.id !== t.id);
+  $("#detail").innerHTML = `
+    <div class="detail-head">
+      <button type="button" class="back" id="back">← All tickets</button>
+      <div class="id">#${t.id} · opened ${full(t.created)}</div>
+      <h2>${esc(t.subject)}</h2>
+      <div class="props">
+        <span><label for="dStatus">Status</label><select id="dStatus">${statusOpts}</select></span>
+        <span><label for="dAssignee">Assignee</label><select id="dAssignee">${assigneeOpts}</select></span>
+        <span><label for="dPrio">Priority</label><select id="dPrio">${prioOpts}</select></span>
+        <span class="cust"><strong>${esc(t.customer.name)}</strong> &lt;${esc(t.customer.email)}&gt;</span>
+      </div>
+    </div>
+    <div class="body">
+      <div style="display:flex;flex-direction:column;min-height:0">
+        <div class="thread" id="thread">${msgs}</div>
+        <form class="composer${d.mode === "note" ? " note-mode" : ""}" id="composer">
+          <div class="tabs" role="tablist">
+            <button type="button" role="tab" data-mode="reply" aria-selected="${d.mode === "reply"}">Reply to ${esc(t.customer.name.split(" ")[0])}</button>
+            <button type="button" role="tab" data-mode="note" aria-selected="${d.mode === "note"}">Internal note</button>
+          </div>
+          <textarea id="reply" aria-label="Message" placeholder="${d.mode === "note" ? "Only your team will see this" : "Write a reply…"}">${esc(d.text)}</textarea>
+          <div class="actions">
+            <span class="hint">⌘ Enter to send</span>
+            <label class="status-after" style="font-size:13px;color:var(--muted)">Then set
+              <select id="afterStatus">
+                <option value="">${STATUS_LABEL[t.status]} (no change)</option>
+                ${Object.entries(STATUS_LABEL).filter(([k]) => k !== t.status).map(([k, v]) => `<option value="${k}" ${d.mode === "reply" && k === "pending" && t.status === "open" ? "selected" : ""}>${v}</option>`).join("")}
+              </select>
+            </label>
+            <button class="btn primary" id="send" type="submit" disabled>${d.mode === "note" ? "Add note" : "Send reply"}</button>
+          </div>
+        </form>
+      </div>
+      <aside class="side" aria-label="Customer">
+        <h3>Customer</h3>
+        <dl>
+          <dt>Name</dt><dd>${esc(t.customer.name)}</dd>
+          <dt>Company</dt><dd>${esc(t.customer.company)}</dd>
+          <dt>Email</dt><dd>${esc(t.customer.email)}</dd>
+          <dt>Plan</dt><dd>${esc(t.customer.plan)}</dd>
+          <dt>Customer since</dt><dd>${esc(t.customer.since)}</dd>
+        </dl>
+        <h3>Other tickets</h3>
+        ${others.length ? `<ul>${others.map(o => `<li><a href="#" data-goto="${o.id}">#${o.id} ${esc(o.subject)}</a></li>`).join("")}</ul>` : `<p style="margin:0;color:var(--faint)">None</p>`}
+      </aside>
+    </div>`;
+
+  const thread = $("#thread");
+  thread.scrollTop = thread.scrollHeight;
+  const ta = $("#reply"), send = $("#send");
+  const sync = () => { send.disabled = !ta.value.trim(); };
+  sync();
+  ta.addEventListener("input", sync);
+  ta.addEventListener("keydown", e => { if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) { e.preventDefault(); $("#composer").requestSubmit(); } });
+
+  $("#composer .tabs").addEventListener("click", e => {
+    const b = e.target.closest("button[data-mode]"); if (!b) return;
+    drafts[t.id] = { text: ta.value, mode: b.dataset.mode };
+    renderDetail();
+    $("#reply").focus();
+  });
+
+  $("#composer").addEventListener("submit", e => {
+    e.preventDefault();
+    const text = ta.value.trim(); if (!text) return;
+    const iso = new Date().toISOString();
+    t.messages.push({ from: state.mode === "note" ? "note" : "agent", agent: ME, at: iso, body: text });
+    t.updated = iso;
+    const after = $("#afterStatus").value;
+    if (after) t.status = after;
+    if (!t.assignee) t.assignee = ME;
+    const wasNote = state.mode === "note";
+    drafts[t.id] = { text: "", mode: "reply" };
+    renderDetail(); renderList();
+    toast(wasNote ? "Note added" : `Reply sent to ${t.customer.name}${after ? " · " + STATUS_LABEL[after] : ""}`);
+  });
+
+  $("#dStatus").addEventListener("change", e => { t.status = e.target.value; saveDraft(); renderDetail(); renderList(); toast(`Status set to ${STATUS_LABEL[t.status]}`); });
+  $("#dAssignee").addEventListener("change", e => { t.assignee = e.target.value || null; renderList(); toast(t.assignee ? `Assigned to ${AGENTS[t.assignee].name}` : "Unassigned"); });
+  $("#dPrio").addEventListener("change", e => { t.priority = e.target.value; renderList(); });
+  $("#back").addEventListener("click", () => { saveDraft(); $("#main").classList.remove("has-open"); });
+  document.querySelectorAll("[data-goto]").forEach(a => a.addEventListener("click", e => { e.preventDefault(); openTicket(+a.dataset.goto); }));
+}
+
+function paras(s) { return s.split(/\n{2,}/).map(p => `<p>${esc(p)}</p>`).join(""); }
+
+let toastTimer;
+function toast(msg) {
+  const el = $("#toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+}
+
+// j / k to move through the list when not typing
+document.addEventListener("keydown", e => {
+  if (e.target.closest("input, textarea, select")) return;
+  if (e.key !== "j" && e.key !== "k") return;
+  const ids = [...document.querySelectorAll("#list button.t")].map(b => +b.dataset.id);
+  if (!ids.length) return;
+  const i = ids.indexOf(state.openId);
+  const next = e.key === "j" ? ids[Math.min(ids.length - 1, i + 1)] : ids[Math.max(0, i < 0 ? 0 : i - 1)];
+  openTicket(next);
+  document.querySelector(`#list button[data-id="${next}"]`)?.focus();
+});
+
+buildFilters();
+renderList();
+</script>
+</body>
+</html>

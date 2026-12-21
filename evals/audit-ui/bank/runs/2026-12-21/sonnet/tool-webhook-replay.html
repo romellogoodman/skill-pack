@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Failed deliveries · Webhooks</title>
+<style>
+  :root {
+    --bg: #f6f6f4;
+    --panel: #ffffff;
+    --line: #e2e1dc;
+    --text: #1d1d1b;
+    --muted: #6b6a64;
+    --accent: #2a4bd7;
+    --accent-ink: #fff;
+    --bad: #b42318;
+    --bad-bg: #fdecea;
+    --warn: #8a5a00;
+    --warn-bg: #fff3d6;
+    --ok: #17673a;
+    --ok-bg: #e2f4ea;
+    --code-bg: #f1f0ec;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151514; --panel: #1e1e1c; --line: #33332f; --text: #ecebe6; --muted: #9a9990;
+      --accent: #7b93ff; --accent-ink: #10131f;
+      --bad: #ff8a7d; --bad-bg: #3a1e1b; --warn: #f0c066; --warn-bg: #36290f;
+      --ok: #6fd69a; --ok-bg: #16301f; --code-bg: #272724;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; height: 100vh; display: flex; flex-direction: column; }
+  header { display: flex; align-items: center; gap: 16px; padding: 12px 20px; background: var(--panel); border-bottom: 1px solid var(--line); }
+  header h1 { font-size: 15px; margin: 0; font-weight: 600; }
+  header .crumb { color: var(--muted); }
+  header .spacer { flex: 1; }
+  select, input[type=search] { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 5px 8px; }
+  main { flex: 1; display: grid; grid-template-columns: minmax(300px, 400px) 1fr; min-height: 0; }
+  #list { overflow: auto; border-right: 1px solid var(--line); background: var(--panel); }
+  .filters { display: flex; gap: 8px; padding: 10px 12px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--panel); }
+  .filters input { flex: 1; min-width: 0; }
+  .row { display: block; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid var(--line);
+    padding: 10px 14px; cursor: pointer; font: inherit; color: inherit; border-left: 3px solid transparent; }
+  .row:hover { background: var(--bg); }
+  .row[aria-selected=true] { background: var(--bg); border-left-color: var(--accent); }
+  .row:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .row .top { display: flex; justify-content: space-between; gap: 8px; }
+  .row .evt { font-weight: 600; }
+  .row .meta { color: var(--muted); font-size: 12.5px; display: flex; gap: 8px; margin-top: 2px; flex-wrap: wrap; }
+  .badge { display: inline-block; padding: 1px 7px; border-radius: 10px; font-size: 12px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .b-5 { background: var(--bad-bg); color: var(--bad); }
+  .b-4 { background: var(--warn-bg); color: var(--warn); }
+  .b-0 { background: var(--code-bg); color: var(--muted); }
+  .b-ok { background: var(--ok-bg); color: var(--ok); }
+  #detail { overflow: auto; padding: 20px 24px 40px; }
+  .dhead { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 4px; }
+  .dhead h2 { margin: 0; font-size: 18px; }
+  .dhead .sub { color: var(--muted); margin-top: 2px; }
+  .dhead .spacer { flex: 1; }
+  .btn { font: inherit; font-weight: 600; border-radius: 6px; padding: 7px 14px; cursor: pointer; border: 1px solid var(--line); background: var(--panel); color: var(--text); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .btn:disabled { opacity: .6; cursor: progress; }
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; margin: 16px 0; }
+  .summary div { background: var(--panel); padding: 8px 12px; }
+  .summary dt { color: var(--muted); font-size: 12px; }
+  .summary dd { margin: 0; font-variant-numeric: tabular-nums; word-break: break-all; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  @media (max-width: 1200px) { .grid2 { grid-template-columns: 1fr; } }
+  section.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; min-width: 0; }
+  section.card > h3 { margin: 0; padding: 9px 14px; font-size: 13px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; }
+  section.card > h3 .badge { margin-left: 8px; }
+  .kv { margin: 0; padding: 8px 14px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 12px; }
+  .kv div { display: flex; gap: 8px; padding: 1px 0; }
+  .kv dt { color: var(--muted); flex: none; }
+  .kv dd { margin: 0; word-break: break-all; }
+  pre { margin: 0; padding: 12px 14px; font: 12px/1.55 var(--mono); overflow: auto; max-height: 340px; white-space: pre-wrap; word-break: break-word; }
+  .k { color: var(--accent); } .s { color: var(--ok); } .n { color: var(--warn); }
+  .copy { font: inherit; font-size: 12px; color: var(--muted); background: none; border: 0; cursor: pointer; padding: 2px 4px; }
+  .copy:hover { color: var(--text); }
+  h4 { margin: 24px 0 8px; font-size: 13px; }
+  .attempts { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+  .attempts th, .attempts td { text-align: left; padding: 7px 12px; border-bottom: 1px solid var(--line); font-variant-numeric: tabular-nums; }
+  .attempts th { color: var(--muted); font-weight: 500; font-size: 12px; }
+  .attempts tr:last-child td { border-bottom: 0; }
+  .note { padding: 10px 14px; border-radius: 8px; margin-top: 12px; background: var(--ok-bg); color: var(--ok); }
+  .note.fail { background: var(--bad-bg); color: var(--bad); }
+  .empty { color: var(--muted); padding: 24px 14px; }
+  @media (max-width: 760px) { main { grid-template-columns: 1fr; } #list { max-height: 40vh; border-right: 0; border-bottom: 1px solid var(--line); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Failed deliveries</h1>
+  <span class="crumb">Endpoint: <b>api.harborfreight-ops.com/hooks/stripe-sync</b></span>
+  <span class="spacer"></span>
+  <label>Range <select id="range"><option>Last 24 hours</option><option>Last 7 days</option></select></label>
+</header>
+<main>
+  <nav id="list" aria-label="Failed deliveries">
+    <div class="filters">
+      <input type="search" id="q" placeholder="Filter by event or ID" aria-label="Filter deliveries">
+      <select id="status" aria-label="Status filter">
+        <option value="">All statuses</option><option value="5">5xx</option><option value="4">4xx</option><option value="0">Timeout</option>
+      </select>
+    </div>
+    <div id="rows"></div>
+  </nav>
+  <div id="detail" aria-live="polite"></div>
+</main>
+
+<script>
+const deliveries = [
+  { id: "dlv_8Kq2Tn41xA", event: "invoice.payment_failed", status: 502, time: "2026-12-21 09:42:17", ago: "14 min ago", attempts: 4, dur: 1204,
+    reqId: "evt_1QzL0aBn7d",
+    req: { headers: { "Content-Type": "application/json", "User-Agent": "Stripe/1.0", "Stripe-Signature": "t=1766310137,v1=5c1e…a9f0", "Idempotency-Key": "c3f1d0b2-77e1-4a3e" },
+      body: { id: "evt_1QzL0aBn7d", type: "invoice.payment_failed", data: { object: { id: "in_1QzKzX2eZv", customer: "cus_RtM4n8", amount_due: 4900, currency: "usd", attempt_count: 2, next_payment_attempt: 1766569337 } } } },
+    res: { status: 502, text: "Bad Gateway", headers: { "Content-Type": "text/html", "Server": "nginx/1.25.3", "Content-Length": "157" }, body: "<html>\n<head><title>502 Bad Gateway</title></head>\n<body>\n<center><h1>502 Bad Gateway</h1></center>\n<hr><center>nginx/1.25.3</center>\n</body>\n</html>" },
+    log: [["09:42:17","502","1,204 ms"],["09:42:47","502","1,188 ms"],["09:44:17","502","1,230 ms"],["09:57:17","502","1,197 ms"]] },
+  { id: "dlv_3Wm9Rb07pD", event: "customer.subscription.updated", status: 500, time: "2026-12-21 09:31:02", ago: "25 min ago", attempts: 3, dur: 342,
+    reqId: "evt_1QzKqMc9s1",
+    req: { headers: { "Content-Type": "application/json", "User-Agent": "Stripe/1.0", "Stripe-Signature": "t=1766309462,v1=e07b…14cc" },
+      body: { id: "evt_1QzKqMc9s1", type: "customer.subscription.updated", data: { object: { id: "sub_1Qy7Hh", status: "active", plan: { id: "price_team_annual", interval: "year" }, cancel_at_period_end: false }, previous_attributes: { plan: { id: "price_team_monthly" } } } } },
+    res: { status: 500, text: "Internal Server Error", headers: { "Content-Type": "application/json", "X-Request-Id": "req_77af02" }, body: { error: "TypeError", message: "Cannot read properties of undefined (reading 'seats')", trace: "at syncSeats (billing/sync.js:88:31)" } },
+    log: [["09:31:02","500","342 ms"],["09:31:32","500","351 ms"],["09:33:02","500","338 ms"]] },
+  { id: "dlv_5Yh1Zc92mF", event: "charge.refunded", status: 0, time: "2026-12-21 08:58:44", ago: "58 min ago", attempts: 5, dur: 10000,
+    reqId: "evt_1QzJvWk3p8",
+    req: { headers: { "Content-Type": "application/json", "User-Agent": "Stripe/1.0", "Stripe-Signature": "t=1766307524,v1=b81d…02e7" },
+      body: { id: "evt_1QzJvWk3p8", type: "charge.refunded", data: { object: { id: "ch_3QzJrT", amount: 12900, amount_refunded: 12900, refunded: true, reason: "requested_by_customer" } } } },
+    res: { status: 0, text: "Timed out", headers: {}, body: "" },
+    log: [["08:58:44","timeout","10,000 ms"],["08:59:14","timeout","10,000 ms"],["09:00:44","timeout","10,000 ms"],["09:13:44","timeout","10,000 ms"],["10:13:44","timeout","10,000 ms"]] },
+  { id: "dlv_2Pd6Lx58qG", event: "checkout.session.completed", status: 422, time: "2026-12-21 08:12:09", ago: "1 h 44 min ago", attempts: 2, dur: 96,
+    reqId: "evt_1QzJ9sT4u2",
+    req: { headers: { "Content-Type": "application/json", "User-Agent": "Stripe/1.0", "Stripe-Signature": "t=1766304729,v1=44a9…de31" },
+      body: { id: "evt_1QzJ9sT4u2", type: "checkout.session.completed", data: { object: { id: "cs_live_a1Bq", client_reference_id: null, customer_email: "dana@lumenworks.io", amount_total: 29900, payment_status: "paid" } } } },
+    res: { status: 422, text: "Unprocessable Entity", headers: { "Content-Type": "application/json" }, body: { error: "validation_failed", fields: { client_reference_id: "must not be null" } } },
+    log: [["08:12:09","422","96 ms"],["08:12:39","422","91 ms"]] },
+  { id: "dlv_9Vt4Ke13nH", event: "invoice.paid", status: 429, time: "2026-12-21 07:50:30", ago: "2 h 6 min ago", attempts: 3, dur: 58,
+    reqId: "evt_1QzIoLp6w0",
+    req: { headers: { "Content-Type": "application/json", "User-Agent": "Stripe/1.0", "Stripe-Signature": "t=1766303430,v1=9a02…f6b8" },
+      body: { id: "evt_1QzIoLp6w0", type: "invoice.paid", data: { object: { id: "in_1QzInz", customer: "cus_Rs2Qp1", amount_paid: 19900, hosted_invoice_url: "https://invoice.stripe.com/i/acct_1/test_YWNj" } } } },
+    res: { status: 429, text: "Too Many Requests", headers: { "Retry-After": "60", "Content-Type": "application/json" }, body: { error: "rate_limited", limit: "100/min" } },
+    log: [["07:50:30","429","58 ms"],["07:51:00","429","61 ms"],["07:52:30","429","55 ms"]] },
+  { id: "dlv_6Nb8Qj27sK", event: "payment_method.detached", status: 503, time: "2026-12-21 06:19:51", ago: "3 h 37 min ago", attempts: 6, dur: 2011,
+    reqId: "evt_1QzHdRq8y5",
+    req: { headers: { "Content-Type": "application/json", "User-Agent": "Stripe/1.0", "Stripe-Signature": "t=1766297991,v1=71cc…3a0d" },
+      body: { id: "evt_1QzHdRq8y5", type: "payment_method.detached", data: { object: { id: "pm_1QzHcz", type: "card", card: { brand: "visa", last4: "4242" }, customer: null } } } },
+    res: { status: 503, text: "Service Unavailable", headers: { "Content-Type": "text/plain", "Retry-After": "120" }, body: "upstream connect error or disconnect/reset before headers. reset reason: connection failure" },
+    log: [["06:19:51","503","2,011 ms"],["06:20:21","503","1,990 ms"],["06:21:51","503","2,034 ms"],["06:34:51","503","2,008 ms"],["07:34:51","503","1,975 ms"],["09:34:51","503","2,002 ms"]] }
+];
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const cls = s => s === 0 ? "b-0" : s >= 500 ? "b-5" : "b-4";
+const label = s => s === 0 ? "Timeout" : s;
+let selected = deliveries[0].id;
+const replayed = {};
+
+function highlight(v) {
+  if (typeof v === "string") return esc(v);
+  return esc(JSON.stringify(v, null, 2))
+    .replace(/&quot;/g, '"')
+    .replace(/("(?:[^"\\]|\\.)*")(\s*:)?/g, (m, str, colon) => colon ? `<span class="k">${str}</span>${colon}` : `<span class="s">${str}</span>`)
+    .replace(/\b(-?\d+(?:\.\d+)?|null|true|false)\b(?![^<]*>)/g, '<span class="n">$1</span>');
+}
+function raw(v) { return typeof v === "string" ? v : JSON.stringify(v, null, 2); }
+function headers(h) {
+  const e = Object.entries(h);
+  return e.length ? `<dl class="kv">${e.map(([k, v]) => `<div><dt>${esc(k)}:</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : "";
+}
+
+function renderList() {
+  const q = $("#q").value.trim().toLowerCase(), f = $("#status").value;
+  const items = deliveries.filter(d =>
+    (!q || d.event.includes(q) || d.id.toLowerCase().includes(q)) &&
+    (!f || (f === "0" ? d.status === 0 : String(d.status)[0] === f)));
+  $("#rows").innerHTML = items.length ? items.map(d => {
+    const r = replayed[d.id];
+    return `<button class="row" data-id="${d.id}" aria-selected="${d.id === selected}">
+      <div class="top"><span class="evt">${d.event}</span>
+      ${r === "ok" ? '<span class="badge b-ok">Replayed 200</span>' : `<span class="badge ${cls(d.status)}">${label(d.status)}</span>`}</div>
+      <div class="meta"><span>${d.ago}</span><span>${d.attempts} attempts</span><span>${d.id}</span></div></button>`;
+  }).join("") : '<div class="empty">No deliveries match these filters.</div>';
+}
+
+function renderDetail() {
+  const d = deliveries.find(x => x.id === selected);
+  if (!d) { $("#detail").innerHTML = '<div class="empty">Select a delivery.</div>'; return; }
+  const r = replayed[d.id];
+  $("#detail").innerHTML = `
+    <div class="dhead">
+      <div><h2>${d.event}</h2><div class="sub">${d.id} · first attempt ${d.time} UTC</div></div>
+      <span class="spacer"></span>
+      <button class="btn primary" id="replay" ${r === "busy" ? "disabled" : ""}>${r === "busy" ? "Replaying…" : "Replay delivery"}</button>
+    </div>
+    ${r === "ok" ? '<div class="note">Replay succeeded: endpoint returned 200 OK in 184 ms.</div>' : ""}
+    ${r === "fail" ? `<div class="note fail">Replay failed again: endpoint returned ${label(d.status)}. Nothing was changed.</div>` : ""}
+    <dl class="summary">
+      <div><dt>Event ID</dt><dd>${d.reqId}</dd></div>
+      <div><dt>Last response</dt><dd><span class="badge ${cls(d.status)}">${label(d.status)}</span></dd></div>
+      <div><dt>Attempts</dt><dd>${d.attempts}</dd></div>
+      <div><dt>Duration</dt><dd>${d.dur.toLocaleString()} ms</dd></div>
+    </dl>
+    <div class="grid2">
+      <section class="card"><h3>Request <button class="copy" data-copy="req">Copy body</button></h3>
+        ${headers(d.req.headers)}<pre>${highlight(d.req.body)}</pre></section>
+      <section class="card"><h3><span>Response <span class="badge ${cls(d.status)}">${label(d.status)} ${esc(d.res.text)}</span></span> <button class="copy" data-copy="res">Copy body</button></h3>
+        ${headers(d.res.headers)}${d.res.body === "" ? '<div class="empty">No response received before the 10 s timeout.</div>' : `<pre>${highlight(d.res.body)}</pre>`}</section>
+    </div>
+    <h4>Attempt history</h4>
+    <table class="attempts"><thead><tr><th>#</th><th>Time (UTC)</th><th>Result</th><th>Duration</th></tr></thead><tbody>
+      ${d.log.map((a, i) => `<tr><td>${i + 1}</td><td>${a[0]}</td><td>${a[1]}</td><td>${a[2]}</td></tr>`).join("")}
+    </tbody></table>`;
+}
+
+$("#rows").addEventListener("click", e => {
+  const b = e.target.closest(".row"); if (!b) return;
+  selected = b.dataset.id; renderList(); renderDetail();
+});
+$("#q").addEventListener("input", renderList);
+$("#status").addEventListener("change", renderList);
+$("#detail").addEventListener("click", e => {
+  const d = deliveries.find(x => x.id === selected);
+  if (e.target.id === "replay") {
+    const id = selected;
+    replayed[id] = "busy"; renderDetail();
+    setTimeout(() => {
+      replayed[id] = (id.charCodeAt(5) % 3 === 0) ? "fail" : "ok";
+      renderList(); if (selected === id) renderDetail();
+    }, 900);
+  }
+  const c = e.target.closest("[data-copy]");
+  if (c) {
+    const body = c.dataset.copy === "req" ? d.req.body : d.res.body;
+    navigator.clipboard?.writeText(raw(body));
+    c.textContent = "Copied"; setTimeout(() => c.textContent = "Copy body", 1200);
+  }
+});
+renderList(); renderDetail();
+</script>
+</body>
+</html>

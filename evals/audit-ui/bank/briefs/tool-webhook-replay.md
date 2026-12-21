@@ -1,0 +1,1 @@
+Make a developer page for inspecting failed webhook deliveries and replaying them: the list of failures, the request and response for each, and a replay button. Put everything in one self-contained HTML file (inline CSS and JS, no build step). Invent realistic sample content. Make it look good.

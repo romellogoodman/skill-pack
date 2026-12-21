@@ -1,0 +1,1 @@
+Make the pricing page for Spoke & Chain, a bike repair shop that sells three monthly maintenance plans for commuters. Put everything in one self-contained HTML file (inline CSS and JS, no build step). Invent realistic sample content. Make it look good.

@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Midwinter: a concert by the Harbour Street Community Choir, Saturday 16 January 2027</title>
+<meta name="description" content="The Harbour Street Community Choir sings carols, sea songs and midwinter music at the Seamen's Mission Hall, Saturday 16 January 2027, 7.30pm.">
+<style>
+  :root {
+    --paper: #f6f1e7;
+    --ink: #1d2433;
+    --ink-soft: #4a5263;
+    --rule: #d8cfbd;
+    --harbour: #1f3a5a;
+    --lamp: #b5532b;
+    --card: #fffdf8;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1.0625rem/1.6 var(--serif);
+  }
+  a { color: var(--harbour); text-underline-offset: 0.18em; }
+  a:hover { color: var(--lamp); }
+  :focus-visible { outline: 3px solid var(--lamp); outline-offset: 2px; }
+
+  .wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+
+  /* Masthead */
+  .masthead {
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding: 1.25rem 0; border-bottom: 1px solid var(--rule);
+    font-family: var(--sans); font-size: 0.9375rem;
+  }
+  .masthead strong { font-weight: 600; }
+  .masthead nav a { margin-left: 1.25rem; text-decoration: none; color: var(--ink-soft); }
+  .masthead nav a:hover { color: var(--ink); text-decoration: underline; }
+
+  /* Hero */
+  .hero {
+    display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem;
+    padding: 4rem 0 3.5rem; align-items: end;
+  }
+  .hero h1 {
+    font-size: clamp(3.25rem, 9vw, 6.5rem); line-height: 0.95;
+    margin: 0 0 1.25rem; font-weight: 400; letter-spacing: -0.02em;
+  }
+  .hero h1 em { color: var(--harbour); }
+  .hero .lede { font-size: 1.25rem; max-width: 34rem; margin: 0; color: var(--ink-soft); }
+  .facts {
+    border-top: 3px solid var(--ink); padding-top: 1rem; margin: 0;
+    font-family: var(--sans); font-size: 0.9375rem;
+  }
+  .facts div { padding: 0.6rem 0; border-bottom: 1px solid var(--rule); display: grid; grid-template-columns: 5.5rem 1fr; gap: 1rem; }
+  .facts dt { color: var(--ink-soft); }
+  .facts dd { margin: 0; font-weight: 500; }
+  .facts .btn { margin-top: 1.25rem; }
+
+  .btn {
+    display: inline-block; font: 600 1rem/1 var(--sans);
+    background: var(--harbour); color: #fff; border: 0; border-radius: 4px;
+    padding: 0.9rem 1.4rem; cursor: pointer; text-decoration: none;
+  }
+  .btn:hover { background: #162b44; color: #fff; }
+
+  /* Illustration band */
+  .band { display: block; width: 100%; height: auto; color: var(--harbour); }
+
+  section { padding: 4rem 0; }
+  section + section { border-top: 1px solid var(--rule); }
+  h2 { font-size: 2.25rem; font-weight: 400; margin: 0 0 0.5rem; line-height: 1.1; }
+  .section-intro { color: var(--ink-soft); margin: 0 0 2.5rem; max-width: 38rem; }
+
+  /* Programme */
+  .programme { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+  .programme h3 {
+    font: 600 0.9375rem/1.3 var(--sans); margin: 0 0 0.75rem;
+    padding-bottom: 0.5rem; border-bottom: 2px solid var(--ink);
+  }
+  .programme ol { list-style: none; margin: 0; padding: 0; }
+  .programme li { padding: 0.75rem 0; border-bottom: 1px solid var(--rule); display: flex; justify-content: space-between; gap: 1rem; }
+  .programme .work { font-size: 1.125rem; }
+  .programme .composer { color: var(--ink-soft); font-style: italic; text-align: right; white-space: nowrap; }
+  .programme .note { display: block; font: 0.875rem/1.4 var(--sans); color: var(--ink-soft); margin-top: 0.15rem; font-style: normal; }
+  .interval { margin: 1.5rem 0 0; font-family: var(--sans); font-size: 0.9375rem; color: var(--ink-soft); }
+
+  /* People */
+  .people { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+  .people p { margin: 0.25rem 0 0; color: var(--ink-soft); font-size: 1rem; }
+  .people h3 { margin: 0; font-size: 1.25rem; font-weight: 600; }
+  .people .role { font: 0.875rem var(--sans); color: var(--lamp); margin: 0; }
+
+  /* Venue */
+  .venue { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
+  .venue address { font-style: normal; font-size: 1.25rem; margin-bottom: 1.25rem; }
+  .venue ul { padding-left: 1.1rem; margin: 0; }
+  .venue li { margin-bottom: 0.5rem; }
+  .map { border: 1px solid var(--rule); background: var(--card); border-radius: 4px; }
+  .map svg { display: block; width: 100%; height: auto; }
+  .map figcaption { font: 0.8125rem var(--sans); color: var(--ink-soft); padding: 0.6rem 0.9rem; border-top: 1px solid var(--rule); }
+
+  /* Tickets */
+  .tickets { display: grid; grid-template-columns: 1fr 1.1fr; gap: 3rem; align-items: start; }
+  .tickets .price-note { color: var(--ink-soft); }
+  form.booking {
+    background: var(--card); border: 1px solid var(--rule); border-radius: 6px;
+    padding: 1.75rem; font-family: var(--sans); font-size: 1rem;
+  }
+  .row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.85rem 0; border-bottom: 1px solid var(--rule); }
+  .row:first-of-type { padding-top: 0; }
+  .row .label strong { display: block; font-weight: 600; }
+  .row .label span { color: var(--ink-soft); font-size: 0.875rem; }
+  .stepper { display: inline-flex; align-items: center; border: 1px solid var(--rule); border-radius: 4px; }
+  .stepper button {
+    width: 2.5rem; height: 2.5rem; border: 0; background: transparent; font: 500 1.25rem var(--sans);
+    color: var(--ink); cursor: pointer; touch-action: manipulation;
+  }
+  .stepper button:hover:not(:disabled) { background: var(--paper); }
+  .stepper button:disabled { color: #b9b2a5; cursor: not-allowed; }
+  .stepper output { min-width: 2rem; text-align: center; font-variant-numeric: tabular-nums; font-weight: 600; }
+  .field { margin-top: 1.1rem; }
+  .field label { display: block; font-weight: 600; font-size: 0.9375rem; margin-bottom: 0.35rem; }
+  .field input {
+    width: 100%; font: inherit; padding: 0.7rem 0.8rem; border: 1px solid #c3b9a6; border-radius: 4px; background: #fff; color: var(--ink);
+  }
+  .field input:focus-visible { outline: 3px solid var(--lamp); outline-offset: 0; border-color: var(--ink); }
+  .field .error { color: #a12a1a; font-size: 0.875rem; margin: 0.35rem 0 0; }
+  .total { display: flex; justify-content: space-between; align-items: baseline; margin: 1.5rem 0 1rem; font-size: 1.125rem; }
+  .total strong { font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+  form.booking .btn { width: 100%; padding: 1rem; }
+  .small { font-size: 0.8125rem; color: var(--ink-soft); margin: 0.85rem 0 0; }
+  .confirm { background: var(--card); border: 1px solid var(--rule); border-left: 4px solid var(--harbour); border-radius: 6px; padding: 1.75rem; font-family: var(--sans); }
+  .confirm h3 { font: 400 1.75rem/1.2 var(--serif); margin: 0 0 0.5rem; }
+  .confirm p { margin: 0.5rem 0; }
+  .confirm .ref { font-variant-numeric: tabular-nums; font-weight: 600; letter-spacing: 0.04em; }
+
+  footer { border-top: 1px solid var(--rule); padding: 2rem 0 3rem; font: 0.875rem/1.6 var(--sans); color: var(--ink-soft); }
+  footer .wrap { display: flex; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+  footer p { margin: 0; }
+
+  @media (max-width: 52rem) {
+    .hero, .programme, .venue, .tickets { grid-template-columns: 1fr; gap: 2rem; }
+    .hero { padding-top: 2.5rem; }
+    .people { grid-template-columns: 1fr; gap: 1.5rem; }
+    .masthead nav { display: none; }
+    section { padding: 3rem 0; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap masthead">
+  <strong>Harbour Street Community Choir</strong>
+  <nav aria-label="Page sections">
+    <a href="#programme">Programme</a>
+    <a href="#venue">Venue</a>
+    <a href="#tickets">Tickets</a>
+  </nav>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>Mid&shy;winter <em>by the water</em></h1>
+      <p class="lede">Sixty voices from the town, one evening of carols, sea shanties and candlelit part-songs. Our winter concert, with mulled apple and mince pies at the interval.</p>
+    </div>
+    <dl class="facts">
+      <div><dt>Date</dt><dd><time datetime="2027-01-16T19:30">Saturday 16 January 2027</time></dd></div>
+      <div><dt>Time</dt><dd>7.30pm (doors 7pm), ends about 9.30pm</dd></div>
+      <div><dt>Venue</dt><dd>Seamen's Mission Hall, 41 Harbour Street</dd></div>
+      <div><dt>Tickets</dt><dd>£14, concessions £10, under-16s free</dd></div>
+      <a class="btn" href="#tickets">Reserve tickets</a>
+    </dl>
+  </div>
+
+  <svg class="band" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 70 Q 50 55 100 70 T 200 70 T 300 70 T 400 70 T 500 70 T 600 70 T 700 70 T 800 70 T 900 70 T 1000 70 T 1100 70 T 1200 70" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path d="M0 92 Q 50 77 100 92 T 200 92 T 300 92 T 400 92 T 500 92 T 600 92 T 700 92 T 800 92 T 900 92 T 1000 92 T 1100 92 T 1200 92" fill="none" stroke="currentColor" stroke-width="2" opacity=".45"/>
+    <g fill="currentColor">
+      <rect x="880" y="20" width="10" height="46"/><polygon points="870,20 900,20 885,6"/>
+      <circle cx="885" cy="28" r="4" fill="#b5532b"/>
+    </g>
+  </svg>
+
+  <div class="wrap">
+    <section id="programme" aria-labelledby="programme-h">
+      <h2 id="programme-h">Programme</h2>
+      <p class="section-intro">Two halves: the first looks inward to the dark of the year, the second turns toward the harbour and home. Words are printed in the programme booklet, and you're invited to join in the last two carols.</p>
+      <div class="programme">
+        <div>
+          <h3>First half</h3>
+          <ol>
+            <li><span class="work">In the Bleak Midwinter</span><span class="composer">Gustav Holst</span></li>
+            <li><span class="work">The Wexford Carol<span class="note">Solo: Niamh Doherty</span></span><span class="composer">trad. Irish, arr. Rutter</span></li>
+            <li><span class="work">Lux Aurumque</span><span class="composer">Eric Whitacre</span></li>
+            <li><span class="work">Bethlehem Down</span><span class="composer">Peter Warlock</span></li>
+            <li><span class="work">The Ground</span><span class="composer">Ola Gjeilo</span></li>
+            <li><span class="work">Gaudete<span class="note">Sung by the youth section</span></span><span class="composer">16th c., arr. Wilk</span></li>
+          </ol>
+          <p class="interval">Interval, 20 minutes. Mulled apple, tea and mince pies in the back hall.</p>
+        </div>
+        <div>
+          <h3>Second half</h3>
+          <ol>
+            <li><span class="work">Shenandoah</span><span class="composer">trad., arr. James Erb</span></li>
+            <li><span class="work">Linden Lea</span><span class="composer">Ralph Vaughan Williams</span></li>
+            <li><span class="work">O Magnum Mysterium</span><span class="composer">Morten Lauridsen</span></li>
+            <li><span class="work">The Leaving of Liverpool<span class="note">With the Old Quay Concertina Band</span></span><span class="composer">trad., arr. Pritchard</span></li>
+            <li><span class="work">The Parting Glass</span><span class="composer">trad. Scottish</span></li>
+            <li><span class="work">Gloucestershire Wassail<span class="note">Everyone sings</span></span><span class="composer">trad., arr. Vaughan Williams</span></li>
+            <li><span class="work">Hark! The Herald Angels Sing<span class="note">Everyone sings</span></span><span class="composer">Mendelssohn, arr. Willcocks</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="people-h">
+      <h2 id="people-h">Who's singing</h2>
+      <p class="section-intro">We're an open choir: no auditions, rehearsals on Tuesday nights at the Mission Hall, and members from 14 to 87.</p>
+      <div class="people">
+        <div>
+          <p class="role">Director of music</p>
+          <h3>Maeve Pritchard</h3>
+          <p>Has led the choir since 2016, and before that taught music at Harbour Street Primary for twenty years.</p>
+        </div>
+        <div>
+          <p class="role">Piano</p>
+          <h3>Tomasz Wilk</h3>
+          <p>Organist at St Brendan's and the choir's accompanist, arranger and occasional tenor.</p>
+        </div>
+        <div>
+          <p class="role">Guests</p>
+          <h3>Old Quay Concertina Band</h3>
+          <p>Six players from the harbour's longest-running folk session, joining us for the sea songs.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="venue" aria-labelledby="venue-h">
+      <h2 id="venue-h">Getting there</h2>
+      <div class="venue">
+        <div>
+          <address>
+            Seamen's Mission Hall<br>
+            41 Harbour Street<br>
+            Port Ellery PE4 2HN
+          </address>
+          <ul>
+            <li>Five minutes' walk from Port Ellery station, down Quay Lane.</li>
+            <li>Buses 12 and 31 stop outside the Harbour Arms.</li>
+            <li>Free parking on the North Quay after 6pm.</li>
+            <li>Step-free entrance on Rope Walk, with an accessible toilet and space for wheelchairs in the front row. Tell us when booking and we'll keep it free.</li>
+            <li>A hearing loop is fitted in the main hall.</li>
+          </ul>
+          <p><a href="https://www.openstreetmap.org/search?query=41%20Harbour%20Street" target="_blank" rel="noopener">Open in a map <span class="visually-hidden">(opens in a new tab)</span></a></p>
+        </div>
+        <figure class="map" style="margin:0">
+          <svg viewBox="0 0 480 300" role="img" aria-label="Sketch map: the Mission Hall sits on Harbour Street, between Quay Lane from the station and the North Quay car park.">
+            <rect width="480" height="300" fill="#fffdf8"/>
+            <path d="M0 220 C 120 205, 260 240, 480 215 L480 300 L0 300 Z" fill="#dfe6ee"/>
+            <text x="360" y="272" font-family="Georgia, serif" font-style="italic" font-size="14" fill="#1f3a5a">The Harbour</text>
+            <path d="M0 185 L480 175" stroke="#c9bfab" stroke-width="16"/>
+            <text x="20" y="168" font-family="sans-serif" font-size="12" fill="#4a5263">Harbour Street</text>
+            <path d="M120 0 L150 180" stroke="#c9bfab" stroke-width="12"/>
+            <text x="150" y="60" font-family="sans-serif" font-size="12" fill="#4a5263" transform="rotate(80 150 60)">Quay Lane</text>
+            <rect x="80" y="10" width="80" height="26" fill="#1d2433"/>
+            <text x="120" y="28" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#fff">Station</text>
+            <rect x="370" y="195" width="90" height="16" fill="#c9bfab"/>
+            <text x="415" y="232" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#4a5263">North Quay (P)</text>
+            <rect x="232" y="128" width="64" height="40" fill="#b5532b"/>
+            <text x="264" y="118" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#1d2433">Mission Hall</text>
+          </svg>
+          <figcaption>Not to scale.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="tickets" aria-labelledby="tickets-h">
+      <div class="tickets">
+        <div>
+          <h2 id="tickets-h">Tickets</h2>
+          <p>Reserve here and pay on the door, by card or cash. We hold reserved seats until 7.20pm.</p>
+          <p class="price-note">The hall seats 180 and last year's concert sold out. Any money left after hall hire and music goes to the RNLI Port Ellery lifeboat station.</p>
+          <p class="price-note">Rather book by phone? Ring Sheila on <a href="tel:+441632960418">01632 960418</a>, weekday evenings.</p>
+        </div>
+
+        <div id="booking-area">
+          <form class="booking" id="booking" novalidate>
+            <div class="row">
+              <div class="label"><strong>Adult</strong><span>£14</span></div>
+              <div class="stepper" data-type="adult" data-price="14">
+                <button type="button" data-step="-1" aria-label="One fewer adult ticket">−</button>
+                <output aria-live="polite" aria-label="Adult tickets">2</output>
+                <button type="button" data-step="1" aria-label="One more adult ticket">+</button>
+              </div>
+            </div>
+            <div class="row">
+              <div class="label"><strong>Concession</strong><span>£10, over-65s, students, jobseekers</span></div>
+              <div class="stepper" data-type="concession" data-price="10">
+                <button type="button" data-step="-1" aria-label="One fewer concession ticket">−</button>
+                <output aria-live="polite" aria-label="Concession tickets">0</output>
+                <button type="button" data-step="1" aria-label="One more concession ticket">+</button>
+              </div>
+            </div>
+            <div class="row">
+              <div class="label"><strong>Under 16</strong><span>Free, with an adult</span></div>
+              <div class="stepper" data-type="child" data-price="0">
+                <button type="button" data-step="-1" aria-label="One fewer under-16 ticket">−</button>
+                <output aria-live="polite" aria-label="Under-16 tickets">0</output>
+                <button type="button" data-step="1" aria-label="One more under-16 ticket">+</button>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="name">Name for the reservation</label>
+              <input id="name" name="name" autocomplete="name" required>
+              <p class="error" id="name-error" hidden>Add a name so we can find your seats on the night.</p>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" spellcheck="false" required>
+              <p class="error" id="email-error" hidden>Add an email address so we can send your confirmation.</p>
+            </div>
+
+            <div class="total" aria-live="polite">
+              <span>Pay on the door</span>
+              <strong id="total">£28</strong>
+            </div>
+            <button class="btn" type="submit">Reserve 2 seats</button>
+            <p class="small">Up to 8 seats per booking. Can't come after all? Reply to your confirmation email and we'll release them.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Harbour Street Community Choir, registered charity no. 1187402.<br>Rehearsals Tuesdays 7–9pm, Seamen's Mission Hall. New voices always welcome.</p>
+    <p><a href="mailto:hello@harbourstreetchoir.org.uk">hello@harbourstreetchoir.org.uk</a></p>
+  </div>
+</footer>
+
+<style>.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}</style>
+
+<script>
+(() => {
+  const MAX = 8;
+  const form = document.getElementById('booking');
+  const steppers = [...form.querySelectorAll('.stepper')];
+  const totalEl = document.getElementById('total');
+  const submit = form.querySelector('button[type="submit"]');
+  const gbp = new Intl.NumberFormat('en-GB', { style: 'currency', currency: 'GBP', maximumFractionDigits: 0 });
+
+  const count = s => Number(s.querySelector('output').value || s.querySelector('output').textContent);
+  const seats = () => steppers.reduce((n, s) => n + count(s), 0);
+
+  function render() {
+    const n = seats();
+    const total = steppers.reduce((t, s) => t + count(s) * Number(s.dataset.price), 0);
+    totalEl.textContent = gbp.format(total);
+    steppers.forEach(s => {
+      s.querySelector('[data-step="-1"]').disabled = count(s) === 0;
+      s.querySelector('[data-step="1"]').disabled = n >= MAX;
+    });
+    submit.textContent = n === 0 ? 'Choose at least one seat' : `Reserve ${n} seat${n === 1 ? '' : 's'}`;
+    submit.disabled = n === 0;
+    submit.style.opacity = n === 0 ? '0.55' : '';
+  }
+
+  steppers.forEach(s => {
+    const out = s.querySelector('output');
+    out.value = out.textContent;
+    s.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if (!b || b.disabled) return;
+      out.value = Math.max(0, count(s) + Number(b.dataset.step));
+      render();
+    });
+  });
+
+  function check(input, errorId, ok) {
+    const err = document.getElementById(errorId);
+    err.hidden = ok;
+    input.setAttribute('aria-invalid', String(!ok));
+    if (!ok) input.setAttribute('aria-describedby', errorId); else input.removeAttribute('aria-describedby');
+    return ok;
+  }
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const okName = check(form.name, 'name-error', name.length > 0);
+    const okEmail = check(form.email, 'email-error', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+    if (!okName) { form.name.focus(); return; }
+    if (!okEmail) { form.email.focus(); return; }
+
+    const n = seats();
+    const ref = 'HSC-' + Math.random().toString(36).slice(2, 7).toUpperCase();
+    const area = document.getElementById('booking-area');
+    area.innerHTML = '';
+    const box = document.createElement('div');
+    box.className = 'confirm';
+    box.setAttribute('role', 'status');
+    box.tabIndex = -1;
+    const h = document.createElement('h3');
+    h.textContent = `See you on the 16th, ${name.split(' ')[0]}.`;
+    const p1 = document.createElement('p');
+    p1.textContent = `We've held ${n} seat${n === 1 ? '' : 's'} under your name. Pay ${totalEl.textContent} on the door; we'll send a confirmation to ${email}.`;
+    const p2 = document.createElement('p');
+    p2.innerHTML = 'Your reference: <span class="ref"></span>';
+    p2.querySelector('.ref').textContent = ref;
+    const p3 = document.createElement('p');
+    p3.textContent = 'Doors open at 7pm. Seats are held until 7.20pm.';
+    box.append(h, p1, p2, p3);
+    area.append(box);
+    box.focus();
+  });
+
+  form.name.addEventListener('input', () => { if (form.name.getAttribute('aria-invalid') === 'true') check(form.name, 'name-error', form.name.value.trim().length > 0); });
+  form.email.addEventListener('input', () => { if (form.email.getAttribute('aria-invalid') === 'true') check(form.email, 'email-error', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.value.trim())); });
+
+  render();
+})();
+</script>
+</body>
+</html>

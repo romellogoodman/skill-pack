@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiku Ramen · Chatsworth Road, Clapton</title>
+<meta name="description" content="Kiku is a small ramen shop on Chatsworth Road in Clapton, London. Shoyu, shio and miso ramen, gyoza and cold beer. Book a table or walk in.">
+<style>
+  :root {
+    --paper: #f6f0e6;
+    --paper-deep: #ece3d3;
+    --ink: #2a1f17;
+    --ink-soft: #5c4d40;
+    --rule: #d6c9b4;
+    --red: #b8361f;
+    --red-dark: #8f2814;
+    --broth: #c98a3c;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --measure: 68rem;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  img, svg { display: block; max-width: 100%; }
+
+  a { color: var(--red-dark); text-underline-offset: 0.18em; }
+  a:hover { color: var(--red); }
+
+  :focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }
+
+  .skip {
+    position: absolute; left: 1rem; top: -3rem;
+    background: var(--ink); color: var(--paper);
+    padding: 0.5rem 0.9rem; z-index: 100;
+  }
+  .skip:focus { top: 1rem; }
+
+  .wrap { max-width: var(--measure); margin: 0 auto; padding: 0 1.25rem; }
+
+  h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; margin: 0; }
+  h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+  h3 { font-size: 1.3rem; }
+
+  /* ---------- Header ---------- */
+  .site-header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(246, 240, 230, 0.94);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .site-header .wrap {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; min-height: 3.75rem;
+  }
+  .wordmark {
+    display: flex; align-items: baseline; gap: 0.5rem;
+    font-family: var(--serif); font-size: 1.5rem; font-weight: 700;
+    color: var(--ink); text-decoration: none;
+  }
+  .wordmark span { font-size: 1.05rem; color: var(--red); font-weight: 400; }
+  .site-nav ul { display: flex; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
+  .site-nav a { color: var(--ink); text-decoration: none; font-size: 0.97rem; }
+  .site-nav a:hover { color: var(--red); text-decoration: underline; }
+  .site-nav .book-link {
+    background: var(--red); color: #fff; padding: 0.45rem 0.95rem; border-radius: 999px;
+  }
+  .site-nav .book-link:hover { background: var(--red-dark); color: #fff; text-decoration: none; }
+
+  @media (max-width: 40rem) {
+    .site-nav li:not(:last-child) { display: none; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero { padding: clamp(3rem, 8vw, 6rem) 0 clamp(2.5rem, 6vw, 4.5rem); }
+  .hero .wrap {
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: clamp(2rem, 5vw, 4rem); align-items: center;
+  }
+  .hero h1 {
+    font-size: clamp(2.6rem, 6.5vw, 4.6rem);
+    letter-spacing: -0.01em;
+  }
+  .hero h1 em { font-style: italic; color: var(--red); }
+  .hero p.lede { font-size: 1.2rem; color: var(--ink-soft); max-width: 32rem; margin: 1.25rem 0 1.75rem; }
+
+  .status {
+    display: inline-flex; align-items: center; gap: 0.55rem;
+    font-size: 0.95rem; margin-bottom: 1.5rem;
+    padding: 0.35rem 0.8rem 0.35rem 0.65rem;
+    border: 1px solid var(--rule); border-radius: 999px; background: #fbf7f0;
+  }
+  .status .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: #9a8e80; }
+  .status.open .dot { background: #3f8a4a; }
+
+  .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .btn {
+    display: inline-block; font: inherit; font-weight: 600;
+    padding: 0.8rem 1.4rem; border-radius: 999px; border: 2px solid var(--ink);
+    text-decoration: none; cursor: pointer; transition: background-color 0.15s, color 0.15s;
+  }
+  .btn-primary { background: var(--ink); color: var(--paper); }
+  .btn-primary:hover { background: var(--red-dark); border-color: var(--red-dark); color: #fff; }
+  .btn-ghost { background: transparent; color: var(--ink); }
+  .btn-ghost:hover { background: var(--ink); color: var(--paper); }
+
+  .bowl { width: 100%; max-width: 26rem; margin-left: auto; }
+
+  @media (max-width: 52rem) {
+    .hero .wrap { grid-template-columns: 1fr; }
+    .bowl { max-width: 18rem; margin: 0 auto; order: -1; }
+  }
+
+  /* ---------- Sections ---------- */
+  section { padding: clamp(3rem, 7vw, 5rem) 0; }
+  .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 0.75rem 2rem; margin-bottom: 2.25rem; }
+  .section-head p { margin: 0; color: var(--ink-soft); max-width: 30rem; }
+
+  .band { background: var(--paper-deep); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+
+  /* ---------- Menu ---------- */
+  .menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2.5rem 4rem; }
+  @media (max-width: 48rem) { .menu-grid { grid-template-columns: 1fr; } }
+
+  .menu-group h3 {
+    padding-bottom: 0.5rem; margin-bottom: 0.25rem;
+    border-bottom: 2px solid var(--ink);
+  }
+  .menu-group .note { font-size: 0.92rem; color: var(--ink-soft); margin: 0.5rem 0 0; }
+
+  .dish { padding: 0.9rem 0; border-bottom: 1px solid var(--rule); }
+  .dish:last-of-type { border-bottom: 0; }
+  .dish-top { display: flex; align-items: baseline; gap: 0.75rem; }
+  .dish-name { font-weight: 600; }
+  .dish-jp { color: var(--ink-soft); font-size: 0.92rem; }
+  .dish-price { margin-left: auto; font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+  .dish p { margin: 0.2rem 0 0; color: var(--ink-soft); font-size: 0.97rem; max-width: 30rem; }
+  .tag {
+    display: inline-block; font-size: 0.75rem; font-weight: 600;
+    padding: 0.05rem 0.45rem; border-radius: 0.25rem; vertical-align: 0.1em;
+    background: #e3ecd9; color: #34552a;
+  }
+  .tag.hot { background: #f4d9cf; color: var(--red-dark); }
+
+  .menu-feature {
+    grid-column: 1 / -1;
+    display: grid; grid-template-columns: auto 1fr; gap: 1.5rem; align-items: center;
+    padding: 1.5rem; border: 2px dashed var(--broth); border-radius: 0.75rem; background: #fbf4e7;
+  }
+  .menu-feature strong { font-family: var(--serif); font-size: 1.25rem; }
+  .menu-feature p { margin: 0.25rem 0 0; color: var(--ink-soft); }
+  .menu-feature .stamp {
+    width: 4.5rem; height: 4.5rem; border-radius: 50%;
+    display: grid; place-items: center; text-align: center;
+    background: var(--red); color: #fff; font-weight: 700; font-size: 0.8rem; line-height: 1.15;
+    transform: rotate(-8deg);
+  }
+
+  .allergen { margin-top: 2.5rem; font-size: 0.92rem; color: var(--ink-soft); }
+
+  /* ---------- Visit ---------- */
+  .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
+  @media (max-width: 48rem) { .visit-grid { grid-template-columns: 1fr; } }
+
+  .hours { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  .hours th, .hours td { text-align: left; padding: 0.6rem 0; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  .hours th { font-weight: 600; width: 7.5rem; }
+  .hours tr.today th, .hours tr.today td { color: var(--red-dark); }
+  .hours tr.today th::after { content: " · today"; font-weight: 400; font-size: 0.85rem; }
+  .hours .closed { color: var(--ink-soft); }
+  .hours-note { font-size: 0.95rem; color: var(--ink-soft); margin-top: 1rem; }
+
+  .address { font-style: normal; font-size: 1.15rem; line-height: 1.5; margin: 0.75rem 0 1.25rem; }
+  .map {
+    border: 1px solid var(--rule); border-radius: 0.75rem; overflow: hidden; background: #efe7d8;
+    margin-bottom: 1.25rem;
+  }
+  .directions { list-style: none; padding: 0; margin: 0 0 1.25rem; }
+  .directions li { padding: 0.4rem 0; }
+  .directions b { display: inline-block; min-width: 5rem; }
+
+  /* ---------- Booking ---------- */
+  .booking-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 3rem; align-items: start; }
+  @media (max-width: 52rem) { .booking-grid { grid-template-columns: 1fr; } }
+  .booking-info p { color: var(--ink-soft); }
+  .booking-info ul { padding-left: 1.1rem; color: var(--ink-soft); }
+  .booking-info li { margin-bottom: 0.4rem; }
+
+  form.booking {
+    background: #fffaf2; border: 1px solid var(--rule); border-radius: 1rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem;
+  }
+  .field { display: flex; flex-direction: column; gap: 0.35rem; }
+  .field.full { grid-column: 1 / -1; }
+  @media (max-width: 30rem) { form.booking { grid-template-columns: 1fr; } }
+
+  label { font-weight: 600; font-size: 0.95rem; }
+  label .opt { font-weight: 400; color: var(--ink-soft); }
+  input, select, textarea {
+    font: inherit; color: var(--ink);
+    padding: 0.65rem 0.75rem; border: 1px solid #b9a98f; border-radius: 0.5rem; background: #fff;
+    min-height: 2.9rem;
+  }
+  textarea { min-height: 5.5rem; resize: vertical; }
+  input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--red); outline-offset: 0; border-color: var(--red); }
+  .hint { font-size: 0.85rem; color: var(--ink-soft); }
+  .error { font-size: 0.88rem; color: var(--red-dark); font-weight: 600; min-height: 0; }
+  [aria-invalid="true"] { border-color: var(--red-dark); }
+
+  .form-foot { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin-top: 0.5rem; }
+  .form-foot .hint { flex: 1 1 14rem; }
+
+  .confirm {
+    grid-column: 1 / -1; padding: 1.25rem; border-radius: 0.75rem;
+    background: #e9f0e1; border: 1px solid #b8cca6;
+  }
+  .confirm h3 { margin-bottom: 0.4rem; }
+  .confirm p { margin: 0.25rem 0; }
+
+  /* ---------- Footer ---------- */
+  footer { background: var(--ink); color: #e9dfcf; padding: 3rem 0 2.5rem; font-size: 0.95rem; }
+  footer .wrap { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+  footer a { color: #f3c9a8; }
+  footer a:hover { color: #fff; }
+  footer h2 { font-size: 1.6rem; color: #fff; margin-bottom: 0.5rem; }
+  footer h3 { font-family: var(--sans); font-size: 0.95rem; color: #fff; margin-bottom: 0.5rem; }
+  footer p { margin: 0 0 0.4rem; }
+  footer .small { grid-column: 1 / -1; border-top: 1px solid #4a3c30; padding-top: 1.25rem; color: #b5a793; font-size: 0.85rem; }
+  @media (max-width: 44rem) { footer .wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="#top" aria-label="Kiku Ramen, back to top">Kiku <span lang="ja">菊</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#visit">Hours &amp; map</a></li>
+        <li><a class="book-link" href="#book">Book a table</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <p class="status" id="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="status-text">Tue–Sun, lunch and dinner</span></p>
+        <h1>Ramen on Chatsworth Road, <em>since 2017.</em></h1>
+        <p class="lede">Twenty-two seats, one long counter and a pot of chicken broth that goes on at seven every morning. Come in for a quick bowl at lunch or stay for gyoza and a cold beer.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#book">Book a table</a>
+          <a class="btn btn-ghost" href="#menu">See the menu</a>
+        </div>
+      </div>
+
+      <svg class="bowl" viewBox="0 0 400 360" role="img" aria-labelledby="bowl-title">
+        <title id="bowl-title">Illustration of a bowl of ramen with chashu, egg, nori and spring onion</title>
+        <!-- steam -->
+        <g fill="none" stroke="#c9b79c" stroke-width="6" stroke-linecap="round">
+          <path d="M150 95c-14-18 14-30 0-50s12-30 4-42"/>
+          <path d="M205 88c-14-18 14-30 0-50s12-30 4-42"/>
+          <path d="M260 95c-14-18 14-30 0-50s12-30 4-42"/>
+        </g>
+        <!-- broth -->
+        <ellipse cx="200" cy="170" rx="175" ry="52" fill="#d9a35a"/>
+        <ellipse cx="200" cy="168" rx="160" ry="42" fill="#e2b26a"/>
+        <!-- noodles -->
+        <g fill="none" stroke="#f3d98f" stroke-width="5" stroke-linecap="round">
+          <path d="M70 175c30-14 60 10 90-4s60 8 90-4 50 6 80-2"/>
+          <path d="M80 186c30-12 60 8 90-4s60 8 90-4 40 4 60 0"/>
+        </g>
+        <!-- chashu -->
+        <ellipse cx="135" cy="158" rx="42" ry="20" fill="#9c5a37"/>
+        <ellipse cx="135" cy="156" rx="34" ry="14" fill="#c98763"/>
+        <ellipse cx="135" cy="156" rx="18" ry="7" fill="#e7b69a"/>
+        <!-- egg -->
+        <ellipse cx="225" cy="150" rx="30" ry="18" fill="#fbf6ea"/>
+        <ellipse cx="225" cy="151" rx="15" ry="9" fill="#e9952b"/>
+        <!-- nori -->
+        <path d="M285 112l42 6-8 58-40-8z" fill="#2c3a2c"/>
+        <!-- naruto -->
+        <ellipse cx="185" cy="180" rx="18" ry="9" fill="#fff"/>
+        <path d="M177 180c3-5 13-5 15 0s-6 6-9 3" fill="none" stroke="#d8506b" stroke-width="2.5"/>
+        <!-- spring onion -->
+        <g fill="#6c9a3e">
+          <circle cx="260" cy="178" r="4"/><circle cx="272" cy="170" r="3.5"/><circle cx="248" cy="170" r="3.5"/>
+          <circle cx="170" cy="140" r="3.5"/><circle cx="100" cy="176" r="3.5"/><circle cx="300" cy="186" r="4"/>
+        </g>
+        <!-- bowl -->
+        <path d="M22 172c0 92 80 150 178 150s178-58 178-150c0 30-80 52-178 52S22 202 22 172z" fill="#2a1f17"/>
+        <path d="M40 230c40 40 100 58 160 58s120-18 160-58" fill="none" stroke="#b8361f" stroke-width="7"/>
+        <path d="M130 322h140l-10 24H140z" fill="#2a1f17"/>
+        <!-- chopsticks -->
+        <g stroke="#a8743f" stroke-width="7" stroke-linecap="round">
+          <line x1="300" y1="140" x2="392" y2="22"/>
+          <line x1="312" y1="148" x2="398" y2="44"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- ---------------- MENU ---------------- -->
+  <section id="menu" class="band" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="menu-title">Menu</h2>
+        <p>Noodles are made for us by Nakamura in Tottenham, delivered fresh three times a week. Every ramen can be made with thinner or thicker noodles; just ask.</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-group">
+          <h3>Ramen</h3>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Shoyu</span><span class="dish-jp" lang="ja">醤油</span><span class="dish-price">£14.50</span></div>
+            <p>Our house bowl. Clear chicken and dashi broth, aged soy, pork chashu, bamboo shoots, nori, spring onion, half a soy egg.</p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Shio</span><span class="dish-jp" lang="ja">塩</span><span class="dish-price">£14.50</span></div>
+            <p>Lighter and saltier. Chicken broth seasoned with Okinawan sea salt and yuzu, chicken chashu, mizuna, menma.</p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Spicy miso</span><span class="dish-jp" lang="ja">辛味噌</span><span class="dish-price">£15.50</span></div>
+            <p>Red and white miso, chilli oil, minced pork, beansprouts, sweetcorn, butter, thick wavy noodles. <span class="tag hot">Spicy</span></p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Tantanmen</span><span class="dish-jp" lang="ja">担々麺</span><span class="dish-price">£15.50</span></div>
+            <p>Sesame and chicken broth, Sichuan pepper, chilli oil, pork mince, pak choi, crushed peanuts. <span class="tag hot">Spicy</span></p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Mushroom shoyu</span><span class="dish-jp" lang="ja">きのこ</span><span class="dish-price">£14.00</span></div>
+            <p>Kombu and shiitake broth, roasted king oyster mushroom, smoked tofu, bamboo, spring onion. <span class="tag">Vegan</span></p>
+          </div>
+        </div>
+
+        <div class="menu-group">
+          <h3>Small plates</h3>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Pork gyoza (5)</span><span class="dish-price">£7.00</span></div>
+            <p>Pan-fried, crisp bottoms, chilli vinegar to dip.</p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Cabbage &amp; shiitake gyoza (5)</span><span class="dish-price">£6.50</span></div>
+            <p>Same fold, no meat. <span class="tag">Vegan</span></p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Chicken karaage</span><span class="dish-price">£8.00</span></div>
+            <p>Thigh marinated in ginger and soy, potato starch crust, kewpie and lemon.</p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Cucumber tataki</span><span class="dish-price">£4.50</span></div>
+            <p>Smashed cucumber, sesame, rice vinegar, a little chilli. <span class="tag">Vegan</span></p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Edamame</span><span class="dish-price">£4.00</span></div>
+            <p>Sea salt or garlic butter.</p>
+          </div>
+
+          <h3 style="margin-top:2rem">Extras</h3>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Soy egg</span><span class="dish-price">£1.80</span></div>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Extra chashu (2 slices)</span><span class="dish-price">£3.50</span></div>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Kaedama, extra noodles</span><span class="dish-price">£2.50</span></div>
+            <p>Order when you're halfway through and we'll drop them into your broth.</p>
+          </div>
+        </div>
+
+        <div class="menu-feature">
+          <div class="stamp" aria-hidden="true">Thurs<br>only</div>
+          <div>
+            <strong>Tsukemen Thursday · £15.00</strong>
+            <p>Cold, thick noodles with a rich pork and fish dipping broth, chashu and a soy egg. We make thirty bowls; when they're gone, they're gone.</p>
+          </div>
+        </div>
+
+        <div class="menu-group">
+          <h3>Drinks</h3>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Asahi on draught</span><span class="dish-price">£5.50 / £3.20 half</span></div>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Hackney Pale Ale, can</span><span class="dish-price">£5.80</span></div>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Junmai sake, 180ml</span><span class="dish-price">£9.00</span></div>
+            <p>Served cold or warm.</p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Umeshu on ice</span><span class="dish-price">£6.50</span></div>
+          </div>
+        </div>
+
+        <div class="menu-group">
+          <h3 class="visually-plain">&nbsp;</h3>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Cold barley tea</span><span class="dish-price">£2.50</span></div>
+            <p>Free refills.</p>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Yuzu soda</span><span class="dish-price">£3.80</span></div>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Ramune</span><span class="dish-price">£3.50</span></div>
+          </div>
+          <div class="dish">
+            <div class="dish-top"><span class="dish-name">Black sesame soft serve</span><span class="dish-price">£4.50</span></div>
+            <p>The only dessert. It's enough.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="allergen">Most of our broths contain gluten, soy, sesame and fish. Tell us about allergies when you book or order and we'll talk you through what's safe. A discretionary 12.5% service charge is added to tables of five or more.</p>
+    </div>
+  </section>
+
+  <!-- ---------------- VISIT ---------------- -->
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="visit-title">Hours &amp; how to find us</h2>
+        <p>Last orders are taken 30 minutes before closing. The kitchen sometimes sells out of broth early on Saturdays.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div>
+          <h3>Opening hours</h3>
+          <table class="hours" id="hours-table">
+            <caption class="sr-only" style="position:absolute;left:-9999px">Kiku opening hours</caption>
+            <tbody>
+              <tr data-day="1"><th scope="row">Monday</th><td class="closed">Closed</td></tr>
+              <tr data-day="2"><th scope="row">Tuesday</th><td>12:00–14:30, 17:30–22:00</td></tr>
+              <tr data-day="3"><th scope="row">Wednesday</th><td>12:00–14:30, 17:30–22:00</td></tr>
+              <tr data-day="4"><th scope="row">Thursday</th><td>12:00–14:30, 17:30–22:00</td></tr>
+              <tr data-day="5"><th scope="row">Friday</th><td>12:00–14:30, 17:30–23:00</td></tr>
+              <tr data-day="6"><th scope="row">Saturday</th><td>12:00–23:00</td></tr>
+              <tr data-day="0"><th scope="row">Sunday</th><td>12:00–20:00</td></tr>
+            </tbody>
+          </table>
+          <p class="hours-note">Closed 24–27 December and 1 January. Back on Tuesday 28 December from noon.</p>
+        </div>
+
+        <div>
+          <h3>Where we are</h3>
+          <address class="address">
+            Kiku<br>
+            118 Chatsworth Road<br>
+            Clapton, London E5 0LR
+          </address>
+
+          <div class="map">
+            <svg viewBox="0 0 480 260" role="img" aria-labelledby="map-title map-desc">
+              <title id="map-title">Street map around Kiku</title>
+              <desc id="map-desc">Kiku is on Chatsworth Road, on the east side, between Glenarm Road and Rushmore Road, about eight minutes' walk from Homerton station.</desc>
+              <rect width="480" height="260" fill="#efe7d8"/>
+              <rect x="350" y="0" width="130" height="90" fill="#d9e3c6"/>
+              <text x="415" y="50" font-size="12" text-anchor="middle" fill="#5b6e45" font-family="sans-serif">Millfields Park</text>
+              <g stroke="#fff" stroke-linecap="round">
+                <line x1="200" y1="0" x2="230" y2="260" stroke-width="18"/>
+                <line x1="0" y1="80" x2="480" y2="105" stroke-width="10"/>
+                <line x1="0" y1="165" x2="480" y2="185" stroke-width="10"/>
+                <line x1="0" y1="235" x2="480" y2="250" stroke-width="12"/>
+              </g>
+              <g font-family="sans-serif" font-size="11" fill="#6b5b4b">
+                <text x="196" y="40" transform="rotate(83 196 40)">Chatsworth Rd</text>
+                <text x="20" y="76">Glenarm Rd</text>
+                <text x="20" y="160">Rushmore Rd</text>
+                <text x="20" y="230">Homerton High St</text>
+              </g>
+              <g>
+                <rect x="380" y="225" width="70" height="20" rx="10" fill="#2a1f17"/>
+                <text x="415" y="239" font-size="11" text-anchor="middle" fill="#fff" font-family="sans-serif">Homerton ⇣</text>
+              </g>
+              <g transform="translate(230 130)">
+                <circle r="20" fill="#b8361f" opacity="0.18"/>
+                <circle r="9" fill="#b8361f" stroke="#fff" stroke-width="3"/>
+                <rect x="16" y="-14" width="52" height="26" rx="5" fill="#2a1f17"/>
+                <text x="42" y="4" font-size="13" text-anchor="middle" fill="#fff" font-family="Georgia, serif" font-weight="bold">Kiku</text>
+              </g>
+            </svg>
+          </div>
+
+          <ul class="directions">
+            <li><b>Overground</b> Homerton, 8 minutes' walk north up Chatsworth Road</li>
+            <li><b>Bus</b> 242 or 308 to Chatsworth Road stop, right outside</li>
+            <li><b>Bike</b> Stands opposite, outside the bakery</li>
+          </ul>
+          <p>
+            <a href="https://www.openstreetmap.org/search?query=Chatsworth%20Road%20London%20E5" target="_blank" rel="noopener">Open in maps</a>
+            &nbsp;·&nbsp;
+            <a href="tel:+442085550118">020 8555 0118</a>
+          </p>
+          <p class="hint">Step-free entrance. One accessible toilet at the back.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------- BOOK ---------------- -->
+  <section id="book" class="band" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="booking-grid">
+        <div class="booking-info">
+          <h2 id="book-title">Book a table</h2>
+          <p>We keep the counter for walk-ins and take bookings for the five tables. A booking holds your table for 90 minutes.</p>
+          <ul>
+            <li>Tables seat 2 to 6. For 7 or more, call us and we'll push tables together.</li>
+            <li>Running late? Give us a ring; we hold tables for 15 minutes.</li>
+            <li>We'll send a text to confirm within a couple of hours.</li>
+          </ul>
+        </div>
+
+        <form class="booking" id="booking-form" novalidate>
+          <div class="field">
+            <label for="date">Date</label>
+            <input type="date" id="date" name="date" required aria-describedby="date-error">
+            <span class="error" id="date-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="time">Time</label>
+            <select id="time" name="time" required aria-describedby="time-error" disabled>
+              <option value="">Pick a date first</option>
+            </select>
+            <span class="error" id="time-error" aria-live="polite"></span>
+          </div>
+          <div class="field">
+            <label for="guests">Guests</label>
+            <select id="guests" name="guests" required>
+              <option value="2" selected>2 people</option>
+              <option value="3">3 people</option>
+              <option value="4">4 people</option>
+              <option value="5">5 people</option>
+              <option value="6">6 people</option>
+              <option value="1">Just me</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error">
+            <span class="error" id="name-error" aria-live="polite"></span>
+          </div>
+          <div class="field full">
+            <label for="phone">Mobile number</label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required aria-describedby="phone-hint phone-error">
+            <span class="hint" id="phone-hint">We'll text you to confirm. Nothing else.</span>
+            <span class="error" id="phone-error" aria-live="polite"></span>
+          </div>
+          <div class="field full">
+            <label for="notes">Anything we should know? <span class="opt">(optional)</span></label>
+            <textarea id="notes" name="notes" placeholder="Allergies, a pram, a birthday…"></textarea>
+          </div>
+          <div class="form-foot">
+            <button type="submit" class="btn btn-primary">Request booking</button>
+            <span class="hint">Prefer to talk? Call <a href="tel:+442085550118">020 8555 0118</a> after 11am.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h2>Kiku <span lang="ja">菊</span></h2>
+      <p>A small ramen shop run by Aya and Tom Hirano.</p>
+    </div>
+    <div>
+      <h3>Find us</h3>
+      <p>118 Chatsworth Road<br>London E5 0LR</p>
+      <p><a href="tel:+442085550118">020 8555 0118</a></p>
+    </div>
+    <div>
+      <h3>Elsewhere</h3>
+      <p><a href="mailto:hello@kikuramen.co.uk">hello@kikuramen.co.uk</a></p>
+      <p><a href="https://www.instagram.com/" rel="noopener">Instagram</a></p>
+    </div>
+    <p class="small">© <span id="year">2026</span> Kiku Ramen Ltd. Gift vouchers available at the counter.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  // Opening hours in minutes from midnight, keyed by JS day (0 = Sunday).
+  const HOURS = {
+    0: [[12*60, 20*60]],
+    1: [],
+    2: [[12*60, 14*60+30], [17*60+30, 22*60]],
+    3: [[12*60, 14*60+30], [17*60+30, 22*60]],
+    4: [[12*60, 14*60+30], [17*60+30, 22*60]],
+    5: [[12*60, 14*60+30], [17*60+30, 23*60]],
+    6: [[12*60, 23*60]],
+  };
+  const CLOSED_DATES = ["12-24", "12-25", "12-26", "12-27", "01-01"];
+  const DAY_NAMES = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+
+  const fmt = m => String(Math.floor(m / 60)).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
+  const mmdd = d => String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const isoDate = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  const hoursFor = d => CLOSED_DATES.includes(mmdd(d)) ? [] : HOURS[d.getDay()];
+
+  // "Now" in London, regardless of the visitor's timezone.
+  function londonNow() {
+    const parts = new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", hour12: false
+    }).formatToParts(new Date()).reduce((o, p) => (o[p.type] = p.value, o), {});
+    return new Date(+parts.year, +parts.month - 1, +parts.day, +parts.hour % 24, +parts.minute);
+  }
+
+  // ----- Open / closed status -----
+  const now = londonNow();
+  const mins = now.getHours() * 60 + now.getMinutes();
+  const statusEl = document.getElementById("status");
+  const statusText = document.getElementById("status-text");
+
+  function nextOpening(from) {
+    for (let i = 0; i < 8; i++) {
+      const d = new Date(from); d.setDate(d.getDate() + i);
+      const slots = hoursFor(d);
+      for (const [open] of slots) {
+        if (i > 0 || open > mins) {
+          const when = i === 0 ? "today" : i === 1 ? "tomorrow" : DAY_NAMES[d.getDay()];
+          return `${when} at ${fmt(open)}`;
+        }
+      }
+    }
+    return null;
+  }
+
+  const current = hoursFor(now).find(([o, c]) => mins >= o && mins < c);
+  if (current) {
+    statusEl.classList.add("open");
+    statusText.textContent = `Open now · until ${fmt(current[1])}`;
+  } else {
+    const next = nextOpening(now);
+    statusText.textContent = next ? `Closed now · opens ${next}` : "Closed now";
+  }
+
+  const todayRow = document.querySelector(`#hours-table tr[data-day="${now.getDay()}"]`);
+  if (todayRow) todayRow.classList.add("today");
+
+  document.getElementById("year").textContent = now.getFullYear();
+
+  // ----- Booking form -----
+  const form = document.getElementById("booking-form");
+  const dateIn = document.getElementById("date");
+  const timeSel = document.getElementById("time");
+  const nameIn = document.getElementById("name");
+  const phoneIn = document.getElementById("phone");
+
+  dateIn.min = isoDate(now);
+  const maxD = new Date(now); maxD.setDate(maxD.getDate() + 60);
+  dateIn.max = isoDate(maxD);
+
+  function parseDateInput(v) {
+    const [y, m, d] = v.split("-").map(Number);
+    return new Date(y, m - 1, d);
+  }
+
+  function setError(input, msg) {
+    const el = document.getElementById(input.id + "-error");
+    el.textContent = msg || "";
+    if (msg) input.setAttribute("aria-invalid", "true");
+    else input.removeAttribute("aria-invalid");
+  }
+
+  function fillTimes() {
+    timeSel.innerHTML = "";
+    setError(dateIn, "");
+    if (!dateIn.value) {
+      timeSel.disabled = true;
+      timeSel.add(new Option("Pick a date first", ""));
+      return;
+    }
+    const d = parseDateInput(dateIn.value);
+    const slots = hoursFor(d);
+    const isToday = isoDate(d) === isoDate(now);
+    const times = [];
+    // Bookings every 30 min, last one 90 min before close.
+    for (const [open, close] of slots) {
+      for (let t = open; t <= close - 90; t += 30) {
+        if (!isToday || t > mins + 60) times.push(t);
+      }
+    }
+    if (!times.length) {
+      timeSel.disabled = true;
+      timeSel.add(new Option("No tables left that day", ""));
+      setError(dateIn, slots.length
+        ? "We're fully past booking time for today. Walk-ins welcome at the counter."
+        : `We're closed on ${CLOSED_DATES.includes(mmdd(d)) ? "that day" : DAY_NAMES[d.getDay()] + "s"}. Try another date.`);
+      return;
+    }
+    timeSel.disabled = false;
+    timeSel.add(new Option("Choose a time", ""));
+    times.forEach(t => timeSel.add(new Option(fmt(t), fmt(t))));
+  }
+
+  dateIn.addEventListener("change", fillTimes);
+  [timeSel, nameIn, phoneIn].forEach(el => el.addEventListener("input", () => setError(el, "")));
+
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    let firstBad = null;
+    const check = (input, ok, msg) => {
+      setError(input, ok ? "" : msg);
+      if (!ok && !firstBad) firstBad = input;
+    };
+
+    check(dateIn, !!dateIn.value && !timeSel.disabled, dateIn.value ? document.getElementById("date-error").textContent || "Pick another date." : "Choose a date.");
+    if (!timeSel.disabled) check(timeSel, !!timeSel.value, "Choose a time.");
+    check(nameIn, nameIn.value.trim().length > 1, "Tell us whose name to put the booking under.");
+    const digits = phoneIn.value.replace(/\D/g, "");
+    check(phoneIn, digits.length >= 10 && digits.length <= 13, "Enter a mobile number so we can text you, e.g. 07700 900123.");
+
+    if (firstBad) { firstBad.focus(); return; }
+
+    const d = parseDateInput(dateIn.value);
+    const dateLabel = d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+    const guests = document.getElementById("guests").value;
+    const guestLabel = guests === "1" ? "1 person" : guests + " people";
+    const first = nameIn.value.trim().split(/\s+/)[0];
+
+    const box = document.createElement("div");
+    box.className = "confirm";
+    box.setAttribute("role", "status");
+    box.tabIndex = -1;
+    box.innerHTML = `<h3></h3><p></p><p></p>`;
+    box.querySelector("h3").textContent = `Thanks, ${first}. Request received.`;
+    box.querySelectorAll("p")[0].textContent = `${guestLabel}, ${dateLabel} at ${timeSel.value}.`;
+    box.querySelectorAll("p")[1].textContent = `We'll text ${phoneIn.value.trim()} to confirm. If you don't hear from us by this evening, call 020 8555 0118.`;
+
+    form.replaceChildren(box);
+    box.focus();
+  });
+})();
+</script>
+</body>
+</html>

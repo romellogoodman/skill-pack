@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stock & Inbound — Dock 4 Shift Board</title>
+<style>
+  :root {
+    --bg: #f4f2ee;
+    --panel: #ffffff;
+    --ink: #1d2327;
+    --muted: #667178;
+    --line: #dcd8d0;
+    --ok: #2f7d4f;
+    --warn: #b7791f;
+    --crit: #b83232;
+    --accent: #1f4e79;
+    --warn-bg: #fbf1dc;
+    --crit-bg: #f9e3e1;
+    --ok-bg: #e2f1e8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 14px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    padding: 14px 24px;
+    background: var(--ink); color: #fff;
+  }
+  header h1 { font-size: 18px; margin: 0; font-weight: 650; }
+  header .meta { color: #b9c2c7; font-size: 13px; }
+  header .clock { font-variant-numeric: tabular-nums; font-size: 20px; font-weight: 600; }
+  main { padding: 20px 24px 40px; max-width: 1400px; margin: 0 auto; }
+  .summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 20px; }
+  .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 14px; }
+  .stat .n { font-size: 28px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .stat .l { color: var(--muted); font-size: 12px; }
+  .stat.crit .n { color: var(--crit); }
+  .stat.warn .n { color: var(--warn); }
+  .grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+  @media (max-width: 980px) { .grid { grid-template-columns: 1fr; } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; margin-bottom: 20px; }
+  section > h2 { margin: 0; padding: 12px 16px; font-size: 15px; border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .tools { display: flex; gap: 8px; flex-wrap: wrap; }
+  input[type=search], select {
+    font: inherit; padding: 5px 8px; border: 1px solid var(--line); border-radius: 4px; background: #fff; color: var(--ink);
+  }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 8px 16px; border-bottom: 1px solid #eeebe5; white-space: nowrap; }
+  th { font-size: 12px; color: var(--muted); font-weight: 600; cursor: pointer; user-select: none; background: #faf9f6; }
+  th[aria-sort]::after { content: " ▲"; font-size: 9px; }
+  th[aria-sort=descending]::after { content: " ▼"; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr:last-child td { border-bottom: 0; }
+  .scroll { overflow-x: auto; }
+  .bar { display: inline-block; width: 80px; height: 8px; background: #e8e5de; border-radius: 4px; vertical-align: middle; margin-right: 8px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--ok); }
+  .bar.warn i { background: var(--warn); }
+  .bar.crit i { background: var(--crit); }
+  .tag { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: 12px; font-weight: 600; }
+  .tag.ok { background: var(--ok-bg); color: var(--ok); }
+  .tag.warn { background: var(--warn-bg); color: var(--warn); }
+  .tag.crit { background: var(--crit-bg); color: var(--crit); }
+  .tag.info { background: #e3ecf5; color: var(--accent); }
+  .sku { color: var(--muted); font-size: 12px; }
+  ul.low { list-style: none; margin: 0; padding: 0; }
+  ul.low li { padding: 10px 16px; border-bottom: 1px solid #eeebe5; display: flex; justify-content: space-between; gap: 12px; }
+  ul.low li:last-child { border-bottom: 0; }
+  ul.low .r { text-align: right; font-size: 12px; color: var(--muted); }
+  ul.low strong { font-variant-numeric: tabular-nums; }
+  .empty { padding: 16px; color: var(--muted); }
+  button { font: inherit; padding: 3px 10px; border: 1px solid var(--line); background: #fff; border-radius: 4px; cursor: pointer; }
+  button:hover { background: #f1efe9; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  tr.done td { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Riverside DC · Stock &amp; Inbound</h1>
+    <div class="meta">Shift lead: Dana Okafor · Day shift 06:00–14:30</div>
+  </div>
+  <div style="text-align:right">
+    <div class="clock" id="clock">--:--</div>
+    <div class="meta" id="date"></div>
+  </div>
+</header>
+<main>
+  <div class="summary" id="summary"></div>
+  <div class="grid">
+    <div>
+      <section>
+        <h2>Stock levels
+          <span class="tools">
+            <input type="search" id="q" placeholder="Search item or SKU" aria-label="Search stock">
+            <select id="zone" aria-label="Filter by zone"><option value="">All zones</option></select>
+          </span>
+        </h2>
+        <div class="scroll">
+          <table id="stock">
+            <thead><tr>
+              <th data-k="name">Item</th><th data-k="zone">Zone</th>
+              <th data-k="onHand" class="num">On hand</th><th data-k="pct">vs. minimum</th>
+              <th data-k="days" class="num">Days left</th><th data-k="status">Status</th>
+            </tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+    <div>
+      <section>
+        <h2>Running low <span class="sku" id="lowCount"></span></h2>
+        <ul class="low" id="low"></ul>
+      </section>
+      <section>
+        <h2>Inbound today <span class="sku" id="inCount"></span></h2>
+        <div class="scroll">
+          <table id="inbound">
+            <thead><tr><th>ETA</th><th>Carrier / PO</th><th>Dock</th><th>Status</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+</main>
+<script>
+const items = [
+  { sku: "PK-1204", name: "Corrugated box 12×12×8", zone: "A1", onHand: 1840, min: 1200, daily: 310 },
+  { sku: "PK-1210", name: "Corrugated box 18×14×12", zone: "A1", onHand: 420, min: 800, daily: 140 },
+  { sku: "PK-2001", name: "Stretch wrap 20\" roll", zone: "A2", onHand: 96, min: 120, daily: 18 },
+  { sku: "PK-2045", name: "Packing tape 2\" clear", zone: "A2", onHand: 2210, min: 900, daily: 160 },
+  { sku: "PK-3310", name: "Bubble mailer #4", zone: "A3", onHand: 310, min: 600, daily: 95 },
+  { sku: "LB-0510", name: "Thermal label 4×6 (roll)", zone: "B1", onHand: 58, min: 80, daily: 24 },
+  { sku: "LB-0522", name: "Pallet tag, hi-vis", zone: "B1", onHand: 640, min: 200, daily: 22 },
+  { sku: "BT-7701", name: "Water bottle 750 ml, steel", zone: "C3", onHand: 3260, min: 1500, daily: 210 },
+  { sku: "BT-7715", name: "Lunch tin, small", zone: "C3", onHand: 74, min: 150, daily: 31 },
+  { sku: "HG-4120", name: "Cast iron skillet 10\"", zone: "D2", onHand: 512, min: 250, daily: 28 },
+  { sku: "HG-4188", name: "Wool throw, oat", zone: "D4", onHand: 190, min: 200, daily: 17 },
+  { sku: "HG-4230", name: "Ceramic mug set (4)", zone: "D2", onHand: 1105, min: 400, daily: 52 },
+  { sku: "PL-9002", name: "Wood pallet 48×40", zone: "E1", onHand: 233, min: 150, daily: 20 },
+  { sku: "PL-9010", name: "Pallet corner board", zone: "E1", onHand: 36, min: 100, daily: 25 },
+  { sku: "SF-6001", name: "Cut-resistant gloves (pair)", zone: "F1", onHand: 142, min: 60, daily: 6 },
+  { sku: "SF-6014", name: "Safety vest, L", zone: "F1", onHand: 44, min: 30, daily: 2 },
+];
+const inbound = [
+  { eta: "07:30", carrier: "Harbor Freight Lines", po: "PO-48211", dock: "2", status: "done", lines: "Bottles, 24 pallets" },
+  { eta: "09:15", carrier: "Midland Express", po: "PO-48230", dock: "4", status: "unloading", lines: "Boxes 18×14×12, 8 pallets" },
+  { eta: "10:45", carrier: "Kestrel Logistics", po: "PO-48244", dock: "1", status: "onTime", lines: "Lunch tins, 6 pallets" },
+  { eta: "11:30", carrier: "Redline Carriers", po: "PO-48251", dock: "3", status: "late", lines: "Corner boards, 3 pallets", note: "+45 min" },
+  { eta: "13:00", carrier: "Midland Express", po: "PO-48262", dock: "4", status: "onTime", lines: "Thermal labels, 2 pallets" },
+  { eta: "14:00", carrier: "Pacific Parcel", po: "PO-48270", dock: "2", status: "onTime", lines: "Bubble mailers, 5 pallets" },
+];
+const statusOf = i => i.onHand < i.min * 0.6 ? "crit" : i.onHand < i.min ? "warn" : "ok";
+const label = { crit: "Critical", warn: "Low", ok: "OK" };
+items.forEach(i => { i.pct = Math.round(i.onHand / i.min * 100); i.days = +(i.onHand / i.daily).toFixed(1); i.status = statusOf(i); });
+const $ = s => document.querySelector(s);
+const fmt = n => n.toLocaleString("en-US");
+
+function renderSummary() {
+  const crit = items.filter(i => i.status === "crit").length;
+  const warn = items.filter(i => i.status === "warn").length;
+  const pending = inbound.filter(d => d.status !== "done").length;
+  const late = inbound.filter(d => d.status === "late").length;
+  $("#summary").innerHTML = [
+    ["", items.length, "SKUs tracked"],
+    ["crit", crit, "Critical (under 60% of minimum)"],
+    ["warn", warn, "Below minimum"],
+    ["", pending, `Deliveries still due` + (late ? ` · ${late} late` : "")],
+  ].map(([c, n, l]) => `<div class="stat ${c}"><div class="n">${n}</div><div class="l">${l}</div></div>`).join("");
+}
+
+let sortKey = "pct", sortDir = 1;
+function renderStock() {
+  const q = $("#q").value.toLowerCase(), z = $("#zone").value;
+  const order = { crit: 0, warn: 1, ok: 2 };
+  const rows = items.filter(i => (!z || i.zone === z) && (i.name + i.sku).toLowerCase().includes(q))
+    .sort((a, b) => {
+      const A = sortKey === "status" ? order[a.status] : a[sortKey], B = sortKey === "status" ? order[b.status] : b[sortKey];
+      return (A > B ? 1 : A < B ? -1 : 0) * sortDir;
+    });
+  $("#stock tbody").innerHTML = rows.length ? rows.map(i => `
+    <tr><td>${i.name}<div class="sku">${i.sku}</div></td><td>${i.zone}</td>
+    <td class="num">${fmt(i.onHand)}</td>
+    <td><span class="bar ${i.status}"><i style="width:${Math.min(i.pct, 100)}%"></i></span>${i.pct}%</td>
+    <td class="num">${i.days}</td>
+    <td><span class="tag ${i.status}">${label[i.status]}</span></td></tr>`).join("")
+    : `<tr><td colspan="6" class="empty">No items match.</td></tr>`;
+  document.querySelectorAll("#stock th").forEach(th => {
+    if (th.dataset.k === sortKey) th.setAttribute("aria-sort", sortDir > 0 ? "ascending" : "descending");
+    else th.removeAttribute("aria-sort");
+  });
+}
+
+function renderLow() {
+  const low = items.filter(i => i.status !== "ok").sort((a, b) => a.days - b.days);
+  $("#lowCount").textContent = `${low.length} items, soonest stock-out first`;
+  $("#low").innerHTML = low.map(i => `
+    <li><div><strong>${i.name}</strong><div class="sku">${i.sku} · Zone ${i.zone}</div></div>
+    <div class="r"><span class="tag ${i.status}">${i.days} days</span><div>${fmt(i.onHand)} of ${fmt(i.min)} min</div></div></li>`).join("");
+}
+
+const sLabel = { done: ["Received", "ok"], unloading: ["Unloading", "info"], onTime: ["On time", "info"], late: ["Late", "crit"] };
+function renderInbound() {
+  $("#inCount").textContent = `${inbound.filter(d => d.status !== "done").length} of ${inbound.length} remaining`;
+  $("#inbound tbody").innerHTML = inbound.map((d, idx) => {
+    const [t, c] = sLabel[d.status];
+    return `<tr class="${d.status === "done" ? "done" : ""}"><td><strong>${d.eta}</strong></td>
+    <td>${d.carrier}<div class="sku">${d.po} · ${d.lines}</div></td><td>${d.dock}</td>
+    <td><span class="tag ${c}">${t}${d.note ? " " + d.note : ""}</span></td>
+    <td>${d.status === "done" ? "" : `<button data-i="${idx}">Mark received</button>`}</td></tr>`;
+  }).join("");
+}
+$("#inbound").addEventListener("click", e => {
+  const b = e.target.closest("button[data-i]");
+  if (!b) return;
+  inbound[b.dataset.i].status = "done"; renderInbound(); renderSummary();
+});
+
+[...new Set(items.map(i => i.zone))].sort().forEach(z => $("#zone").insertAdjacentHTML("beforeend", `<option>${z}</option>`));
+$("#q").addEventListener("input", renderStock);
+$("#zone").addEventListener("change", renderStock);
+document.querySelectorAll("#stock th").forEach(th => th.addEventListener("click", () => {
+  const k = th.dataset.k;
+  if (sortKey === k) sortDir *= -1; else { sortKey = k; sortDir = 1; }
+  renderStock();
+}));
+
+function tick() {
+  const n = new Date();
+  $("#clock").textContent = n.toLocaleTimeString("en-US", { hour: "2-digit", minute: "2-digit" });
+  $("#date").textContent = n.toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
+}
+tick(); setInterval(tick, 30000);
+renderSummary(); renderStock(); renderLow(); renderInbound();
+</script>
+</body>
+</html>

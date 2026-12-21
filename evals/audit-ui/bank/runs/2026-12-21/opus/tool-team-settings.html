@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team settings · Halyard Robotics · Plotline</title>
+<style>
+  :root {
+    --bg: #f7f7f5;
+    --surface: #ffffff;
+    --text: #1d1d1b;
+    --muted: #6b6b66;
+    --faint: #9a9a94;
+    --line: #e6e5e0;
+    --line-strong: #d4d3cc;
+    --accent: #2f5bd3;
+    --accent-weak: #eef2fd;
+    --danger: #b4321f;
+    --danger-weak: #fcefec;
+    --ok: #2c7a4b;
+    --radius: 8px;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161615;
+      --surface: #1e1e1c;
+      --text: #ecebe6;
+      --muted: #a3a29b;
+      --faint: #76756f;
+      --line: #2e2e2b;
+      --line-strong: #3d3d39;
+      --accent: #7c9cf0;
+      --accent-weak: #232a3d;
+      --danger: #ef8a78;
+      --danger-weak: #3a2420;
+      --ok: #6cc592;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  button, input, select { font: inherit; color: inherit; }
+  a { color: var(--accent); }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  .app { display: grid; grid-template-columns: 232px 1fr; min-height: 100vh; }
+
+  /* Sidebar */
+  .side {
+    border-right: 1px solid var(--line);
+    padding: 16px 12px;
+    position: sticky; top: 0; height: 100vh;
+  }
+  .team-switch {
+    display: flex; align-items: center; gap: 10px;
+    padding: 6px 8px; margin-bottom: 20px;
+  }
+  .team-logo {
+    width: 28px; height: 28px; border-radius: 6px;
+    background: #3b4a3f; color: #fff;
+    display: grid; place-items: center; font-weight: 600; font-size: 13px;
+  }
+  .team-switch strong { display: block; font-size: 14px; }
+  .team-switch span { color: var(--muted); font-size: 12px; }
+  .side h2 {
+    font-size: 12px; font-weight: 500; color: var(--faint);
+    margin: 16px 8px 6px;
+  }
+  .side nav a {
+    display: block; padding: 6px 8px; border-radius: 6px;
+    color: var(--muted); text-decoration: none;
+  }
+  .side nav a:hover { background: var(--line); color: var(--text); }
+  .side nav a[aria-current="page"] { background: var(--line); color: var(--text); font-weight: 500; }
+  .back { display: inline-block; margin: 0 8px 4px; color: var(--muted); text-decoration: none; font-size: 13px; }
+  .back:hover { color: var(--text); }
+
+  /* Main */
+  main { padding: 40px 48px 120px; max-width: 920px; }
+  main > header h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; letter-spacing: -0.01em; }
+  main > header p { margin: 0 0 32px; color: var(--muted); }
+
+  section[hidden] { display: none; }
+  .block { margin-bottom: 40px; }
+  .block-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 12px; }
+  .block-head h2 { font-size: 15px; font-weight: 600; margin: 0; }
+  .block-head p { margin: 2px 0 0; color: var(--muted); }
+
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+
+  /* Buttons & fields */
+  .btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    height: 32px; padding: 0 12px; border-radius: 6px;
+    border: 1px solid var(--line-strong); background: var(--surface);
+    cursor: pointer; white-space: nowrap;
+  }
+  .btn:hover { background: var(--bg); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { filter: brightness(1.08); }
+  .btn.danger { color: var(--danger); }
+  .btn.danger:hover { background: var(--danger-weak); }
+  .btn.ghost { border-color: transparent; background: transparent; color: var(--muted); }
+  .btn.ghost:hover { background: var(--line); color: var(--text); }
+  input[type="email"], input[type="text"], select {
+    height: 32px; padding: 0 10px; border-radius: 6px;
+    border: 1px solid var(--line-strong); background: var(--surface);
+  }
+  select { padding-right: 28px; }
+
+  /* Members */
+  .invite { display: flex; gap: 8px; padding: 12px; border-bottom: 1px solid var(--line); }
+  .invite input { flex: 1; min-width: 0; }
+  .filter { display: flex; gap: 8px; align-items: center; padding: 10px 12px; border-bottom: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+  .filter input { height: 28px; flex: 1; max-width: 240px; }
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-weight: 500; color: var(--muted); font-size: 12px; padding: 8px 12px; border-bottom: 1px solid var(--line); }
+  td { padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr:last-child td { border-bottom: 0; }
+  .person { display: flex; align-items: center; gap: 10px; }
+  .avatar {
+    width: 28px; height: 28px; border-radius: 50%; flex: none;
+    display: grid; place-items: center; font-size: 11px; font-weight: 600; color: #fff;
+  }
+  .person .name { font-weight: 500; }
+  .person .email { color: var(--muted); font-size: 13px; }
+  .you { color: var(--faint); font-weight: 400; }
+  .num { font-variant-numeric: tabular-nums; color: var(--muted); }
+  .row-actions { text-align: right; width: 1%; white-space: nowrap; }
+  .pending .name { color: var(--muted); font-weight: 400; }
+  .roles-help { margin-top: 12px; color: var(--muted); font-size: 13px; }
+  .roles-help dl { display: grid; grid-template-columns: 90px 1fr; gap: 4px 12px; margin: 8px 0 0; }
+  .roles-help dt { color: var(--text); }
+  .roles-help dd { margin: 0; }
+  .empty { padding: 20px 12px; color: var(--muted); text-align: center; }
+
+  /* Notifications */
+  .matrix th:not(:first-child), .matrix td:not(:first-child) { text-align: center; width: 88px; }
+  .matrix td:first-child .label { font-weight: 500; }
+  .matrix td:first-child .hint { color: var(--muted); font-size: 13px; }
+  .matrix input[type="checkbox"] { width: 16px; height: 16px; accent-color: var(--accent); }
+  .setting-row { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+  .setting-row:last-child { border-bottom: 0; }
+  .setting-row .label { font-weight: 500; }
+  .setting-row .hint { color: var(--muted); font-size: 13px; }
+  .switch { position: relative; width: 34px; height: 20px; flex: none; }
+  .switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .switch span { position: absolute; inset: 0; border-radius: 10px; background: var(--line-strong); transition: background .15s; pointer-events: none; }
+  .switch span::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: transform .15s; box-shadow: 0 1px 2px rgb(0 0 0 / .2); }
+  .switch input:checked + span { background: var(--accent); }
+  .switch input:checked + span::after { transform: translateX(14px); }
+  .switch input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .slack-status { display: inline-flex; align-items: center; gap: 6px; color: var(--ok); font-size: 13px; }
+  .slack-status::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+  /* Billing */
+  .plan { display: grid; grid-template-columns: 1fr auto; gap: 16px; padding: 20px; }
+  .plan h3 { margin: 0; font-size: 16px; font-weight: 600; }
+  .plan .price { color: var(--muted); margin-top: 2px; }
+  .plan .renew { margin-top: 12px; color: var(--muted); font-size: 13px; }
+  .plan-actions { display: flex; gap: 8px; align-items: start; }
+  .usage { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
+  .usage > div { padding: 14px 20px; border-right: 1px solid var(--line); }
+  .usage > div:last-child { border-right: 0; }
+  .usage .k { color: var(--muted); font-size: 13px; }
+  .usage .v { font-size: 15px; font-weight: 500; font-variant-numeric: tabular-nums; margin-top: 2px; }
+  .bar { height: 4px; background: var(--line); border-radius: 2px; margin-top: 8px; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--accent); border-radius: 2px; }
+  .bar.warn i { background: #c8861b; }
+  .pay { display: flex; align-items: center; gap: 14px; padding: 16px 20px; }
+  .cardmark { width: 40px; height: 26px; border-radius: 4px; border: 1px solid var(--line-strong); display: grid; place-items: center; font-size: 10px; font-weight: 700; letter-spacing: .02em; color: var(--muted); }
+  .pay .grow { flex: 1; }
+  .pay .sub { color: var(--muted); font-size: 13px; }
+  .status { font-size: 12px; padding: 2px 8px; border-radius: 10px; background: var(--line); color: var(--muted); }
+  .status.paid { background: color-mix(in srgb, var(--ok) 14%, transparent); color: var(--ok); }
+  .danger-zone { border-color: color-mix(in srgb, var(--danger) 35%, var(--line)); }
+
+  /* Save bar */
+  .savebar {
+    position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 140%);
+    display: flex; align-items: center; gap: 16px;
+    padding: 8px 8px 8px 16px; border-radius: 10px;
+    background: var(--text); color: var(--bg);
+    box-shadow: 0 8px 24px rgb(0 0 0 / .18);
+    transition: transform .2s ease;
+  }
+  .savebar.show { transform: translate(-50%, 0); }
+  .savebar .btn.ghost { color: var(--bg); opacity: .75; }
+  .savebar .btn.ghost:hover { background: transparent; opacity: 1; }
+  .toast {
+    position: fixed; right: 20px; bottom: 20px;
+    background: var(--surface); border: 1px solid var(--line); border-radius: 8px;
+    padding: 10px 14px; box-shadow: 0 6px 20px rgb(0 0 0 / .1);
+    opacity: 0; transform: translateY(8px); transition: opacity .2s, transform .2s; pointer-events: none;
+  }
+  .toast.show { opacity: 1; transform: none; }
+
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  @media (max-width: 760px) {
+    .app { grid-template-columns: 1fr; }
+    .side { position: static; height: auto; border-right: 0; border-bottom: 1px solid var(--line); }
+    .side nav { display: flex; gap: 4px; overflow-x: auto; }
+    .side h2, .back { display: none; }
+    main { padding: 24px 16px 120px; }
+    .hide-sm { display: none; }
+    .usage { grid-template-columns: 1fr; }
+    .usage > div { border-right: 0; border-bottom: 1px solid var(--line); }
+    .plan { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="team-switch">
+      <div class="team-logo" aria-hidden="true">HR</div>
+      <div><strong>Halyard Robotics</strong><span>14 members</span></div>
+    </div>
+    <a class="back" href="#">← Back to projects</a>
+    <h2>Team settings</h2>
+    <nav aria-label="Settings">
+      <a href="#members" data-tab="members">Members</a>
+      <a href="#notifications" data-tab="notifications">Notifications</a>
+      <a href="#billing" data-tab="billing">Billing</a>
+    </nav>
+  </aside>
+
+  <main>
+    <!-- MEMBERS -->
+    <section id="members" data-panel="members" aria-labelledby="h-members">
+      <header>
+        <h1 id="h-members">Members</h1>
+        <p>Who can see and change projects in Halyard Robotics.</p>
+      </header>
+
+      <div class="block">
+        <div class="card">
+          <form class="invite" id="inviteForm">
+            <label class="sr-only" for="inviteEmail">Email addresses</label>
+            <input id="inviteEmail" type="email" multiple placeholder="name@halyard.dev, another@halyard.dev" autocomplete="off" required>
+            <label class="sr-only" for="inviteRole">Role</label>
+            <select id="inviteRole">
+              <option>Member</option>
+              <option>Admin</option>
+              <option>Guest</option>
+            </select>
+            <button class="btn primary" type="submit">Send invite</button>
+          </form>
+          <div class="filter">
+            <label class="sr-only" for="memberFilter">Filter members</label>
+            <input id="memberFilter" type="text" placeholder="Filter by name or email">
+            <span id="memberCount"></span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Name</th>
+                <th scope="col" class="hide-sm">Last active</th>
+                <th scope="col">Role</th>
+                <th scope="col"><span class="sr-only">Actions</span></th>
+              </tr>
+            </thead>
+            <tbody id="memberRows"></tbody>
+          </table>
+        </div>
+        <div class="roles-help">
+          <dl>
+            <dt>Owner</dt><dd>Everything an admin can do, plus billing and deleting the team.</dd>
+            <dt>Admin</dt><dd>Invites people, changes roles, creates and archives projects.</dd>
+            <dt>Member</dt><dd>Creates and edits issues in every project they can see.</dd>
+            <dt>Guest</dt><dd>Sees only the projects they're added to. Guests don't count as seats.</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- NOTIFICATIONS -->
+    <section id="notifications" data-panel="notifications" aria-labelledby="h-notif" hidden>
+      <header>
+        <h1 id="h-notif">Notifications</h1>
+        <p>Team defaults. Each member can override these from their own profile.</p>
+      </header>
+
+      <div class="block">
+        <div class="block-head">
+          <div><h2>What to send, and where</h2></div>
+        </div>
+        <div class="card">
+          <table class="matrix">
+            <thead>
+              <tr>
+                <th scope="col">Event</th>
+                <th scope="col">In app</th>
+                <th scope="col">Email</th>
+                <th scope="col">Slack</th>
+              </tr>
+            </thead>
+            <tbody id="matrixRows"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><div><h2>Delivery</h2></div></div>
+        <div class="card">
+          <div class="setting-row">
+            <div>
+              <div class="label"><label for="digest">Email digest</label></div>
+              <div class="hint">Bundle email notifications instead of sending each one.</div>
+            </div>
+            <select id="digest" data-track>
+              <option value="off">Send right away</option>
+              <option value="hourly">Hourly</option>
+              <option value="daily" selected>Daily at 9:00</option>
+              <option value="weekly">Weekly on Monday</option>
+            </select>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div class="label" id="lbl-quiet">Quiet hours</div>
+              <div class="hint">Hold notifications from 19:00 to 08:00 in each member's time zone.</div>
+            </div>
+            <label class="switch"><input type="checkbox" aria-labelledby="lbl-quiet" checked data-track><span></span></label>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div class="label" id="lbl-self">Notify me about my own changes</div>
+              <div class="hint">Off for most people. Useful if you track work through your inbox.</div>
+            </div>
+            <label class="switch"><input type="checkbox" aria-labelledby="lbl-self" data-track><span></span></label>
+          </div>
+          <div class="setting-row">
+            <div>
+              <div class="label">Slack workspace</div>
+              <div class="hint">Posts go to <strong>#eng-tracker</strong> unless a project picks its own channel.</div>
+            </div>
+            <div style="display:flex;gap:12px;align-items:center">
+              <span class="slack-status">halyard.slack.com</span>
+              <button class="btn" type="button" data-toast="Slack disconnected">Disconnect</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BILLING -->
+    <section id="billing" data-panel="billing" aria-labelledby="h-billing" hidden>
+      <header>
+        <h1 id="h-billing">Billing</h1>
+        <p>Only owners can change the plan or payment method.</p>
+      </header>
+
+      <div class="block">
+        <div class="card">
+          <div class="plan">
+            <div>
+              <h3>Team plan, billed yearly</h3>
+              <div class="price">$10 per seat per month · 12 seats</div>
+              <div class="renew">Renews on March 4, 2027 for <strong>$1,440.00</strong>.</div>
+            </div>
+            <div class="plan-actions">
+              <button class="btn" type="button" data-toast="Plan comparison would open here">Compare plans</button>
+              <button class="btn primary" type="button" data-toast="Seat change would open here">Change seats</button>
+            </div>
+          </div>
+          <div class="usage">
+            <div>
+              <div class="k">Seats used</div>
+              <div class="v">11 of 12</div>
+              <div class="bar warn"><i style="width:92%"></i></div>
+            </div>
+            <div>
+              <div class="k">File storage</div>
+              <div class="v">38.2 GB of 100 GB</div>
+              <div class="bar"><i style="width:38%"></i></div>
+            </div>
+            <div>
+              <div class="k">Guests</div>
+              <div class="v">3 <span class="num">· free</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><div><h2>Payment method</h2></div></div>
+        <div class="card">
+          <div class="pay">
+            <div class="cardmark" aria-hidden="true">VISA</div>
+            <div class="grow">
+              <div>Visa ending in 4417</div>
+              <div class="sub">Expires 08/2028 · Billing email: finance@halyard.dev</div>
+            </div>
+            <button class="btn" type="button" data-toast="Card update would open here">Update</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><div><h2>Invoices</h2></div></div>
+        <div class="card">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Date</th>
+                <th scope="col" class="hide-sm">Description</th>
+                <th scope="col">Amount</th>
+                <th scope="col">Status</th>
+                <th scope="col"><span class="sr-only">Download</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Nov 12, 2026</td><td class="hide-sm">2 seats added, prorated</td><td class="num">$184.11</td><td><span class="status paid">Paid</span></td><td class="row-actions"><a href="#" data-toast="Downloading INV-2026-0412.pdf">PDF</a></td></tr>
+              <tr><td>Aug 3, 2026</td><td class="hide-sm">1 seat added, prorated</td><td class="num">$70.68</td><td><span class="status paid">Paid</span></td><td class="row-actions"><a href="#" data-toast="Downloading INV-2026-0288.pdf">PDF</a></td></tr>
+              <tr><td>Mar 4, 2026</td><td class="hide-sm">Team plan, 9 seats, yearly</td><td class="num">$1,080.00</td><td><span class="status paid">Paid</span></td><td class="row-actions"><a href="#" data-toast="Downloading INV-2026-0091.pdf">PDF</a></td></tr>
+              <tr><td>Mar 4, 2025</td><td class="hide-sm">Team plan, 6 seats, yearly</td><td class="num">$720.00</td><td><span class="status paid">Paid</span></td><td class="row-actions"><a href="#" data-toast="Downloading INV-2025-0102.pdf">PDF</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="card danger-zone">
+          <div class="setting-row">
+            <div>
+              <div class="label">Cancel subscription</div>
+              <div class="hint">The team drops to the Free plan on March 4, 2027. Projects stay, but only 3 members keep edit access.</div>
+            </div>
+            <button class="btn danger" type="button" id="cancelSub">Cancel plan</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="savebar" id="savebar" role="region" aria-label="Unsaved changes">
+  <span>You have unsaved changes</span>
+  <button class="btn ghost" type="button" id="discard">Discard</button>
+  <button class="btn primary" type="button" id="save">Save</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  const palette = ['#7a5c3e', '#3e6a7a', '#6a3e7a', '#3e7a52', '#7a3e4b', '#56607a', '#7a6e3e'];
+  const members = [
+    { name: 'Priya Raman', email: 'priya@halyard.dev', role: 'Owner', active: 'Now', you: true },
+    { name: 'Tomás Okafor', email: 'tomas@halyard.dev', role: 'Admin', active: '12 min ago' },
+    { name: 'Hana Lindqvist', email: 'hana@halyard.dev', role: 'Admin', active: '1 hour ago' },
+    { name: 'Dev Malhotra', email: 'dev@halyard.dev', role: 'Member', active: '3 hours ago' },
+    { name: 'Grace Achterberg', email: 'grace@halyard.dev', role: 'Member', active: 'Yesterday' },
+    { name: 'Kofi Mensah', email: 'kofi@halyard.dev', role: 'Member', active: 'Yesterday' },
+    { name: 'Lena Fischer', email: 'lena@halyard.dev', role: 'Member', active: 'Dec 18' },
+    { name: 'Marcus Bell', email: 'marcus@halyard.dev', role: 'Member', active: 'Dec 17' },
+    { name: 'Yui Takahashi', email: 'yui@halyard.dev', role: 'Member', active: 'Dec 15' },
+    { name: 'Sam Oduya', email: 'sam@halyard.dev', role: 'Member', active: 'Dec 9' },
+    { name: 'Rosa Delgado', email: 'rosa@halyard.dev', role: 'Member', active: 'Nov 30' },
+    { name: 'Ivan Petrov', email: 'ivan@contractors.io', role: 'Guest', active: 'Dec 19' },
+    { name: 'Ama Boateng', email: 'ama@pcbworks.co', role: 'Guest', active: 'Dec 2' },
+    { name: 'Joel Harris', email: 'joel@pcbworks.co', role: 'Guest', active: 'Never' },
+  ];
+  const pending = [{ email: 'nadia@halyard.dev', role: 'Member', sent: 'Sent Dec 19' }];
+
+  const initials = n => n.split(' ').map(p => p[0]).slice(0, 2).join('');
+  const colorFor = s => palette[[...s].reduce((a, c) => a + c.charCodeAt(0), 0) % palette.length];
+  const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+  function roleSelect(m, i) {
+    if (m.role === 'Owner') return '<span class="num">Owner</span>';
+    const opts = ['Admin', 'Member', 'Guest'].map(r => `<option${r === m.role ? ' selected' : ''}>${r}</option>`).join('');
+    return `<label class="sr-only" for="role-${i}">Role for ${esc(m.name)}</label><select id="role-${i}" data-i="${i}" data-track>${opts}</select>`;
+  }
+
+  function renderMembers() {
+    const q = document.getElementById('memberFilter').value.trim().toLowerCase();
+    const rows = [];
+    pending.forEach((p, i) => {
+      if (q && !p.email.includes(q)) return;
+      rows.push(`<tr class="pending">
+        <td><div class="person"><div class="avatar" style="background:var(--line-strong)" aria-hidden="true">${esc(p.email[0].toUpperCase())}</div>
+          <div><div class="name">${esc(p.email)}</div><div class="email">Invited · ${esc(p.sent)}</div></div></div></td>
+        <td class="hide-sm num">—</td>
+        <td class="num">${esc(p.role)}</td>
+        <td class="row-actions"><button class="btn ghost" type="button" data-resend="${i}">Resend</button><button class="btn ghost" type="button" data-revoke="${i}">Revoke</button></td>
+      </tr>`);
+    });
+    members.forEach((m, i) => {
+      if (q && !(m.name.toLowerCase().includes(q) || m.email.includes(q))) return;
+      rows.push(`<tr>
+        <td><div class="person"><div class="avatar" style="background:${colorFor(m.name)}" aria-hidden="true">${esc(initials(m.name))}</div>
+          <div><div class="name">${esc(m.name)}${m.you ? ' <span class="you">(you)</span>' : ''}</div><div class="email">${esc(m.email)}</div></div></div></td>
+        <td class="hide-sm num">${esc(m.active)}</td>
+        <td>${roleSelect(m, i)}</td>
+        <td class="row-actions">${m.you ? '' : `<button class="btn ghost" type="button" data-remove="${i}">Remove</button>`}</td>
+      </tr>`);
+    });
+    document.getElementById('memberRows').innerHTML = rows.join('') || '<tr><td colspan="4" class="empty">No one matches that filter.</td></tr>';
+    const seats = members.filter(m => m.role !== 'Guest').length;
+    document.getElementById('memberCount').textContent = `${members.length} members · ${pending.length} pending · ${seats} of 12 seats`;
+  }
+
+  const events = [
+    ['Assigned to me', 'An issue is assigned to you or you are added as a reviewer', [1, 1, 1]],
+    ['Mentioned', 'Someone @mentions you in an issue or comment', [1, 1, 1]],
+    ['Comments on my issues', 'New comments on issues you created or follow', [1, 0, 0]],
+    ['Status changes', 'An issue you follow moves to a new column', [1, 0, 0]],
+    ['Due soon', 'Issues assigned to you are due within 24 hours', [1, 1, 0]],
+    ['Cycle summary', 'A cycle closes, with what shipped and what rolled over', [0, 1, 1]],
+    ['New members', 'Someone joins the team or accepts an invite', [1, 0, 0]],
+  ];
+  document.getElementById('matrixRows').innerHTML = events.map(([label, hint, on], r) => `
+    <tr>
+      <td><div class="label" id="ev-${r}">${label}</div><div class="hint">${hint}</div></td>
+      ${['In app', 'Email', 'Slack'].map((ch, c) => `<td><input type="checkbox" aria-label="${label}: ${ch}" ${on[c] ? 'checked' : ''} data-track></td>`).join('')}
+    </tr>`).join('');
+
+  // Tabs via hash
+  function showTab() {
+    const tab = (location.hash || '#members').slice(1);
+    const valid = ['members', 'notifications', 'billing'].includes(tab) ? tab : 'members';
+    document.querySelectorAll('[data-panel]').forEach(p => p.hidden = p.dataset.panel !== valid);
+    document.querySelectorAll('[data-tab]').forEach(a => a.toggleAttribute('aria-current', a.dataset.tab === valid) || a.dataset.tab === valid && a.setAttribute('aria-current', 'page'));
+    document.title = `${valid[0].toUpperCase() + valid.slice(1)} · Halyard Robotics · Plotline`;
+  }
+  window.addEventListener('hashchange', () => { showTab(); window.scrollTo(0, 0); });
+
+  // Toast
+  const toastEl = document.getElementById('toast');
+  let toastTimer;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2400);
+  }
+
+  // Unsaved-changes bar
+  const savebar = document.getElementById('savebar');
+  let snapshot = null;
+  function captureState() {
+    return [...document.querySelectorAll('[data-track]')].map(el => el.type === 'checkbox' ? el.checked : el.value);
+  }
+  function restoreState(state) {
+    document.querySelectorAll('[data-track]').forEach((el, i) => {
+      if (el.type === 'checkbox') el.checked = state[i]; else el.value = state[i];
+    });
+  }
+  document.addEventListener('change', e => {
+    if (!e.target.matches('[data-track]')) return;
+    if (e.target.dataset.i !== undefined) members[+e.target.dataset.i].pendingRole = e.target.value;
+    savebar.classList.add('show');
+  });
+  document.getElementById('discard').addEventListener('click', () => {
+    members.forEach(m => delete m.pendingRole);
+    restoreState(snapshot);
+    savebar.classList.remove('show');
+  });
+  document.getElementById('save').addEventListener('click', () => {
+    members.forEach(m => { if (m.pendingRole) { m.role = m.pendingRole; delete m.pendingRole; } });
+    renderMembers();
+    snapshot = captureState();
+    savebar.classList.remove('show');
+    toast('Settings saved');
+  });
+
+  // Members actions
+  document.getElementById('memberFilter').addEventListener('input', () => { renderMembers(); snapshot = captureState(); });
+  document.getElementById('memberRows').addEventListener('click', e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    if (b.dataset.remove !== undefined) {
+      const m = members[+b.dataset.remove];
+      if (!confirm(`Remove ${m.name} from Halyard Robotics? They lose access to every project right away.`)) return;
+      members.splice(+b.dataset.remove, 1);
+      toast(`${m.name} removed`);
+    } else if (b.dataset.revoke !== undefined) {
+      const p = pending.splice(+b.dataset.revoke, 1)[0];
+      toast(`Invite to ${p.email} revoked`);
+    } else if (b.dataset.resend !== undefined) {
+      pending[+b.dataset.resend].sent = 'Sent just now';
+      toast('Invite resent');
+    }
+    renderMembers();
+    snapshot = captureState();
+  });
+  document.getElementById('inviteForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const input = document.getElementById('inviteEmail');
+    const role = document.getElementById('inviteRole').value;
+    const emails = input.value.split(',').map(s => s.trim()).filter(Boolean);
+    emails.forEach(email => pending.unshift({ email, role, sent: 'Sent just now' }));
+    input.value = '';
+    renderMembers();
+    snapshot = captureState();
+    toast(emails.length === 1 ? `Invite sent to ${emails[0]}` : `${emails.length} invites sent`);
+  });
+
+  // Misc buttons
+  document.addEventListener('click', e => {
+    const t = e.target.closest('[data-toast]');
+    if (t) { e.preventDefault(); toast(t.dataset.toast); }
+  });
+  document.getElementById('cancelSub').addEventListener('click', () => {
+    if (confirm('Cancel the Team plan? Halyard Robotics moves to Free on March 4, 2027.')) toast('Plan will end March 4, 2027');
+  });
+
+  renderMembers();
+  showTab();
+  snapshot = captureState();
+</script>
+</body>
+</html>

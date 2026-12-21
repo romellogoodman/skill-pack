@@ -1,1 +1,0 @@
-need an explainer on Cache-Control for our frontend team, mainly no-cache vs no-store vs max-age. people keep putting no-cache on responses that hold account data because they think it means "don't cache this", and then they're confused when it shows up in the browser's disk cache. one html file please, it's going in our docs site

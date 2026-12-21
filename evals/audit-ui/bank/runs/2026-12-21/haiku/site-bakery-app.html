@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidewater — Daily production planning for small bakeries</title>
+<meta name="description" content="Tidewater reads your order history and tells you how much to bake today. Less waste, fewer 2 a.m. guesses, sold-out by noon.">
+<style>
+  :root {
+    --flour: #f6efe4;
+    --crust: #e9dcc7;
+    --paper: #fbf7f0;
+    --ink: #2b2118;
+    --ink-soft: #6b5a4a;
+    --rye: #7a4a2b;
+    --ember: #c4572a;
+    --sage: #5d7a5a;
+    --tide: #2f5d62;
+    --line: rgba(43, 33, 24, 0.12);
+    --radius: 14px;
+    --shadow: 0 1px 0 rgba(43,33,24,.06), 0 18px 40px -22px rgba(43,33,24,.35);
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --sans: "Avenir Next", "Avenir", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  .wrap { width: min(1120px, 92vw); margin: 0 auto; }
+
+  /* Nav */
+  .nav {
+    position: sticky; top: 0; z-index: 20;
+    background: rgba(251,247,240,.86);
+    backdrop-filter: saturate(1.2) blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--serif); font-size: 1.35rem; font-weight: 600; letter-spacing: -.01em; }
+  .brand-mark { width: 28px; height: 28px; }
+  .nav-links { display: flex; align-items: center; gap: 28px; font-size: .95rem; }
+  .nav-links a { text-decoration: none; color: var(--ink-soft); }
+  .nav-links a:hover { color: var(--ink); }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 20px; border-radius: 999px;
+    font: 600 .95rem/1 var(--sans); text-decoration: none; border: 1px solid transparent;
+    cursor: pointer; transition: transform .15s ease, background .15s ease, color .15s ease;
+  }
+  .btn:active { transform: translateY(1px); }
+  .btn-primary { background: var(--ink); color: var(--flour); }
+  .btn-primary:hover { background: #3d2e22; }
+  .btn-ghost { background: transparent; border-color: var(--line); color: var(--ink); }
+  .btn-ghost:hover { border-color: var(--ink); }
+  .nav .btn { padding: 10px 16px; font-size: .9rem; }
+
+  /* Hero */
+  .hero { padding: 84px 0 72px; position: relative; overflow: hidden; }
+  .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 64px; align-items: center; }
+  .kicker { font-size: .85rem; color: var(--rye); font-weight: 600; margin-bottom: 18px; display: inline-flex; align-items: center; gap: 8px; }
+  .kicker::before { content: ""; width: 22px; height: 2px; background: var(--ember); border-radius: 2px; }
+  h1 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: clamp(2.6rem, 5.4vw, 4.3rem);
+    line-height: 1.02;
+    letter-spacing: -.02em;
+    margin-bottom: 22px;
+  }
+  h1 em { font-style: italic; color: var(--ember); }
+  .lede { font-size: 1.15rem; color: var(--ink-soft); max-width: 34em; margin-bottom: 32px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .fine { margin-top: 18px; font-size: .88rem; color: var(--ink-soft); }
+  .hero-stats { display: flex; gap: 36px; margin-top: 44px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .hero-stats div strong { display: block; font-family: var(--serif); font-size: 1.9rem; font-weight: 600; letter-spacing: -.01em; }
+  .hero-stats div span { font-size: .85rem; color: var(--ink-soft); }
+
+  /* Product card (hero mock) */
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+  }
+  .card-head {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 18px 22px; border-bottom: 1px solid var(--line); background: var(--flour);
+  }
+  .card-head h3 { font-family: var(--serif); font-weight: 600; font-size: 1.15rem; }
+  .card-head small { display: block; color: var(--ink-soft); font-size: .8rem; }
+  .pill { font-size: .78rem; font-weight: 600; padding: 6px 10px; border-radius: 999px; background: #e3ecdf; color: var(--sage); }
+  .prod-table { width: 100%; border-collapse: collapse; font-size: .93rem; }
+  .prod-table th { text-align: left; font-weight: 500; color: var(--ink-soft); font-size: .8rem; padding: 12px 22px; border-bottom: 1px solid var(--line); }
+  .prod-table td { padding: 14px 22px; border-bottom: 1px solid var(--line); }
+  .prod-table tr:last-child td { border-bottom: 0; }
+  .prod-table td.num, .prod-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .bar { height: 6px; background: var(--crust); border-radius: 6px; overflow: hidden; width: 120px; }
+  .bar > i { display: block; height: 100%; background: var(--ember); border-radius: 6px; }
+  .bar.sage > i { background: var(--sage); }
+  .bar.tide > i { background: var(--tide); }
+  .card-foot { padding: 16px 22px; background: var(--flour); display: flex; justify-content: space-between; font-size: .88rem; color: var(--ink-soft); }
+  .card-foot strong { color: var(--ink); }
+
+  /* Logos / trust strip */
+  .strip { border-block: 1px solid var(--line); background: var(--flour); padding: 26px 0; }
+  .strip-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 18px 36px; font-size: .92rem; color: var(--ink-soft); }
+  .strip-names { font-family: var(--serif); font-size: 1.1rem; color: var(--ink); opacity: .75; display: flex; flex-wrap: wrap; gap: 8px 34px; }
+
+  /* Sections */
+  section.block { padding: 104px 0; }
+  .section-head { max-width: 640px; margin-bottom: 56px; }
+  .section-head .kicker { margin-bottom: 14px; }
+  h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.1; letter-spacing: -.015em; margin-bottom: 16px; }
+  .section-head p { color: var(--ink-soft); font-size: 1.05rem; }
+
+  /* Steps */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; counter-reset: step; }
+  .step {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 28px 32px;
+  }
+  .step-num { font-family: var(--serif); font-size: 2.6rem; color: var(--ember); line-height: 1; margin-bottom: 18px; }
+  .step h3 { font-size: 1.12rem; font-weight: 650; margin-bottom: 10px; }
+  .step p { color: var(--ink-soft); font-size: .97rem; }
+
+  /* Interactive planner */
+  .planner { background: var(--tide); color: #eef5f3; border-radius: 26px; padding: 56px; display: grid; grid-template-columns: 1fr 1.1fr; gap: 56px; align-items: start; }
+  .planner .kicker { color: #bfe0d9; }
+  .planner .kicker::before { background: #bfe0d9; }
+  .planner h2 { color: #fff; }
+  .planner p.sub { color: #c7e1dc; margin-bottom: 26px; }
+  .planner .controls label { display: block; font-size: .9rem; color: #c7e1dc; margin: 18px 0 8px; }
+  .planner .controls label b { color: #fff; font-weight: 600; float: right; font-variant-numeric: tabular-nums; }
+  input[type=range] { width: 100%; accent-color: #f2b38f; }
+  .day-switch { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; }
+  .day-switch button {
+    font: 600 .85rem var(--sans); color: #cfe7e2; background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.16); border-radius: 999px; padding: 8px 14px; cursor: pointer;
+  }
+  .day-switch button[aria-pressed="true"] { background: #f7efe3; color: var(--tide); border-color: #f7efe3; }
+  .result { background: #f7efe3; color: var(--ink); border-radius: 18px; padding: 26px; }
+  .result h4 { font-family: var(--serif); font-size: 1.2rem; font-weight: 600; margin-bottom: 4px; }
+  .result .sub-r { font-size: .85rem; color: var(--ink-soft); margin-bottom: 18px; }
+  .result ul { list-style: none; }
+  .result li { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; padding: 13px 0; border-bottom: 1px solid var(--line); align-items: center; }
+  .result li:last-child { border-bottom: 0; }
+  .result li .name { font-weight: 600; }
+  .result li .why { grid-column: 1 / -1; font-size: .83rem; color: var(--ink-soft); }
+  .result li .qty { font-family: var(--serif); font-size: 1.35rem; font-variant-numeric: tabular-nums; }
+  .result .total { display: flex; justify-content: space-between; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--ink); font-weight: 650; }
+
+  /* Features */
+  .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .feature { border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; background: #fff; display: flex; gap: 20px; }
+  .feature-icon { flex: 0 0 44px; height: 44px; border-radius: 12px; background: var(--flour); display: grid; place-items: center; color: var(--rye); }
+  .feature h3 { font-size: 1.05rem; margin-bottom: 6px; }
+  .feature p { color: var(--ink-soft); font-size: .96rem; }
+
+  /* Testimonials */
+  .quotes { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 20px; }
+  .quote { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+  .quote.feature-quote { background: var(--flour); }
+  .quote blockquote { font-family: var(--serif); font-size: 1.2rem; line-height: 1.4; }
+  .quote.feature-quote blockquote { font-size: 1.55rem; }
+  .quote figcaption { font-size: .88rem; color: var(--ink-soft); }
+  .quote figcaption strong { color: var(--ink); display: block; }
+
+  /* Pricing */
+  .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+  .plan { border: 1px solid var(--line); border-radius: 18px; padding: 34px 30px; background: #fff; display: flex; flex-direction: column; }
+  .plan.featured { border-color: var(--ink); box-shadow: var(--shadow); position: relative; }
+  .plan .tag { position: absolute; top: -12px; left: 30px; background: var(--ember); color: #fff; font-size: .78rem; font-weight: 650; padding: 5px 11px; border-radius: 999px; }
+  .plan h3 { font-family: var(--serif); font-weight: 600; font-size: 1.4rem; }
+  .plan .desc { color: var(--ink-soft); font-size: .93rem; margin: 6px 0 22px; min-height: 2.9em; }
+  .price { font-family: var(--serif); font-size: 3rem; line-height: 1; letter-spacing: -.02em; }
+  .price small { font-family: var(--sans); font-size: .95rem; color: var(--ink-soft); letter-spacing: 0; }
+  .plan ul { list-style: none; margin: 26px 0 30px; display: grid; gap: 12px; font-size: .95rem; }
+  .plan li { display: flex; gap: 10px; }
+  .plan li::before { content: ""; flex: 0 0 16px; height: 16px; margin-top: 4px; background: no-repeat center / contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3 3 7-7' fill='none' stroke='%235d7a5a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); }
+  .plan .btn { justify-content: center; margin-top: auto; }
+
+  /* FAQ */
+  .faq-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 64px; }
+  details { border-bottom: 1px solid var(--line); padding: 22px 0; }
+  details:first-child { border-top: 1px solid var(--line); }
+  summary { list-style: none; cursor: pointer; font-weight: 600; font-size: 1.05rem; display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-size: 1.4rem; font-weight: 400; color: var(--ember); transition: transform .2s ease; }
+  details[open] summary::after { transform: rotate(45deg); }
+  details p { color: var(--ink-soft); margin-top: 12px; max-width: 46em; }
+
+  /* Final CTA */
+  .final { padding: 0 0 110px; }
+  .final-box { background: var(--crust); border-radius: 26px; padding: 72px 56px; text-align: center; }
+  .final-box h2 { max-width: 16em; margin-inline: auto; }
+  .final-box p { color: var(--ink-soft); max-width: 36em; margin: 0 auto 30px; font-size: 1.08rem; }
+  .final-box .cta-row { justify-content: center; }
+
+  /* Footer */
+  footer { border-top: 1px solid var(--line); padding: 44px 0; font-size: .9rem; color: var(--ink-soft); }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; align-items: center; }
+  footer nav { display: flex; gap: 24px; flex-wrap: wrap; }
+  footer a { text-decoration: none; }
+  footer a:hover { color: var(--ink); }
+
+  /* Reveal */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .hero-grid, .planner, .faq-grid { grid-template-columns: 1fr; gap: 44px; }
+    .steps, .pricing { grid-template-columns: 1fr; }
+    .quotes { grid-template-columns: 1fr; }
+    .features { grid-template-columns: 1fr; }
+    .planner { padding: 36px 26px; }
+    .nav-links a:not(.btn) { display: none; }
+    .final-box { padding: 52px 26px; }
+    section.block { padding: 76px 0; }
+  }
+  @media (max-width: 520px) {
+    .hero { padding-top: 56px; }
+    .hero-stats { gap: 22px; flex-wrap: wrap; }
+    .prod-table th:nth-child(3), .prod-table td:nth-child(3) { display: none; }
+    .bar { width: 70px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Tidewater home">
+      <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true">
+        <circle cx="14" cy="14" r="13" fill="#c4572a"/>
+        <path d="M5 15c2.5-2.2 4.5-2.2 7 0s4.5 2.2 7 0 3.2-1.4 4 0" fill="none" stroke="#fbf7f0" stroke-width="2.2" stroke-linecap="round"/>
+        <path d="M5 20c2.5-2.2 4.5-2.2 7 0s4.5 2.2 7 0 3.2-1.4 4 0" fill="none" stroke="#fbf7f0" stroke-width="2.2" stroke-linecap="round" opacity=".6"/>
+      </svg>
+      Tidewater
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#how">How it works</a>
+      <a href="#planner">Try it</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#start" class="btn btn-primary">Start free trial</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">Built for bakeries with one oven and a lot of opinions</p>
+        <h1>Know how many loaves to bake <em>before</em> you preheat.</h1>
+        <p class="lede">Tidewater reads your order history, your weather and your regulars, then tells you what to make today. Less day-old waste. Fewer 2 a.m. guesses. Sold out by noon, and you know why.</p>
+        <div class="cta-row">
+          <a href="#start" class="btn btn-primary">Start 30-day free trial</a>
+          <a href="#how" class="btn btn-ghost">See how it works</a>
+        </div>
+        <p class="fine">No card needed. Connects to Square, Toast and a spreadsheet.</p>
+        <div class="hero-stats">
+          <div><strong>31%</strong><span>average drop in<br>day-old waste</span></div>
+          <div><strong>4 min</strong><span>to plan a full<br>production day</span></div>
+          <div><strong>212</strong><span>independent bakeries<br>on the tide</span></div>
+        </div>
+      </div>
+
+      <div class="card" aria-label="Sample production plan for Saturday">
+        <div class="card-head">
+          <div>
+            <h3>Saturday production</h3>
+            <small>Maple &amp; Ash Bakehouse · for 21 Dec</small>
+          </div>
+          <span class="pill">Forecast 94%</span>
+        </div>
+        <table class="prod-table">
+          <thead>
+            <tr><th>Item</th><th class="num">Bake</th><th>Sell-through</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Country sourdough</td>
+              <td class="num"><strong>46</strong></td>
+              <td><div class="bar"><i style="width:92%"></i></div></td>
+            </tr>
+            <tr>
+              <td>Cardamom buns</td>
+              <td class="num"><strong>72</strong></td>
+              <td><div class="bar sage"><i style="width:88%"></i></div></td>
+            </tr>
+            <tr>
+              <td>Pain au chocolat</td>
+              <td class="num"><strong>40</strong></td>
+              <td><div class="bar tide"><i style="width:76%"></i></div></td>
+            </tr>
+            <tr>
+              <td>Rye, seeded</td>
+              <td class="num"><strong>12</strong></td>
+              <td><div class="bar"><i style="width:58%"></i></div></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="card-foot">
+          <span>Saturday, 6:40 a.m. start</span>
+          <span>Projected waste <strong>1.8%</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos / trust -->
+  <div class="strip">
+    <div class="wrap strip-inner">
+      <span>Trusted by bakeries across the region</span>
+      <div class="strip-names">
+        <span>Maple &amp; Ash</span>
+        <span>Halfmoon Loaf</span>
+        <span>Brindle Bakery</span>
+        <span>Little Wren</span>
+        <span>Oyster Bay Bread</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- How it works -->
+  <section class="block" id="how">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">How it works</p>
+        <h2>Three steps, most of them already done.</h2>
+        <p>You already write orders down somewhere. Tidewater picks them up, learns the shape of your week, and drafts tomorrow's bake sheet while you sleep.</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <div class="step-num">01</div>
+          <h3>Connect your sales</h3>
+          <p>Link your POS, online pre-orders or a plain CSV. Tidewater imports two years of history in about a minute and matches products to your recipes.</p>
+        </article>
+        <article class="step reveal">
+          <div class="step-num">02</div>
+          <h3>Review the forecast</h3>
+          <p>Every item gets a number and a reason: Saturdays run hot, the school holiday pushed buns up, rain tends to mean fewer walk-ins.</p>
+        </article>
+        <article class="step reveal">
+          <div class="step-num">03</div>
+          <h3>Bake to the sheet</h3>
+          <p>Get a bake sheet by station and start time, with scaled recipes and the mixes you need to pre-weigh. Print it or read it on the phone by the mixer.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive planner -->
+  <section class="block" id="planner" style="padding-top:0">
+    <div class="wrap">
+      <div class="planner reveal">
+        <div>
+          <p class="kicker">Try the planner</p>
+          <h2>Drag the weather. Watch the bake sheet change.</h2>
+          <p class="sub">This is a live sample built from a real-looking week at a neighborhood bakery. Pick a day, nudge the expected footfall and see how the plan moves.</p>
+          <div class="controls">
+            <div class="day-switch" role="group" aria-label="Choose a day">
+              <button type="button" data-day="sat" aria-pressed="true">Saturday</button>
+              <button type="button" data-day="sun" aria-pressed="false">Sunday</button>
+              <button type="button" data-day="tue" aria-pressed="false">Tuesday</button>
+            </div>
+            <label for="footfall">Expected walk-ins <b id="footfall-val">100%</b></label>
+            <input type="range" id="footfall" min="60" max="140" value="100" step="5">
+            <label for="rain">Rain or cold snap <b id="rain-val">Off</b></label>
+            <input type="range" id="rain" min="0" max="1" value="0" step="1">
+          </div>
+        </div>
+
+        <div class="result" aria-live="polite">
+          <h4 id="res-title">Saturday bake sheet</h4>
+          <div class="sub-r" id="res-sub">Starts 6:40 a.m. · Based on 14 Saturdays of history</div>
+          <ul id="res-list"></ul>
+          <div class="total"><span>Total units</span><span id="res-total">170</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="block" id="features" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">What's in the box</p>
+        <h2>Built around the bake, not the spreadsheet.</h2>
+        <p>Everything here answers one question: what goes in the oven, how much, and when.</p>
+      </div>
+      <div class="features">
+        <div class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h6v6"/></svg>
+          </div>
+          <div>
+            <h3>Forecasts that explain themselves</h3>
+            <p>Each number comes with the reasons behind it, so you can overrule the model when you know something it doesn't, like the farmers' market moving.</p>
+          </div>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+          </div>
+          <div>
+            <h3>Pre-order aware</h3>
+            <p>Committed orders for cakes and holiday boxes are locked into the plan first, so the walk-in forecast never eats your custom work.</p>
+          </div>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+          </div>
+          <div>
+            <h3>Timed by station</h3>
+            <p>Mixing, shaping, proofing and bake times run backwards from your opening. Each person sees only their own steps, in order.</p>
+          </div>
+        </div>
+        <div class="feature reveal">
+          <div class="feature-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <div>
+            <h3>Waste you can see</h3>
+            <p>Log what came back unsold and Tidewater shows where the margin is leaking: which item, which day, and what it cost you last month.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="quotes">
+        <figure class="quote feature-quote reveal">
+          <blockquote>“We used to bake for the week we wished we'd had. Now we bake for Saturday, and Saturday is the one that matters.”</blockquote>
+          <figcaption><strong>Ines Okafor</strong>Co-owner, Maple &amp; Ash Bakehouse</figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>“I stopped throwing out three trays of rye every Monday. That alone paid for the year.”</blockquote>
+          <figcaption><strong>Tom Brandt</strong>Head baker, Halfmoon Loaf</figcaption>
+        </figure>
+        <figure class="quote reveal">
+          <blockquote>“The bake sheet prints on one page. My night shift can read it half-asleep, and they do.”</blockquote>
+          <figcaption><strong>Priya Session</strong>Production lead, Brindle Bakery</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="block" id="pricing" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="kicker">Pricing</p>
+        <h2>One oven, one plan. Pay for the bakery you run.</h2>
+        <p>Every plan starts with a 30-day free trial. Cancel in two clicks and keep your export.</p>
+      </div>
+      <div class="pricing">
+        <div class="plan reveal">
+          <h3>Starter</h3>
+          <p class="desc">One location, one oven, a small team learning the ropes.</p>
+          <div class="price">$29<small> / month</small></div>
+          <ul>
+            <li>Daily bake sheets</li>
+            <li>Up to 40 products</li>
+            <li>Square, Toast and CSV import</li>
+            <li>Email support</li>
+          </ul>
+          <a href="#start" class="btn btn-ghost">Start free trial</a>
+        </div>
+        <div class="plan featured reveal">
+          <span class="tag">Most bakeries pick this</span>
+          <h3>Bakehouse</h3>
+          <p class="desc">Full forecasting, pre-order locking and waste tracking for busy counters.</p>
+          <div class="price">$68<small> / month</small></div>
+          <ul>
+            <li>Everything in Starter</li>
+            <li>Unlimited products and recipes</li>
+            <li>Weather and school-calendar signals</li>
+            <li>Waste log and margin reports</li>
+            <li>Station-by-station timers</li>
+          </ul>
+          <a href="#start" class="btn btn-primary">Start free trial</a>
+        </div>
+        <div class="plan reveal">
+          <h3>Multi-site</h3>
+          <p class="desc">Two or more shops sharing recipes, with a central plan for the commissary.</p>
+          <div class="price">Let's talk</div>
+          <ul>
+            <li>Everything in Bakehouse</li>
+            <li>Shared recipe book across sites</li>
+            <li>Commissary and transfer planning</li>
+            <li>Onboarding with a real person</li>
+          </ul>
+          <a href="mailto:hello@tidewater.example" class="btn btn-ghost">Talk to us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block" id="faq" style="padding-top:0">
+    <div class="wrap faq-grid">
+      <div class="reveal">
+        <p class="kicker">Questions</p>
+        <h2>The things bakers ask first.</h2>
+        <p style="color:var(--ink-soft)">Can't find yours? Write to us at <a href="mailto:hello@tidewater.example" style="color:var(--ember)">hello@tidewater.example</a>. A person who has worked a proof box will reply.</p>
+      </div>
+      <div class="reveal">
+        <details open>
+          <summary>How much history does it need?</summary>
+          <p>Six weeks gets you a usable first forecast. Three months gets you weekday patterns. Tidewater works best with a year, which captures seasonal swings like holiday cake orders and summer tourists.</p>
+        </details>
+        <details>
+          <summary>Will it replace my judgment?</summary>
+          <p>No. Every number is editable and the reason is always shown. If you know the new office on the corner opens Monday, you add it and the plan adjusts. The model is a starting point you can argue with.</p>
+        </details>
+        <details>
+          <summary>Does it work with pre-orders and wholesale?</summary>
+          <p>Yes. Committed orders are reserved first, then the walk-in forecast fills the remaining oven space. Wholesale accounts can have standing orders that repeat on a schedule.</p>
+        </details>
+        <details>
+          <summary>Where is my data stored?</summary>
+          <p>Your sales history stays in your account and is never sold or used to train models for other bakeries. You can export everything as CSV at any time.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final" id="start">
+    <div class="wrap">
+      <div class="final-box reveal">
+        <h2>Tomorrow's bake sheet is ready before you close tonight.</h2>
+        <p>Connect your sales in a few minutes and see your first forecast this week. Free for 30 days, no card required.</p>
+        <div class="cta-row">
+          <a href="mailto:hello@tidewater.example?subject=Start%20my%20trial" class="btn btn-primary">Start 30-day free trial</a>
+          <a href="#planner" class="btn btn-ghost">Try the planner first</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="brand" style="font-size:1.1rem; color:var(--ink)">Tidewater</div>
+    <nav aria-label="Footer">
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="mailto:hello@tidewater.example">Contact</a>
+      <a href="#top">Privacy</a>
+    </nav>
+    <span>© 2026 Tidewater Software. Made for bakers who start before dawn.</span>
+  </div>
+</footer>
+
+<script>
+  // Reveal on scroll
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+
+  // Mini planner
+  (function () {
+    var days = {
+      sat: {
+        title: 'Saturday bake sheet',
+        sub: 'Starts 6:40 a.m. · Based on 14 Saturdays of history',
+        items: [
+          { name: 'Country sourdough', base: 46, why: 'Top seller on Saturdays; Sunday carry-over is small.' },
+          { name: 'Cardamom buns', base: 72, why: 'Weekend market crowd, strongest on dry mornings.' },
+          { name: 'Pain au chocolat', base: 40, why: 'Pre-orders from the Friday email already locked in 18.' },
+          { name: 'Rye, seeded', base: 12, why: 'Steady but slow; kept small on purpose.' }
+        ]
+      },
+      sun: {
+        title: 'Sunday bake sheet',
+        sub: 'Starts 6:00 a.m. · Based on 11 Sundays of history',
+        items: [
+          { name: 'Country sourdough', base: 30, why: 'Lower foot traffic, most loaves go to wholesale.' },
+          { name: 'Cardamom buns', base: 54, why: 'Brunch orders drive this one.' },
+          { name: 'Pain au chocolat', base: 26, why: 'Trends down after the holiday weekend.' },
+          { name: 'Rye, seeded', base: 8, why: 'Sunday rye sells best in the first hour.' }
+        ]
+      },
+      tue: {
+        title: 'Tuesday bake sheet',
+        sub: 'Starts 5:30 a.m. · Based on 40 Tuesdays of history',
+        items: [
+          { name: 'Country sourdough', base: 22, why: 'Quiet weekday; wholesale standing order covers most.' },
+          { name: 'Cardamom buns', base: 28, why: 'Office orders from the two nearby firms.' },
+          { name: 'Pain au chocolat', base: 16, why: 'Mostly commuter walk-ins before 9.' },
+          { name: 'Rye, seeded', base: 6, why: 'Baked for one standing wholesale account.' }
+        ]
+      }
+    };
+
+    var state = { day: 'sat', footfall: 100, rain: false };
+    var list = document.getElementById('res-list');
+    var title = document.getElementById('res-title');
+    var sub = document.getElementById('res-sub');
+    var total = document.getElementById('res-total');
+    var ffVal = document.getElementById('footfall-val');
+    var rainVal = document.getElementById('rain-val');
+
+    function render() {
+      var d = days[state.day];
+      var factor = (state.footfall / 100) * (state.rain ? 0.9 : 1);
+      var sum = 0;
+      title.textContent = d.title;
+      sub.textContent = d.sub;
+      list.innerHTML = '';
+      d.items.forEach(function (it) {
+        var qty = Math.round(it.base * factor);
+        sum += qty;
+        var li = document.createElement('li');
+        var name = document.createElement('span');
+        name.className = 'name';
+        name.textContent = it.name;
+        var q = document.createElement('span');
+        q.className = 'qty';
+        q.textContent = qty;
+        var why = document.createElement('span');
+        why.className = 'why';
+        why.textContent = it.why;
+        li.appendChild(name);
+        li.appendChild(q);
+        li.appendChild(why);
+        list.appendChild(li);
+      });
+      total.textContent = sum;
+      ffVal.textContent = state.footfall + '%';
+      rainVal.textContent = state.rain ? 'On' : 'Off';
+    }
+
+    document.querySelectorAll('[data-day]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        state.day = btn.getAttribute('data-day');
+        document.querySelectorAll('[data-day]').forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        render();
+      });
+    });
+    document.getElementById('footfall').addEventListener('input', function (e) {
+      state.footfall = Number(e.target.value);
+      render();
+    });
+    document.getElementById('rain').addEventListener('input', function (e) {
+      state.rain = Number(e.target.value) === 1;
+      render();
+    });
+
+    render();
+  })();
+</script>
+</body>
+</html>

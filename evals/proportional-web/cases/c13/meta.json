@@ -1,6 +1,0 @@
-{
-  "id": "c13",
-  "category": "typeset-prose",
-  "difficulty": "easy",
-  "why_hard": "A short Markdown letter with an italic byline, a bulleted list of dates, one external link and a scene break. Nothing unusual; the work is mapping each piece onto the stylesheet's conventions (title block, plain paragraphs, real list, real hr) without dropping or rewording any of the dates and times."
-}

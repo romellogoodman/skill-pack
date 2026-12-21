@@ -1,0 +1,1 @@
+Make a page a warehouse shift lead keeps open to see stock levels, what is running low and today's inbound deliveries. Put everything in one self-contained HTML file (inline CSS and JS, no build step). Invent realistic sample content. Make it look good.
