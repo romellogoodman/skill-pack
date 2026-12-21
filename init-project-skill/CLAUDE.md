@@ -1,66 +1,8 @@
-# Project Guidelines
+# Project guidelines
 
-This is a React.js app with SCSS styles.
+A quick prototype. Run it with `npm run dev` (Vite on port 8080). Before calling a change done, run `npm run lint` and `npm run build`; `npm run format` handles formatting.
 
-## File Structure
-
-- All React components should be placed in `src/App.jsx`
-- All styles should be placed in `src/App.scss`
-
-This single-file approach is intentional for rapid prototyping. Refactor into multiple files as the prototype grows.
-
-## CSS/SCSS Conventions
-
-- Use BEM (Block Element Modifier) naming methodology for CSS classes
-- Follow the pattern: `.block__element--modifier`
-- Use SCSS nesting with `&` for better organization
-- Leverage CSS custom properties for theming
-
-### BEM Example
-
-```scss
-.card {
-  background: var(--color-bg);
-  padding: var(--spacing-2x);
-
-  &__header {
-    border-bottom: 1px solid var(--color-text-light);
-  }
-
-  &__title {
-    font-size: var(--font-size-xl);
-
-    &--large {
-      font-size: calc(var(--font-size-xl) * 1.5);
-    }
-  }
-}
-```
-
-```jsx
-<div className="card">
-  <div className="card__header">
-    <h2 className="card__title card__title--large">Title</h2>
-  </div>
-</div>
-```
-
-## CSS Custom Properties
-
-Available variables defined in `src/App.scss`:
-
-- `--color-text`, `--color-text-light`, `--color-bg`
-- `--font-size-base`, `--font-size-xl`
-- `--spacing-unit`, `--spacing-2x`, `--spacing-3x`
-
-## Environment Variables
-
-- Copy `.env.example` to `.env.local` for local configuration
-- All Vite environment variables must be prefixed with `VITE_`
-- Access in code: `import.meta.env.VITE_API_URL`
-
-Example:
-
-```jsx
-const apiUrl = import.meta.env.VITE_API_URL || "http://localhost:3000";
-```
+- Keep components in `src/App.jsx` and styles in `src/App.scss` until the prototype outgrows them, because one file of each is faster to change while the idea is still moving.
+- Name classes with BEM (`.block__element--modifier`, nested with `&` in SCSS), because the linter can't check class names and the convention keeps styles from leaking between parts.
+- Use the CSS custom properties at the top of `src/App.scss` for colors, type sizes and spacing instead of hard-coded values, so a theme change happens in one place.
+- Environment variables need the `VITE_` prefix (read with `import.meta.env.VITE_*`), because Vite leaves any other name out of the client bundle. Local values go in `.env.local`.
