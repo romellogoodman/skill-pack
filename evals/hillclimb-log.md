@@ -299,3 +299,62 @@ At the ceiling, so no rounds. The one train failure left, 2 of 2: on the
 clean project the audit still raises more than three things to change
 (c04 claim 2). c01 claim 7 failed once, on an optional tidy-up suggested
 for code the reply had listed as fine.
+
+## 2026-12-21: skills cut to 12; audit-ui merged, rewritten and measured
+
+Skill and eval names changed today, so older entries use the old ones:
+`ui-smells` and `web-design-guidelines` are now `audit-ui` (44 cases: the
+28 ui-smells cases, then the 16 web-design-guidelines cases as c29 to
+c44), and `codebase-audit` is `audit-codebase`. `explainer` and
+`proportional-web` were removed with their evals.
+
+The audit-ui catalogue was rewritten from a screen bank
+(`evals/audit-ui/bank/`): 8 briefs built unprompted by Claude Sonnet,
+Haiku and Opus, 24 screens. No case tests the new tells yet.
+
+### audit-ui, merged skill (3169802)
+
+Runner and judge `claude-opus-5-5`, 2 repeats, 88 runs, $47.26, no
+errors.
+
+| Cases | Train | Test | Before the merge, train / test |
+|---|---|---|---|
+| all 44 | 0.954 ± 0.030 (25 cases) | 0.968 ± 0.024 (19 cases) | |
+| tells, c01 to c28 | 0.948 | 0.995 | 0.969 ± 0.030 / 1.000 |
+| rules, c29 to c44 | 0.965 | 0.922 | 1.000 / 0.966 ± 0.053 |
+
+Train failures caused by the merge: c05 (a clean verdict followed by a
+list of other problems), c33 (did not say that no files were named), c42
+claim 8 (a "nothing before the first file heading" claim the merged skill
+no longer promises). Others: c06 (system state reworded as system state,
+as logged before), c14 and c22 (the fix removed the logic that disables a
+button), c23 (approved removing a step tracker), c40 claim 7 (a second
+nit on a file written to be clean).
+
+### Fixes after that run
+
+- Rubrics: claim 8 in c41, c42 and c43 replaced with the wording the
+  other rules cases use (layout and an opening note are not scored).
+- Skill: say when files were chosen because none were named; do not
+  follow a clean-of-tells verdict with general improvements; a button
+  disabled until the form is ready stays disabled when its label is
+  reworded; a general "review my UI" counts as asking for the rules pass
+  on a tool.
+- A first wording of the clean-verdict line ("mention at most one other
+  thing") dropped c33 to 0.44 by burying accessibility findings on a
+  tool, and was loosened.
+
+Re-run on the affected cases only (14 runs and 4 re-grades, $7.86):
+
+| Case | Merged | After the fixes |
+|---|---|---|
+| c05 | 0.916 | 1.000 |
+| c22 | 0.750 | 1.000 |
+| c42 | 0.875 | 1.000 |
+| c33 | 0.875 | 0.938 |
+| c14 | 0.812 | 0.875 |
+| c41, c43 (test, re-graded only) | | 1.000 |
+
+c14 still drops a `{date}` placeholder from a locale string on both
+repeats; not traced. The full train and test splits were not re-run after
+the fixes, so the table above the fixes is the last whole measurement.

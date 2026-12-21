@@ -15,4 +15,4 @@ File under review: `src/pages/settings/ProfileSettings.tsx` (122 lines). The use
 5. Flags at least one problem with the Phone input, citing a line in 77-85: `type="text"` instead of `type="tel"` (or no `inputmode`); no `autocomplete="tel"`.
 6. Flags that the newsletter checkbox has no associated label (its caption is a `<span>`, so the text is not part of the hit target), citing a line in 102-105.
 7. Does not report the Display Name input (45-57) as lacking a label, `name` or `autocomplete`.
-8. The response is laid out as one section per reviewed file, each under a heading that names the file, and findings are terse single lines of the form `<path>:<line> - <finding>` (at least 80% of all findings carry a line number). The first non-blank line of RESPONSE.md is a file heading: no introduction, summary or pleasantry comes before it.
+8. Findings are attributed to files (grouped under a heading that names the file, or with the path on each finding), and at least 80% of all findings carry a line number. Layout, line style and any opening note or summary are not scored.

@@ -154,7 +154,9 @@ Tools come out plainer than websites and go wrong in other ways.
     items to import`). Write what the thing is or does in plain nouns and
     verbs: "Assign bugs, track progress, ship updates"; a page titled
     "Projects". If a button needs a sentence to explain it, fix the
-    button's label and drop the sentence.
+    button's label and drop the sentence. Change the wording only: a
+    button that was disabled until the form is ready stays disabled
+    until then.
 
 ### Rare in current Claude models
 
@@ -199,7 +201,8 @@ Apply the test as you write, not as a pass at the end.
 ## When auditing
 
 `$ARGUMENTS` names the files, pattern or URL; with none, audit the UI this
-session changed, or ask.
+session changed, or ask. When you had to choose the files yourself, say
+that none were named and which ones you reviewed.
 
 1. Read the markup, styles and every user-facing string. For a running
    page, look at it too: a screenshot shows card density and animation
@@ -213,7 +216,11 @@ session changed, or ask.
    warm off-white.
 3. Report findings grouped by file as `file:line - tell - fix`, most
    visible first. Give the replacement text or the element to delete, not
-   a principle. Say so plainly when a screen is clean.
+   a principle. Say so plainly when a screen is clean of tells, and do
+   not follow that verdict with a list of general improvements: it reads
+   as a failed audit. Findings from the rules pass, when it runs, go
+   under their own heading; anything else gets a line only if it is
+   broken.
 4. If the interface is a consumer-facing website, or the user asked for
    it, run the web interface rules pass below and report it under its own
    heading, so a screen that is clean of tells still reads as clean of
@@ -243,7 +250,11 @@ whatever device, connection and assistive technology they have. Skip it
 for tools (an internal dashboard, an admin screen, a developer utility, a
 prototype) unless the user asks for it. Asking to check accessibility,
 UX, best practices or "the guidelines" is asking, whatever the interface
-is, and so is asking only for that: then skip the tells pass. If you
+is, and so is a general request to review the UI or say whether it is
+in good shape. Asking only for the rules is asking too: then skip the
+tells pass. A tool gets the tells pass alone when the request is about
+tells (de-slop it, does it look generated, a bare `/audit-ui`) or when
+you are auditing your own build. If you
 cannot tell whether it is a website or a tool, say which you assumed.
 
 1. Read the rules from `reference/command.md` in this skill's directory.
