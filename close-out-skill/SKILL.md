@@ -7,7 +7,8 @@ argument-hint: "[what changed]"
 Close out this session properly. Quitting the terminal mid-conversation
 leaves work half-landed, background processes running, and nothing written
 down for whoever picks this up next. This skill does the wind-down, then ends
-the session itself. It never pushes.
+the session itself. It pushes only when the user asked for a push in this
+conversation.
 
 If the project has its own close-out command (for example
 `.claude/commands/close-out.md`), it knows the project's build, smoke test
@@ -52,8 +53,13 @@ committing it anyway, and never `git stash` or discard it.
    - Commit the change and its docs together. Check `git status` for
      unrelated files first and stage paths, not `git add -A`. Subject in the
      repo's style (`git log --oneline -10`), one line under about 70
-     characters, body only when the subject cannot carry the why. Do not
-     push.
+     characters, body only when the subject cannot carry the why.
+   - Push only if the user asked for it in this conversation ("push it",
+     "commit push and close out"): a plain `git push` of the current branch
+     to its existing remote, after the commit and passing checks. Never
+     force, never add a remote. If the push is rejected or blocked, leave
+     it, say so in the report, and skip step 5. Not asked: don't push, and
+     say in the report how many commits are waiting.
 
 2. **Delete what the session left behind**: stray probe output, scratch
    files written into the project, temporary branches or worktrees nothing
@@ -86,8 +92,8 @@ committing it anyway, and never `git stash` or discard it.
 
 ## Report
 
-- What landed: commit hash and subject, checks run and their result, docs
-  touched.
+- What landed: commit hash and subject, whether it was pushed, checks run
+  and their result, docs touched.
 - What did not: anything left uncommitted and why.
 - What the next session should know: the handoff in one or two lines,
   and where it was saved.
